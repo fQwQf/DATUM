@@ -1,0 +1,105 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T12:22:25+0800",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ca8a7279-8438-5964-9470-44918c61b2c7",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 44 [VCC5, Power input, Line]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.762
+                            },
+                            "uuid": "1d32ce8c-897b-4760-bf15-e901c3c66dcc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Symbol U20 has bidirectional pins in units [ Unit E ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_bidi_pin"
+                },
+                {
+                    "description": "Symbol U20 has input pins in units [ Unit C, Unit E ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "Symbol U20 has input power pins in units [ Unit C, Unit D, Unit E ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "Symbol U20 has unplaced units [ Unit C, Unit D, Unit E ]",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 13 [VCC13, Power input, Line]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.905
+                            },
+                            "uuid": "9c689354-1af4-4f75-bdc7-fc8242a572bb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "A14-RK806-DDR.kicad_sch"
+}

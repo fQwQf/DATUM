@@ -1,0 +1,10 @@
+part,ball,net,removed,baseline_opens,fault_opens,extra_target_markers
+U1,U1,/DDR_A_DQ0,surface trace+via,95,96,1
+U1,Y1,/DDR_A_DQ12,surface trace,95,96,1
+U1,F1,/DDR_B_DQ4,surface trace,95,96,1
+U1,A8,/DDR_C_DQ0,surface trace,95,96,1
+U1,A2,/DDR_C_DQ10,surface trace,95,96,1
+U1,A4,/DDR_C_DQ14,surface trace,95,96,1
+U1,A18,/DDR_D_DQ6,surface trace,95,96,1
+U1,A22,/DDR_D_DQ8,surface trace,95,96,1
+U1,D22,/DDR_D_DM1,surface trace+via,95,96,1

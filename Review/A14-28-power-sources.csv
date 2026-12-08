@@ -1,0 +1,4 @@
+source,verified_scope,URL,sha256
+Rockchip RK806 Rev 1.0 Oct 2021,pp15-17 package and pads; p21 BUCK5; chapter 4 PMIC operation,https://www.rockchip.fr/RK806%20datasheet%20V1.0.pdf,5dad10bea53275210672bd1774d83489f16768f6d38853acd5d6685161ff9081
+FriendlyELEC CM3588 Plus 2404,p3 rail allocation; p16 BUCK5 and NLDO13 networks including load sense,https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000
+FriendlyELEC CM3588 Plus 2404 DXF,U2200 physically numbered by datasheet orientation; 69 copper extents cross-check,https://wiki.friendlyelec.com/wiki/images/1/1e/CM3588_Plus_2404_DXF.zip,01d0674cd248c19c588e731e0d55e187e9e156f4154969b5f03a799a9db80952
