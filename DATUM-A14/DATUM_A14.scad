@@ -1,0 +1,474 @@
+
+// DATUM A14 packaging prototype. Dimensions in mm, origin front/left/bottom.
+// Component solids describe mechanical allowances and proposed registration only.
+VIEW="assembly"; // assembly, internal, rear
+LID_OPEN_ANGLE=105;
+PRIVACY_ON=true;
+KEY_TRAVEL=0; // 0..1.5 mm, visual stroke check
+W=308;D=218;H_BASE=9.4;H_LID=4.0;R_CORNER=4;
+PIVOT_Y=214.35;PIVOT_Z=9.8;LID_D=210.3;
+HINGE_LEN=42;HINGE_R=3.55;HINGE_X=[23,W-23-42];
+KB_W=292;KB_D=106;KB_Y=88.5;TP_W=120;TP_D=74;TP_Y=10;
+SW_W=26;SW_D=7.2;SW_X=W-46;SW_Y=D-19-SW_D/2;
+SW_GAP=0.25;SW_TRAVEL=3.2;CAP_W=SW_W-2*SW_GAP-SW_TRAVEL;CAP_D=SW_D-2*SW_GAP;
+ACTIVE_W=14*25.4*3/sqrt(13);ACTIVE_D=ACTIVE_W*2/3;
+$fn=40;
+module rounded_rect(w, d, h, r) {
+    hull() {
+        translate([r, r, 0]) cylinder(r=r, h=h);
+        translate([w-r, r, 0]) cylinder(r=r, h=h);
+        translate([r, d-r, 0]) cylinder(r=r, h=h);
+        translate([w-r, d-r, 0]) cylinder(r=r, h=h);
+    }
+}
+module rect(x,y,z,w,d,h,r=1) { translate([x,y,z]) rounded_rect(w,d,h,r); }
+module hole_at(p,z,h,d) { translate([p[0],p[1],z]) cylinder(h=h,d=d,$fn=28); }
+module axial_barrel(x, length, radius) {
+    translate([x,PIVOT_Y,PIVOT_Z]) rotate([0,90,0])
+        cylinder(r=radius,h=length,$fn=64);
+}
+module side_transform(side) { if(side==0) children(); else translate([W,0,0]) mirror([1,0,0]) children(); }
+module lid_pose() {
+    translate([0,PIVOT_Y,PIVOT_Z]) rotate([-LID_OPEN_ANGLE,0,0])
+        translate([0,-PIVOT_Y,0]) children();
+}
+module privacy_track() {
+    translate([SW_X+0.08,SW_Y+0.08,H_BASE-1.45])
+        rounded_rect(SW_W-0.16, SW_D-0.16, 0.90, 1.22);
+}
+module signal_inlay() {
+    // Right-hand inlay is fully behind the cap at the non-private stop.
+    translate([SW_X+SW_W-3.55, SW_Y+0.85,H_BASE-0.54])
+        rounded_rect(2.85, SW_D-1.7, 0.17, 0.56);
+}
+module privacy_cap() {
+    translate([SW_X+SW_GAP+(PRIVACY_ON ? 0 : SW_TRAVEL),
+               SW_Y+SW_GAP, H_BASE]) difference() {
+        // A narrow edge bevel catches light even when the cap is low.
+        hull() {
+            translate([0,0,-0.32]) rounded_rect(CAP_W,CAP_D,0.43,0.98);
+            translate([0.24,0.24,0.33])
+                rounded_rect(CAP_W-0.48,CAP_D-0.48,0.02,0.77);
+        }
+        for (i = [-2:2])
+            translate([CAP_W*0.50+i*1.45, 1.15, 0.13])
+                rounded_rect(0.43,CAP_D-2.3,0.50,0.20);
+    }
+}
+module touch_surface() {
+    translate([(W-TP_W)/2+0.45,TP_Y+0.45,H_BASE-1.18])
+        rounded_rect(TP_W-0.9,TP_D-0.9,1.05,1.6);
+}
+module key_tray(){
+    difference(){
+        translate([(W-KB_W)/2+0.2,KB_Y+0.2,H_BASE-2.1])
+            rounded_rect(KB_W-0.4,KB_D-0.4,0.85,1.8);
+        for(k=KEYS)rect(k[0]-.22,k[1]-.22,7.1,k[2]+.44,k[3]+.44,1.4,1.45);
+    }
+}
+module keycaps() {
+    for (k=KEYS) translate([k[0],k[1],H_BASE-1.23-KEY_TRAVEL])
+        hull() {
+            rounded_rect(k[2],k[3],0.16,1.45);
+            translate([0.58,0.58,1.48])
+                rounded_rect(k[2]-1.16,k[3]-1.16,0.06,1.1);
+        }
+}
+KEYS=[
+    [11, 182.0, 21.733, 10.1, "Esc"],
+    [34.833, 182.0, 17.761, 10.1, "F1"],
+    [54.694, 182.0, 17.761, 10.1, "F2"],
+    [74.556, 182.0, 17.761, 10.1, "F3"],
+    [94.417, 182.0, 17.761, 10.1, "F4"],
+    [114.278, 182.0, 17.761, 10.1, "F5"],
+    [134.139, 182.0, 17.761, 10.1, "F6"],
+    [154.0, 182.0, 17.761, 10.1, "F7"],
+    [173.861, 182.0, 17.761, 10.1, "F8"],
+    [193.722, 182.0, 17.761, 10.1, "F9"],
+    [213.583, 182.0, 17.761, 10.1, "F10"],
+    [233.444, 182.0, 17.761, 10.1, "F11"],
+    [253.306, 182.0, 17.761, 10.1, "F12"],
+    [273.167, 182.0, 21.733, 10.1, "Del"],
+    [11, 164.5, 16.967, 15.3, "`"],
+    [30.067, 164.5, 16.967, 15.3, "1"],
+    [49.133, 164.5, 16.967, 15.3, "2"],
+    [68.2, 164.5, 16.967, 15.3, "3"],
+    [87.267, 164.5, 16.967, 15.3, "4"],
+    [106.333, 164.5, 16.967, 15.3, "5"],
+    [125.4, 164.5, 16.967, 15.3, "6"],
+    [144.467, 164.5, 16.967, 15.3, "7"],
+    [163.533, 164.5, 16.967, 15.3, "8"],
+    [182.6, 164.5, 16.967, 15.3, "9"],
+    [201.667, 164.5, 16.967, 15.3, "0"],
+    [220.733, 164.5, 16.967, 15.3, "-"],
+    [239.8, 164.5, 16.967, 15.3, "="],
+    [258.867, 164.5, 36.033, 15.3, "Backspace"],
+    [11, 146.5, 26.5, 15.3, "Tab"],
+    [39.6, 146.5, 16.967, 15.3, "Q"],
+    [58.667, 146.5, 16.967, 15.3, "W"],
+    [77.733, 146.5, 16.967, 15.3, "E"],
+    [96.8, 146.5, 16.967, 15.3, "R"],
+    [115.867, 146.5, 16.967, 15.3, "T"],
+    [134.933, 146.5, 16.967, 15.3, "Y"],
+    [154.0, 146.5, 16.967, 15.3, "U"],
+    [173.067, 146.5, 16.967, 15.3, "I"],
+    [192.133, 146.5, 16.967, 15.3, "O"],
+    [211.2, 146.5, 16.967, 15.3, "P"],
+    [230.267, 146.5, 16.967, 15.3, "["],
+    [249.333, 146.5, 16.967, 15.3, "]"],
+    [268.4, 146.5, 26.5, 15.3, "\\"],
+    [11, 128.5, 31.267, 15.3, "Caps"],
+    [44.367, 128.5, 16.967, 15.3, "A"],
+    [63.433, 128.5, 16.967, 15.3, "S"],
+    [82.5, 128.5, 16.967, 15.3, "D"],
+    [101.567, 128.5, 16.967, 15.3, "F"],
+    [120.633, 128.5, 16.967, 15.3, "G"],
+    [139.7, 128.5, 16.967, 15.3, "H"],
+    [158.767, 128.5, 16.967, 15.3, "J"],
+    [177.833, 128.5, 16.967, 15.3, "K"],
+    [196.9, 128.5, 16.967, 15.3, "L"],
+    [215.967, 128.5, 16.967, 15.3, ";"],
+    [235.033, 128.5, 16.967, 15.3, "'"],
+    [254.1, 128.5, 40.8, 15.3, "Enter"],
+    [11, 110.5, 40.8, 15.3, "Shift"],
+    [53.9, 110.5, 16.967, 15.3, "Z"],
+    [72.967, 110.5, 16.967, 15.3, "X"],
+    [92.033, 110.5, 16.967, 15.3, "C"],
+    [111.1, 110.5, 16.967, 15.3, "V"],
+    [130.167, 110.5, 16.967, 15.3, "B"],
+    [149.233, 110.5, 16.967, 15.3, "N"],
+    [168.3, 110.5, 16.967, 15.3, "M"],
+    [187.367, 110.5, 16.967, 15.3, ","],
+    [206.433, 110.5, 16.967, 15.3, "."],
+    [225.5, 110.5, 16.967, 15.3, "/"],
+    [244.567, 110.5, 26.5, 15.3, "↑"],
+    [273.167, 110.5, 21.733, 15.3, "End"],
+    [11, 92.5, 20.78, 15.3, "Ctrl"],
+    [33.88, 92.5, 16.967, 15.3, "Fn"],
+    [52.947, 92.5, 21.733, 15.3, "Super"],
+    [76.78, 92.5, 19.827, 15.3, "Alt"],
+    [98.707, 92.5, 94.187, 15.3, ""],
+    [194.993, 92.5, 18.873, 15.3, "Alt"],
+    [215.967, 92.5, 21.733, 15.3, "Ctrl"],
+    [239.8, 92.5, 16.967, 15.3, "←"],
+    [258.867, 92.5, 16.967, 15.3, "↓"],
+    [277.933, 92.5, 16.967, 15.3, "→"]
+];
+
+// Base and screen hardware are placed in documented coordinate frames.
+module bracket_frame(){translate([0,-20,-2.85])children();}
+module screen_frame(){translate([0,-20,-1.5])children();}
+module master_barrel(x,length,radius){translate([x,234.35,12.65])rotate([0,90,0])cylinder(h=length,r=radius,$fn=64);}
+base_holes=[[27,217],[61,217],[44,226.5]];
+lid_holes=[[3.1,191],[3.1,213],[45,227.3]];
+
+
+
+module web(x1,x2) {
+    hull() {
+        translate([x1,229,6.0]) cube([x2-x1,3,1.5]);
+        translate([x1,234.35,12.65]) rotate([0,90,0]) cylinder(h=x2-x1,r=3.55);
+    }
+}
+module base_leaf() {
+    difference() {
+        union(){
+            rect(23,213.6,6.0,42,18.5,1.5);
+            for (x=[23,60]) web(x,x+5);
+        }
+        for (p=base_holes) hole_at(p,5.5,4,2.65);
+        master_barrel(22,44,1.88);
+    }
+}
+module frame_lands() { // Integral lands merge with the C-frame roof at Z=10.6.
+    difference(){
+        union(){
+            for (p=base_holes) hole_at(p,7.5,3.4,7.2);
+            rect(1.3,214.5,9.7,64,5,1.15);
+            for(p=base_holes) hull(){hole_at(p,9.7,1.15,5);hole_at([p[0],217],9.7,1.15,5);}
+        }
+        for(p=base_holes)hole_at(p,7.4,3.0,2.0);
+    }
+}
+module spindle(){master_barrel(23,42,1.85);}
+module rotor_local() {
+    difference() {
+        union() {
+            translate([28.45,234.35,1.5]) rotate([0,90,0]) cylinder(h=31.1,r=HINGE_R);
+            // A full-width web is continuous from the sleeve to the steel lid rail.
+            hull(){rect(29.1,225.6,2.45,29.8,3.5,1.3);
+                   rect(29.1,234.35-1.3,1.9,29.8,1.7,1.3);}
+        }
+        translate([27,234.35,1.5]) rotate([0,90,0]) cylinder(h=34,r=1.91);
+    }
+}
+module rail_blank() {
+    union(){
+        rect(0.7,186,2.45,4.8,42.8,1.3);
+        rect(1.4,225.1,2.45,58.4,4.3,1.3);
+    }
+}
+module lid_rail(){
+    difference(){union(){rail_blank();rotor_local();} for(p=lid_holes)hole_at(p,2.3,1.8,2.18);}
+}
+module screw(p,z,head,shaft,head_h,shank_h) {
+    hole_at(p,z,head_h,head);
+    hole_at(p,z+head_h,shank_h,shaft);
+}
+module base_screws(){for(p=base_holes)screw(p,4.65,4.65,2.45,1.35,4.15);}
+module lid_screws(){for(p=lid_holes)screw(p,1.6,3.65,1.95,0.85,2.45);}
+module nutstrip() { // Captive steel anchors behind the rail in the lid perimeter.
+    for(p=lid_holes)difference(){union(){hole_at(p,3.75,0.45,3.1);translate([p[0],p[1],4.16])cylinder(d=4.2,h=0.84,$fn=6);}hole_at(p,3.7,1.4,1.58);}
+}
+
+lanes=[[222,208,158,1.35],[141,127,82,1.15]];
+function bezier(p,t)=pow(1-t,3)*p[0]+3*pow(1-t,2)*t*p[1]+3*(1-t)*t*t*p[2]+t*t*t*p[3];
+function curve(p,n=20)=[for(i=[0:n])bezier(p,i/n)];
+
+function fixed_elbow(l)=curve([[l[0],PIVOT_Y-26,4.35],[l[0],PIVOT_Y-13,4.35],
+                              [l[1]+10,PIVOT_Y,PIVOT_Z],[l[1],PIVOT_Y,PIVOT_Z]]);
+function moving_elbow(l)=curve([[l[2],PIVOT_Y,0],[l[2]-6.4,PIVOT_Y,0],
+                                [l[2]-11,PIVOT_Y-3,2.15],[l[2]-11,PIVOT_Y-8.8,2.15]]);
+function base_route(i)=let(l=lanes[i])concat([[l[0],i==0?185:188.0,4.35]],fixed_elbow(l),[[l[2],PIVOT_Y,PIVOT_Z]]);
+function lid_route(i)=let(l=lanes[i])concat(moving_elbow(l),[[l[2]-11,205.0,2.15]]);
+function unit(v)=v/norm(v);
+function tangent(p,i)=unit(p[min(len(p)-1,i+1)]-p[max(0,i-1)]);
+function ring(p,i,r,n)=let(t=tangent(p,i),u=unit(cross(t,[0,0,1])),v=cross(t,u))
+    [for(j=[0:n-1])p[i]+r*(u*cos(360*j/n)+v*sin(360*j/n))];
+module tube(p,r,n=20){
+    k=len(p);
+    polyhedron(points=[for(i=[0:k-1])each ring(p,i,r,n)],
+        faces=concat([[for(j=[0:n-1])j]],
+            [for(i=[0:k-2],j=[0:n-1]) [i*n+j,(i+1)*n+j,(i+1)*n+(j+1)%n,i*n+(j+1)%n]],
+            [[for(j=[n-1:-1:0])(k-1)*n+j]]),convexity=8);
+}
+
+module lane_tube(i,moving=false){
+    if(moving)tube(lid_route(i),lanes[i][3]);else tube(base_route(i),lanes[i][3]);
+}
+module guard(l,upper=false){
+    a=l[2]+2; b=l[1]-2;
+    difference(){
+        intersection(){
+            axial_barrel(a,b-a,3.3);
+            translate([a-1,PIVOT_Y-4,PIVOT_Z+(upper?0:-4)]) cube([b-a+2,8,4]);
+        }
+        axial_barrel(a-0.5,b-a+1,2.25);
+    }
+    // Mounts sit forward of the clear bore. Top cover lifts radially off the wires.
+    for(x=[a+4,b-4])difference(){
+        translate([x-2.7,PIVOT_Y-6.9,PIVOT_Z+(upper?0:-2.9)])
+            cube([5.4,4.55,upper?1.2:2.9]);
+        hole_at([x,PIVOT_Y-4.9],PIVOT_Z-3.1,5,upper?1.72:1.3);
+    }
+}
+module upper_guard_screws(l){
+    for(x=[l[2]+6,l[1]-6])
+        translate([x,PIVOT_Y-4.9,PIVOT_Z+1.2])rotate([180,0,0]){
+            translate([0,0,-0.6]) cylinder(h=0.6,d=2.7);
+            cylinder(h=3.45,d=1.5);
+        }
+}
+D_HOLES=[[9,8],[299,8],[6.4,101],[301.6,101],[10,207],[298,207]];
+module usb_audio_ports(){
+    for(x=[-1,W-6])translate([x,177.4,3.5])cube([7,9.2,3.4]);
+    translate([W-6,148.8,1.7])cube([7,14.4,5.6]);
+    translate([W-6,130,4.9])rotate([0,90,0])cylinder(h=7,d=4.35);
+}
+module vents(){
+    for(y=[140:3.4:165])translate([-1,y,2.1])cube([5,2.2,4.7]);
+}
+module battery_latches(){
+    for(x=[26.8,278.2])for(y=[24,70])rect(x,y,1.05,3.0,7,5.5,0.6);
+}
+module case_posts(){
+    for(p=D_HOLES)difference(){hole_at(p,1.0,7.4,5.7);hole_at(p,0.8,5.6,1.65);}
+}
+module cover(){
+    difference(){
+        rounded_rect(W,D,1.0,4);
+        for(p=D_HOLES){
+            hole_at(p,-0.15,1.4,2.3);
+            hole_at(p,-0.01,0.54,4.2);
+        }
+        for(x=[32:3.8:63])for(y=[145,155])rect(x,y,-0.1,1.65,8.4,1.2,0.7);
+    }
+}
+module strain_cuff(i,moving=false,clearance=false){
+    l=lanes[i]; r=l[3]; pts=moving?moving_elbow(l):fixed_elbow(l);
+    path=moving?concat([for(j=[17:20])pts[j]],[[l[2]-11,205.0,2.15]]) : [for(j=[5:9])pts[j]];
+    if(clearance)tube(path,r+0.30);
+    else difference(){
+        tube(path,r+0.23);tube(concat([path[0]-(path[1]-path[0])],path,[path[len(path)-1]+path[len(path)-1]-path[len(path)-2]]),r+0.055);
+        // Service slit in the compliant overmould; plate retains the moving end.
+        for(j=[0:len(path)-2])hull()for(k=[j,j+1])translate(path[k]+[-0.18,-0.2,-2.0])cube([0.36,0.4,1.15]);
+    }
+}
+module deck(){
+    difference(){
+        translate([0,0,1.0])rounded_rect(W,D,8.4,4);
+        translate([1.55,1.55,0.95])rounded_rect(W-3.1,D-3.1,7.10,2.75);
+        rect(8,KB_Y,7.0,KB_W,KB_D,3.0,2);
+        rect((W-TP_W)/2,TP_Y,8.2,TP_W,TP_D,2,2);
+        rect(SW_X,SW_Y,H_BASE-1.45,SW_W,SW_D,2,1.3);
+        for(x=HINGE_X)axial_barrel(x-0.45,HINGE_LEN+0.9,4.65);
+        for(side=[0,1])side_transform(side){
+            translate([28.1,PIVOT_Y-1.5,4.85])cube([31.8,9,9]);
+            for(x=[23,60])hull(){
+                translate([x-0.35,208.8,2.95])cube([5.7,3.6,1.5]);
+                axial_barrel(x-0.35,5.7,4.55);
+            }
+        }
+        for(l=lanes){
+            translate([l[2]-14.5,PIVOT_Y-7.1,5.15])cube([l[0]+2.2-(l[2]-14.5),12,12]);
+            tube(fixed_elbow(l),l[3]+0.5);
+        }
+        usb_audio_ports();vents();
+    }
+    case_posts();
+    // Midframe diaphragm below the 1.5 mm key sweep. Four bridge tabs meet the deck.
+    rect(10.35,92.15,6.2,284.8,101.2,0.32,0.75);
+    for(x=[18,284])rect(x,87.4,6.2,4.5,5.7,0.32,0.5);
+    for(x=[18,284])rect(x,87.4,6.2,4.5,1.0,2.0,0.3);
+    for(x=[100,208])rect(x,192.9,6.2,4.5,2.45,0.32,0.42);
+    for(x=[100,208])rect(x,194.6,6.2,4.5,0.75,2.0,0.23);
+    for(x=[26.8,278.2])for(y=[24,70])rect(x,y,6.50,3.0,7,1.7,0.6);
+    for(p=concat(MB_H,LI_H,RI_H)) difference(){
+        board_top=p[0]>=76 && p[0]<=274 ? 2.7 : 2.9;
+        in_key_well=p[0]>10.35 && p[0]<295.15 && p[1]>92.15 && p[1]<193.35;
+        hole_at(p,board_top,(in_key_well?6.35:8.13)-board_top,4.4);
+        hole_at(p,board_top-0.05,3.3,1.65);
+    }
+    for(side=[0,1])side_transform(side)bracket_frame()frame_lands();
+    for(l=lanes){
+        guard(l);
+        for(x=[l[2]+6,l[1]-6])translate([x-2.7,PIVOT_Y-7.5,6.93])cube([5.4,4.2,1.25]);
+    }
+}
+module screen_shell(){
+    difference(){
+        rounded_rect(W,LID_D,H_LID,4);
+        rect((W-ACTIVE_W)/2-0.25,5.75,-0.12,ACTIVE_W+0.5,ACTIVE_D+0.5,1.76,1.0);
+        for(side=[0,1])side_transform(side){
+            rect(0.45,165.7,-0.1,5.3,43.6,2.4);
+            rect(1.15,204.85,-0.1,59,4.85,2.4);
+            for(p=lid_holes){
+                hole_at([p[0],p[1]-20],2.20,0.50,3.15);
+                translate([p[0],p[1]-20,2.65])cylinder(d=4.26,h=0.87,$fn=6);
+            }
+            translate([22.6,209,-0.1])cube([42.8,10,5]);
+            translate([28.1,207.8,-0.1])cube([31.8,11,4.0]);
+        }
+        for(x=[16,W-65])rect(x,0.9,2.6,49,4.3,1.6,1.4);
+        for(l=lanes){
+            tube(concat(moving_elbow(l),[[l[2]-11,204.85,2.15]]),l[3]+0.31);
+            translate([l[2]-12.65,204.75,-0.05])cube([3.3,4.5,2.4]);
+            translate([l[2]+1,PIVOT_Y-7.25,-0.10])cube([l[1]-l[2]-2,9,2.28]);
+            translate([l[1]-1,PIVOT_Y-5.5,-0.10])cube([12,7,0.65]);
+        }
+    }
+}
+module antenna_windows(){for(x=[16,W-65])rect(x+0.02,0.92,2.62,48.96,4.26,1.38,1.38);}
+module active_screen(){rect((W-ACTIVE_W)/2,6,0.47,ACTIVE_W,ACTIVE_D,1.13,0.85);}
+module battery(){rect(30,7.2,1.15,248,84,5.5,2.1);}
+MB_H=[[82,135],[266,106],[266,181],[85,183]];
+LI_H=[[5.5,174.5],[12.7,189.2]];
+RI_H=[[292.2,124.4],[292.2,186.2]];
+module pcb_holes(points){for(p=points)hole_at(p,0.5,3.2,2.15);}
+module mainboard(){difference(){rect(76,99,1.8,198,91,0.90,2.0);pcb_holes(MB_H);}}
+module io_left(){difference(){rect(2,171,2.0,18,21,0.9,1);pcb_holes(LI_H);}}
+module io_right(){difference(){rect(289,121,2.0,17,71,0.9,1);translate([295.1,148.9,1.7])cube([13,14.2,2]);pcb_holes(RI_H);}}
+module port_models(){
+    for(x=[1.7,297.7])rect(x,177.8,3.75,8.6,8.4,2.9,0.75);
+    rect(295.4,149.3,2.0,11.1,13.4,5,0.7);
+    translate([296,130,4.9])rotate([0,90,0])cylinder(h=10.4,d=3.7);
+}
+module fan(){translate([49,154,1.15])cylinder(d=44,h=4.80,$fn=64);}
+module duct(){difference(){rect(1.58,140,1.9,27,25,4.15,1.5);translate([49,154,0])cylinder(r=22.1,h=8,$fn=64);translate([0,141.2,2.15])cube([31,22.6,5]);translate([13,163,5.0])cube([6,3,1.25]);}}
+module finstack(){for(y=[142:1.65:164])rect(7,y,1.95,14,0.48,3.10,0.2);}
+module ssd(){rect(80,104,3.15,80,22,2.55,0.6);}
+module wifi(){rect(114,165,3.15,30,22,1.35,0.6);}
+module soc(){rect(155,147,2.7,30,24,1.9,0.6);}
+module ram(){for(x=[187,202])rect(x,148,2.7,12.5,14,1.65,0.6);}
+module spreader(){rect(154,146,4.6,32,26,0.8,1.4);}
+module heatpipe(){
+    route=[[165,157],[88,157],[74,179.8],[64,182.0],[25,182],[16,174],[16,153]];
+    for(i=[0:len(route)-2])hull() for(j=[i,i+1])
+        translate([route[j][0],route[j][1],5.05])cylinder(r=2.25,h=0.85);
+}
+module speakers(){for(x=[3.3,282])rect(x,24,1.2,22.4,52,5.1,3);}
+module cover_screws(){for(p=D_HOLES)screw(p,0.06,4.0,2.0,0.46,4.15);}
+module interconnects(){
+    // Static corridors for replaceable side boards and battery power lead.
+    rect(16.5,180,3.08,65,9,0.28,0.6);
+    rect(268,163,3.08,25,9,0.28,0.6);
+    rect(185,90.5,4.0,7,11,1.5,0.6);
+}
+module pcb_screws(){
+    for(p=MB_H)screw(p,1.16,3.45,2.0,0.64,3.45);
+    for(p=concat(LI_H,RI_H))screw(p,1.36,3.45,2.0,0.64,3.45);
+}
+module layout(){color([.48,.49,.5])pcb_screws();
+    color([.72,.51,.28])interconnects();
+    color([0.16,0.30,0.32])battery();color([0.16,0.35,0.26]){mainboard();io_left();io_right();}
+    color([0.26,0.28,0.31]){fan();duct();speakers();}color([0.27,0.45,0.36]){ssd();wifi();}
+    color([0.18,0.19,0.20]){soc();ram();battery_latches();}
+    color([0.67,0.44,0.25]){heatpipe();spreader();finstack();}color([0.60,0.63,0.65])port_models();
+}
+
+// Each graphite service cover fastens to the two existing forward tabs.
+// The two moving elbows emerge at the inboard ends through individual soft boots.
+module service_caps(){
+    for(i=[0:1]){
+        l=lanes[i]; x0=l[2]+0.5;
+        x1=i==1 ? lanes[0][2]-13.8 : l[0]+9.5;
+        difference(){
+            union(){
+                guard(l,true);
+                intersection(){
+                    difference(){axial_barrel(x0,x1-x0,3.55);axial_barrel(x0-0.1,x1-x0+0.2,2.88);}
+                    translate([x0-1,PIVOT_Y-4,PIVOT_Z+0.05])cube([x1-x0+2,8,4]);
+                }
+            }
+            tube(fixed_elbow(l),l[3]+0.62);
+        }
+    }
+}
+module moving_boot(i){
+    l=lanes[i]; route=moving_elbow(l);
+    // Split sleeve around the moving lead-in; grips the moving termination only.
+    path=[for(k=[1:16])route[k]];
+    difference(){
+        tube(path,l[3]+0.32);
+        tube(route,l[3]+0.06);
+        for(j=[0:len(path)-2])hull()for(k=[j,j+1])
+            translate(path[k]+[-0.16,-0.2,-2.2])cube([0.32,0.4,1.3]);
+    }
+}
+
+module inner_trim(){for(s=[0,1])side_transform(s){
+    rect(0.65,165.5,-0.25,5.2,43.2,0.32,0.8);
+    rect(1.35,204.66,-0.25,59.1,4.94,0.32,0.8);
+}}
+
+module back_parts(){
+    if(VIEW=="assembly")color([.17,.18,.19]){service_caps();lid_pose()inner_trim();}
+    for(s=[0,1])side_transform(s){
+        color([.58,.6,.62])bracket_frame()base_leaf();color([.25,.27,.28])bracket_frame(){spindle();base_screws();}
+        color([.50,.53,.55])lid_pose()screen_frame()lid_rail();
+        color([.40,.42,.44])lid_pose()screen_frame(){lid_screws();nutstrip();}
+    }
+    for(i=[0:1]){
+        color([.16,.17,.18]){strain_cuff(i);lid_pose(){strain_cuff(i,true);moving_boot(i);}}
+        color(i==0?[.88,.40,.10]:[.03,.55,.57]){lane_tube(i);lid_pose()lane_tube(i,true);}
+        color([.20,.22,.23])if(VIEW=="assembly"){upper_guard_screws(lanes[i]);}
+    }
+}
+if(VIEW=="assembly"){
+    color([.25,.27,.29]){deck();cover();}color([.14,.16,.18])lid_pose()screen_shell();
+    color([.05,.075,.095])lid_pose()active_screen();color([.19,.20,.21])lid_pose()antenna_windows();
+    color([.12,.13,.14]){keycaps();key_tray();privacy_track();privacy_cap();}
+    color([.85,.32,.12])signal_inlay();color([.21,.23,.24])touch_surface();
+    layout();color([.43,.44,.45])cover_screws();back_parts();
+}else if(VIEW=="internal"){layout();back_parts();}
+else back_parts();
