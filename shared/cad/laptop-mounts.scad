@@ -1,5 +1,6 @@
 // Base tooling for the current retail A14 and P15, in assembly coordinates (mm).
 use <board-mounts.scad>
+use <cover-fasteners.scad>
 use <DATUM_v44_common.scad>
 
 function service_split(m) = m=="A14" ? 1.50 : 2.35;
@@ -66,13 +67,23 @@ module joint_mask(m,clearance=false){
 }
 module lower_pan(m){
     difference(){
-        intersection(){ union(){children(); laptop_rim(m);} joint_mask(m); }
+        union(){
+            intersection(){ union(){children(); laptop_rim(m);} joint_mask(m); }
+            cover_lands(m);
+        }
+        cover_lower_cuts(m);
         head_reliefs(m);
     }
 }
 module upper_case(m){
     difference(){
-        union(){children(); laptop_rim(m); laptop_posts(m);}
-        joint_mask(m,true);
+        union(){
+            difference(){
+                union(){children(); laptop_rim(m); laptop_posts(m);}
+                joint_mask(m,true);
+            }
+            cover_anchors(m);
+        }
+        cover_upper_cuts(m);
     }
 }

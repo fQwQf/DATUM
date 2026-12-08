@@ -59,7 +59,8 @@ def check(work, model):
         probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\n$fn=36; {model.lower()}_internal_fit("{part}");\n')
         shapes[part] = render(work, probe)
     if model == "P15":
-        shapes["screws"] = render(work,entry,'SERVICE_PART="screws"')
+        for name in ("screws","cover_screws","keepers"):
+            shapes[name] = render(work,entry,f'SERVICE_PART="{name}"')
     for (left, a), (right, b) in combinations([("shell", shell), *shapes.items()], 2):
         volume = (a ^ b).volume()
         if volume > TOL_MM3:

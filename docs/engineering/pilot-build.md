@@ -46,6 +46,8 @@ A14 继续保留三条有依据的试装路径。71.61 Wh 现货包整包厚度�
 
 **四板共用工装。** 各有四个 Ø2.20 非金属化通孔，Ø4.90 装配庭院；脚位从各机型同一套坐标生成。脚内可自底面放入 M2 螺母，底朝下打印。四个脚用于未上电板件定位。按实际 PCB 厚度挑选螺钉，拧紧后确认螺尖不伸出脚底。笔记本已建上壳一体支座、浅头螺钉及双面禁铜区。[主板剖面、拆装与试片](laptop-board-service.md)。A14、P15、Box 定位板分别剩 9、10、9 条占位封装库警告。A14 原 RK3588 详细工程与 P15 原屏口工程沿用历史电气成果。[孔位](../../shared/cad/board-mounts.scad) · [四脚工装](../../shared/cad/board-fit-stand.scad)
 
+两款笔记本已完成六点底盖固定的几何验证。[T5 防丢行程、采购条件和首件要求](laptop-cover-retention.md)
+
 ## 复现与首件验收
 
 在仓库根目录运行。几何脚本使用带 pcbnew、NumPy 和 manifold3d 的 Python，绘图另需 Matplotlib。[安装版本及步骤](internal-development.md)

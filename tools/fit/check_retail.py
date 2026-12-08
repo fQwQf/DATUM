@@ -26,7 +26,8 @@ def check(work, flat):
         return solid(f'use <{ENTRY}>\n$fn=36; retail_part({mode},"{name}");')
 
     pieces = {name: part(name) for name in PARTS}
-    pieces["screws"] = render(work,ENTRY,'SERVICE_PART="screws"')
+    for name in ("screws","cover_screws","keepers"):
+        pieces[name] = render(work,ENTRY,f'SERVICE_PART="{name}"')
     for (n,a),(m,b) in combinations(pieces.items(),2):
         clear(a,b,f"{n}/{m}")
     reservations = {name: part(name) for name in ("finger","keyboard_margin","harness")}

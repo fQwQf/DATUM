@@ -1,3 +1,4 @@
+use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/laptop-mounts.scad>
 // Stock replacement packs in the A14; units mm. Flat selects the UX360UA pack.
 use <DATUM_A14_v44_Fanless.scad>
@@ -54,7 +55,7 @@ module retail_part(flat,part) {
         if(part==n) a14_zoned(flat,n);
 }
 
-SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws]
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers]
 module retail_base(flat){
     difference(){
         a14_base(false,flat);
@@ -69,3 +70,6 @@ if(SERVICE_PART=="board") retail_part(FLAT_BASE,"board");
 if(SERVICE_PART=="assembly" && SHOW_INTERNALS)
     for(n=["pack","speakers","guides","board","ssd","spreader","wifi","soc","tim","backer","contacts"])
         retail_part(FLAT_BASE,n);
+
+if(SERVICE_PART=="cover_screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_screw_set("A14");
+if(SERVICE_PART=="keepers" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_rings("A14");

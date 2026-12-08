@@ -1,3 +1,4 @@
+use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/laptop-mounts.scad>
 // Packaging experiment, not a released assembly. Y=0 front; heights in mm.
 use <DATUM_A14_v44_Fanless.scad>
@@ -57,9 +58,9 @@ module trial_part(layout,part) {
         translate([pad_x(layout)-89,0,0]) retail_part(true,"backer");
     if(part=="speakers") {
         if(layout=="baseline") retail_part(true,"speakers");
-        else for(x=[5,284]) translate([x,8,1.1]) rounded_rect(19,76,4.4,2);
+        else for(x=[5,284]) translate([x,9.5,1.1]) rounded_rect(19,76,4.4,2);
     }
-    if(part=="other") laptop_screws("A14");
+    if(part=="other") { laptop_screws("A14"); cover_screw_set("A14"); cover_rings("A14"); }
     if(part=="other")
         for(n=["board","ssd","spreader","wifi","soc","tim","contacts"])
             retail_part(true,n);
@@ -75,7 +76,7 @@ module trial_part(layout,part) {
             // Reserve space for a stock rear-facing pigtail & mating plug.
             translate([146,rear+0.3,3]) cube([58,23,1.8]);
             translate([146,rear+23.3,3]) cube([16,147-rear-23.3,1.8]);
-            for(x=[14,293]) translate([x,84,2.8]) cube([2,61,1.4]);
+            for(x=[14,293]) translate([x,85.5,2.8]) cube([2,59.5,1.4]);
             translate([14,145,2.8]) cube([23,2,1.4]);
             translate([271,145,2.8]) cube([24,2,1.4]);
         }
