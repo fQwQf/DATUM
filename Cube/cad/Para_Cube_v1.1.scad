@@ -1,14 +1,17 @@
 // Y=0 at the drawer openings. Bench-fit geometry in mm.
 use <../../shared/cad/DATUM_v44_common.scad>
 use <../../shared/cad/board-mounts.scad>
-PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails,pads,drive_limit,drive_gauge]
+use <drawer-lock.scad>
+PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails,pads,drive_limit,drive_gauge,rotor,keeper,locks,keepers,axles,keeper_screws,drawer_jig]
+LOCK_ANGLE=0; // [0:5:90]
 DRIVE_H=15; // [7,9.5,15]
 $fn=36;
 centres=[40.6,115.4];
 sled_width=72.15;
 module rails() {
     for(cx=centres, side=[-1,1]) {
-        translate([cx+side*32-2,2.3,6.45]) cube([4,104,8.5]);
+        translate([cx+side*32-2,2.3,6.45]) cube([4,117,8.5]);
+        translate([cx+side*33.1-.80,116,14.85]) cube([1.6,2.0,.95]);
         for(y=[12,82]) {
             translate([cx+side*34.5-2.7,y,13.7]) cube([5.4,12,1.25]);
             translate([cx+side*36.825-.375,y,14.9]) cube([.75,12,.75]);
@@ -47,6 +50,7 @@ module shell(){
             for(cx=centres) translate([cx-36.4,-1,14.5]) cube([72.8,105,17]);
             translate([14,152,39]) cube([128,6,15]);
         }
+        for(cx=centres) translate([cx,.20,14.95]) keeper_seat();
         rails(); pcb_ledges(); lid_seats();
         // Hidden striker under the sill of the existing rear I/O aperture.
         translate([132.8,152.75,53.9]) cube([8.4,2.05,1.20]);
@@ -84,9 +88,9 @@ module headers(){
 module board(){
     difference(){ translate([7,7,36.7]) cube([142,142,1.6]); board_drills("Cube"); }
 }
-// Drawer coordinates: Y=0 at its exposed face, connector-end datum at Y=103.60.
+// Drawer coordinates: Y=0 at its exposed face, connector-end datum at Y=116.60.
 // Four pins engage the SIDE holes. They flex outward while the tray is outside the case.
-pin_y=[103.60-90.60,103.60-14.00];
+pin_y=[116.60-90.60,116.60-14.00];
 drive_floor=1.05;           // nominal assembled silicone stack
 module side_pins(bores=false) {
     for(side=[-1,1], y=pin_y)
@@ -101,7 +105,7 @@ module sled(){
             // Original visible face and two under-drive runners.
             cube([sled_width,1.65,6]);
             for(side=[-1,1]) {
-                translate([sled_width/2+side*31-3,1.60,0]) cube([6,100.9,.80]);
+                translate([sled_width/2+side*31-3,1.60,0]) cube([6,113.9,.80]);
                 for(y=pin_y) {
                     // The beam is free along both edges; a short bridge fixes its root.
                     dir=y<50 ? 1 : -1;
@@ -113,8 +117,9 @@ module sled(){
                         cube([.83,3.0,5.20]);
                 }
             }
-            for(y=[4.0,53.0,99.2])
+            for(y=[15.0,53.0,112.2])
                 translate([4,y,0]) cube([sled_width-8,3.3,.80]);
+            translate([sled_width/2,0,0]) pivot_pedestal();
             side_pins();
         }
         // Adhesive-backed silicone is cut from stock sheet and seated in these pockets.
@@ -130,7 +135,7 @@ module drive_body(limit=false) {
     width=limit ? 70.10 : 70.00;
     depth=limit ? 100.55 : 100.36;
     difference(){
-        translate([(sled_width-width)/2,103.60-depth,drive_floor]) cube([width,depth,DRIVE_H]);
+        translate([(sled_width-width)/2,116.60-depth,drive_floor]) cube([width,depth,DRIVE_H]);
         side_pins(true);
     }
 }
@@ -147,8 +152,22 @@ if(PART=="drive_limit") in_drawers() drive_body(true);
 // Open-centre gauge for drawer intake only. No SATA mating blade on the gauge.
 if(PART=="drive_gauge") difference(){
     drive_body(true);
-    translate([9,10,0]) cube([sled_width-18,85,DRIVE_H+2]);
+    translate([9,23,0]) cube([sled_width-18,85,DRIVE_H+2]);
 }
+module lock_locations(){
+    for(cx=centres) translate([cx,.20,14.95]) children();
+}
+if(PART=="rotor") lock_rotor();
+if(PART=="keeper") keeper();
+// Single-bay cut of the production-envelope shell for an unpowered bench sample.
+if(PART=="drawer_jig") intersection(){
+    shell();
+    cube([78.2,119,33.0]);
+}
+if(PART=="locks" || PART=="assembly") color("#b9a487") lock_locations() lock_rotor(LOCK_ANGLE);
+if(PART=="keepers" || PART=="assembly") color("#727e81") lock_locations() keeper();
+if(PART=="axles" || PART=="assembly") color("#b8b9b7") lock_locations() lock_axle();
+if(PART=="keeper_screws" || PART=="assembly") color("#a5a8a9") lock_locations() keeper_screws();
 if(PART=="rails") rails();
 if(PART=="assembly") color("#747984") drawers();
 if(PART=="board" || PART=="assembly") color("#27755c") board();
@@ -162,9 +181,9 @@ if(PART=="ssds" || PART=="assembly") color("#48634b")
 if(PART=="sata_space")
     for(cx=centres) {
         // 54 mm coupon at either handed offset (+/-4.80 mm); 14 mm PCB height.
-        translate([cx-31.8,103.9,15.20]) cube([63.6,18.15,14]);
-        translate([cx-11,122.05,18]) cube([22,14,12]);
-        translate([cx-8,128,29.9]) cube([16,8,6.8]);
+        translate([cx-31.8,116.9,15.20]) cube([63.6,18.15,14]);
+        translate([cx-11,135.05,18]) cube([22,14,12]);
+        translate([cx-8,141,29.9]) cube([16,8,6.8]);
     }
 
 // Separate replaceable strap under the lid, two M2 x 5 screws in blind holes.

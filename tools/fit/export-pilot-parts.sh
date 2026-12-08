@@ -8,6 +8,9 @@ export_part() {
     openscad --hardwarnings --export-format binstl -o "$out/$1.stl" -D "PART=\"$2\"" "$root/$3"
 }
 export_part cube-sled sled Cube/cad/Para_Cube_v1.1.scad
+export_part cube-drawer-rotor rotor Cube/cad/Para_Cube_v1.1.scad
+export_part cube-drawer-keeper keeper Cube/cad/Para_Cube_v1.1.scad
+export_part cube-drawer-jig drawer_jig Cube/cad/Para_Cube_v1.1.scad
 export_part cube-drive-gauge-15 drive_gauge Cube/cad/Para_Cube_v1.1.scad
 export_part cube-rear-latch latch Cube/cad/Para_Cube_v1.1.scad
 export_part box-base base Box/cad/Para_Box_v1.2_RK3572.scad

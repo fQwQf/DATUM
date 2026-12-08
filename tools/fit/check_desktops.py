@@ -43,9 +43,64 @@ def netcheck(work, path, board):
     assert sorted(t.GetNetname() for t in board.GetTracks()) == sorted(set(expected.values()))
 
 
+def check_drawer_locks(work, entry, parts, drawers, limit):
+    # One master rotor mesh; mounting coordinates follow the Cube assembly datum.
+    origin = render(work, entry, 'PART="rotor"').translate([0,0,-6.60])
+    fixed = parts["shell"] + parts["keepers"] + parts["keeper_screws"]
+    disk_parts = sorted(limit.decompose(), key=lambda solid: solid.bounding_box()[0])
+    minimum_gap = 1.0
+    for cx, drawer, disk in zip((40.6,115.4), drawers, disk_parts):
+        crop = mf.Manifold.cube([38,18,28]).translate([cx-19,0,6])
+        local_fixed = fixed ^ crop
+        axle = parts["axles"] ^ crop
+        def rotor(angle, dx=0, dz=0):
+            return origin.rotate([0,angle,0]).translate([cx+dx,.20,21.55+dz])
+
+        for dx in (-.325,.325):
+            for dz in (0,.10):
+                locked = rotor(0,dx,dz)
+                for shift in ([0,-.60,0],[0,0,1.2]):
+                    assert (locked.translate(shift) ^ local_fixed).volume() > .25
+                # No vertex is more than 13 mm from the axle. At one-degree
+                # intervals the closest sampled pose is within 0.114 mm of any pose.
+                for angle in range(91):
+                    pose = rotor(angle,dx,dz)
+                    for dy in (0,.30):
+                        gap = pose.translate([0,dy,0]).min_gap(local_fixed,.3)
+                        minimum_gap = min(minimum_gap,gap)
+                        assert gap > .115
+                for angle in (88,90,92):
+                    released = rotor(angle,dx,dz)
+                    sweep = mf.Manifold.batch_hull([released,released.translate([0,-120,0])])
+                    clear(sweep, fixed, "released front grip withdrawal")
+        for angle in range(0,91):
+            clear(rotor(angle), drawer+axle, "rotor bearing and angular slot")
+        for angle in (-5,95):
+            assert (rotor(angle)^drawer).volume() > .05, "missing rotation stop"
+        assert (drawer.translate([0,.60,0]) ^ parts["shell"]).volume() > .1
+        # Stationary ball-ended access gauge enters beside the upright grip and
+        # then slides behind it, entirely within the original front opening.
+        ball = mf.Manifold.sphere(4,48)
+        press = ball.translate([cx-9.1,1.19,25.45])
+        clear(mf.Manifold.batch_hull([press.translate([0,-10,0]),press]),
+              fixed+drawer+axle+rotor(0)+disk,"reach closed thumb lever")
+        assert (press.translate([0,.4,0])^rotor(0)).volume() > .02
+        path = [(cx+16,-8,27.25),(cx+16,11.72,27.25),(cx+3.9,11.72,27.25)]
+        obstacle = fixed+disk+drawer+axle+rotor(90)
+        for a,b in zip(path,path[1:]):
+            clear(mf.Manifold.batch_hull([ball.translate(a),ball.translate(b)]),
+                  obstacle, "8 mm front grip access")
+        for hardware in axle.decompose():
+            sweep = mf.Manifold.batch_hull([hardware,hardware.translate([0,-120,0])])
+            clear(sweep,fixed,"pivot hardware withdrawal")
+    print(f"Cube: minimum sampled rotor-to-case gap {minimum_gap:.3f} mm")
+    print("Cube: lock blocks 0.60 mm pull and 1.20 mm lift; 90-degree swing, "
+          "120 mm withdrawal and 8 mm grip access pass in both bays")
+
+
 def check(work, model):
     entry, = (ROOT/model/"cad").glob("Para*.scad")
-    names = ("shell lid sled board fan drives pads headers ssds sata_space latch latch_released" if model=="Cube"
+    names = ("shell lid sled board fan drives pads headers ssds locks keepers axles keeper_screws sata_space latch latch_released" if model=="Cube"
              else "base hood board pack gauge cables ssd wifi").split()
     parts = {name:render(work, entry, f'PART="{name}"') for name in names}
     structural = ["shell","lid","sled","latch"] if model=="Cube" else ["base","hood"]
@@ -94,7 +149,7 @@ def check(work, model):
         parts["drawers"] = drawers[0] + drawers[1]
         # Continuous extraction, each drive and sled swept toward the front.
         for body in [*drawers,*parts["drives"].decompose()]:
-            sweep = mf.Manifold.batch_hull([body,body.translate([0,-108,0])])
+            sweep = mf.Manifold.batch_hull([body,body.translate([0,-120,0])])
             clear(sweep, parts["shell"], "loaded drawer extraction")
         # Verify the full-width and full-depth manufacturer limit, including the
         # physical pilot bores. The hull is a conservative bound of the extraction.
@@ -112,7 +167,7 @@ def check(work, model):
             tips = (blank ^ parts["drawers"]).decompose()
             assert len(tips) == 4 and all(1 < tip.volume() < 4 for tip in tips)
         for body in limit.decompose():
-            sweep = mf.Manifold.batch_hull([body,body.translate([0,-108,0])])
+            sweep = mf.Manifold.batch_hull([body,body.translate([0,-120,0])])
             clear(sweep, parts["shell"], "maximum drive extraction")
         for name in ("shell","board","drawers","pads","sata_space"):
             clear(limit, parts[name], "maximum drive/"+name)
@@ -121,10 +176,11 @@ def check(work, model):
             for dz in (0,.10):
                 for body in [*drawers,*limit.decompose()]:
                     body = body.translate([dx,0,dz])
-                    clear(mf.Manifold.batch_hull([body,body.translate([0,-108,0])]),
+                    clear(mf.Manifold.batch_hull([body,body.translate([0,-120,0])]),
                           parts["shell"], "off-centre loaded drawer extraction")
         print("Cube: 70.10 x 100.55 x 15.00 mm disk envelopes pass full travel "
               "at +/-0.325 mm X and +0.10 mm Z")
+        check_drawer_locks(work,entry,parts,drawers,limit)
         cables = parts.pop("sata_space")
         for name, part in parts.items():
             clear(cables, part, "two SATA corridors/"+name)
@@ -179,7 +235,8 @@ def draw(models, dest):
     fig, axes = plt.subplots(2,1,figsize=(10,6.1),layout="constrained")
     for ax,(model,parts),x in zip(axes,models.items(),(113,70)):
         colors = {"shell":"#444d54","base":"#444d54","hood":"#56646b","lid":"#56646b",
-                  "board":"#245d48","pack":"#91bc83","pads":"#66695c","drives":"#abbac7","drawers":"#a17750",
+                  "board":"#245d48","pack":"#91bc83","pads":"#66695c","locks":"#a88464","keepers":"#647e82",
+                  "axles":"#a7a7a7","keeper_screws":"#8c9193","drives":"#abbac7","drawers":"#a17750",
                   "fan":"#767c83","headers":"#be8052","ssds":"#5d7998","ssd":"#5d7998","wifi":"#947e9a","latch":"#9b917d"}
         for name,solid in parts.items():
             # Rotate around Y to make X the slicing axis, then plot Y versus Z.
