@@ -1,0 +1,21 @@
+revision,section,x_mm,y_mm,surface_z_mm,remaining_top_skin_mm
+6,left side nut,3.1,191,5.42|5.6,0.18
+17,left side nut,3.1,191,4.77|5.6,0.83
+6,left side nut,3.1,213,5.42|5.6,0.18
+17,left side nut,3.1,213,4.77|5.6,0.83
+6,left inner nut,45,227.3,5.42|5.6,0.18
+17,left inner nut,45,227.3,4.77|5.6,0.83
+6,right side nut,344.9,191,5.42|5.6,0.18
+17,right side nut,344.9,191,4.77|5.6,0.83
+6,right side nut,344.9,213,5.42|5.6,0.18
+17,right side nut,344.9,213,4.77|5.6,0.83
+6,right inner nut,303,227.3,5.42|5.6,0.18
+17,right inner nut,303,227.3,4.77|5.6,0.83
+6,keeper tap pilot,136,218,1.7|5.6,3.9
+17,keeper tap pilot,136,218,5.09|5.6,0.51
+6,display cable tail,141,216,5.5|5.6,0.1
+17,display cable tail,141,216,5.17|5.6,0.43
+6,RF cable tail,69,216,5.35|5.6,0.25
+17,RF cable tail,69,216,5.02|5.6,0.58
+6,display centre,174,112,1.7|5.6,3.9
+17,display centre,174,112,4.55|5.6,1.05

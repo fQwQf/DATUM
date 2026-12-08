@@ -1,0 +1,10 @@
+moving,stationary,control,displacement,overlap_mm3
+fixclip,base,axial pull,"(-1, 0, 0)",5.96903
+fixclip,upper,axial pull,"(1, 0, 0)",6.20104
+lidclip,lid,fore pull,"(0, -1, 0)",6.0564
+lidclip,lid,aft pull,"(0, 1, 0)",6.06362
+lidclip,keepers,pull with fasteners,"(0, 0, -0.5)",2.50641
+fixclip,base,clocking,-20 deg,2.67264
+fixclip,upper,clocking,-20 deg,3.24273
+fixclip,base,clocking,20 deg,2.94148
+fixclip,upper,clocking,20 deg,2.68892
