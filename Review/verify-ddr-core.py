@@ -22,7 +22,16 @@ with (out/'DDR-core-local-loops.csv').open('w') as f,(out.parent/'A14/DDR-core-B
   v=min((t for t in supply if t.IsOnLayer(l)),key=lambda t:dist(a,t.GetPosition()));g=min((t for t in gnd if t.IsOnLayer(l)),key=lambda t:dist(q,t.GetPosition()))
   gap=dist(a,v.GetPosition());ret=dist(q,g.GetPosition());closest=min(channels[ch],key=lambda ball:dist(a,pad('U1',ball).GetPosition()))
   if l==k.F_Cu:
-   assert gap<.00001 and ret<.00001 and g.TopLayer()==k.F_Cu and g.BottomLayer()==k.In1_Cu
+   if ref in {'C103','C108'}:
+    import json
+    branch=json.loads((out/'PLL-branches.json').read_text())['relocate'][ref];path=branch['path']
+    start=k.VECTOR2I(*(round(x*1e6) for x in path[0]));end=k.VECTOR2I(*(round(x*1e6) for x in path[-1]))
+    assert (end-a).EuclideanNorm()<3 and any(t.GetPosition()==start and t.IsOnLayer(l) for t in supply)
+    tracks={tuple(sorted([tuple(t.GetStart()),tuple(t.GetEnd())])) for t in b.GetTracks() if not isinstance(t,k.PCB_VIA) and t.GetLayer()==l and t.GetNetname()==name and t.GetWidth()==180000}
+    for aa,bb in zip(path,path[1:]):
+     assert tuple(sorted([tuple(round(i*1e6) for i in q0) for q0 in [aa,bb]])) in tracks
+   else:assert gap<.00001
+   assert ret<.00001 and g.TopLayer()==k.F_Cu and g.BottomLayer()==k.In1_Cu
   mpn=fp.GetFieldByName('MPN').GetText()
   assert mpn==xc.find("components/comp[@ref='"+ref+"']").findtext("fields/field[@name='MPN']")
   w.writerow([ref,ch,b.GetLayerName(l),round(gap,5),round(ret,5),round(dist(a,pad('U1',closest).GetPosition()),5),closest,'yes'])

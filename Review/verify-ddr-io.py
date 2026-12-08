@@ -33,7 +33,18 @@ for ref,ball,n,tp in sg:
  assert fp.GetFieldByName('MPN').GetText()==xc.find("components/comp[@ref='"+ref+"']").findtext("fields/field[@name='MPN']")=='CL03A105MQ3CSNH'
  vias=[];tracks=[]
  if ball=='M13':
-  vias=[findvia(n,a,top,bot)];track,end=seek_track(n,top,a);assert end==c;tracks.append(track)
+  import json
+  design=json.loads((r/'PLL-branches.json').read_text())
+  feed=pos(pad('U1','K14'))
+  vias=[findvia(n,a,top,bot),findvia(n,feed,top,bot)]
+  runs=[(b.GetLayerID(l),ps) for nn,l,ps,w in design['more'] if nn==n]+[(top,design['relocate'][ref]['path'])]
+  assert len(runs)==2
+  nm=lambda q:tuple(round(v*1e6) for v in q)
+  assert nm(runs[0][1][0])==a and nm(runs[0][1][-1])==feed and nm(runs[1][1][0])==feed and math.dist(nm(runs[1][1][-1]),c)<3
+  for layer,pts in runs:
+   for x1,x2 in zip(pts,pts[1:]):
+    ts=[t for t in tr if t.GetNetname()==n and not isinstance(t,k.PCB_VIA) and t.GetLayer()==layer and set(terminals(t))=={nm(x1),nm(x2)}]
+    assert len(ts)==1;tracks.append(ts[0])
  else:
   q=a
   if ball!='N8':
@@ -42,6 +53,9 @@ for ref,ball,n,tp in sg:
   v2=findvia(n,e,L2,L9);t,end=seek_track(n,L2,e);tracks.append(t);assert end==c
   vias=[v1,v2,findvia(n,c,top,L2)]
  gv=findvia('/GND',g,top,L2);rl=sum(map(trace_r,tracks));rv=sum(map(drill_r,vias))
+ if ball=='M13':
+  # Conducting portions are B to L4 at M13 and L4 to F at K14.
+  rv=drill_r(vias[0])
  data.append([ref,ball,n,tp,len(nodes[n]),len(vias),round(sum(t.GetLength() for t in tracks)/1e6,6),round(rl*1000,4),round(rv*1000,4),round(1000*(rl+rv),4),round(1000*drill_r(gv),4)])
  for v in vias+[gv]:
   micro=v.GetViaType()==k.VIATYPE_MICROVIA;assert v.GetDrillValue()==k.FromMM(.10 if micro else .20) and v.GetFrontWidth()==k.FromMM(.30 if micro else .40);hcheck.append((ref,v))
@@ -49,7 +63,7 @@ for ref,ball,n,tp in sg:
 with (r/'DDR-IO-physical.csv').open('w') as fd:
  w=csv.writer(fd);w.writerow(['ref','ball','net','testpoint','reachable_pads','supply_vias','ball_to_cap_planar_mm','series_trace_mOhm_85C','series_barrel_mOhm_85C','ball_to_cap_series_mOhm_85C','cap_ground_to_L2_barrel_mOhm_85C']);w.writerows(data)
 if len(sys.argv)>1:
- d=Path(sys.argv[1]);ext={top:'gtl',L2:'g1',L9:'g8',bot:'gbl'}
+ d=Path(sys.argv[1]);ext={top:'gtl',L2:'g1',L9:'g8',bot:'gbl',k.In3_Cu:'g3'}
  def artwork(suffix):
   lines=next(d.glob('*.'+suffix)).read_text().splitlines();seen={};flashes=set();net=None;last=None;ap=None;defs={}
   for ln in lines:

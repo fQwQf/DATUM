@@ -46,12 +46,16 @@ def physical(p):
  return {pads[i] for i in seen if i in pads}
 def zone(n):return next(z for z in b.Zones() if z.GetNetname()==n)
 caps=['C'+str(i) for i in range(40,51)]
-for n,balls,refs in [('/VDD_0V75_S0',['G24','H24'],['C40','C42','C44','C46','C48','C50']),('/VCCA_1V8_S0',['G23','H23'],['C41','C43','C45','C47','C49'])]:
+for n,balls,refs in [('/VDD_0V75_S0',['G24','H24'],['C40','C42','C44','C46','C48','C50']),('/VCCA_1V8_S0',['G23','H23','M12','K16'],['C41','C43','C45','C47','C49','C114','C116'])]:
  expected={('U1',i) for i in balls}|{(r,'1') for r in refs};assert nodes[n]==expected
  for r,i in expected:assert physical(pad(r,i))==expected and pad(r,i).GetNetname()==n,(r,i)
  z=zone(n);pl=z.GetFilledPolysList(z.GetLayer());assert pl.OutlineCount()==1
  for t in b.GetTracks():
-  if isinstance(t,k.PCB_VIA) and t.GetNetname()==n:assert pl.Contains(t.GetPosition(),-1,0,True)
+  if isinstance(t,k.PCB_VIA) and t.GetNetname()==n:
+   import json
+   extra=[tuple(round(v*1e6) for v in p) for rec in json.loads((out/'PLL-branches.json').read_text())['parts'] if rec['ball'] in ['M12','K16'] for kind,p in rec['holes']]
+   if n!='/VCCA_1V8_S0' or tuple(t.GetPosition()) not in extra:assert pl.Contains(t.GetPosition(),-1,0,True)
+   else:assert t.GetViaType()==k.VIATYPE_THROUGH
 for r in caps+['R40','R41']:
  assert ('J1','1') in physical(pad(r,2)) and pad(r,2).GetNetname()=='/GND'
  cp=xc.find("components/comp[@ref='"+r+"']");mpn=cp.findtext("fields/field[@name='MPN']");assert mpn and mpn==fs[r].GetFieldByName('MPN').GetText(),r

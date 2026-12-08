@@ -1,9 +1,9 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T08:55:56+0800 **
+** Created on 2026-12-08T09:34:17+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 108 unconnected pads **
+** Found 106 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114.7078 mm, 34.5404 mm): Pad A2 [/DDR_C_DQ10] of U1 on B.Cu
@@ -294,16 +294,8 @@
     @(124.8817 mm, 49.4876 mm): Pad V12 [/DDR_B_WCK0P] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(104.1366 mm, 32.2423 mm): Pad K16 [/PHY_PLL_1V8] of U1 on B.Cu
-    @(105.0558 mm, 35.0000 mm): Pad M12 [/PHY_PLL_1V8] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(110.1116 mm, 39.1366 mm): Pad L2 [/DDR_B_A5] of U1 on B.Cu
     @(118.3056 mm, 45.8813 mm): Pad P3 [/DDR_B_A5] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(104.1366 mm, 33.1615 mm): Pad L15 [/PHY_PLL_DVDD] of U1 on B.Cu
-    @(104.5962 mm, 35.4596 mm): Pad N12 [/PHY_PLL_DVDD] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.3539 mm, 37.2981 mm): Pad M7 [/DDR_B_A6] of U1 on B.Cu
