@@ -1,0 +1,5 @@
+(version 1)
+(rule "RK3588 PCIe solder-land escape"
+ (layer "B.Cu")
+ (condition "((A.Type == 'Track' && (A.NetName == '/HOST_SSD_PET*' || A.NetName == '/SSD_PER?*') && A.insideArea('PCIe BGA escape')) || (B.Type == 'Track' && (B.NetName == '/HOST_SSD_PET*' || B.NetName == '/SSD_PER?*') && B.insideArea('PCIe BGA escape')))")
+ (constraint clearance (min 0.110mm)))

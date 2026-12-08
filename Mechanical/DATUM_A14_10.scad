@@ -567,11 +567,19 @@ module pcb_screws(){
     }
     for(p=concat(LI_H,RI_H))screw(p,1.36,3.45,2.0,0.64,3.45);
 }
-module layout(){color([.57,.59,.60]){thermal_anchor();thermal_springs();thermal_screws();}color([.16,.18,.19])ssd_socket();color([.62,.64,.66]){ssd_anchor();if(SSD_ANGLE==0 && SSD_WITHDRAW==0)ssd_screw();}color([.52,.54,.55])thermal_pad();color([.22,.23,.24])touch_carrier();color([.48,.49,.5])pcb_screws();
+// KiCad placement in the chassis datum is baked into the service meshes.
+module current_pcba(){
+    color([.10,.26,.20]) import("PCBA-mesh/board.stl",convexity=12);
+    color([.15,.16,.17]) import("PCBA-mesh/socket.stl",convexity=10);
+    color([.16,.17,.18]) {import("PCBA-mesh/soc.stl");import("PCBA-mesh/memory.stl");import("PCBA-mesh/logic.stl");}
+    color([.39,.35,.29]) import("PCBA-mesh/capacitors.stl");
+    color([.22,.24,.24]) import("PCBA-mesh/resistors.stl");
+}
+module layout(){current_pcba();color([.57,.59,.60]){thermal_anchor();thermal_springs();thermal_screws();}color([.62,.64,.66]){ssd_anchor();if(SSD_ANGLE==0 && SSD_WITHDRAW==0)ssd_screw();}color([.52,.54,.55])thermal_pad();color([.22,.23,.24])touch_carrier();color([.48,.49,.5])pcb_screws();
     color([.72,.51,.28])interconnects();
-    color([0.16,0.30,0.32])battery();color([0.16,0.35,0.26]){mainboard();io_left();io_right();}
+    color([0.16,0.30,0.32])battery();color([0.16,0.35,0.26]){io_left();io_right();}
     color([0.26,0.28,0.31]){fan();duct();speakers();}color([0.27,0.45,0.36]){ssd();wifi();}
-    color([0.18,0.19,0.20]){soc();ram();nor();passives();clock_parts();power_parts();battery_latches();}
+    color([0.18,0.19,0.20])battery_latches();
     color([0.67,0.44,0.25]){heatpipe();pipe_bond();spreader();finstack();}color([0.60,0.63,0.65])port_models();
 }
 
@@ -612,7 +620,8 @@ module back_parts(){
         color([.20,.22,.23])if(VIEW=="assembly"){upper_guard_screws(lanes[i]);}
     }
 }
-if(PART=="service") {color([.25,.27,.30])deck();layout();}
+if(PART=="pcba") current_pcba();
+else if(PART=="service") {color([.25,.27,.30])deck();layout();}
 else if(PART=="storage") {ssd();ssd_socket();ssd_anchor();ssd_screw();}
 else if(PART=="bottom_cover") cover();
 else if(PART=="fascia") service_caps();

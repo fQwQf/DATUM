@@ -1,23 +1,4 @@
-资料,下载地址,SHA256
-TPS22965,https://www.ti.com/lit/ds/symlink/tps22965.pdf,3300eef743d7871f96c752227ae8f958006a902123ce2df351cf0772ec95a7e1
-TPS3808,https://www.ti.com/lit/ds/symlink/tps3808.pdf,b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83
-SN74LV1T08,https://www.ti.com/lit/ds/symlink/sn74lv1t08.pdf,6fabf985ebfe0dfca573efe7b502083e7191e3e19bfeb87e2b2ae8fa73829bbb
-SN74LVC1G07,https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf,eb71feee3d70f4a728e1d6cfd505bc11a39a090fc085011f845397f7f1799386
-KEMET C0402C102J5GACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C102J5GACTU,a8514b945272a0b7707a883248e89607be4807c1bad3ee1be14ecbdf7de1ebfa
-KEMET C1206C226K8RACTU,https://search.kemet.com/component-documentation/download/specsheet/C1206C226K8RACTU,af078e55a46110d43865ba7c7d8567a190f31c6fcad314f277381060fcb1dafd
-KEMET C0402C104K4RACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C104K4RACTU,568c3670cefca2debaa28445b7d576f61fd2520ba95ce3219b399436970ac75f
-KEMET C0805C475K8RACTU,https://search.kemet.com/component-documentation/download/specsheet/C0805C475K8RACTU,59d64c3b1521bd9d97b374088d1c76845f618c19447d28c3963aa3992e30cd4c
-Vishay CRCW0402,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b8bb6f4665730c01d2c44bf5f308aa017ebed8cda42
-上游 Linux pcie-dw-rockchip.c,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/drivers/pci/controller/dwc/pcie-dw-rockchip.c,b5c248b71ef2c0a007c882b01fe95d986c2ab30d6c22e8af8ffbb46e22c1f5af
-上游 Linux fixed-regulator.yaml,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/Documentation/devicetree/bindings/regulator/fixed-regulator.yaml,a029188b570f5d10ec6d823ae4bdc78dd7e25c8dc5a705cb1407ece24f80975b
-上游 Linux phy-rockchip-snps-pcie3.c,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/drivers/phy/rockchip/phy-rockchip-snps-pcie3.c,dfd68394b1a0b3f572a7923751c7ac93d1b84aa592ccee6c794bfbef89ed76e9
-"上游 Linux rockchip,pcie3-phy.yaml","https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/Documentation/devicetree/bindings/phy/rockchip,pcie3-phy.yaml",6b764a4901ebb222189bc9ae0a9c16c1b08b318fb08d5812791e8eaf3ef408ac
-Rockchip RK3588 1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc
-KiCad C_0402_1005Metric.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2
-KiCad C_0603_1608Metric.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1
-KiCad C_0805_2012Metric.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c
-KiCad C_1206_3216Metric.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_1206_3216Metric.step,11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a
-KiCad SOIC-8_5.3x5.3mm_P1.27mm.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step,121aee742692bb7bc9ef49972786ecb89d1b2d62ab089ed278651a884c800331
-KiCad SOT-23-5.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step,720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7
-KiCad SOT-23-6.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635
-KiCad R_0402_1005Metric.step,https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step,91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb
+Document,URL,sha256
+"Rock 5B v1.3 schematic, sheets 7 and 18",https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_v13_sch.pdf,6d60e5d1fcf4bc8da905c7edc24ffecbbd976b6c0921842f307e9d1b95ebc8cf
+KEMET C0402C224M8RACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C224M8RACTU,d772911c60555f63358b8ff2920f83441300f83e8a1b14d769b02dfaf55c40b1
+TI High-Speed Interface Layout Guidelines,https://www.ti.com/lit/pdf/spraar7,4a14e9b00afc174f336386cf0097f3a5e7a6a367840331fbb22070053ec36f41
