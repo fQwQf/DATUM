@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-10/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T04:52:51+0800</date>
+    <source>/workspace/DATUM-11/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T05:11:06+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>DATUM A14 / RK3588 memory and boot</title>
         <company/>
-        <rev>10 - PCIe Gen3 x4 data</rev>
+        <rev>11 - PCIe PHY analog and calibration</rev>
         <date/>
         <source>DATUM-A14-RK3588.kicad_sch</source>
         <comment number="1" value=""/>
@@ -474,6 +474,182 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>d2fb33c2-1b92-5cd8-9361-1fb6e96b9a19</tstamps>
     </comp>
+    <comp ref="C40">
+      <value>100nF</value>
+      <footprint>DATUM07:C_0201_PHY</footprint>
+      <fields>
+        <field name="MPN">C0201C104K9PACTU</field>
+        <field name="Footprint">DATUM07:C_0201_PHY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0201C104K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dda4d36a-1aa5-5350-8a55-c3f158ed8ae1</tstamps>
+    </comp>
+    <comp ref="C41">
+      <value>100nF</value>
+      <footprint>DATUM07:C_0201_PHY</footprint>
+      <fields>
+        <field name="MPN">C0201C104K9PACTU</field>
+        <field name="Footprint">DATUM07:C_0201_PHY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0201C104K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d441f1d9-ea9c-594f-a237-13ecc82e7e8f</tstamps>
+    </comp>
+    <comp ref="C42">
+      <value>100nF</value>
+      <footprint>DATUM07:C_0201_PHY</footprint>
+      <fields>
+        <field name="MPN">C0201C104K9PACTU</field>
+        <field name="Footprint">DATUM07:C_0201_PHY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0201C104K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcb2c464-e364-5312-93fc-0d96606f0cf2</tstamps>
+    </comp>
+    <comp ref="C43">
+      <value>100nF</value>
+      <footprint>DATUM07:C_0201_PHY</footprint>
+      <fields>
+        <field name="MPN">C0201C104K9PACTU</field>
+        <field name="Footprint">DATUM07:C_0201_PHY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0201C104K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4705153-2bdf-5fb5-b57e-7ebb1591fdce</tstamps>
+    </comp>
+    <comp ref="C44">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C475M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C475M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1846af8f-3137-59ac-8cb7-222a88a3f0b8</tstamps>
+    </comp>
+    <comp ref="C45">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C475M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C475M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ca2d85e-4fa8-53aa-9eec-2da06b3ab550</tstamps>
+    </comp>
+    <comp ref="C46">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C475M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C475M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aae979f8-c693-5dfd-a7be-00e3ab8b2e0c</tstamps>
+    </comp>
+    <comp ref="C47">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C475M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C475M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8ca5bd8-3255-546f-823e-089b3b5c7562</tstamps>
+    </comp>
+    <comp ref="C48">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C105K9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C105K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6911b9ab-eed3-57e7-b480-f6bb4c13826d</tstamps>
+    </comp>
+    <comp ref="C49">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C105K9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C105K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5185c63e-f3c2-53f9-82ff-06902d1dae60</tstamps>
+    </comp>
+    <comp ref="C50">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C105K9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C105K9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4abb324-af9e-5965-8c40-b2e32cda407f</tstamps>
+    </comp>
     <comp ref="J1">
       <value>TE 1-2199119-6</value>
       <footprint>DATUM-M2:TE_1-2199119-6_M-Key_H3.2</footprint>
@@ -780,6 +956,38 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>c92690d7-4a91-5d46-9b2a-dfd2b35bce28</tstamps>
     </comp>
+    <comp ref="R40">
+      <value>200R 1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW0402200RFKED</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402200RFKED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af620978-b1cf-5234-a6c6-239bf3a010b0</tstamps>
+    </comp>
+    <comp ref="R41">
+      <value>200R 1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW0402200RFKED</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402200RFKED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d68513eb-adfe-503f-8494-b177b9c556b3</tstamps>
+    </comp>
     <comp ref="TP1">
       <value>SSD_3V3</value>
       <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
@@ -912,7 +1120,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a d7a832ed-c77b-563b-be7c-bda0043af496 844ee7f7-fddc-59f2-a20c-343ad82eccc3 5b31642d-0a61-57e1-9761-680ee05c1d8b 313e182a-221f-500f-aa7d-bb47dee5cb02 58ffd344-66ba-5584-9f60-60159c0172a2 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
+      <tstamps>a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a 58ffd344-66ba-5584-9f60-60159c0172a2 d7a832ed-c77b-563b-be7c-bda0043af496 844ee7f7-fddc-59f2-a20c-343ad82eccc3 5b31642d-0a61-57e1-9761-680ee05c1d8b 313e182a-221f-500f-aa7d-bb47dee5cb02 c50d86d9-8bb5-54e6-852f-69d6700bb317 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
     </comp>
     <comp ref="U2">
       <value>LPDDR5 315</value>
@@ -1594,7 +1802,7 @@
         <pin num="A28" name="PCIE30_PORT1_REF_CLKP" type="input"/>
         <pin num="A30" name="PCIE30_PORT1_TX0N" type="output"/>
         <pin num="A32" name="PCIE30_PORT1_RX0N" type="input"/>
-        <pin num="A33" name="PCIE30_PORT1_RESREF" type="passive"/>
+        <pin num="A33" name="RESREF1" type="passive"/>
         <pin num="A34" name="VSS_BALLS_1" type="passive"/>
         <pin num="AA1" name="DQ14" type="bidirectional"/>
         <pin num="AA2" name="DQ15" type="bidirectional"/>
@@ -2078,7 +2286,7 @@
         <pin num="B31" name="PCIE30_PORT1_RX1N" type="input"/>
         <pin num="B32" name="PCIE30_PORT1_RX0P" type="input"/>
         <pin num="B33" name="VSS_BALLS_1" type="passive"/>
-        <pin num="B34" name="PCIE30_PORT0_RESREF" type="passive"/>
+        <pin num="B34" name="RESREF0" type="passive"/>
         <pin num="C1" name="DQ9" type="bidirectional"/>
         <pin num="C2" name="DQ10" type="bidirectional"/>
         <pin num="C3" name="VSS_BALLS_1" type="passive"/>
@@ -2223,8 +2431,8 @@
         <pin num="G20" name="VCCIO1_1V8" type="power_in"/>
         <pin num="G21" name="VSS_BALLS_2" type="passive"/>
         <pin num="G22" name="VSS_BALLS_2" type="passive"/>
-        <pin num="G23" name="PCIE30_PORT0_AVDD1V8" type="passive"/>
-        <pin num="G24" name="PCIE30_PORT0_AVDD0V75" type="passive"/>
+        <pin num="G23" name="P0_AVDD1V8" type="power_in"/>
+        <pin num="G24" name="P0_AVDD0V75" type="power_in"/>
         <pin num="G25" name="VSS_BALLS_2" type="passive"/>
         <pin num="G26" name="PDM0_SDI0_M0" type="passive"/>
         <pin num="G27" name="I2C3_SCL_M0" type="passive"/>
@@ -2254,8 +2462,8 @@
         <pin num="H20" name="VCCIO4_1V8" type="power_in"/>
         <pin num="H21" name="VCCIO4" type="power_in"/>
         <pin num="H22" name="VSS_BALLS_2" type="passive"/>
-        <pin num="H23" name="PCIE30_PORT1_AVDD1V8" type="passive"/>
-        <pin num="H24" name="PCIE30_PORT1_AVDD0V75" type="passive"/>
+        <pin num="H23" name="P1_AVDD1V8" type="power_in"/>
+        <pin num="H24" name="P1_AVDD0V75" type="power_in"/>
         <pin num="H25" name="VSS_BALLS_2" type="passive"/>
         <pin num="H26" name="VSS_BALLS_2" type="passive"/>
         <pin num="H28" name="AVSS_1" type="power_in"/>
@@ -2803,7 +3011,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-10/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-11/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
@@ -3804,6 +4012,17 @@
       <node ref="C36" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C37" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C41" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C42" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C43" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C44" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C45" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C46" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C47" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C48" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C49" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C50" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="15" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="21" pinfunction="GND" pintype="passive"/>
@@ -3823,6 +4042,8 @@
       <node ref="R31" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R32" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R35" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R40" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R41" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="TP6" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="TP8" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U1" pin="A1" pinfunction="VSS_BALLS_1" pintype="power_in"/>
@@ -4439,7 +4660,15 @@
       <node ref="R9" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="F18" pinfunction="ZQ_D" pintype="passive"/>
     </net>
-    <net code="189" name="/PHY_DIGITAL" class="Default">
+    <net code="189" name="/PCIE0_RESREF" class="Default">
+      <node ref="R40" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="B34" pinfunction="RESREF0" pintype="passive"/>
+    </net>
+    <net code="190" name="/PCIE1_RESREF" class="Default">
+      <node ref="R41" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="A33" pinfunction="RESREF1" pintype="passive"/>
+    </net>
+    <net code="191" name="/PHY_DIGITAL" class="Default">
       <node ref="U1" pin="L11" pinfunction="CH1_VDD" pintype="power_in"/>
       <node ref="U1" pin="L12" pinfunction="CH1_VDD" pintype="passive"/>
       <node ref="U1" pin="L13" pinfunction="CH1_VDD" pintype="passive"/>
@@ -4449,33 +4678,33 @@
       <node ref="U1" pin="T12" pinfunction="CH0_VDD" pintype="passive"/>
       <node ref="U1" pin="U11" pinfunction="CH0_VDD" pintype="passive"/>
     </net>
-    <net code="190" name="/PHY_MIF" class="Default">
+    <net code="192" name="/PHY_MIF" class="Default">
       <node ref="U1" pin="L17" pinfunction="CH1_VDD_MIF" pintype="power_in"/>
       <node ref="U1" pin="L18" pinfunction="CH1_VDD_MIF" pintype="passive"/>
       <node ref="U1" pin="N13" pinfunction="CH0_VDD_MIF" pintype="power_in"/>
       <node ref="U1" pin="P13" pinfunction="CH0_VDD_MIF" pintype="passive"/>
     </net>
-    <net code="191" name="/PHY_PLL_1V8" class="Default">
+    <net code="193" name="/PHY_PLL_1V8" class="Default">
       <node ref="U1" pin="K16" pinfunction="CH1_PLL_AVDD1V8" pintype="power_in"/>
       <node ref="U1" pin="M12" pinfunction="CH0_PLL_AVDD1V8" pintype="power_in"/>
     </net>
-    <net code="192" name="/PHY_PLL_DVDD" class="Default">
+    <net code="194" name="/PHY_PLL_DVDD" class="Default">
       <node ref="U1" pin="L15" pinfunction="CH1_PLL_DVDD" pintype="power_in"/>
       <node ref="U1" pin="N12" pinfunction="CH0_PLL_DVDD" pintype="power_in"/>
     </net>
-    <net code="193" name="/PHY_VDDQ_CK" class="Default">
+    <net code="195" name="/PHY_VDDQ_CK" class="Default">
       <node ref="U1" pin="L10" pinfunction="CH0_VDDQ_CK" pintype="power_in"/>
       <node ref="U1" pin="M13" pinfunction="CH1_VDDQ_CK" pintype="power_in"/>
     </net>
-    <net code="194" name="/PHY_VDDQ_CKE" class="Default">
+    <net code="196" name="/PHY_VDDQ_CKE" class="Default">
       <node ref="U1" pin="H13" pinfunction="CH1_VDDQ_CKE" pintype="power_in"/>
       <node ref="U1" pin="N8" pinfunction="CH0_VDDQ_CKE" pintype="power_in"/>
     </net>
-    <net code="195" name="/REF_25M" class="Default">
+    <net code="197" name="/REF_25M" class="Default">
       <node ref="U5" pin="2" pinfunction="XIN_25" pintype="input"/>
       <node ref="Y1" pin="3" pinfunction="OUT_25M" pintype="output"/>
     </net>
-    <net code="196" name="/SSD_3V3" class="Default">
+    <net code="198" name="/SSD_3V3" class="Default">
       <node ref="C21" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="C22" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="C34" pin="1" pinfunction="1" pintype="passive"/>
@@ -4500,296 +4729,315 @@
       <node ref="U8" pin="8" pinfunction="VOUT1" pintype="power_out"/>
       <node ref="U9" pin="5" pinfunction="SENSE" pintype="input"/>
     </net>
-    <net code="197" name="/SSD_CLKREQ_N" class="Default">
+    <net code="199" name="/SSD_CLKREQ_N" class="Default">
       <node ref="J1" pin="52" pinfunction="~{CLKREQ}" pintype="passive"/>
       <node ref="U1" pin="AL26" pinfunction="SSD_CLKREQ_N" pintype="input"/>
     </net>
-    <net code="198" name="/SSD_PEDET" class="Default">
+    <net code="200" name="/SSD_PEDET" class="Default">
       <node ref="J1" pin="69" pinfunction="PEDET" pintype="passive"/>
       <node ref="R36" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="TP5" pin="1" pinfunction="TP" pintype="passive"/>
     </net>
-    <net code="199" name="/SSD_PERST_N" class="Default">
+    <net code="201" name="/SSD_PERST_N" class="Default">
       <node ref="J1" pin="50" pinfunction="~{PERST}" pintype="passive"/>
       <node ref="R34" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="TP2" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U11" pin="4" pinfunction="Y_OD" pintype="open_collector"/>
       <node ref="U9" pin="1" pinfunction="RESET_N" pintype="open_collector"/>
     </net>
-    <net code="200" name="/SSD_PERn0" class="Default">
+    <net code="202" name="/SSD_PERn0" class="Default">
       <node ref="J1" pin="41" pinfunction="PERn0/SATA-B+" pintype="passive"/>
       <node ref="U1" pin="G34" pinfunction="PCIE30_PORT0_RX0N" pintype="input"/>
     </net>
-    <net code="201" name="/SSD_PERn1" class="Default">
+    <net code="203" name="/SSD_PERn1" class="Default">
       <node ref="J1" pin="29" pinfunction="PERn1" pintype="passive"/>
       <node ref="U1" pin="F33" pinfunction="PCIE30_PORT0_RX1N" pintype="input"/>
     </net>
-    <net code="202" name="/SSD_PERn2" class="Default">
+    <net code="204" name="/SSD_PERn2" class="Default">
       <node ref="J1" pin="17" pinfunction="PERn2" pintype="passive"/>
       <node ref="U1" pin="A32" pinfunction="PCIE30_PORT1_RX0N" pintype="input"/>
     </net>
-    <net code="203" name="/SSD_PERn3" class="Default">
+    <net code="205" name="/SSD_PERn3" class="Default">
       <node ref="J1" pin="5" pinfunction="PERn3" pintype="passive"/>
       <node ref="U1" pin="B31" pinfunction="PCIE30_PORT1_RX1N" pintype="input"/>
     </net>
-    <net code="204" name="/SSD_PERp0" class="Default">
+    <net code="206" name="/SSD_PERp0" class="Default">
       <node ref="J1" pin="43" pinfunction="PERp0/SATA-B-" pintype="passive"/>
       <node ref="U1" pin="G33" pinfunction="PCIE30_PORT0_RX0P" pintype="input"/>
     </net>
-    <net code="205" name="/SSD_PERp1" class="Default">
+    <net code="207" name="/SSD_PERp1" class="Default">
       <node ref="J1" pin="31" pinfunction="PERp1" pintype="passive"/>
       <node ref="U1" pin="F32" pinfunction="PCIE30_PORT0_RX1P" pintype="input"/>
     </net>
-    <net code="206" name="/SSD_PERp2" class="Default">
+    <net code="208" name="/SSD_PERp2" class="Default">
       <node ref="J1" pin="19" pinfunction="PERp2" pintype="passive"/>
       <node ref="U1" pin="B32" pinfunction="PCIE30_PORT1_RX0P" pintype="input"/>
     </net>
-    <net code="207" name="/SSD_PERp3" class="Default">
+    <net code="209" name="/SSD_PERp3" class="Default">
       <node ref="J1" pin="7" pinfunction="PERp3" pintype="passive"/>
       <node ref="U1" pin="C31" pinfunction="PCIE30_PORT1_RX1P" pintype="input"/>
     </net>
-    <net code="208" name="/SSD_PETn0" class="Default">
+    <net code="210" name="/SSD_PETn0" class="Default">
       <node ref="C10" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="47" pinfunction="PETn0/SATA-A-" pintype="passive"/>
     </net>
-    <net code="209" name="/SSD_PETn1" class="Default">
+    <net code="211" name="/SSD_PETn1" class="Default">
       <node ref="C12" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="35" pinfunction="PETn1" pintype="passive"/>
     </net>
-    <net code="210" name="/SSD_PETn2" class="Default">
+    <net code="212" name="/SSD_PETn2" class="Default">
       <node ref="C14" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="23" pinfunction="PETn2" pintype="passive"/>
     </net>
-    <net code="211" name="/SSD_PETn3" class="Default">
+    <net code="213" name="/SSD_PETn3" class="Default">
       <node ref="C16" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="11" pinfunction="PETn3" pintype="passive"/>
     </net>
-    <net code="212" name="/SSD_PETp0" class="Default">
+    <net code="214" name="/SSD_PETp0" class="Default">
       <node ref="C11" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="49" pinfunction="PETp0/SATA-A+" pintype="passive"/>
     </net>
-    <net code="213" name="/SSD_PETp1" class="Default">
+    <net code="215" name="/SSD_PETp1" class="Default">
       <node ref="C13" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="37" pinfunction="PETp1" pintype="passive"/>
     </net>
-    <net code="214" name="/SSD_PETp2" class="Default">
+    <net code="216" name="/SSD_PETp2" class="Default">
       <node ref="C15" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="25" pinfunction="PETp2" pintype="passive"/>
     </net>
-    <net code="215" name="/SSD_PETp3" class="Default">
+    <net code="217" name="/SSD_PETp3" class="Default">
       <node ref="C17" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="13" pinfunction="PETp3" pintype="passive"/>
     </net>
-    <net code="216" name="/SSD_PWR_EN" class="Default">
+    <net code="218" name="/SSD_PWR_EN" class="Default">
       <node ref="R31" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="TP4" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U1" pin="AM27" pinfunction="SSD_PWR_EN" pintype="output"/>
       <node ref="U10" pin="1" pinfunction="A" pintype="input"/>
       <node ref="U8" pin="3" pinfunction="ON" pintype="input"/>
     </net>
-    <net code="217" name="/SSD_SLEW" class="Default">
+    <net code="219" name="/SSD_SLEW" class="Default">
       <node ref="C31" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U8" pin="6" pinfunction="CT" pintype="passive"/>
     </net>
-    <net code="218" name="/SSD_TIMER_SEL" class="Default">
+    <net code="220" name="/SSD_TIMER_SEL" class="Default">
       <node ref="R33" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U9" pin="4" pinfunction="CT" pintype="passive"/>
     </net>
-    <net code="219" name="/SSD_TIMING_ARM" class="Default">
+    <net code="221" name="/SSD_TIMING_ARM" class="Default">
       <node ref="U10" pin="4" pinfunction="Y" pintype="output"/>
       <node ref="U9" pin="3" pinfunction="MR_N" pintype="input"/>
     </net>
-    <net code="220" name="/SSD_WAKE_N" class="Default">
+    <net code="222" name="/SSD_WAKE_N" class="Default">
       <node ref="J1" pin="54" pinfunction="~{PEWAKE}" pintype="passive"/>
       <node ref="U1" pin="AJ26" pinfunction="SSD_WAKE_N" pintype="input"/>
     </net>
-    <net code="221" name="/SYS_5V_S0" class="Default">
+    <net code="223" name="/SYS_5V_S0" class="Default">
       <node ref="C33" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U8" pin="4" pinfunction="VBIAS" pintype="power_in"/>
     </net>
-    <net code="222" name="/U2_ZQ" class="Default">
+    <net code="224" name="/U2_ZQ" class="Default">
       <node ref="R4" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U2" pin="H15" pinfunction="ZQ_A" pintype="passive"/>
     </net>
-    <net code="223" name="/U3_ZQ" class="Default">
+    <net code="225" name="/U3_ZQ" class="Default">
       <node ref="R5" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="H15" pinfunction="ZQ_A" pintype="passive"/>
     </net>
-    <net code="224" name="unconnected-(J1-DAS_DSS_LED1-Pad10)" class="Default">
+    <net code="226" name="/VCCA_1V8_S0" class="Default">
+      <node ref="C41" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C43" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C45" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C47" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C49" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="G23" pinfunction="P0_AVDD1V8" pintype="power_in"/>
+      <node ref="U1" pin="H23" pinfunction="P1_AVDD1V8" pintype="power_in"/>
+    </net>
+    <net code="227" name="/VDD_0V75_S0" class="Default">
+      <node ref="C40" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C42" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C44" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C46" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C48" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C50" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="G24" pinfunction="P0_AVDD0V75" pintype="power_in"/>
+      <node ref="U1" pin="H24" pinfunction="P1_AVDD0V75" pintype="power_in"/>
+    </net>
+    <net code="228" name="unconnected-(J1-DAS_DSS_LED1-Pad10)" class="Default">
       <node ref="J1" pin="10" pinfunction="DAS_DSS_LED1" pintype="passive+no_connect"/>
     </net>
-    <net code="225" name="unconnected-(J1-DEVSLP-Pad38)" class="Default">
+    <net code="229" name="unconnected-(J1-DEVSLP-Pad38)" class="Default">
       <node ref="J1" pin="38" pinfunction="DEVSLP" pintype="passive+no_connect"/>
     </net>
-    <net code="226" name="unconnected-(J1-NC-Pad6)" class="Default">
+    <net code="230" name="unconnected-(J1-NC-Pad6)" class="Default">
       <node ref="J1" pin="6" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="227" name="unconnected-(J1-NC-Pad8)" class="Default">
+    <net code="231" name="unconnected-(J1-NC-Pad8)" class="Default">
       <node ref="J1" pin="8" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="228" name="unconnected-(J1-NC-Pad20)" class="Default">
+    <net code="232" name="unconnected-(J1-NC-Pad20)" class="Default">
       <node ref="J1" pin="20" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="229" name="unconnected-(J1-NC-Pad22)" class="Default">
+    <net code="233" name="unconnected-(J1-NC-Pad22)" class="Default">
       <node ref="J1" pin="22" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="230" name="unconnected-(J1-NC-Pad24)" class="Default">
+    <net code="234" name="unconnected-(J1-NC-Pad24)" class="Default">
       <node ref="J1" pin="24" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="231" name="unconnected-(J1-NC-Pad26)" class="Default">
+    <net code="235" name="unconnected-(J1-NC-Pad26)" class="Default">
       <node ref="J1" pin="26" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="232" name="unconnected-(J1-NC-Pad28)" class="Default">
+    <net code="236" name="unconnected-(J1-NC-Pad28)" class="Default">
       <node ref="J1" pin="28" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="233" name="unconnected-(J1-NC-Pad30)" class="Default">
+    <net code="237" name="unconnected-(J1-NC-Pad30)" class="Default">
       <node ref="J1" pin="30" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="234" name="unconnected-(J1-NC-Pad32)" class="Default">
+    <net code="238" name="unconnected-(J1-NC-Pad32)" class="Default">
       <node ref="J1" pin="32" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="235" name="unconnected-(J1-NC-Pad34)" class="Default">
+    <net code="239" name="unconnected-(J1-NC-Pad34)" class="Default">
       <node ref="J1" pin="34" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="236" name="unconnected-(J1-NC-Pad36)" class="Default">
+    <net code="240" name="unconnected-(J1-NC-Pad36)" class="Default">
       <node ref="J1" pin="36" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="237" name="unconnected-(J1-NC-Pad40)" class="Default">
+    <net code="241" name="unconnected-(J1-NC-Pad40)" class="Default">
       <node ref="J1" pin="40" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="238" name="unconnected-(J1-NC-Pad42)" class="Default">
+    <net code="242" name="unconnected-(J1-NC-Pad42)" class="Default">
       <node ref="J1" pin="42" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="239" name="unconnected-(J1-NC-Pad44)" class="Default">
+    <net code="243" name="unconnected-(J1-NC-Pad44)" class="Default">
       <node ref="J1" pin="44" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="240" name="unconnected-(J1-NC-Pad46)" class="Default">
+    <net code="244" name="unconnected-(J1-NC-Pad46)" class="Default">
       <node ref="J1" pin="46" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="241" name="unconnected-(J1-NC-Pad48)" class="Default">
+    <net code="245" name="unconnected-(J1-NC-Pad48)" class="Default">
       <node ref="J1" pin="48" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="242" name="unconnected-(J1-NC-Pad56)" class="Default">
+    <net code="246" name="unconnected-(J1-NC-Pad56)" class="Default">
       <node ref="J1" pin="56" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="243" name="unconnected-(J1-NC-Pad58)" class="Default">
+    <net code="247" name="unconnected-(J1-NC-Pad58)" class="Default">
       <node ref="J1" pin="58" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="244" name="unconnected-(J1-NC-Pad67)" class="Default">
+    <net code="248" name="unconnected-(J1-NC-Pad67)" class="Default">
       <node ref="J1" pin="67" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="245" name="unconnected-(J1-SUSCLK-Pad68)" class="Default">
+    <net code="249" name="unconnected-(J1-SUSCLK-Pad68)" class="Default">
       <node ref="J1" pin="68" pinfunction="SUSCLK" pintype="passive+no_connect"/>
     </net>
-    <net code="246" name="unconnected-(U2C-DNU_1-PadA1)" class="Default">
+    <net code="250" name="unconnected-(U2C-DNU_1-PadA1)" class="Default">
       <node ref="U2" pin="A1" pinfunction="DNU_1" pintype="no_connect"/>
     </net>
-    <net code="247" name="unconnected-(U2C-DNU_2-PadA2)" class="Default">
+    <net code="251" name="unconnected-(U2C-DNU_2-PadA2)" class="Default">
       <node ref="U2" pin="A2" pinfunction="DNU_2" pintype="no_connect"/>
     </net>
-    <net code="248" name="unconnected-(U2C-DNU_3-PadA14)" class="Default">
+    <net code="252" name="unconnected-(U2C-DNU_3-PadA14)" class="Default">
       <node ref="U2" pin="A14" pinfunction="DNU_3" pintype="no_connect"/>
     </net>
-    <net code="249" name="unconnected-(U2C-DNU_4-PadA15)" class="Default">
+    <net code="253" name="unconnected-(U2C-DNU_4-PadA15)" class="Default">
       <node ref="U2" pin="A15" pinfunction="DNU_4" pintype="no_connect"/>
     </net>
-    <net code="250" name="unconnected-(U2C-DNU_5-PadB1)" class="Default">
+    <net code="254" name="unconnected-(U2C-DNU_5-PadB1)" class="Default">
       <node ref="U2" pin="B1" pinfunction="DNU_5" pintype="no_connect"/>
     </net>
-    <net code="251" name="unconnected-(U2C-DNU_6-PadB15)" class="Default">
+    <net code="255" name="unconnected-(U2C-DNU_6-PadB15)" class="Default">
       <node ref="U2" pin="B15" pinfunction="DNU_6" pintype="no_connect"/>
     </net>
-    <net code="252" name="unconnected-(U2C-DNU_7-PadAA1)" class="Default">
+    <net code="256" name="unconnected-(U2C-DNU_7-PadAA1)" class="Default">
       <node ref="U2" pin="AA1" pinfunction="DNU_7" pintype="no_connect"/>
     </net>
-    <net code="253" name="unconnected-(U2C-DNU_8-PadAA15)" class="Default">
+    <net code="257" name="unconnected-(U2C-DNU_8-PadAA15)" class="Default">
       <node ref="U2" pin="AA15" pinfunction="DNU_8" pintype="no_connect"/>
     </net>
-    <net code="254" name="unconnected-(U2C-DNU_9-PadAB1)" class="Default">
+    <net code="258" name="unconnected-(U2C-DNU_9-PadAB1)" class="Default">
       <node ref="U2" pin="AB1" pinfunction="DNU_9" pintype="no_connect"/>
     </net>
-    <net code="255" name="unconnected-(U2C-DNU_10-PadAB2)" class="Default">
+    <net code="259" name="unconnected-(U2C-DNU_10-PadAB2)" class="Default">
       <node ref="U2" pin="AB2" pinfunction="DNU_10" pintype="no_connect"/>
     </net>
-    <net code="256" name="unconnected-(U2C-DNU_11-PadAB14)" class="Default">
+    <net code="260" name="unconnected-(U2C-DNU_11-PadAB14)" class="Default">
       <node ref="U2" pin="AB14" pinfunction="DNU_11" pintype="no_connect"/>
     </net>
-    <net code="257" name="unconnected-(U2C-DNU_12-PadAB15)" class="Default">
+    <net code="261" name="unconnected-(U2C-DNU_12-PadAB15)" class="Default">
       <node ref="U2" pin="AB15" pinfunction="DNU_12" pintype="no_connect"/>
     </net>
-    <net code="258" name="unconnected-(U2C-RFU_1-PadJ4)" class="Default">
+    <net code="262" name="unconnected-(U2C-RFU_1-PadJ4)" class="Default">
       <node ref="U2" pin="J4" pinfunction="RFU_1" pintype="no_connect"/>
     </net>
-    <net code="259" name="unconnected-(U2C-RFU_2-PadJ6)" class="Default">
+    <net code="263" name="unconnected-(U2C-RFU_2-PadJ6)" class="Default">
       <node ref="U2" pin="J6" pinfunction="RFU_2" pintype="no_connect"/>
     </net>
-    <net code="260" name="unconnected-(U2C-RFU_3-PadP1)" class="Default">
+    <net code="264" name="unconnected-(U2C-RFU_3-PadP1)" class="Default">
       <node ref="U2" pin="P1" pinfunction="RFU_3" pintype="no_connect"/>
     </net>
-    <net code="261" name="unconnected-(U2C-RFU_4-PadP15)" class="Default">
+    <net code="265" name="unconnected-(U2C-RFU_4-PadP15)" class="Default">
       <node ref="U2" pin="P15" pinfunction="RFU_4" pintype="no_connect"/>
     </net>
-    <net code="262" name="unconnected-(U3C-DNU_1-PadA1)" class="Default">
+    <net code="266" name="unconnected-(U3C-DNU_1-PadA1)" class="Default">
       <node ref="U3" pin="A1" pinfunction="DNU_1" pintype="no_connect"/>
     </net>
-    <net code="263" name="unconnected-(U3C-DNU_2-PadA2)" class="Default">
+    <net code="267" name="unconnected-(U3C-DNU_2-PadA2)" class="Default">
       <node ref="U3" pin="A2" pinfunction="DNU_2" pintype="no_connect"/>
     </net>
-    <net code="264" name="unconnected-(U3C-DNU_3-PadA14)" class="Default">
+    <net code="268" name="unconnected-(U3C-DNU_3-PadA14)" class="Default">
       <node ref="U3" pin="A14" pinfunction="DNU_3" pintype="no_connect"/>
     </net>
-    <net code="265" name="unconnected-(U3C-DNU_4-PadA15)" class="Default">
+    <net code="269" name="unconnected-(U3C-DNU_4-PadA15)" class="Default">
       <node ref="U3" pin="A15" pinfunction="DNU_4" pintype="no_connect"/>
     </net>
-    <net code="266" name="unconnected-(U3C-DNU_5-PadB1)" class="Default">
+    <net code="270" name="unconnected-(U3C-DNU_5-PadB1)" class="Default">
       <node ref="U3" pin="B1" pinfunction="DNU_5" pintype="no_connect"/>
     </net>
-    <net code="267" name="unconnected-(U3C-DNU_6-PadB15)" class="Default">
+    <net code="271" name="unconnected-(U3C-DNU_6-PadB15)" class="Default">
       <node ref="U3" pin="B15" pinfunction="DNU_6" pintype="no_connect"/>
     </net>
-    <net code="268" name="unconnected-(U3C-DNU_7-PadAA1)" class="Default">
+    <net code="272" name="unconnected-(U3C-DNU_7-PadAA1)" class="Default">
       <node ref="U3" pin="AA1" pinfunction="DNU_7" pintype="no_connect"/>
     </net>
-    <net code="269" name="unconnected-(U3C-DNU_8-PadAA15)" class="Default">
+    <net code="273" name="unconnected-(U3C-DNU_8-PadAA15)" class="Default">
       <node ref="U3" pin="AA15" pinfunction="DNU_8" pintype="no_connect"/>
     </net>
-    <net code="270" name="unconnected-(U3C-DNU_9-PadAB1)" class="Default">
+    <net code="274" name="unconnected-(U3C-DNU_9-PadAB1)" class="Default">
       <node ref="U3" pin="AB1" pinfunction="DNU_9" pintype="no_connect"/>
     </net>
-    <net code="271" name="unconnected-(U3C-DNU_10-PadAB2)" class="Default">
+    <net code="275" name="unconnected-(U3C-DNU_10-PadAB2)" class="Default">
       <node ref="U3" pin="AB2" pinfunction="DNU_10" pintype="no_connect"/>
     </net>
-    <net code="272" name="unconnected-(U3C-DNU_11-PadAB14)" class="Default">
+    <net code="276" name="unconnected-(U3C-DNU_11-PadAB14)" class="Default">
       <node ref="U3" pin="AB14" pinfunction="DNU_11" pintype="no_connect"/>
     </net>
-    <net code="273" name="unconnected-(U3C-DNU_12-PadAB15)" class="Default">
+    <net code="277" name="unconnected-(U3C-DNU_12-PadAB15)" class="Default">
       <node ref="U3" pin="AB15" pinfunction="DNU_12" pintype="no_connect"/>
     </net>
-    <net code="274" name="unconnected-(U3C-RFU_1-PadJ4)" class="Default">
+    <net code="278" name="unconnected-(U3C-RFU_1-PadJ4)" class="Default">
       <node ref="U3" pin="J4" pinfunction="RFU_1" pintype="no_connect"/>
     </net>
-    <net code="275" name="unconnected-(U3C-RFU_2-PadJ6)" class="Default">
+    <net code="279" name="unconnected-(U3C-RFU_2-PadJ6)" class="Default">
       <node ref="U3" pin="J6" pinfunction="RFU_2" pintype="no_connect"/>
     </net>
-    <net code="276" name="unconnected-(U3C-RFU_3-PadP1)" class="Default">
+    <net code="280" name="unconnected-(U3C-RFU_3-PadP1)" class="Default">
       <node ref="U3" pin="P1" pinfunction="RFU_3" pintype="no_connect"/>
     </net>
-    <net code="277" name="unconnected-(U3C-RFU_4-PadP15)" class="Default">
+    <net code="281" name="unconnected-(U3C-RFU_4-PadP15)" class="Default">
       <node ref="U3" pin="P15" pinfunction="RFU_4" pintype="no_connect"/>
     </net>
-    <net code="278" name="unconnected-(U5-DIF3-Pad27)" class="Default">
+    <net code="282" name="unconnected-(U5-DIF3-Pad27)" class="Default">
       <node ref="U5" pin="27" pinfunction="DIF3" pintype="output+no_connect"/>
     </net>
-    <net code="279" name="unconnected-(U5-DIF3_N-Pad28)" class="Default">
+    <net code="283" name="unconnected-(U5-DIF3_N-Pad28)" class="Default">
       <node ref="U5" pin="28" pinfunction="DIF3_N" pintype="output+no_connect"/>
     </net>
-    <net code="280" name="unconnected-(U5-SADR_REF-Pad6)" class="Default">
+    <net code="284" name="unconnected-(U5-SADR_REF-Pad6)" class="Default">
       <node ref="U5" pin="6" pinfunction="SADR_REF" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="281" name="unconnected-(U5-X2-Pad3)" class="Default">
+    <net code="285" name="unconnected-(U5-X2-Pad3)" class="Default">
       <node ref="U5" pin="3" pinfunction="X2" pintype="output+no_connect"/>
     </net>
-    <net code="282" name="unconnected-(U11-NC-Pad1)" class="Default">
+    <net code="286" name="unconnected-(U11-NC-Pad1)" class="Default">
       <node ref="U11" pin="1" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
   </nets>

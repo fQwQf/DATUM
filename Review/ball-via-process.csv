@@ -1,0 +1,7 @@
+port,terminal,BGA_ball,board_x_mm,board_y_mm,net,pad_dia_mm,drill_mm,fill_and_cap
+C40,1,G24,101.838478,27.18647,/VDD_0V75_S0,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"
+C41,1,G23,102.298097,27.646089,/VCCA_1V8_S0,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"
+C42,1,H24,101.378858,27.646089,/VDD_0V75_S0,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"
+C43,1,H23,101.838478,28.105709,/VCCA_1V8_S0,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"
+return,0,H26,100.459619,26.726851,/GND,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"
+return,0,J22,101.838478,29.024948,/GND,0.4,0.2,"IPC-4761 type VII candidate, planar both sides"

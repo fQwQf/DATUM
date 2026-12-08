@@ -1,4 +1,4 @@
-ERC report (2026-12-08T04:52:51+0800, Encoding UTF8)
+ERC report (2026-12-08T05:13:45+0800, Encoding UTF8)
 
 ***** Sheet /
 [missing_power_pin]: Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.
@@ -52,5 +52,11 @@ ERC report (2026-12-08T04:52:51+0800, Encoding UTF8)
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(715.01 mm, 381.00 mm): Symbol U1 Pin H13 [CH1_VDDQ_CKE, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(849.63 mm, 388.62 mm): Symbol U1 Pin G23 [P0_AVDD1V8, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(849.63 mm, 391.16 mm): Symbol U1 Pin G24 [P0_AVDD0V75, Power input, Line]
 
- ** ERC messages: 17  Errors 16  Warnings 1
+ ** ERC messages: 19  Errors 18  Warnings 1

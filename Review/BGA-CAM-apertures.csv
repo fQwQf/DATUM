@@ -1,0 +1,13 @@
+ball,layer,pcb_x_mm,pcb_y_mm,shape,diameter_mm
+G24,B_Mask,101.838478,27.18647,circle,0.3
+G23,B_Mask,102.298097,27.646089,circle,0.3
+H24,B_Mask,101.378858,27.646089,circle,0.3
+H23,B_Mask,101.838478,28.105709,circle,0.3
+H26,B_Mask,100.459619,26.726851,circle,0.3
+J22,B_Mask,101.838478,29.024948,circle,0.3
+G24,B_Paste,101.838478,27.18647,circle,0.3
+G23,B_Paste,102.298097,27.646089,circle,0.3
+H24,B_Paste,101.378858,27.646089,circle,0.3
+H23,B_Paste,101.838478,28.105709,circle,0.3
+H26,B_Paste,100.459619,26.726851,circle,0.3
+J22,B_Paste,101.838478,29.024948,circle,0.3

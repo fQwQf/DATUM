@@ -1,4 +1,8 @@
-Document,URL,sha256
-"Rock 5B v1.3 schematic, sheets 7 and 18",https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_v13_sch.pdf,6d60e5d1fcf4bc8da905c7edc24ffecbbd976b6c0921842f307e9d1b95ebc8cf
-KEMET C0402C224M8RACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C224M8RACTU,d772911c60555f63358b8ff2920f83441300f83e8a1b14d769b02dfaf55c40b1
-TI High-Speed Interface Layout Guidelines,https://www.ti.com/lit/pdf/spraar7,4a14e9b00afc174f336386cf0097f3a5e7a6a367840331fbb22070053ec36f41
+Document,URL,SHA256
+Rockchip RK3588 datasheet 1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc
+"Radxa ROCK 5B v1.3 pp18,22",https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_v13_sch.pdf,6d60e5d1fcf4bc8da905c7edc24ffecbbd976b6c0921842f307e9d1b95ebc8cf
+Vishay CRCW,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b8bb6f4665730c01d2c44bf5f308aa017ebed8cda42
+C0201C104K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0201C104K9PACTU,dfcf75aaa5aa11b5720051d836c4adcdcccd1af7e9bf1a53b08a3d4bac85b075
+C0402C105K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C105K9PACTU,78ac666af3e773c8ddad8ca9c8eec1341c64c1d3085dc04a454dcbe664da2240
+C0402C475M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C475M9PACTU,fdb1c2e9909bda0bd2f93b120b8275cf38ad2a2d52d2eca90be9482ea6d39011
+KiCad 0201 3D model,https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7
