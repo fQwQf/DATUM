@@ -78,3 +78,5 @@ python tools/fit/check_box_lan_interface.py
 导出目录含两套可编辑的检具 PCB、各自的 Gerber 和钻孔、DRC 报告及空白导通记录表。实物尚未下单。[检具生成脚本](../../tools/fabrication/export_box_df40_fixture.py)
 
 **PHY 小批成本。** 立创国际站 C187932 对应 RTL8211F-CG，WQFN-40 带散热焊盘，1 颗起售。2026-12-08 的 1 颗档为 US$1.1930，10 颗档为 US$0.9538。按同日 1 元人民币兑 US$0.14985，单台买两颗约 **¥15.92**，五台买十颗约 **¥63.65**。这是芯片增量，国内含税到手价待核。采购时需核对完整后缀，FD 版本的内部稳压器类型不同。[立创 C187932](https://www.lcsc.com/product-detail/C187932.html) · [汇率](https://api.frankfurter.dev/v1/2026-12-08?base=CNY&symbols=USD)
+
+前面板已按凤凰 1778803 与 S31 电池联合试排。合并主板切口由导出脚本生成，端子实样和隔离电气区仍待核验。[前端装配记录](box-field-terminal.md)

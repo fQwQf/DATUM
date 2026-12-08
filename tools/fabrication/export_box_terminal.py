@@ -1,0 +1,101 @@
+"""Export the passive Box carrier and the separate RS-485 bench schematic with KiCad 9."""
+import argparse
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import xml.etree.ElementTree as ET
+from zipfile import ZIP_DEFLATED, ZipFile
+
+from export_box_lan import ROOT, export_placement
+
+FIELD = ROOT / "Box/pcb/field-io"
+CARD = FIELD / "Box-field-terminal-fit.kicad_pcb"
+BENCH = FIELD / "rs485/Box-RS485-bench.kicad_sch"
+
+
+def run(*args):
+    subprocess.run(["kicad-cli", *map(str, args)], check=True)
+
+
+def check_circuit(netlist):
+    expected = {
+        "U1": "HOST_3V3 HOST_GND HOST_RX TX_ENABLE TX_ENABLE HOST_TX NC HOST_GND "
+              "FIELD_COM FIELD_COM NC BUS_A BUS_B NC FIELD_COM ISO_3V3",
+        "J1": "HOST_3V3 HOST_GND HOST_TX HOST_RX TX_ENABLE", "J2": "FIELD_COM BUS_A BUS_B",
+        "JP1": "BUS_A TERM_LINK", "R1": "TX_ENABLE HOST_GND", "R2": "HOST_TX HOST_3V3",
+        "R3": "TERM_LINK BUS_B", "C1": "HOST_3V3 HOST_GND", "C2": "HOST_3V3 HOST_GND",
+        "C3": "ISO_3V3 FIELD_COM", "C4": "ISO_3V3 FIELD_COM",
+    }
+    actual = {}
+    for net in ET.parse(netlist).findall(".//nets/net"):
+        nodes = net.findall("node")
+        name = net.get("name")
+        if name.startswith("unconnected-"):
+            assert len(nodes) == 1 and nodes[0].get("pintype") == "no_connect"
+            name = "NC"
+        for node in nodes:
+            actual[node.get("ref"), int(node.get("pin"))] = name
+    assert actual == {(ref, i): net for ref, pins in expected.items()
+                      for i, net in enumerate(pins.split(), 1)}, actual
+
+
+def check_plots(plots):
+    # Gerber 4.6 mm and Excellon decimal mm; positions viewed from the component side.
+    pads = {(10750000 + 2500000*i, -10400000) for i in range(6)}
+    tabs = {(7500000, -14600000), (26500000, -14600000)}
+    probes = {(x, -4500000) for x, _ in pads}
+    for suffix, expected in [("gtp", pads | tabs), ("gtl", pads | tabs | probes)]:
+        data = next(plots.glob("*." + suffix)).read_text()
+        assert "%FSLAX46Y46*%" in data and "%MOMM*%" in data
+        assert "R,1.200000X3.200000*" in data and "R,2.200000X5.600000*" in data
+        hits = re.findall(r"^X(-?\d+)Y(-?\d+)D03\*", data, re.M)
+        assert len(hits) == len(expected) and {(int(x), int(y)) for x, y in hits} == expected
+    copper = next(plots.glob("*.gtl")).read_text()
+    for i in range(1, 7):
+        x = 10750000 + (i-1)*2500000
+        for ref, pin, y in [("J1", i, -10400000), (f"TP{i}", 1, -4500000)]:
+            assert f"%TO.P,{ref},{pin}*%\n%TO.N,P{i}*%\nX{x}Y{y}D03*" in copper
+    holes = {}
+    drills = next(plots.glob("*-NPTH.drl")).read_text()
+    diameters = dict(re.findall(r"^(T\d+)C([.\d]+)$", drills, re.M))
+    for line in drills.splitlines():
+        if line in diameters:
+            diameter = float(diameters[line])
+        elif line.startswith("X"):
+            x, y = line[1:].split("Y")
+            holes[float(x), float(y)] = diameter
+    assert holes == {(9.65, -15.75): 1.1, (24.35, -15.75): 1.1,
+                     (3.5, -4.2): 2.3, (30.5, -4.2): 2.3}
+    assert not re.search("^X", next(plots.glob("*-PTH.drl")).read_text(), re.M)
+
+
+def export(dest):
+    dest.mkdir(parents=True, exist_ok=True)
+    run("pcb", "drc", "--exit-code-violations", "-o", dest / "carrier-drc.rpt", CARD)
+    run("sch", "erc", "--exit-code-violations", "-o", dest / "bench-erc.rpt", BENCH)
+    run("sch", "export", "netlist", "--format", "kicadxml", "-o", dest / "bench.xml", BENCH)
+    check_circuit(dest / "bench.xml")
+    run("sch", "export", "pdf", "-o", dest / "Box-RS485-bench.pdf", BENCH)
+    export_placement(dest / "Box-main-placement-only.kicad_pcb", front_terminal=True)
+    with tempfile.TemporaryDirectory() as folder:
+        plots = Path(folder)
+        layers = "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
+        run("pcb", "export", "gerbers", "-l", layers, "-o", plots, CARD)
+        run("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm",
+            "-o", plots, CARD)
+        check_plots(plots)
+        files = sorted(plots.iterdir())
+        assert {p.suffix for p in files} == {
+            ".gtl", ".gbl", ".gtp", ".gto", ".gbo", ".gts", ".gbs", ".gm1", ".drl", ".gbrjob"}
+        with ZipFile(dest / "Box-passive-terminal-Gerber.zip", "w", ZIP_DEFLATED) as archive:
+            for path in files:
+                archive.write(path, path.name)
+            assert archive.testzip() is None
+    print("Verified isolated bench pin map, six terminal contacts, two solder tabs and four NPTH.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    export(parser.parse_args().output)

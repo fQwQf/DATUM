@@ -17,12 +17,15 @@ def point(x,y):
     return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
 
 
-def export_placement(output):
+def export_placement(output, front_terminal=False):
     board=k.LoadBoard(str(MAIN))
     for item in list(board.GetDrawings()):
         if item.GetLayer()==k.Edge_Cuts:
             board.Delete(item)
     outline=[(0,0),(7,0),(7,21.1),(57,21.1),(57,0),(110,0),(110,74),(0,74)]
+    if front_terminal:
+        # Component-side-down terminal insert, 0.50 mm around its nominal envelope in plan.
+        outline[-1:-1]=[(33.8,74),(33.8,66.4),(12.2,66.4),(12.2,74)]
     for a,b in zip(outline,outline[1:]+outline[:1]):
         edge=k.PCB_SHAPE(board)
         edge.SetShape(k.SHAPE_T_SEGMENT)
@@ -32,7 +35,7 @@ def export_placement(output):
         edge.SetLayer(k.Edge_Cuts)
         board.Add(edge)
     for fp in list(board.GetFootprints()):
-        if fp.GetReference() in ("J_LAN1","J_LAN2"):
+        if fp.GetReference() in ("J_LAN1","J_LAN2") or (front_terminal and fp.GetReference()=="J_ISO"):
             board.Delete(fp)
         elif fp.GetReference()=="U1":
             fp.SetPosition(point(56,33.5))
@@ -47,7 +50,7 @@ def export_placement(output):
     board.Add(mate)
     mate.Flip(mate.GetPosition(),k.FLIP_DIRECTION_TOP_BOTTOM)
     title=board.GetTitleBlock()
-    title.SetTitle("Para Box | LAN cutout study | placement only")
+    title.SetTitle("Para Box | LAN and field cutouts | placement only" if front_terminal else "Para Box | LAN cutout study | placement only")
     board.SetTitleBlock(title)
     k.SaveBoard(str(output),board)
 

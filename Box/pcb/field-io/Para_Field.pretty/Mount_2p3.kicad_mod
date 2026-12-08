@@ -1,0 +1,1 @@
+(footprint "Mount_2p3" (version 20241229)(generator pcbnew)(layer "F.Cu")(attr exclude_from_bom exclude_from_pos_files)(pad "" np_thru_hole circle(at 0 0)(size 2.3 2.3)(drill 2.3)(layers "*.Cu" "*.Mask")))
