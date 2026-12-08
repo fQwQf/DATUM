@@ -1,4 +1,0 @@
-layout,model_85C_mV_per_A,DDR_core_both,DDR_core_CH0,DDR_core_CH1,VDD1,VDD2L,VDDQ,VDD2H
-27,see estimate-ddr-core and estimate-ddr-drop,11.2787,9.5585,13.5009,22.879,6.102,3.217,2.949
-28 first nine candidates,rejected,14.0318,12.2336,16.2794,22.879,6.102,3.222,2.963
-28 released nine nets,nominal DC,11.2787,9.5585,13.5009,22.879,6.102,3.222,2.963

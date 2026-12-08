@@ -1,7 +1,0 @@
-net,common_model_CS_minus_CK_ps,in_plane_width_adjustment_ps,width_corrected_CS_minus_CK_ps
-/DDR_B_CS0,15.3727,0,15.3727
-/DDR_B_CS1,16.4066,0,16.4066
-/DDR_C_CS0,-0.0001,0,-0.0001
-/DDR_C_CS1,-0.0,0,0.0
-/DDR_D_CS0,34.5027,-0.02351,34.4792
-/DDR_D_CS1,54.3697,-0.02147,54.3482

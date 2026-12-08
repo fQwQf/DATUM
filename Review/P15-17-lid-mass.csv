@@ -1,8 +1,0 @@
-part,solid_volume_mm3,assumed_density_g_per_cm3,mass_g,centroid_local_y_mm,centroid_local_z_mm,closed_gravity_moment_Nm
-old_lid,318387.7,2.7,859.65,112.484,3.576,1.0274
-new_lid,116856.3,2.7,315.51,110.692,4.357,0.3826
-rails,3144.5,7.85,24.68,228.197,1.04,0.0015
-nuts,84.4,7.85,0.66,210.433,3.997,0.0002
-lid_hinge_screws,125.3,7.85,0.98,210.433,2.018,0.0002
-keeper_screws,51.8,7.85,0.41,218.0,2.931,0.0001
-active_glass_proxy,84676.1,2.5,211.69,113.803,1.05,0.2503

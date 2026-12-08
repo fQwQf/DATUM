@@ -1,7 +1,0 @@
-RK3588_rail,CH0_balls,CH1_balls,reference_net,reference_V,A14_23_status
-DDR digital,P12 R12 T12 U11,L11 L12 L13 L14,VDD_DDR_S0,0.85 nominal,copper to TP19 and ten decouplers; regulator open
-DDR MIF,N13 P13,L17 L18,VDD_DDR_S0,0.85 nominal,same physical rail as digital
-DDR PLL digital,N12,L15,VDDA_DDR_PLL_S0,0.85 nominal on separate NLDO2,"N12/L15, C115/C117 and TP21 physically connected on /VDDA_DDR_PLL_S0; regulator source open"
-DDR PLL analog,M12,K16,VCCA_1V8_S0,1.8,M12/K16 and C114/C116 physically connected to /VCCA_1V8_S0 and to existing PCIe analog loads; regulator source open
-clock VDDQ,L10,M13,VDDQ_DDR_S0,0.5 LPDDR5,L10/M13 + C110/C111 physically connected to /DDR_VDDQ and TP15; regulator and retention mode pending
-CKE VDDQ,N8,H13,VDD2_DDR_S3,1.05 LPDDR5,N8/H13 + C112/C113 physically connected to /DDR_VDD2H and TP17; regulator pending

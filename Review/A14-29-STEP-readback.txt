@@ -1,3 +1,0 @@
-PCBA export: 157 solids; 144 legacy and 13 new bodies matched by bounding box and volume within the decimal precision of 0.0001. All 13 new bodies passed OCCT validation.
-105 degree STEP assembly imported: 395 solids, 75 source groups.
-Full assembly difference: the 382 inherited solids and 13 current power parts matched the complete 105 degree STEP by bounding box and volume at 0.0001 precision.

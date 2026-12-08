@@ -1,6 +1,0 @@
-net,connected_physical_lands,routed_gerber_length_mm,F_Cu_segments,B_Cu_segments
-LCD_HPD_PANEL,J1.27 TP3.1 R211.1,9.0909,6,3
-HPD_FILTER_IN,R211.2 R212.1 U2.2,5.65286,5,0
-HPD_BUF_Y,U2.4 R213.1,1.54,1,0
-DP2_HPD,R213.2 TP8.1,2.69,1,0
-V3P3_RUN_DISPLAY,TP7.1 C211.1 U2.5,9.19654,7,0

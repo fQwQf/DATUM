@@ -1,6 +1,0 @@
-variant,all_missing_connections,new_core_supply_breaks,scope
-rev21,111,0,baseline
-C_CA0 direct L8,112,2,native single-route trial
-C_CA1 with A_CA1 B_CA0 B_CA4,110,2,before added power straps
-C_CA0 corridor reroute,108,0,before ground stitches
-rev22,108,0,released development baseline

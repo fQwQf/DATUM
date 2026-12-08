@@ -1,4 +1,0 @@
-Parsed actual B.Cu and In8.Cu Gerbers and XML exported by KiCad.
-All ten paths have continuous non-branching copper between pad centres.
-All ten capacitor centres match the chassis clearance models.
-Negative control: removed longest /EDP_TX3_N segment; resulting unconnected items = 1

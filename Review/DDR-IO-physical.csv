@@ -1,5 +1,0 @@
-ref,ball,net,testpoint,reachable_pads,supply_vias,ball_to_cap_planar_mm,series_trace_mOhm_85C,series_barrel_mOhm_85C,ball_to_cap_series_mOhm_85C,cap_ground_to_L2_barrel_mOhm_85C
-C110,L10,/DDR_VDDQ,TP15,111,3,2.498246,22.6966,1.518,24.2146,0.211
-C111,M13,/DDR_VDDQ,TP15,111,2,7.398639,54.9718,1.3262,56.298,0.211
-C112,N8,/DDR_VDD2H,TP17,137,3,0.848862,8.5059,1.518,10.0239,0.211
-C113,H13,/DDR_VDD2H,TP17,137,3,0.968128,9.0637,1.518,10.5817,0.211

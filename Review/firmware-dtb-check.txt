@@ -1,1 +1,0 @@
-PCIe power, x4 M1 CLKREQ/WAKE with external pull-ups, FSPI mux, six pins, CS0, 24 MHz, 1-1-4 capability and the common 3.3 V supply verified in the compiled DTB.

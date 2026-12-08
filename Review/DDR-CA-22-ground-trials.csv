@@ -1,4 +1,0 @@
-variant,whole_board_missing_connections,max_affected_signal_to_GND_PTH_mm,both_mV_A,CH0_mV_A,CH1_mV_A
-routed,108,3.59598,11.106,9.4947,13.1105
-strict_keepout,108,3.59598,11.106,9.4947,13.1105
-three_ground_vias,108,2.83607,11.1113,9.5,13.1159

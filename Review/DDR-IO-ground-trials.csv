@@ -1,4 +1,0 @@
-GND_layout,max_cap_to_spanning_GND_via_mm,worst_both_mV_per_A,worst_CH1_mV_per_A,selected
-released,2.99156,11.9527,14.0644,yes
-replace one existing GND microvia,2.524682,12.5971,15.5262,no
-replace two existing GND microvias,2.491766,12.8263,15.7972,no

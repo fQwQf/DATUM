@@ -1,6 +1,0 @@
-(version 1)
-(rule "Matched display pair 1" (condition "(A.NetName == '/EDP_TX3_N' && B.NetName == '/EDP_TX3_P') || (A.NetName == '/EDP_TX3_P' && B.NetName == '/EDP_TX3_N')") (constraint clearance (min 0.150mm)))
-(rule "Matched display pair 2" (condition "(A.NetName == '/EDP_TX2_N' && B.NetName == '/EDP_TX2_P') || (A.NetName == '/EDP_TX2_P' && B.NetName == '/EDP_TX2_N')") (constraint clearance (min 0.150mm)))
-(rule "Matched display pair 3" (condition "(A.NetName == '/EDP_TX1_N' && B.NetName == '/EDP_TX1_P') || (A.NetName == '/EDP_TX1_P' && B.NetName == '/EDP_TX1_N')") (constraint clearance (min 0.150mm)))
-(rule "Matched display pair 4" (condition "(A.NetName == '/EDP_TX0_N' && B.NetName == '/EDP_TX0_P') || (A.NetName == '/EDP_TX0_P' && B.NetName == '/EDP_TX0_N')") (constraint clearance (min 0.150mm)))
-(rule "Matched display pair 5" (condition "(A.NetName == '/EDP_AUX_P' && B.NetName == '/EDP_AUX_N') || (A.NetName == '/EDP_AUX_N' && B.NetName == '/EDP_AUX_P')") (constraint clearance (min 0.150mm)))

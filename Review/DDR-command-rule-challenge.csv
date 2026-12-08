@@ -1,8 +1,0 @@
-net,deliberately_wrong_geometry,value_mm,native_KiCad_rule_marker
-/DDR_A_CLKP,track_width,0.101,Track width (board setup constraints min width 0.1190 mm; actual 0.1010 mm)
-/DDR_B_CLKN,track_width,0.102,Track width (board setup constraints min width 0.1150 mm; actual 0.1020 mm)
-/DDR_B_CS1,track_width,0.121,Track width (board setup constraints min width 0.1370 mm; actual 0.1210 mm)
-/DDR_C_CS0,track_width,0.11,Track width (board setup constraints min width 0.1240 mm; actual 0.1100 mm)
-/DDR_C_CS1,track_width,0.107,Track width (board setup constraints min width 0.1200 mm; actual 0.1070 mm)
-/DDR_D_CLKP,via_diameter,0.43,Via diameter (rule 'LPDDR5 command capped through via' max diameter 0.4000 mm; actual 0.4300 mm)
-/DDR_D_CLKN,hole_size,0.22,Hole size out of range (rule 'LPDDR5 command capped through via' max hole 0.2000 mm; actual 0.2200 mm)

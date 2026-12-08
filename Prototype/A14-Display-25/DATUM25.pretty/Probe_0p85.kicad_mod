@@ -1,5 +1,0 @@
-(footprint "Probe_0p85" (version 20241229)(generator pcbnew)(layer "F.Cu")
-(property "Reference" "REF**" (at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .75 .75)(thickness .12))))
-(property "Value" "Probe_0p85" (at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .75 .75)(thickness .12))))
-(attr smd board_only)
-(pad "1" smd circle(at 0 0)(size .85 .85)(layers "F.Cu" "F.Mask")(solder_mask_margin .04)))

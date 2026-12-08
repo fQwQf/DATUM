@@ -1,5 +1,0 @@
-OCCT STEP readback
-167 valid solids
-Matched for each solid: six bounding faces, centroid and volume at 0.0001 mm / mm3 precision.
-Maximum absolute volume delta 0 mm3.
-PCB copper and via stack are separately checked in native KiCad and CAM.

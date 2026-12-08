@@ -1,8 +1,0 @@
-ref,value,package,candidate_mpn,release_status
-U2,non-inverting Schmitt buffer,SC70-5 DCK,SN74LVC1G17DCKR,selected for bench validation
-R211,100 ohm 1%,0402,,supplier MPN pending
-R212,47 kohm 1%,0402,,supplier MPN pending
-R213,33 ohm 1%,0402,,supplier MPN pending
-C211,100 nF X7R 16 V,0402,,supplier MPN pending
-TP7,3.3 V bench feed,exposed test pad,,bare board access
-TP8,buffered HPD,exposed test pad,,bare board access

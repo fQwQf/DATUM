@@ -1,5 +1,0 @@
-part,ball,net,removed,baseline_opens,fault_opens,extra_target_markers
-U1,V1,/DDR_A_DQ6,surface trace,91,92,1
-U1,AC1,/DDR_A_DQ10,surface trace,91,92,1
-U1,B7,/DDR_C_DQ5,surface trace+via,91,92,1
-U1,A3,/DDR_C_DQ8,surface trace,91,92,1

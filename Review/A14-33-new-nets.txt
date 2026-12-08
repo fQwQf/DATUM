@@ -1,2 +1,0 @@
-/DDR_C_WCK1P
-/DDR_C_WCK1N

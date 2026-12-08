@@ -1,7 +1,0 @@
-layer,deliberately_narrowed_net,design_width_mm,test_width_mm,net_and_layer_specific_findings
-B.Cu,/DDR_C_DQ8,0.137,0.127,1
-F.Cu,/DDR_A_DQ10,0.137,0.127,1
-In1.Cu,/DDR_A_DQ10,0.128,0.118,1
-In5.Cu,/DDR_C_DQ5,0.12,0.11,1
-In7.Cu,/DDR_C_DQ5,0.124,0.114,1
-In8.Cu,/DDR_C_DQ5,0.128,0.118,1
