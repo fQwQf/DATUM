@@ -15,3 +15,5 @@
 - `cad/Para_Box_v1.2_RK3572.scad`：18 mm 纯平无鳍一体铝壳源码
 - `pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb`：6 层常规主板布局
 - `BOM_PowerTree.md`：5V/UPS 电源树、高速通道分配与千片级目标 BOM
+
+双网口电气开发由 [KiCad 接口工程](pcb/dual-lan/Box-LAN-interface.kicad_pro) 进入。40 针板间接口、无电检具和采购价格见[双网口设计记录](../docs/engineering/box-dual-lan.md)。

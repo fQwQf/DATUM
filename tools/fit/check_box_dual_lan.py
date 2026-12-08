@@ -49,15 +49,28 @@ def verify(work):
     for n in ("base","hood","main","card"):
         assert len(p[n].decompose())==1
     assert np.allclose((p["base"]+p["hood"]).bounding_box(),[0,0,0,118,82,18],atol=.015)
-    card,pcb=pcb_solid(CARD,4,80,2.5)
+    card,card_board=pcb_solid(CARD,4,80,2.5)
     matches(card,p["card"],"I/O board outline/drills differ from CAD")
     for ref in ("J1","J2"):
-        pads=list(pcb.FindFootprintByReference(ref).Pads())
+        pads=list(card_board.FindFootprintByReference(ref).Pads())
         assert sorted(x.GetNumber() for x in pads)==sorted([str(i) for i in range(1,18)]+["SH","SH","",""])
-    assert len(list(pcb.FindFootprintByReference("J3").Pads()))==44 and not list(pcb.GetTracks())
+    assert len(list(card_board.FindFootprintByReference("J3").Pads()))==44 and not list(card_board.GetTracks())
+    plug=card_board.FindFootprintByReference("J3")
     trial=work/"Box-main-LAN-placement.kicad_pcb"
     export_placement(trial)
     main,pcb=pcb_solid(trial,4,78,7.1,48)
+    socket=pcb.FindFootprintByReference("J_LAN_LINK")
+    assert socket.GetLayer()==k.B_Cu and len(list(socket.Pads()))==40
+    # Local board origins have a 2 mm Y offset; mating terminals are at
+    # different distances from the centerline but on the same physical side.
+    assert plug.GetPosition().x==socket.GetPosition().x
+    assert plug.GetPosition().y-socket.GetPosition().y==k.FromMM(2)
+    for pad in plug.Pads():
+        tag=pad.GetNumber()
+        if tag:
+            other=socket.FindPadByNumber(("B" if tag[0]=="A" else "A")+tag[1:])
+            assert pad.GetPosition().x==other.GetPosition().x
+            assert (pad.GetPosition().y-plug.GetPosition().y)*(other.GetPosition().y-socket.GetPosition().y)>0
     matches(main,p["main"],"mainboard routed bay differs from CAD")
     for fp in pcb.GetFootprints():
         for shape in fp.GraphicalItems():

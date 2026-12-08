@@ -30,7 +30,7 @@ Box 保留 118 × 82 × 18 mm 外廓和 100 × 12 mm 后窗。两颗 Bel L829-1J
 
 - **网口子板**为 1.60 厚双层无电试装板。J1/J2 的端子图按厂家元件面视图、英寸控制尺寸建立，每口 17 个信号与 LED 焊盘、2 个屏蔽焊脚、2 个定位孔。网口不能用一般 8P8C 的 1–8 顺序代接。已核验两口加三个固定孔共 **38 个金属化通孔、7 个非金属化通孔**，KiCad 9 DRC 为零；Gerber 与钻孔文件可用于首件焊装。[试装板](../../Box/pcb/dual-lan/Box-dual-LAN-fit.kicad_pcb) · [原理图库](../../Box/pcb/dual-lan/Para_LAN.kicad_sym)
 - **两板连接**采用右侧板翼的 40 位 Hirose DF40 直插候选。预留 12 × 5 × 3 的配合包络，板翼下增加承压柱。子板顶面 4.10、主板底面 7.10，名义板间距 **3.00**。J3 已按插头原厂图绘 40 个接点与 4 个独立固定焊脚。加工包附顶层锡膏图，插头厂图推荐 0.12 厚钢网和接点 80% 开口面积。试片 A01–A20、B01–B20 是从子板元件面看的本地行列编号。每口预分配四对 MDI、四个中心抽头、五条 LED 连接及三条信号地。屏蔽脚的机壳连接单独处理。母座朝向、板间公差、抽头偏置和两侧导通顺序均须样件确认。[接口分配](../../Box/pcb/dual-lan/interface-proposal.csv) · [插头原厂焊盘与钢网图](https://www.mouser.cn/datasheet/3/731/1/DF40C_40DP_0.4V_51_CL0684_4013_7_51_2DDrawing_0001001212.pdf)
-- **主板让位**在现有定位板标注 50 × 21.1 的后缘可选缺口。导出脚本另外生成实际铣出缺口的主板试排，保留四个旧安装孔，取消原来两个网口占位，并将 SoC 定位中心向前移 4.50，避开缺口。主板下侧标出母座区域。核对两张 KiCad 板框及孔位与 SCAD 的实体差，并检查所有剩余定位框落在板内。[现有主板](../../Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) · [重新生成子板加工包和主板试排](../../tools/fabrication/export_box_lan.py)
+- **主板让位**在现有定位板标注 50 × 21.1 的后缘可选缺口。导出脚本另外生成实际铣出缺口的主板试排，保留四个旧安装孔，取消原来两个网口占位，并将 SoC 定位中心向前移 4.50，避开缺口。主板背面已按原厂尺寸装入母座封装。核对两张 KiCad 板框及孔位与 SCAD 的实体差，并检查所有剩余定位框落在板内。[现有主板](../../Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) · [重新生成子板加工包和主板试排](../../tools/fabrication/export_box_lan.py)
 - **电气进度**为封装、引脚映射及板间位置。样板没有端子间铜线。三个 Ø2.20 固定孔用于锁板，另有四孔用于网口塑胶柱定位。带电版须按实选 PHY 和工厂叠层确定 100 Ω 差分结构与参考平面，布通八对 MDI，验证回流、ESD、板间串扰及两口同时满速。网口厂规 1500 Vrms 隔离与 Box 前端 2.5 kV 工控隔离分别验证。
 
 ## 小批成本
@@ -50,3 +50,31 @@ python tools/fabrication/export_box_lan.py build/evt/box-lan
 openscad -D 'PART="base"' -o /tmp/Box-LAN-base.stl Box/cad/dual-lan-fit.scad
 openscad -D 'PART="hood"' -o /tmp/Box-LAN-hood.stl Box/cad/dual-lan-fit.scad
 ```
+
+## 电气接口与面对面导通检具
+
+继续布线请打开 [Box-LAN-interface 电气工程](../../Box/pcb/dual-lan/Box-LAN-interface.kicad_pro)。原理图和 PCB 共用 36 个网络，子板侧 J3 的 40 个触点已分配，两个网口各有四对 MDI。KiCad 9 ERC 零告警，PCB 与原理图一致。电气板尚有 **42 处待布通**，待布线和验证后再出带电板 Gerber。前文的无电试装工程可继续用于装配取样。[原理图](../../Box/pcb/dual-lan/Box-LAN-interface.kicad_sch) · [电气 PCB](../../Box/pcb/dual-lan/Box-LAN-interface.kicad_pcb)
+
+**指示灯极性修订。** 上一轮符号与接口表将黄色 LED 的正负极写反。Bel Rev K 的第 2 页明确给出 **13 为阴极、14 为阳极**。双色 LED 共阳极 16，橙色阴极 15，绿色阴极 17。两口均已修正，旧无铜试装板的孔位仍可使用。RTL8211F-CG 的 32、33、34 脚在复位阶段同时采样 CFG_EXT 和 CFG_LDO[1:0]。主板应先确认 I/O 电压、启动配置和限流，再决定灯的驱动方式。[Bel 电路与极性表](https://www.mouser.cn/datasheet/3/191/1/dr_mag_l829_1j1t_43.pdf) · [Realtek Rev 1.1，表 1、7、10](https://files.pine64.org/doc/datasheet/rock64/RTL8211F-CG-Realtek.pdf)
+
+| 每颗 RTL8211F-CG 的 MDI 正／负脚 | Bel 子板焊脚 | 电缆侧 RJ45 触点 | 每组独立中心抽头 |
+|---|---|---|---|
+| 1 / 2 | 11 / 10 | 1 / 2 | 12 |
+| 4 / 5 | 4 / 5 | 3 / 6 | 6 |
+| 6 / 7 | 3 / 2 | 4 / 5 | 1 |
+| 9 / 10 | 8 / 9 | 7 / 8 | 7 |
+
+表内顺序为 MDI 模式，从芯片到网线跨越隔离变压器。表中 PHY 端是主板接线目标。电路保留每口四个独立抽头，待确认该 PHY 与磁件的偏置、去耦及位置后再定板。ROCK64 公开参考板使用另一款磁件，其共用抽头和线侧引出方式有别于 Bel。两口屏蔽外壳在独立的 CHASSIS 网络，机壳搭接及 EMI 实测仍待完成。若两颗 PHY 共用 MDIO，总线地址建议分配 1、2 并检查上电锁存。SoC 的双 GMAC 引脚复用、电压、时延与并发能力还需目标板资料及样机核验。[参考原理图，PDF 第 18–19 页](https://files.pine64.org/doc/rock64/ROCK64_Schematic_v3.0_20181105.pdf)
+
+**母座及检具。** 按 Hirose EDC3-340389-01 第 1 页做了 3 mm 母座焊盘。每排 20 个，节距 0.4 mm，首末中心距 7.6 mm，名义铜焊盘 0.20 × 0.70 mm，内侧同网限制区在检具中留空。母座厂图采用 0.12 mm 钢网、端子开口面积 80%。主板试排的底层已放入实际母座封装，已核对中心、40 对配合触点的行列关系与两板翻转方向。公、母座 A/B 都是各自元件面看的项目编号。[Hirose 母座 2D 图](https://www.hirose.com/product/download/?distributor=all&type=2d&lang=en&num=DF40HC%283.0%29-40DS-0.4V%2851%29) · [接口逐针表](../../Box/pcb/dual-lan/interface-proposal.csv)
+
+两片 **38 × 40 mm** 的无源检具均用双层 1.60 mm FR-4，每片有 40 个两面可探的镀通孔、三个非对称定位孔和 40 条独立通路。可交嘉立创小批打板。每片只贴一只对应公座或母座，一套连接器参考 **¥26.88**，检具 PCB、钢网、贴装、运费需单独询价。验收时先分别测裸板通路及相邻点绝缘，再按三个孔对齐两板，垂直压合至入位。定位孔仅供导向。依表扫描 40 条通路与各自其余 39 个点，记录扣除表笔后的通路电阻、错行和短路。此项验证通断与装配方向。100 Ω 差分阻抗、串扰和两口同时 1 Gb/s 另用正式布局验证。
+
+~~~sh
+python tools/fit/check_box_lan_interface.py
+/usr/bin/python3 tools/fabrication/export_box_df40_fixture.py build/evt/box-df40
+~~~
+
+导出目录含两套可编辑的检具 PCB、各自的 Gerber 和钻孔、DRC 报告及空白导通记录表。实物尚未下单。[检具生成脚本](../../tools/fabrication/export_box_df40_fixture.py)
+
+**PHY 小批成本。** 立创国际站 C187932 对应 RTL8211F-CG，WQFN-40 带散热焊盘，1 颗起售。2026-12-08 的 1 颗档为 US$1.1930，10 颗档为 US$0.9538。按同日 1 元人民币兑 US$0.14985，单台买两颗约 **¥15.92**，五台买十颗约 **¥63.65**。这是芯片增量，国内含税到手价待核。采购时需核对完整后缀，FD 版本的内部稳压器类型不同。[立创 C187932](https://www.lcsc.com/product-detail/C187932.html) · [汇率](https://api.frankfurter.dev/v1/2026-12-08?base=CNY&symbols=USD)

@@ -23,7 +23,7 @@
 | Book Lite · A14 | [现货总装](A14/cad/A14-stock-retail.scad) · [71.61 Wh 前移试排](A14/cad/A14-lemur-fit.scad) | [短板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [RK3588 详细工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [试排截面](docs/engineering/a14-lemur-fit.png) · [现货与分区厚度证据](docs/engineering/a14-lemur-fit.md) |
 | Book · P15 | [整机 CAD](P15/cad/DATUM_P15_v44_CD8180.scad) | [主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) | [笔记本定型外观](docs/images/DATUM_v43_Final_Exterior_CAD.png) |
 | Cube v1.1 | [机壳](Cube/cad/Para_Cube_v1.1.scad) | [CD8180 主板定位](Cube/pcb/Para_Cube_v1.1_CD8180_Mainboard.kicad_pcb) | [CAD 图](docs/images/Para_Cube_Box_v1.2_CAD_Render.png) · [BOM 与电源树](Cube/BOM_PowerTree.md) |
-| Box v1.2 | [机壳](Box/cad/Para_Box_v1.2_RK3572.scad) · [双千兆试排](Box/cad/dual-lan-fit.scad) | [RK3572 主板定位](Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) · [网口试装板](Box/pcb/dual-lan/Box-dual-LAN-fit.kicad_pro) | [网口截面与采购成本](docs/engineering/box-dual-lan.md) · [BOM 与电源树](Box/BOM_PowerTree.md) |
+| Box v1.2 | [机壳](Box/cad/Para_Box_v1.2_RK3572.scad) · [双千兆试排](Box/cad/dual-lan-fit.scad) | [RK3572 主板定位](Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) · [网口电气工程](Box/pcb/dual-lan/Box-LAN-interface.kicad_pro) · [无电试装板](Box/pcb/dual-lan/Box-dual-LAN-fit.kicad_pro) | [网口截面与采购成本](docs/engineering/box-dual-lan.md) · [BOM 与电源树](Box/BOM_PowerTree.md) |
 
 v45 原包提供了 Cube 和 Box 的外壳及定位板。架构文档的 BOM 采用 1,000 台目标口径，本轮首件价格和实际装配限制见上方试制入口。[v45 家族架构](docs/v45-Para四机型家族架构与BOM电源树.md) · [Cube / Box 规格书 PDF](docs/Para_Cube_Box_v1.2_Design_Specification.pdf) · [项目交接与核验](项目交接.md)
 

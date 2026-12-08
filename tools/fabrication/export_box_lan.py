@@ -36,15 +36,16 @@ def export_placement(output):
             board.Delete(fp)
         elif fp.GetReference()=="U1":
             fp.SetPosition(point(56,33.5))
-    # The mate is on the bottom of the mainboard. Preserve its assembly envelope
-    # until a controlled receptacle land pattern and pin orientation are approved.
-    area=k.PCB_SHAPE(board)
-    area.SetShape(k.SHAPE_T_RECT)
-    area.SetStart(point(58.5,6.5))
-    area.SetEnd(point(70.5,11.5))
-    area.SetWidth(k.FromMM(.1))
-    area.SetLayer(k.B_Fab)
-    board.Add(area)
+    name="Hirose_DF40HC-40DS-3.0"
+    mate=k.FootprintLoad(str(DIRECTORY/"Para_LAN.pretty"),name)
+    mate.SetFPID(k.LIB_ID("Para_LAN",name))
+    mate.SetReference("J_LAN_LINK")
+    mate.SetValue("DF40HC(3.0)-40DS-0.4V(51)")
+    mate.SetPosition(point(64.5,9.0))
+    # Both mating faces look inward. Flip around the long connector axis;
+    # this preserves column order and exchanges the two local contact rows.
+    board.Add(mate)
+    mate.Flip(mate.GetPosition(),k.FLIP_DIRECTION_TOP_BOTTOM)
     title=board.GetTitleBlock()
     title.SetTitle("Para Box | LAN cutout study | placement only")
     board.SetTitleBlock(title)
