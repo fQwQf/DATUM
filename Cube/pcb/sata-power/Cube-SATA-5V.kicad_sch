@@ -1,0 +1,4641 @@
+(kicad_sch
+	(version 20250114)
+	(generator eeschema)
+	(uuid 48b6c609-c549-5f67-97ae-f62a5986c7f3)
+	(paper "A3")
+	(title_block
+		(title "Cube - regulated 5 V HDD power distribution")
+		(rev "EVT")
+	)
+	(lib_symbols
+		(symbol "Para_Power:TPS259620DDA"
+			(pin_names
+				(offset .7)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.000 18.000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+				)
+			)
+			(property "Value" "TPS259620DDA"
+				(at 0.000 15.000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+				)
+			)
+			(symbol "TPS259620DDA_1_1"
+				(rectangle
+					(start -11.43 12.70)
+					(end 11.43 -12.70)
+					(stroke
+						(width .254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -15.24 10.16 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -15.24 5.08 0)
+					(length 3.81)
+					(name "dVdt"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 3.81)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -5.08 0)
+					(length 3.81)
+					(name "IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -5.08 180)
+					(length 3.81)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 15.24 0 180)
+					(length 3.81)
+					(name "~{FLT}"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 3.81)
+					(name "ILM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 10.16 180)
+					(length 3.81)
+					(name "OVCSEL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -10.16 0)
+					(length 3.81)
+					(name "EP/GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 67.31 30.48 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid c4a490c9-5471-5894-a3da-319e4208023e)
+		(property "Reference" "J1"
+			(at 67.310 25.400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "5.10V IN"
+			(at 67.310 27.940 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm"
+			(at 67.310 30.480 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.230 30.480) (xy 57.150 30.480)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a1bdf9f6-339d-57a1-bfa2-7afbe1a231fa)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 57.150 30.480 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a438aa85-26f2-5fb8-afa7-8eb656194fef)
+	)
+	(wire
+		(pts
+			(xy 62.230 33.020) (xy 57.150 33.020)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a6f91dfc-3d3b-50b3-b715-5f390691f8fd)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 57.150 33.020 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f692d1b1-009f-5e0e-b6ca-d40c828c0281)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 132.08 30.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 7b2af09f-a4c3-5fe5-92b4-d873cd41d678)
+		(property "Reference" "#FLG01"
+			(at 132.080 25.400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.080 27.940 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.080 30.480 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 132.080 30.480) (xy 127.000 30.480)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 4314c5b9-6d49-5ad4-bd0e-4d7727470f8d)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 127.000 30.480 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 06399d1c-d1bb-5944-91f9-90940ce8104e)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 175.26 30.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 2f6ec7e7-d59c-5d1e-b8a2-ee5fd83d6a1a)
+		(property "Reference" "#FLG02"
+			(at 175.260 25.400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 175.260 27.940 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.260 30.480 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175.260 30.480) (xy 170.180 30.480)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 581c783a-7cb7-5316-8d70-aaef55d68140)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 170.180 30.480 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a1ee0f10-0e52-5b5c-ac29-4743ddb58d84)
+	)
+	(text "CUBE     /     Dual 5 V SATA power branches"
+		(at 22 14 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid d320b834-e1bd-53f0-8f1e-6c67f639e3a8)
+	)
+	(text "Regulated input only. J1-1 positive. Bench supply at board: 5.10 V +/-1%."
+		(at 212 30 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid 84b46966-2f99-5b1c-be25-0137d2b5659f)
+	)
+	(text "Bay 1   /   latch-off thermal protection   /   shunt 1-2 ON, 2-3 OFF"
+		(at 20 57 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid ef4276e9-9c87-5ddc-af23-1e351d156613)
+	)
+	(symbol
+		(lib_id "Para_Power:TPS259620DDA")
+		(at 77.47 85.09 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 08058bcb-72c6-57a8-9425-2e62e2ef9ff1)
+		(property "Reference" "U1"
+			(at 77.470 69.090 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "TPS259620DDAR"
+			(at 77.470 71.290 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+			(at 77.470 85.090 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPS259620DDAR"
+			(at 77.470 85.090 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C2155773"
+			(at 77.470 85.090 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.230 74.930) (xy 57.150 74.930)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e5066a15-7832-5543-8043-85e5f04b23e4)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 57.150 74.930 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid fd7d6669-a51a-5cd1-89f4-6f6391967948)
+	)
+	(wire
+		(pts
+			(xy 62.230 80.010) (xy 57.150 80.010)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 0ba26b85-1c30-588c-b38e-e6c74f0bd2dc)
+	)
+	(global_label "SLEW_1"
+		(shape passive)
+		(at 57.150 80.010 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid ce7d0e0a-6cd6-58f1-b761-dfc3a97e8c9a)
+	)
+	(wire
+		(pts
+			(xy 62.230 85.090) (xy 57.150 85.090)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 758131cc-9b39-5da3-a83d-51741a3ea055)
+	)
+	(global_label "EN_1"
+		(shape passive)
+		(at 57.150 85.090 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 4a46cad4-811b-57f9-b087-fd1226a3122e)
+	)
+	(wire
+		(pts
+			(xy 62.230 90.170) (xy 57.150 90.170)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c43b49bb-d2ca-5167-a85c-bf8f0d921341)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 57.150 90.170 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 48b07002-fe97-5782-b9ad-6b504e198ca2)
+	)
+	(wire
+		(pts
+			(xy 92.710 90.170) (xy 97.790 90.170)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b40ee794-dabe-51f3-9332-dd68bffbf120)
+	)
+	(global_label "SATA5V_1"
+		(shape passive)
+		(at 97.790 90.170 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 12e3fa3e-2781-5d6e-879d-e9fa1a9db661)
+	)
+	(wire
+		(pts
+			(xy 92.710 85.090) (xy 97.790 85.090)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid eaa50cf8-2551-500f-a91e-64a6e6610f3f)
+	)
+	(global_label "FAULT_N_1"
+		(shape passive)
+		(at 97.790 85.090 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 7c19d69d-cac6-5a5a-b21e-d33a828a6e25)
+	)
+	(wire
+		(pts
+			(xy 92.710 80.010) (xy 97.790 80.010)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6a55421d-df41-53b6-b45b-a573e4eeee38)
+	)
+	(global_label "ILM_1"
+		(shape passive)
+		(at 97.790 80.010 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 2129549b-8367-570d-bcca-cfce7f11b969)
+	)
+	(wire
+		(pts
+			(xy 92.710 74.930) (xy 97.790 74.930)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b4e9fb1a-a6c8-551a-8042-8dbc5fe90825)
+	)
+	(global_label "OVC_1"
+		(shape passive)
+		(at 97.790 74.930 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 28dfcc5d-7b87-5ff7-93e7-f4c234430c09)
+	)
+	(wire
+		(pts
+			(xy 62.230 95.250) (xy 57.150 95.250)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 54720c36-3c03-57b2-aa9d-5ef1bca67a7d)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 57.150 95.250 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid b3d10897-7053-57b8-8ead-c7ff5b9a794c)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 146.05 83.82 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 18423f9a-5d5d-573c-8a41-edfe3b196e90)
+		(property "Reference" "J11"
+			(at 146.050 78.740 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "EN SELECT"
+			(at 146.050 81.280 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 146.050 83.820 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "2.54-1*3P"
+			(at 146.050 83.820 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C49257"
+			(at 146.050 83.820 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 140.970 81.280) (xy 135.890 81.280)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e75702bd-e6b2-51e3-8f98-8b4a5909c3aa)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 135.890 81.280 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 8883c623-f3c1-576b-b43c-2a64ff0938bc)
+	)
+	(wire
+		(pts
+			(xy 140.970 83.820) (xy 135.890 83.820)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e61a4183-f799-5203-9e7c-dba771ce5999)
+	)
+	(global_label "EN_1"
+		(shape passive)
+		(at 135.890 83.820 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 734de9c8-724c-5e85-81d8-bf07257c74b8)
+	)
+	(wire
+		(pts
+			(xy 140.970 86.360) (xy 135.890 86.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2a4e4755-1535-553c-9f02-5fb4a0561592)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 135.890 86.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 291d7eb6-da2f-5323-9893-42c4bb7af072)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 358.14 83.82 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 90a651e3-dff1-566b-b803-f140ff130051)
+		(property "Reference" "J12"
+			(at 358.140 78.740 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "DRIVE 5V"
+			(at 358.140 81.280 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm"
+			(at 358.140 83.820 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 353.060 83.820) (xy 347.980 83.820)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8e59fe2e-6f82-59ce-8c9c-f850d35369d7)
+	)
+	(global_label "SATA5V_1"
+		(shape passive)
+		(at 347.980 83.820 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid b359df40-a500-5a6a-a572-0a6db065482a)
+	)
+	(wire
+		(pts
+			(xy 353.060 86.360) (xy 347.980 86.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 305a8896-9310-59a9-be7e-c7d26afb7a58)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 347.980 86.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a4b1cc3e-5852-59a2-9913-11a69bd25773)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 82.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 6e3474a4-1467-5aaf-9855-24a6acbc1bf7)
+		(property "Reference" "C11"
+			(at 206.930 77.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "1uF"
+			(at 208.280 80.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 201.930 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 201.930 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C15849"
+			(at 201.930 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 201.930 78.740) (xy 196.850 78.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 055d4140-2d45-5214-851b-39c837079d9d)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 196.850 78.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 6658ba09-272a-52eb-b970-2a05deb8c36d)
+	)
+	(wire
+		(pts
+			(xy 201.930 86.360) (xy 196.850 86.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a35e33e1-6f2e-5b78-8840-8256b27f573d)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 196.850 86.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid b2d56e7f-80bb-5658-b591-676d9e86e4df)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 254.0 82.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 63666956-0929-5f55-b8ad-1a3a580c3e8e)
+		(property "Reference" "C12"
+			(at 259.000 77.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 260.350 80.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 254.000 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H473KA12D"
+			(at 254.000 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C354386"
+			(at 254.000 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.000 78.740) (xy 248.920 78.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid bbe76cc7-6ea1-57f5-b5d5-e840dd065e19)
+	)
+	(global_label "SLEW_1"
+		(shape passive)
+		(at 248.920 78.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 2a9cb969-3128-5e6a-8b76-6e46d726c7ae)
+	)
+	(wire
+		(pts
+			(xy 254.000 86.360) (xy 248.920 86.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 742d09f0-8efc-5903-93ed-14a76a9a3664)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 248.920 86.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid d73ba6fa-2628-52fd-8b4c-d20927e02777)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 308.61 82.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 42b5ea1e-5dcd-59d0-be57-cc12e2b88b4f)
+		(property "Reference" "C13"
+			(at 313.610 77.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 314.960 80.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 308.610 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 308.610 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C13585"
+			(at 308.610 82.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 308.610 78.740) (xy 303.530 78.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 860b4a30-4c5b-5085-9008-50bfe02df6ad)
+	)
+	(global_label "SATA5V_1"
+		(shape passive)
+		(at 303.530 78.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f5111db0-78e9-57b2-99fe-253493c1c5b4)
+	)
+	(wire
+		(pts
+			(xy 308.610 86.360) (xy 303.530 86.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 44aa42cb-9f4c-5cf6-a0ab-c52a2c257de5)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 303.530 86.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f2d636e6-7aaf-5b93-8f17-726213ca78bb)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 111.76 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid fae164c8-e8a8-5567-9c41-757cd6f1a01a)
+		(property "Reference" "R11"
+			(at 79.930 106.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "453R"
+			(at 81.280 109.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.930 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RK73H1JTTD4530F"
+			(at 74.930 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RK73H1JTTD4530F"
+			(at 74.930 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.930 107.950) (xy 69.850 107.950)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 59d86f76-9e4d-5402-a0a6-9756badd1a21)
+	)
+	(global_label "ILM_1"
+		(shape passive)
+		(at 69.850 107.950 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid bf97f16a-d59b-5d01-a4e3-681f3d9e0c61)
+	)
+	(wire
+		(pts
+			(xy 74.930 115.570) (xy 69.850 115.570)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 18481d03-5abe-597b-8bf5-bf19c573d718)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 69.850 115.570 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f673ce4f-f640-56d8-8cad-9dc7a7e959a4)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 132.08 111.76 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid a15bf290-1c5e-5cfe-a5ef-f37c4ac39906)
+		(property "Reference" "R12"
+			(at 137.080 106.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 138.430 109.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 132.080 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07200KL"
+			(at 132.080 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RC0603FR-07200KL"
+			(at 132.080 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 132.080 107.950) (xy 127.000 107.950)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b97693e9-6d37-59fa-9070-7d9049ad1e10)
+	)
+	(global_label "OVC_1"
+		(shape passive)
+		(at 127.000 107.950 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 2dc318fc-fad8-5fe9-966c-6e456c010e33)
+	)
+	(wire
+		(pts
+			(xy 132.080 115.570) (xy 127.000 115.570)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e785949e-a913-5246-a76f-6df4168d4cb7)
+	)
+	(global_label "OVCMID_1"
+		(shape passive)
+		(at 127.000 115.570 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 488cb3ec-6f76-5d71-aaeb-4690185a0b85)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 186.69 111.76 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid d2bec76c-3e80-52ae-9bc3-a25f03fa5c36)
+		(property "Reference" "R13"
+			(at 191.690 106.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 193.040 109.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 186.690 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07200KL"
+			(at 186.690 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RC0603FR-07200KL"
+			(at 186.690 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 186.690 107.950) (xy 181.610 107.950)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 85cb4d02-37d9-5e42-9605-8584c298e4fd)
+	)
+	(global_label "OVCMID_1"
+		(shape passive)
+		(at 181.610 107.950 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a6027de5-5d8c-5be6-993c-4f66a2101044)
+	)
+	(wire
+		(pts
+			(xy 186.690 115.570) (xy 181.610 115.570)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid bfc75b1f-c118-575c-b5e7-355a23ed46a4)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 181.610 115.570 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 618b6892-a2e0-545e-b3dc-f5b735a6413b)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 247.65 111.76 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid bbe99900-2c0a-54d9-85d4-60e4fedb67c2)
+		(property "Reference" "R14"
+			(at 252.650 106.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 254.000 109.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 247.650 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 247.650 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C25803"
+			(at 247.650 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.650 107.950) (xy 242.570 107.950)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f19c014c-82c6-5bfc-8e77-b5e62a6507dd)
+	)
+	(global_label "EN_1"
+		(shape passive)
+		(at 242.570 107.950 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 4e497661-68ad-56ca-b865-f1968713d949)
+	)
+	(wire
+		(pts
+			(xy 247.650 115.570) (xy 242.570 115.570)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6c926920-4930-5619-b2ab-b106234a52bc)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 242.570 115.570 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid d8c7c810-f720-53d9-bb58-6120fd6a5260)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 307.34 111.76 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 6c088bf7-9def-59d4-afd8-170419cf5b2e)
+		(property "Reference" "R15"
+			(at 312.340 106.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 313.690 109.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 307.340 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 307.340 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C25804"
+			(at 307.340 111.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.340 107.950) (xy 302.260 107.950)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid efdb3692-c1c0-5aaa-aba0-ceba16663518)
+	)
+	(global_label "FAULT_N_1"
+		(shape passive)
+		(at 302.260 107.950 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 83ff8c87-b6bf-5e2b-8a84-7295a29afc24)
+	)
+	(wire
+		(pts
+			(xy 307.340 115.570) (xy 302.260 115.570)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 924429fa-549e-57a0-a703-e34c7398fb2a)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 302.260 115.570 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid dea341cb-e856-52c3-a4e4-802e2a262eb7)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 359.41 110.49 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid bf0c1e50-6050-5dd6-98bb-681fea133dc9)
+		(property "Reference" "D11"
+			(at 359.410 105.410 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 359.410 107.950 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 359.410 110.490 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 359.410 110.490 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C8678"
+			(at 359.410 110.490 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 355.600 110.490) (xy 350.520 110.490)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f89a2c06-2a8f-5b19-94c1-c82f38d6ba9d)
+	)
+	(global_label "SATA5V_1"
+		(shape passive)
+		(at 350.520 110.490 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a2114a0b-8ed5-5a6e-addb-f0b0f1b05007)
+	)
+	(wire
+		(pts
+			(xy 363.220 110.490) (xy 368.300 110.490)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e71ac118-741f-54af-87e8-11793d9d4fcd)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 368.300 110.490 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid d8a27638-557c-51d9-a4eb-c9fab09e979e)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 143.51 101.6 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid c4e0fe53-c2f4-5311-93c8-c7db2121a2d1)
+		(property "Reference" "TP11"
+			(at 143.510 96.520 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "FAULT"
+			(at 143.510 99.060 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 143.510 101.600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 143.510 101.600) (xy 138.430 101.600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a340310c-b8ef-51f7-b568-fe0b415c1592)
+	)
+	(global_label "FAULT_N_1"
+		(shape passive)
+		(at 138.430 101.600 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 1a892764-b4c7-5b4b-abf4-bfe9ccf42fc4)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 201.93 99.06 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 24c7f23c-51a0-53e2-9ef1-1aacc1d5db2f)
+		(property "Reference" "TP12"
+			(at 201.930 93.980 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.930 96.520 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 201.930 99.060 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 201.930 99.060) (xy 196.850 99.060)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f2051318-f4d6-5799-b73c-0556a2b50569)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 196.850 99.060 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 988159dc-a44f-532b-8946-5cb1448e8c31)
+	)
+	(text "Bay 2   /   latch-off thermal protection   /   shunt 1-2 ON, 2-3 OFF"
+		(at 20 155 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid 118e604e-e9e7-5b97-bde2-c4c09d76b122)
+	)
+	(symbol
+		(lib_id "Para_Power:TPS259620DDA")
+		(at 77.47 182.88 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid cae8abd1-7a82-5a13-8295-27427d8a4dfa)
+		(property "Reference" "U2"
+			(at 77.470 166.880 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "TPS259620DDAR"
+			(at 77.470 169.080 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+			(at 77.470 182.880 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPS259620DDAR"
+			(at 77.470 182.880 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C2155773"
+			(at 77.470 182.880 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.230 172.720) (xy 57.150 172.720)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid afa07973-7b07-5f7b-a416-07514bf6e4c2)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 57.150 172.720 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 1e6c5a47-b7b6-5567-82cc-637e3705359d)
+	)
+	(wire
+		(pts
+			(xy 62.230 177.800) (xy 57.150 177.800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 0b92fecc-039b-5263-ae85-6a5ece6599f5)
+	)
+	(global_label "SLEW_2"
+		(shape passive)
+		(at 57.150 177.800 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 5f80edf7-3415-5fdd-8bd8-b221e0c75389)
+	)
+	(wire
+		(pts
+			(xy 62.230 182.880) (xy 57.150 182.880)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid dd1a041f-eae7-5aca-8837-d3604ccd51ce)
+	)
+	(global_label "EN_2"
+		(shape passive)
+		(at 57.150 182.880 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f63bd5ad-4a07-572f-a363-b7e3ef79631e)
+	)
+	(wire
+		(pts
+			(xy 62.230 187.960) (xy 57.150 187.960)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7ba50e6b-3bfb-56ca-9ca8-e4b81c00088a)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 57.150 187.960 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid c7797074-aeb5-5765-92a0-d69c23167e4e)
+	)
+	(wire
+		(pts
+			(xy 92.710 187.960) (xy 97.790 187.960)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5cfada1f-5e19-5524-a4e9-d498d6f8439e)
+	)
+	(global_label "SATA5V_2"
+		(shape passive)
+		(at 97.790 187.960 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 2de4fe34-edeb-55d3-a3e9-db1e310dfbbf)
+	)
+	(wire
+		(pts
+			(xy 92.710 182.880) (xy 97.790 182.880)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3288d465-dd44-5a71-8522-2f9caf74ad5c)
+	)
+	(global_label "FAULT_N_2"
+		(shape passive)
+		(at 97.790 182.880 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid c581c0e0-f8fc-51f5-bcfc-2f39e6408bca)
+	)
+	(wire
+		(pts
+			(xy 92.710 177.800) (xy 97.790 177.800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 308f4a08-2673-5760-a6fe-883876826ffe)
+	)
+	(global_label "ILM_2"
+		(shape passive)
+		(at 97.790 177.800 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 1b19330c-8e6a-5134-99aa-a5669dfe184a)
+	)
+	(wire
+		(pts
+			(xy 92.710 172.720) (xy 97.790 172.720)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3a0b4263-d7be-541c-93bb-30b1c9641bb2)
+	)
+	(global_label "OVC_2"
+		(shape passive)
+		(at 97.790 172.720 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 06be136c-87da-53b1-ab2f-3f986c89959b)
+	)
+	(wire
+		(pts
+			(xy 62.230 193.040) (xy 57.150 193.040)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 157fb200-4659-57fa-b24d-a30d01a31f91)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 57.150 193.040 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid bb70430f-4e6c-531a-bd84-673bb0225643)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 146.05 181.61 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 1da0fb1c-32a5-50b3-ae4b-2be50a74565c)
+		(property "Reference" "J21"
+			(at 146.050 176.530 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "EN SELECT"
+			(at 146.050 179.070 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 146.050 181.610 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "2.54-1*3P"
+			(at 146.050 181.610 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C49257"
+			(at 146.050 181.610 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 140.970 179.070) (xy 135.890 179.070)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 65de73c4-5b8b-5f6a-8898-a7485fb49da8)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 135.890 179.070 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 24995e66-6cfe-54e4-96a2-9b92447afd41)
+	)
+	(wire
+		(pts
+			(xy 140.970 181.610) (xy 135.890 181.610)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 26492ca2-75c5-5ebe-9510-e0cc220cc938)
+	)
+	(global_label "EN_2"
+		(shape passive)
+		(at 135.890 181.610 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 119b870d-db0f-5dfb-a35f-9575d35b37f4)
+	)
+	(wire
+		(pts
+			(xy 140.970 184.150) (xy 135.890 184.150)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 452e1be5-12c6-5039-82a6-1041ee04b82a)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 135.890 184.150 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 8aaee523-e4d6-5995-a649-6a6b751d8948)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 358.14 181.61 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 85763027-376e-5314-8e61-1d2c31d2bdf0)
+		(property "Reference" "J22"
+			(at 358.140 176.530 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "DRIVE 5V"
+			(at 358.140 179.070 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm"
+			(at 358.140 181.610 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 353.060 181.610) (xy 347.980 181.610)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 07747a45-bc75-52da-9a80-71995554085e)
+	)
+	(global_label "SATA5V_2"
+		(shape passive)
+		(at 347.980 181.610 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 7eab16f2-7852-5e63-a43e-665866f1be10)
+	)
+	(wire
+		(pts
+			(xy 353.060 184.150) (xy 347.980 184.150)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d2b587a1-4994-5b65-b530-9c0c5e3eeb36)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 347.980 184.150 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 382ab4d2-fc1d-5c64-9741-fb820929382a)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 180.34 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 22acb9a4-a359-57a3-9cf2-f292408082c2)
+		(property "Reference" "C21"
+			(at 206.930 175.260 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "1uF"
+			(at 208.280 177.800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 201.930 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 201.930 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C15849"
+			(at 201.930 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 201.930 176.530) (xy 196.850 176.530)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7a2173a6-c8aa-5eb5-a660-85fb3169eac6)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 196.850 176.530 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid f9f72460-af8a-59e3-be73-91f7cf527cf9)
+	)
+	(wire
+		(pts
+			(xy 201.930 184.150) (xy 196.850 184.150)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c21ad956-2245-55f1-ad68-0ab8c9685573)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 196.850 184.150 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a16c60e3-168a-574a-b0cf-612a874723c6)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 254.0 180.34 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 26051b86-1aea-5a76-8f6f-7766577c3184)
+		(property "Reference" "C22"
+			(at 259.000 175.260 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 260.350 177.800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 254.000 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H473KA12D"
+			(at 254.000 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C354386"
+			(at 254.000 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.000 176.530) (xy 248.920 176.530)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ee7997c8-ea9b-5f63-b094-5e91210a97cd)
+	)
+	(global_label "SLEW_2"
+		(shape passive)
+		(at 248.920 176.530 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 1df617c2-4a6d-51e7-89f7-3af371218d92)
+	)
+	(wire
+		(pts
+			(xy 254.000 184.150) (xy 248.920 184.150)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a8b2e881-9019-50d8-a1fd-ef7cea7edeab)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 248.920 184.150 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 27a18261-97da-5cbe-b588-62ef55aaab7d)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 308.61 180.34 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 1e0e4301-74ef-5fef-943f-8a4c472c2ddc)
+		(property "Reference" "C23"
+			(at 313.610 175.260 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 314.960 177.800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 308.610 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 308.610 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C13585"
+			(at 308.610 180.340 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 308.610 176.530) (xy 303.530 176.530)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5d6ebc96-9b30-5e32-948d-c47a0857f569)
+	)
+	(global_label "SATA5V_2"
+		(shape passive)
+		(at 303.530 176.530 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 0e0f33e9-8a65-556e-96a8-3d1ff252270b)
+	)
+	(wire
+		(pts
+			(xy 308.610 184.150) (xy 303.530 184.150)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid adefd242-3575-5aae-bacf-803f9fd9d628)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 303.530 184.150 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 280b2ac7-b499-5646-b5bc-ca0b888d7c70)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 56ee8e46-1b0f-5457-b905-ff366a5ea5c0)
+		(property "Reference" "R21"
+			(at 79.930 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "453R"
+			(at 81.280 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.930 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RK73H1JTTD4530F"
+			(at 74.930 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RK73H1JTTD4530F"
+			(at 74.930 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.930 205.740) (xy 69.850 205.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 69019573-1527-5676-9794-ca7f9884eb3d)
+	)
+	(global_label "ILM_2"
+		(shape passive)
+		(at 69.850 205.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 4e7c3c36-6c39-5fcf-a57b-0a089f0f0068)
+	)
+	(wire
+		(pts
+			(xy 74.930 213.360) (xy 69.850 213.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8ff0b909-4aac-54aa-8519-d7e0c2e1cc7d)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 69.850 213.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 1a041ca0-8dfd-5153-ab1d-b9c8ff23353c)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 132.08 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 6e6f7ae9-2736-59eb-8f7b-82572aa42ff9)
+		(property "Reference" "R22"
+			(at 137.080 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 138.430 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 132.080 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07200KL"
+			(at 132.080 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RC0603FR-07200KL"
+			(at 132.080 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 132.080 205.740) (xy 127.000 205.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e7def6af-877c-5253-b37f-e037d34d393c)
+	)
+	(global_label "OVC_2"
+		(shape passive)
+		(at 127.000 205.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid a3d3c138-8560-5412-8800-bf0b8d41ac0c)
+	)
+	(wire
+		(pts
+			(xy 132.080 213.360) (xy 127.000 213.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c1681242-c64f-56d5-8f72-d79d475cf9b3)
+	)
+	(global_label "OVCMID_2"
+		(shape passive)
+		(at 127.000 213.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 5701c141-f4f8-543f-9307-84898e140426)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 186.69 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 96c4a936-7f49-5397-8421-c72535b86c7e)
+		(property "Reference" "R23"
+			(at 191.690 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 193.040 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 186.690 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07200KL"
+			(at 186.690 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "RC0603FR-07200KL"
+			(at 186.690 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 186.690 205.740) (xy 181.610 205.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 89695d95-edca-5847-9b2b-90f08561c9f2)
+	)
+	(global_label "OVCMID_2"
+		(shape passive)
+		(at 181.610 205.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 170698fc-cbc4-58c6-a678-1c9d7f6603dc)
+	)
+	(wire
+		(pts
+			(xy 186.690 213.360) (xy 181.610 213.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a7c73a2b-9608-57a7-b48b-b83ae1d2abeb)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 181.610 213.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid b422a841-ee4a-5393-aeeb-2463f1cec557)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 247.65 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 2eaaa27e-1c07-588f-8998-d4900cdb8f12)
+		(property "Reference" "R24"
+			(at 252.650 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 254.000 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 247.650 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 247.650 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C25803"
+			(at 247.650 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.650 205.740) (xy 242.570 205.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 13ccd147-d9c9-5918-acd1-da9b170058f7)
+	)
+	(global_label "EN_2"
+		(shape passive)
+		(at 242.570 205.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid d9ec4d3c-87af-5519-8d05-079d976bd19e)
+	)
+	(wire
+		(pts
+			(xy 247.650 213.360) (xy 242.570 213.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6e62592c-a2f6-55d5-8312-5df450389c00)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 242.570 213.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 466eb289-0b44-5187-aed9-7091f9b5782c)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 307.34 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid b02f1740-c705-527a-8bfb-9c57c13d255c)
+		(property "Reference" "R25"
+			(at 312.340 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 313.690 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 307.340 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 307.340 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C25804"
+			(at 307.340 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.340 205.740) (xy 302.260 205.740)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d8f032ef-03f7-5939-bdc3-88c75acd5c28)
+	)
+	(global_label "FAULT_N_2"
+		(shape passive)
+		(at 302.260 205.740 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid aa2b9524-d70b-53f3-9a8c-6fab979abf6b)
+	)
+	(wire
+		(pts
+			(xy 307.340 213.360) (xy 302.260 213.360)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 79346d92-6e45-59a3-8239-6c2cce59fe7a)
+	)
+	(global_label "VIN_5V1"
+		(shape passive)
+		(at 302.260 213.360 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid d65fb1f8-3372-5523-8fd4-682620022c76)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 359.41 209.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid af9e1d81-5557-5fab-8d66-b95422bff23f)
+		(property "Reference" "D21"
+			(at 359.410 204.470 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 359.410 207.010 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 359.410 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 359.410 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order code" "C8678"
+			(at 359.410 209.550 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 355.600 209.550) (xy 350.520 209.550)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 95d0899c-d92c-5b8b-9446-6e05369fb4c9)
+	)
+	(global_label "SATA5V_2"
+		(shape passive)
+		(at 350.520 209.550 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 212f5ef5-4d22-57e2-a0d5-5cf7dd24261e)
+	)
+	(wire
+		(pts
+			(xy 363.220 209.550) (xy 368.300 209.550)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 49335432-4483-5fc0-97f9-eae2fc25c982)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 368.300 209.550 0)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left)
+		)
+		(uuid 1325e5a8-6e2d-564b-8464-af49ef019c7d)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 143.51 199.39 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 10f8db36-40fc-585d-911b-2c7145d22ba3)
+		(property "Reference" "TP21"
+			(at 143.510 194.310 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "FAULT"
+			(at 143.510 196.850 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 143.510 199.390 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 143.510 199.390) (xy 138.430 199.390)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a05a6525-84d9-5438-b62f-264175ab0917)
+	)
+	(global_label "FAULT_N_2"
+		(shape passive)
+		(at 138.430 199.390 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid 31480547-6647-537c-9121-90ab77e970f4)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 201.93 196.85 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 064eee50-6b9d-5ef4-bce8-b4adbcce1d09)
+		(property "Reference" "TP22"
+			(at 201.930 191.770 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.930 194.310 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 201.930 196.850 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 201.930 196.850) (xy 196.850 196.850)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b0b58cea-b7c9-5a5c-be93-a5e779f1fa1b)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 196.850 196.850 180)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify right)
+		)
+		(uuid c2f389bd-48d5-5407-9090-b36ff57b1076)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 260.35 238.76 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 0056317e-f2d4-5b92-9709-9baa10c7c68e)
+		(property "Reference" "H1"
+			(at 260.350 233.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "M3 / NPTH"
+			(at 260.350 236.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 260.350 238.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 275.59 238.76 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid d71c1e0e-252c-5dfd-a20a-f416acfe7078)
+		(property "Reference" "H2"
+			(at 275.590 233.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "M3 / NPTH"
+			(at 275.590 236.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 275.590 238.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 289.56 238.76 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 2049458f-0987-5f3a-be78-6ba7a7a6ffb5)
+		(property "Reference" "H3"
+			(at 289.560 233.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "M3 / NPTH"
+			(at 289.560 236.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 289.560 238.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 304.8 238.76 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid acb8590e-cbf1-575f-a00e-f2a0cab67b3b)
+		(property "Reference" "H4"
+			(at 304.800 233.680 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "M3 / NPTH"
+			(at 304.800 236.220 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 304.800 238.760 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Cube-SATA-5V"
+				(path "/48b6c609-c549-5f67-97ae-f62a5986c7f3"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Each output feeds only one 5 V drive. FAULT_N is pulled to VIN; use a scope, not a 3.3 V host input."
+		(at 28 235 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid f952354e-b525-5db6-93e7-e858779be99f)
+	)
+	(text "SATA connector pinout, 20 V conversion and the USB supply are separate. Both EN inputs default low."
+		(at 28 245 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid 3b49971a-0036-572d-a958-732911f63242)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

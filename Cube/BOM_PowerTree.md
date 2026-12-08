@@ -11,6 +11,8 @@
 | `+3V3_AON` | 独立低静态电流 LDO/Buck（常电轨） | 3.3 V / 2 A | **开源 BMC/KVM 子系统**、PHY 唤醒、电源键逻辑（主系统关机仍在线） |
 | `+12V_FAN` | 升/降压静音 PWM 调速驱动 | 12 V / 0.5 A | 顶盖 120×120×15 mm 4-pin PWM 静音风扇（轻载 0 RPM 停转） |
 
+双盘分配首件采用稳压 5.10 V 输入，各盘独立 TPS259620DDAR 电子保险丝。上表 8 A 包含 USB，共轨降压仍为架构目标。[双盘供电预算与实测入口](../docs/engineering/cube-sata-power.md)
+
 ## 2. 高速总线分配校验（CD8180）
 - **PCIe Gen4 x8 上行 → PCIe Gen4 Switch（如 ASMedia ASM2812X / Broadcom PEX88024）**：扇出 **4× M.2 2280 NVMe（每槽 Gen4 x4 / x2 动态分配）**
 - **PCIe Gen3 x2**：直连 **ASM1166** 控制器，引出 **2× 原生 SATA3 6Gbps**（无倍增器瓶颈，ZFS/Linux 原生 AHCI 免驱）
