@@ -1,5 +1,0 @@
-configuration,physical_DDR_opens,added_power_opens,DRC_geometry,description
-31 baseline,95,0,0,Original reference
-four routes including A_DQ2,91,1,0,Two U2 VDD2L balls and C61 on disconnected power island
-short A_DQ6 alternate,91,1,0,Same VDD2L split with short top-layer route
-32 routed,91,0,0,A_DQ6 uses internal layer; three ground vias retained

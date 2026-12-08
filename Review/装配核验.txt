@@ -1,6 +1,0 @@
-static detail soc thermal_pad surface contact/crossing
-nearest sampled vertices to actual film faces, mm: phy_front 0.173
-nearest sampled vertices to actual film faces, mm: keys_down 0.1
-Blender 4.3.2
-
-Blender quit

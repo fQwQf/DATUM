@@ -1,7 +1,0 @@
-ball,part,pcb_x_mm,pcb_y_mm,trace_center_length_mm,connection
-G23,C41,102.298097,27.646089,0.27454,PTH 0.4/0.2 to front pad
-G24,C40,101.838478,27.18647,0.005,PTH 0.4/0.2 to front pad
-H23,C43,101.838478,28.105709,0.28626,PTH 0.4/0.2 to front pad
-H24,C42,101.378858,27.646089,0.36911,PTH 0.4/0.2 to front pad
-B34,R40,99.540381,20.292179,2.68175,bottom-layer connection only
-A33,R41,100.459619,20.292179,2.76459,bottom-layer connection only

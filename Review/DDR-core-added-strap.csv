@@ -1,3 +1,0 @@
-net,layer,width_mm,x_start_mm,y_start_mm,x_end_mm,y_end_mm,length_mm
-/VDD_DDR_S0,F.Cu,0.65,103.217336,36.838478,102.408423,42.302574,5.523647
-/VDD_DDR_S0,F.Cu,0.65,102.408423,42.302574,105.5,46.88,5.523647

@@ -1,5 +1,0 @@
-MPN,count,voltage_V,nominal_each_uF,typical_loss_pct,aggregate_typical_uF,aggregate_after_initial_minus_tolerance_uF
-C0201C104K9PACTU,4,0.85,0.1,2.41,0.3904,0.3513
-C0402C105K9PACTU,2,0.85,1,1.98,1.9603,1.7643
-C0402C475M9PACTU,2,0.85,4.7,5.13,8.9175,7.134
-C0402C106M9PACTU,2,0.85,10,12.15,17.5705,14.0564
