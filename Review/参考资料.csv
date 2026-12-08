@@ -1,7 +1,9 @@
-资料及版本,来源,SHA-256,用途
+source,URL,SHA256,use
 Rockchip RK3588 v1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc,球位、封装宽度及高度
-FriendlyElec Plus 2404 DXF,https://wiki.friendlyelec.com/wiki/images/1/1e/CM3588_Plus_2404_DXF.zip,01d0674cd248c19c588e731e0d55e187e9e156f4154969b5f03a799a9db80952,独立焊盘、阵列姿态、相对位置
-FriendlyElec Plus 2404 SCH,https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000,页18，双片 LPDDR5 拓扑
-C0402C106M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C106M9PACTU,5401d65419bf2147a443d35b2235d2ee465acf04d332237e0375497846b05cd8,订货号、额定值及第 2 页直流偏压曲线
-C0603C226M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0603C226M9PACTU,ca4d9da484dc32648491f10ac1e4c816ea655205844f01e798c6e9ebf76a2c8a,订货号、额定值及第 2 页直流偏压曲线
-Vishay D/CRCW e3,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b8bb6f4665730c01d2c44bf5f308aa017ebed8cda42,0402，240 Ω，±1%；功率与订货标识
+Radxa ROCK 5B+ v1.21,https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock_5b%2B_schematic_v1.21.pdf,b864ce613a2f782efeed3840ae59e57d0f65e7119e321b1656fdc5cdf958028f,第 13、21 页，FSPI M2 复用、VCCIO5 与外部闪存连接
+Winbond W25Q128JV Rev I,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,c565fe744cf6f6d97e7aa510402e0d974b8d1c56bcadca78ed8d70304a95a03b,"pp 7–9, 18, 23, 61, 64, 67, 74；封装、JEDEC ID、时序及订货后缀"
+KEMET C0402C104K4RACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C104K4RACTU,568c3670cefca2debaa28445b7d576f61fd2520ba95ce3219b399436970ac75f,启动域阻容器件
+Vishay CRCW,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b8bb6f4665730c01d2c44bf5f308aa017ebed8cda42,启动域阻容器件
+C0402C105K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C105K9PACTU,78ac666af3e773c8ddad8ca9c8eec1341c64c1d3085dc04a454dcbe664da2240,启动域阻容器件
+rk3588-base-pinctrl.dtsi,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi,c238ed6397dc67cf5b9a995c8ee6fd0506982bd6b5995d5b16664060d1991bc0,本地 Linux 编译基准
+rk3588-base.dtsi,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/arch/arm64/boot/dts/rockchip/rk3588-base.dtsi,b1c68971b1568730922d7640e9f0dc153e2c17febd5db6140fbe815405abbf11,本地 Linux 编译基准

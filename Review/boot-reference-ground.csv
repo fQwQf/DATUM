@@ -1,0 +1,13 @@
+net,layer,reference_ground,all_trace_mm,missing_under_centreline_mm,missing_over_0p85mm_from_own_vias_mm,minimum_coplanar_PCIe_data_clock_copper_edge_mm
+/BOOT_CLK,F.Cu,In1.Cu,18.5508,0.7941,0,6.0393
+/BOOT_CLK,B.Cu,In8.Cu,1.7671,0.3982,0,7.6701
+/BOOT_CS_N,F.Cu,In1.Cu,31.2041,0.8716,0,3.078
+/BOOT_CS_N,B.Cu,In8.Cu,3.1025,0.7941,0,5.4959
+/BOOT_IO0,In3.Cu,In4.Cu,23.18,0.8286,0,
+/BOOT_IO0,B.Cu,In8.Cu,1.6194,0.3986,0,8.9379
+/BOOT_IO1,F.Cu,In1.Cu,34.4915,0.8204,0,2.8535
+/BOOT_IO1,B.Cu,In8.Cu,1.6,0.4,0,6.6426
+/BOOT_IO2,B.Cu,In8.Cu,3.1025,0.7941,0,5.0865
+/BOOT_IO2,In2.Cu,In1.Cu,31.6593,0.8135,0,
+/BOOT_IO3,B.Cu,In8.Cu,3.8672,0.7986,0,6.3845
+/BOOT_IO3,In2.Cu,In1.Cu,40.2596,0.8998,0,

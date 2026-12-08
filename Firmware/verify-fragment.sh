@@ -25,4 +25,17 @@ test "$(read_cell "$host" num-lanes)" = 4
 test "$(read_cell "$phy" data-lanes)" = "1 1 1 1"
 test "$(read_cell "$host" max-link-speed)" = 3
 test "$(fdtget "$test_dir/fixture.dtb" "$host" status)" = okay
-echo "Compiled fragment against upstream RK3588; regulator, polarity, PHY, lane count, link speed and delays verified."
+
+sfc=$(symbol sfc)
+flash="$sfc/flash@0"
+test "$(fdtget "$test_dir/fixture.dtb" "$sfc" status)" = okay
+test "$(read_cell "$sfc" pinctrl-0)" = "$(read_cell "$(symbol fspim2_pins)" phandle)"
+test "$(fdtget "$test_dir/fixture.dtb" "$flash" compatible)" = "jedec,spi-nor"
+test "$(read_cell "$flash" reg)" = 0
+test "$(read_cell "$flash" spi-max-frequency)" = 24000000
+test "$(read_cell "$flash" spi-rx-bus-width)" = 4
+test "$(read_cell "$flash" spi-tx-bus-width)" = 1
+test "$(read_cell "$flash" vcc-supply)" = "$(read_cell "$(symbol host_3v3_s0)" phandle)"
+pinconf=$(read_cell "$(symbol pcfg_pull_up_drv_level_2)" phandle)
+test "$(read_cell "$(symbol fspim2_pins)" rockchip,pins)" = "3 5 5 $pinconf 3 20 2 $pinconf 3 0 5 $pinconf 3 1 5 $pinconf 3 2 5 $pinconf 3 3 5 $pinconf"
+echo "PCIe power, FSPI mux, six pins, CS0, 24 MHz, 1-1-4 capability and the common 3.3 V supply verified in the compiled DTB."

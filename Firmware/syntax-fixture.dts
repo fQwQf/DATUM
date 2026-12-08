@@ -2,7 +2,7 @@
 /dts-v1/;
 #include "rk3588.dtsi"
 / {
-	model = "DATUM A14 compile fixture for PCIe power sequencing";
+	model = "DATUM A14 compile fixture for PCIe power sequencing and boot flash";
 	compatible = "datum,a14-validation-fixture", "rockchip,rk3588";
 	/* Test-only provider for the parent board's upstream rail label. */
 	host_3v3_s0: regulator-host-3v3 {
@@ -13,3 +13,4 @@
 	};
 };
 #include "a14-nvme.dtsi"
+#include "a14-boot-flash.dtsi"

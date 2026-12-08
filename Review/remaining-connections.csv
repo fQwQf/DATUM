@@ -1,10 +1,4 @@
-net,unconnected_items
-/BOOT_CLK,1
-/BOOT_CS_N,1
-/BOOT_IO0,1
-/BOOT_IO1,1
-/BOOT_IO2,1
-/BOOT_IO3,1
+net,KiCad_missing_connections
 /DDR_A_A0,1
 /DDR_A_A1,1
 /DDR_A_A2,1
@@ -153,8 +147,6 @@ net,unconnected_items
 /DDR_D_WCK0P,1
 /DDR_D_WCK1N,1
 /DDR_D_WCK1P,1
-/HOST_1V8_S0,1
-/HOST_3V3_S0,1
 /PHY_DIGITAL,7
 /PHY_MIF,3
 /PHY_PLL_1V8,1

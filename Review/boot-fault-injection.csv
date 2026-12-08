@@ -1,0 +1,9 @@
+part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
+U1,AH30,/BOOT_CLK,via,164,165,1
+U1,AH26,/BOOT_CS_N,via,164,165,1
+U1,AA29,/BOOT_IO0,via,164,165,1
+U1,AA30,/BOOT_IO1,via,164,165,1
+U1,AD27,/BOOT_IO2,via,164,165,1
+U1,AE27,/BOOT_IO3,via,164,165,1
+U1,W26,/HOST_3V3_S0,via,164,165,1
+U1,W25,/HOST_1V8_S0,via,164,165,1

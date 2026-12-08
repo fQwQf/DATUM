@@ -1,0 +1,3 @@
+/tmp/datum09/kernel/arch/arm64/boot/dts/rockchip/rk3588-extra.dtsi:344.25-394.4: Warning (unique_unit_address): /pcie@fe150000: duplicate unit-address (also used in node /pcie-ep@fe150000)
+  also defined at /workspace/DATUM-14/Firmware/a14-nvme.dtsi:39.10-48.3
+PCIe power, FSPI mux, six pins, CS0, 24 MHz, 1-1-4 capability and the common 3.3 V supply verified in the compiled DTB.
