@@ -1,0 +1,2196 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T13:07:28+0800",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "DATUM-A14-RK3588.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A3 [/DDR_C_DQ8] of U1 on B.Cu",
+                    "pos": {
+                        "x": 114.248202,
+                        "y": 34.080761
+                    },
+                    "uuid": "725183dd-7416-4db9-b01d-458471a4e1fc"
+                },
+                {
+                    "description": "Pad D15 [/DDR_C_DQ8] of U3 on B.Cu",
+                    "pos": {
+                        "x": 129.480432,
+                        "y": 21.788896
+                    },
+                    "uuid": "3d99448d-4a4c-43dc-b99d-ad7d305a4934"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A5 [/DDR_C_DQ12] of U1 on B.Cu",
+                    "pos": {
+                        "x": 113.328963,
+                        "y": 33.161522
+                    },
+                    "uuid": "bdb1e5da-280b-48da-92f8-85995569fd64"
+                },
+                {
+                    "description": "Pad B11 [/DDR_C_DQ12] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.20764,
+                        "y": 25.041587
+                    },
+                    "uuid": "b2745161-9028-4951-baaf-8f6cf3c725ef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A6 [/DDR_C_DQ4] of U1 on B.Cu",
+                    "pos": {
+                        "x": 112.869343,
+                        "y": 32.701903
+                    },
+                    "uuid": "7de0b67e-a87c-4c52-8612-04456aa70233"
+                },
+                {
+                    "description": "Pad B5 [/DDR_C_DQ4] of U3 on B.Cu",
+                    "pos": {
+                        "x": 124.813527,
+                        "y": 28.4357
+                    },
+                    "uuid": "e4ccc590-31ba-4283-bf06-13ecaac6b0bd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A7 [/DDR_C_DQ6] of U1 on B.Cu",
+                    "pos": {
+                        "x": 112.409724,
+                        "y": 32.242284
+                    },
+                    "uuid": "2c050d05-686a-4205-9771-69fb69f993fc"
+                },
+                {
+                    "description": "Pad E6 [/DDR_C_DQ6] of U3 on B.Cu",
+                    "pos": {
+                        "x": 123.894289,
+                        "y": 26.38509
+                    },
+                    "uuid": "57864269-8245-4828-ad28-7da86e7a0225"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A9 [/DDR_C_DQ2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.490485,
+                        "y": 31.323045
+                    },
+                    "uuid": "8d348f09-df60-4cec-b3d9-2c27887eb33d"
+                },
+                {
+                    "description": "Pad E2 [/DDR_C_DQ2] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.631547,
+                        "y": 28.647832
+                    },
+                    "uuid": "77e549df-2b44-460a-99d3-9b588cd7e878"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A16 [/DDR_D_DQ2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 28.105709
+                    },
+                    "uuid": "621f1823-4b27-4da7-be80-528ed3995058"
+                },
+                {
+                    "description": "Pad V14 [/DDR_D_DQ2] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.480075,
+                        "y": 15.91991
+                    },
+                    "uuid": "44807807-597e-494c-a680-36638f7ab29d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A17 [/DDR_D_DQ0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 27.646089
+                    },
+                    "uuid": "9b55792b-f86c-4cc0-9737-07b16a77a0a2"
+                },
+                {
+                    "description": "Pad W15 [/DDR_D_DQ0] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.550786,
+                        "y": 14.85925
+                    },
+                    "uuid": "1fc6458f-64a2-4faa-8915-694fa535dbf9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A19 [/DDR_D_DQ4] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 26.726851
+                    },
+                    "uuid": "8b4d6077-3240-4278-b605-965ecd9f5eee"
+                },
+                {
+                    "description": "Pad AA11 [/DDR_D_DQ4] of U3 on B.Cu",
+                    "pos": {
+                        "x": 119.298095,
+                        "y": 16.132042
+                    },
+                    "uuid": "3f8210c3-afc8-432f-9389-35d335f25a56"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A20 [/DDR_D_DQ12] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.434672,
+                        "y": 26.267231
+                    },
+                    "uuid": "cc1a4aef-7a4c-43b3-ba1a-de137f6042b0"
+                },
+                {
+                    "description": "Pad AA5 [/DDR_D_DQ12] of U3 on B.Cu",
+                    "pos": {
+                        "x": 115.903982,
+                        "y": 19.526155
+                    },
+                    "uuid": "330d1dfb-6d19-47a4-a044-ed8f57bcfe29"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A21 [/DDR_D_DQ14] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 25.807612
+                    },
+                    "uuid": "6edd57b6-3bcc-4183-a7d0-2c21ec39a3ed"
+                },
+                {
+                    "description": "Pad V6 [/DDR_D_DQ14] of U3 on B.Cu",
+                    "pos": {
+                        "x": 117.954592,
+                        "y": 20.445393
+                    },
+                    "uuid": "55b1fac5-c2ac-4afc-af7e-a8c982dd0cc7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A23 [/DDR_D_DQ10] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 24.888373
+                    },
+                    "uuid": "48189d4f-9492-4cdf-ae98-25b5cf2dd680"
+                },
+                {
+                    "description": "Pad V2 [/DDR_D_DQ10] of U3 on B.Cu",
+                    "pos": {
+                        "x": 115.69185,
+                        "y": 22.708135
+                    },
+                    "uuid": "49535fd8-2ebd-4a22-9e91-d8299ba5f0ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B2 [/DDR_C_DQ11] of U1 on B.Cu",
+                    "pos": {
+                        "x": 114.248202,
+                        "y": 35.0
+                    },
+                    "uuid": "2465d010-ebfe-49f8-bbc1-ed0c102f5713"
+                },
+                {
+                    "description": "Pad D13 [/DDR_C_DQ11] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.349061,
+                        "y": 22.920267
+                    },
+                    "uuid": "9dec5973-4eeb-4e21-8903-5077682ae41a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B3 [/DDR_C_DQ9] of U1 on B.Cu",
+                    "pos": {
+                        "x": 113.788582,
+                        "y": 34.540380999999996
+                    },
+                    "uuid": "25bd076d-2e6b-417b-ab8a-c9a9a5676e18"
+                },
+                {
+                    "description": "Pad C14 [/DDR_C_DQ9] of U3 on B.Cu",
+                    "pos": {
+                        "x": 129.409722,
+                        "y": 22.849556
+                    },
+                    "uuid": "81ea39da-f903-4c00-8208-2c54d9bbb878"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B4 [/DDR_C_DQ15] of U1 on B.Cu",
+                    "pos": {
+                        "x": 113.328963,
+                        "y": 34.080761
+                    },
+                    "uuid": "575f15af-8b2a-436a-84f7-01cf7b04a15e"
+                },
+                {
+                    "description": "Pad F11 [/DDR_C_DQ15] of U3 on B.Cu",
+                    "pos": {
+                        "x": 126.227741,
+                        "y": 23.061688
+                    },
+                    "uuid": "4cfd777f-8158-4450-8af0-08574c9b54c8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B5 [/DDR_C_DQ13] of U1 on B.Cu",
+                    "pos": {
+                        "x": 112.869343,
+                        "y": 33.621142
+                    },
+                    "uuid": "7c62ecd1-cfe6-4fbf-83b1-9b58455a3608"
+                },
+                {
+                    "description": "Pad C10 [/DDR_C_DQ13] of U3 on B.Cu",
+                    "pos": {
+                        "x": 127.14698,
+                        "y": 25.112298
+                    },
+                    "uuid": "c478dd4a-a2d0-41de-92fd-e5e14d6010ed"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B7 [/DDR_C_DQ5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.950105,
+                        "y": 32.701903
+                    },
+                    "uuid": "c324bba6-1259-44d0-bb94-cfef3f5cf9e9"
+                },
+                {
+                    "description": "Pad C6 [/DDR_C_DQ5] of U3 on B.Cu",
+                    "pos": {
+                        "x": 124.884238,
+                        "y": 27.37504
+                    },
+                    "uuid": "089bf20b-6a68-4c20-8ba1-42f665a94c72"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B8 [/DDR_C_DQ7] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.490485,
+                        "y": 32.242284
+                    },
+                    "uuid": "b75302d2-1e20-47b2-804c-5f549d6962bf"
+                },
+                {
+                    "description": "Pad F5 [/DDR_C_DQ7] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.833628,
+                        "y": 26.455801
+                    },
+                    "uuid": "51527310-39a7-4765-a379-e1de59c741c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B9 [/DDR_C_DQ1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.030866,
+                        "y": 31.782664
+                    },
+                    "uuid": "97907ffe-b0fb-469a-a9db-dfd8808e552a"
+                },
+                {
+                    "description": "Pad C2 [/DDR_C_DQ1] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.621496,
+                        "y": 29.637782
+                    },
+                    "uuid": "8db592a0-9bf6-42cd-87fb-f059df031cb5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B10 [/DDR_C_DQ3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 110.571246,
+                        "y": 31.323045
+                    },
+                    "uuid": "30029983-df6d-459d-a8e4-77b03f5338fd"
+                },
+                {
+                    "description": "Pad D3 [/DDR_C_DQ3] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.692207,
+                        "y": 28.577121
+                    },
+                    "uuid": "5e3e18bc-ea6f-4d0a-bdb3-02a7bc5fa7fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B14 [/DDR_D_A5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.732769,
+                        "y": 29.484567
+                    },
+                    "uuid": "8a3c1a95-b3c0-464d-87f9-b67592702802"
+                },
+                {
+                    "description": "Pad P3 [/DDR_D_A5] of U3 on B.Cu",
+                    "pos": {
+                        "x": 117.74246,
+                        "y": 23.627374
+                    },
+                    "uuid": "9ca35d9b-3d85-4e7a-9d45-669cd63eb716"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B15 [/DDR_D_DQ3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 29.024948
+                    },
+                    "uuid": "08871137-0935-4788-8e5c-85de5f275580"
+                },
+                {
+                    "description": "Pad W13 [/DDR_D_DQ3] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.419415,
+                        "y": 15.990621
+                    },
+                    "uuid": "a51d48e9-9fe6-48e3-846e-54dbe035f6c3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B16 [/DDR_D_DQ1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 28.565328
+                    },
+                    "uuid": "6056747b-09cb-4b23-b745-ad5cae6e104e"
+                },
+                {
+                    "description": "Pad Y14 [/DDR_D_DQ1] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.490126,
+                        "y": 14.92996
+                    },
+                    "uuid": "11948602-ab84-4f69-9d43-a95272177ec8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B17 [/DDR_D_DQ7] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.353911,
+                        "y": 28.105709
+                    },
+                    "uuid": "3df4a2f9-ee4f-4d45-8204-e0187a19c5d3"
+                },
+                {
+                    "description": "Pad T11 [/DDR_D_DQ7] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.277994,
+                        "y": 18.111941
+                    },
+                    "uuid": "09c71a07-481c-45cc-91d8-db13d08d43f2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B18 [/DDR_D_DQ5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 27.646089
+                    },
+                    "uuid": "67909f4b-1949-492e-b37b-e77f7e00adf3"
+                },
+                {
+                    "description": "Pad Y10 [/DDR_D_DQ5] of U3 on B.Cu",
+                    "pos": {
+                        "x": 119.227384,
+                        "y": 17.192702
+                    },
+                    "uuid": "99137b6b-a37b-443f-81f2-8269faf8c5ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B20 [/DDR_D_DQ13] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 26.726851
+                    },
+                    "uuid": "2898ab77-e8de-45bd-bf9f-d2483a14a951"
+                },
+                {
+                    "description": "Pad Y6 [/DDR_D_DQ13] of U3 on B.Cu",
+                    "pos": {
+                        "x": 116.964642,
+                        "y": 19.455444
+                    },
+                    "uuid": "926a11ff-4ca4-4cbb-87a5-6daea4a2adc7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B21 [/DDR_D_DQ15] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.515433,
+                        "y": 26.267231
+                    },
+                    "uuid": "4d10a254-1820-4ea7-9dcb-432c4be4037f"
+                },
+                {
+                    "description": "Pad T5 [/DDR_D_DQ15] of U3 on B.Cu",
+                    "pos": {
+                        "x": 117.883881,
+                        "y": 21.506054
+                    },
+                    "uuid": "10f626f2-8eee-4b03-b4c1-4b4b6af4f7f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B22 [/DDR_D_DQ9] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 25.807612
+                    },
+                    "uuid": "88ab0bca-5bb1-4fec-9a19-5011dbd58a1d"
+                },
+                {
+                    "description": "Pad Y2 [/DDR_D_DQ9] of U3 on B.Cu",
+                    "pos": {
+                        "x": 114.7019,
+                        "y": 21.718186
+                    },
+                    "uuid": "bf4afdd9-625c-40f2-8908-c635708de706"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B23 [/DDR_D_DQ11] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 25.347992
+                    },
+                    "uuid": "b94973b3-2d27-46b2-8582-18afae323682"
+                },
+                {
+                    "description": "Pad W3 [/DDR_D_DQ11] of U3 on B.Cu",
+                    "pos": {
+                        "x": 115.762561,
+                        "y": 21.647475
+                    },
+                    "uuid": "d9e1ba17-866c-43d4-8417-a0dfc8d12b18"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D4 [/DDR_C_DM1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 112.409724,
+                        "y": 35.0
+                    },
+                    "uuid": "aa2f46dc-ce98-4bab-8c7b-6448d5644e8b"
+                },
+                {
+                    "description": "Pad A12 [/DDR_C_DM1] of U3 on B.Cu",
+                    "pos": {
+                        "x": 129.2683,
+                        "y": 24.970877
+                    },
+                    "uuid": "150b4935-3b65-46af-b5eb-58a41f484531"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D5 [/DDR_C_DQS1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.950105,
+                        "y": 34.540380999999996
+                    },
+                    "uuid": "3df419f6-8d8b-4d54-932b-6d8a7334e386"
+                },
+                {
+                    "description": "Pad C12 [/DDR_C_DQS1N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.278351,
+                        "y": 23.980927
+                    },
+                    "uuid": "4c0becf7-aab0-4d71-92b6-8af378e367cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D7 [/DDR_C_WCK1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.030866,
+                        "y": 33.621142
+                    },
+                    "uuid": "40b030fc-8764-48ec-8e2c-d2f04fa279cd"
+                },
+                {
+                    "description": "Pad E12 [/DDR_C_WCK1P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 127.288401,
+                        "y": 22.990978
+                    },
+                    "uuid": "1d943605-99ee-48e1-bab5-9ff0f3f5232a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D9 [/DDR_C_DQS0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 110.111627,
+                        "y": 32.701903
+                    },
+                    "uuid": "4c914e57-4a3c-4cd3-9ca8-90396bd0c805"
+                },
+                {
+                    "description": "Pad C4 [/DDR_C_DQS0N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 123.752867,
+                        "y": 28.506411
+                    },
+                    "uuid": "06b557b0-053b-4927-b847-f0ad23d5b0c4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D13 [/DDR_C_A3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 30.863425
+                    },
+                    "uuid": "00f32e0f-c0e4-45e1-ab80-3655ecf852a6"
+                },
+                {
+                    "description": "Pad H11 [/DDR_C_A3] of U3 on B.Cu",
+                    "pos": {
+                        "x": 125.237792,
+                        "y": 22.071739
+                    },
+                    "uuid": "d3741fac-4dcb-48eb-9a81-00cd2fefeec8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D17 [/DDR_D_WCK0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.434672,
+                        "y": 29.024948
+                    },
+                    "uuid": "c5807f1a-2ae2-4200-915b-15543aee451e"
+                },
+                {
+                    "description": "Pad W11 [/DDR_D_WCK0N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 120.288044,
+                        "y": 17.121991
+                    },
+                    "uuid": "ae6eea7e-d683-4cb7-b2ad-a32b78417c45"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D20 [/DDR_D_DM0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 27.646089
+                    },
+                    "uuid": "28fb850e-774e-4d40-8a53-9f1d23cd8aa6"
+                },
+                {
+                    "description": "Pad AB12 [/DDR_D_DM0] of U3 on B.Cu",
+                    "pos": {
+                        "x": 119.368805,
+                        "y": 15.071382
+                    },
+                    "uuid": "fc18d504-c7c5-45fc-830e-ad74f35231bb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D21 [/DDR_D_DQS1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 27.18647
+                    },
+                    "uuid": "3a7da725-3a70-45a6-afd2-066fb8e5ba4b"
+                },
+                {
+                    "description": "Pad AA3 [/DDR_D_DQS1P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 114.772611,
+                        "y": 20.657525
+                    },
+                    "uuid": "d95a1619-6111-4129-a410-a73f9556050a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E5 [/DDR_C_DQS1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.490485,
+                        "y": 35.0
+                    },
+                    "uuid": "69261981-287c-4dc1-ae91-142c7879a528"
+                },
+                {
+                    "description": "Pad B13 [/DDR_C_DQS1P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 129.339011,
+                        "y": 23.910217
+                    },
+                    "uuid": "e464b63f-62c6-42e0-889e-46143c7d7891"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E7 [/DDR_C_WCK1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 110.571246,
+                        "y": 34.080761
+                    },
+                    "uuid": "b0248c38-8fdc-4ae6-81bc-eae1d4df7627"
+                },
+                {
+                    "description": "Pad D11 [/DDR_C_WCK1N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 127.217691,
+                        "y": 24.051638
+                    },
+                    "uuid": "1b54c717-7f79-4bb4-8a0a-61e91fcce6f6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E9 [/DDR_C_DQS0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 109.652008,
+                        "y": 33.161522
+                    },
+                    "uuid": "14313448-f664-4433-8e77-97e4c2a93b91"
+                },
+                {
+                    "description": "Pad B3 [/DDR_C_DQS0P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 123.682157,
+                        "y": 29.567071
+                    },
+                    "uuid": "18c21fc8-842f-487e-8b10-839440183077"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E17 [/DDR_D_WCK0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 29.484567
+                    },
+                    "uuid": "72e3986f-32bd-4d0a-b21e-066e8457b84d"
+                },
+                {
+                    "description": "Pad V12 [/DDR_D_WCK0P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.348704,
+                        "y": 17.051281
+                    },
+                    "uuid": "b7763d26-2b32-487f-9535-7d54e13c3bd2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E21 [/DDR_D_DQS1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.136575,
+                        "y": 27.646089
+                    },
+                    "uuid": "154350df-f112-4e8e-8dde-fb0bc2608f94"
+                },
+                {
+                    "description": "Pad Y4 [/DDR_D_DQS1N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 115.833271,
+                        "y": 20.586815
+                    },
+                    "uuid": "987dd435-2d2c-4084-8351-47e283f664cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad F8 [/DDR_C_DM0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 109.652008,
+                        "y": 34.080761
+                    },
+                    "uuid": "0798b98e-eaea-46b3-a58a-d6b2617e40b0"
+                },
+                {
+                    "description": "Pad A4 [/DDR_C_DM0] of U3 on B.Cu",
+                    "pos": {
+                        "x": 124.742817,
+                        "y": 29.49636
+                    },
+                    "uuid": "516b8c0d-091a-44be-89ea-edde450478ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad F12 [/DDR_C_A1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 32.242284
+                    },
+                    "uuid": "9ce18142-41af-41df-98cb-e9e71b768f27"
+                },
+                {
+                    "description": "Pad H5 [/DDR_C_A1] of U3 on B.Cu",
+                    "pos": {
+                        "x": 121.843679,
+                        "y": 25.465852
+                    },
+                    "uuid": "e797b2c1-31d8-4f0c-b522-375c1a8e2c23"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G1 [/DDR_B_DQ6] of U1 on B.Cu",
+                    "pos": {
+                        "x": 112.409724,
+                        "y": 37.757716
+                    },
+                    "uuid": "ff63dfc8-8f70-4b1e-b037-42f07484c646"
+                },
+                {
+                    "description": "Pad V10 [/DDR_B_DQ6] of U2 on B.Cu",
+                    "pos": {
+                        "x": 123.750329,
+                        "y": 48.356183
+                    },
+                    "uuid": "8d96b9b5-687f-4d40-bc94-1e05f5483bbc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G2 [/DDR_B_DQ5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.950105,
+                        "y": 37.298097
+                    },
+                    "uuid": "c55fb030-7d06-4814-bb77-42f55fa5ff5c"
+                },
+                {
+                    "description": "Pad Y10 [/DDR_B_DQ5] of U2 on B.Cu",
+                    "pos": {
+                        "x": 124.740279,
+                        "y": 47.366234
+                    },
+                    "uuid": "0aecd3db-e11e-46e3-ad55-6d5251f9435b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G4 [/DDR_B_DM0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.030866,
+                        "y": 36.378858
+                    },
+                    "uuid": "21663322-3bbc-4b71-bc9d-ce9ef315116d"
+                },
+                {
+                    "description": "Pad AB12 [/DDR_B_DM0] of U2 on B.Cu",
+                    "pos": {
+                        "x": 126.861599,
+                        "y": 47.507655
+                    },
+                    "uuid": "b5f7c48f-430b-44d3-b7ea-e2627cf92cad"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G9 [/DDR_C_WCK0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.732769,
+                        "y": 34.080761
+                    },
+                    "uuid": "ea93c534-47f8-4e14-9304-e05233779af0"
+                },
+                {
+                    "description": "Pad E4 [/DDR_C_WCK0P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.762918,
+                        "y": 27.516461
+                    },
+                    "uuid": "b25a2b4c-874d-4571-9005-1cbec8bf9451"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G13 [/DDR_D_A2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 32.242284
+                    },
+                    "uuid": "7a943a51-4e7d-4267-aeb8-d4a0c7a10caf"
+                },
+                {
+                    "description": "Pad R8 [/DDR_D_A2] of U3 on B.Cu",
+                    "pos": {
+                        "x": 120.075912,
+                        "y": 20.303972
+                    },
+                    "uuid": "9d960505-e5ad-4a3d-9ae7-84cb6ec9e96e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G14 [/DDR_D_A1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.434672,
+                        "y": 31.782664
+                    },
+                    "uuid": "8fc2d0ac-3971-482f-af8e-0a990ce1282d"
+                },
+                {
+                    "description": "Pad P11 [/DDR_D_A1] of U3 on B.Cu",
+                    "pos": {
+                        "x": 122.267943,
+                        "y": 19.10189
+                    },
+                    "uuid": "1f2cc8c1-b159-4768-8d56-a7cc30fe22c9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G16 [/DDR_D_DQS0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.515433,
+                        "y": 30.863425
+                    },
+                    "uuid": "cb95563e-f1f3-4f4a-a5b6-07943e12b0f8"
+                },
+                {
+                    "description": "Pad Y12 [/DDR_D_DQS0N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 120.358755,
+                        "y": 16.061331
+                    },
+                    "uuid": "6eed0291-da2e-479c-9b51-3abdea569676"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad G18 [/DDR_D_WCK1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 29.944187
+                    },
+                    "uuid": "1748919a-b68a-42ad-9783-b66cf8aa2001"
+                },
+                {
+                    "description": "Pad W5 [/DDR_D_WCK1N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 116.893931,
+                        "y": 20.516104
+                    },
+                    "uuid": "c8e6e183-d9d0-42bb-b869-1151a7f46e22"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H1 [/DDR_B_DQ0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.950105,
+                        "y": 38.217336
+                    },
+                    "uuid": "8ae5ea9d-6b05-4bab-88f0-ec7c708e64b8"
+                },
+                {
+                    "description": "Pad W15 [/DDR_B_DQ0] of U2 on B.Cu",
+                    "pos": {
+                        "x": 127.073731,
+                        "y": 50.689636
+                    },
+                    "uuid": "c5c250cc-d288-4a11-95af-1ae8381f1cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H2 [/DDR_B_DQ7] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.490485,
+                        "y": 37.757716
+                    },
+                    "uuid": "a53c70a0-71a6-4872-8f8f-2b2f80c1ebc8"
+                },
+                {
+                    "description": "Pad T11 [/DDR_B_DQ7] of U2 on B.Cu",
+                    "pos": {
+                        "x": 123.82104,
+                        "y": 49.416844
+                    },
+                    "uuid": "3471be2d-6b14-425a-8235-ffca6e6255ef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H9 [/DDR_C_WCK0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 34.540380999999996
+                    },
+                    "uuid": "9deab1e1-0217-4117-b4cd-51323dfcd011"
+                },
+                {
+                    "description": "Pad D5 [/DDR_C_WCK0N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 123.823578,
+                        "y": 27.445751
+                    },
+                    "uuid": "f6cbd762-aa32-486a-89cf-8810da726bf2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H16 [/DDR_D_DQS0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 31.323045
+                    },
+                    "uuid": "7fc2875e-2a9c-4161-9397-eb9cc80e695a"
+                },
+                {
+                    "description": "Pad AA13 [/DDR_D_DQS0P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 120.429465,
+                        "y": 15.000671
+                    },
+                    "uuid": "f7a17973-63de-4dcb-9f18-795a4606fa6a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H18 [/DDR_D_WCK1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.136575,
+                        "y": 30.403806
+                    },
+                    "uuid": "ad93f076-9d15-4586-b483-396779948627"
+                },
+                {
+                    "description": "Pad V4 [/DDR_D_WCK1P] of U3 on B.Cu",
+                    "pos": {
+                        "x": 116.823221,
+                        "y": 21.576764
+                    },
+                    "uuid": "b7bd7ed6-4924-4a6c-9cc4-f9b4d5a67052"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad J1 [/DDR_B_DQ2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.490485,
+                        "y": 38.676955
+                    },
+                    "uuid": "42ea5237-3742-40e7-8abf-f3235b42704f"
+                },
+                {
+                    "description": "Pad V14 [/DDR_B_DQ2] of U2 on B.Cu",
+                    "pos": {
+                        "x": 126.013071,
+                        "y": 50.618925
+                    },
+                    "uuid": "01df0e10-ca1e-47ca-bd58-0caefc2c6440"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad J2 [/DDR_B_DQ1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 111.030866,
+                        "y": 38.217336
+                    },
+                    "uuid": "92f8d965-b596-421b-82bf-3e6777e8ea66"
+                },
+                {
+                    "description": "Pad Y14 [/DDR_B_DQ1] of U2 on B.Cu",
+                    "pos": {
+                        "x": 127.003021,
+                        "y": 49.628976
+                    },
+                    "uuid": "3d563149-28d7-4c1d-b396-62a9ff462cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad J7 [/DDR_B_DQS0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.732769,
+                        "y": 35.919239
+                    },
+                    "uuid": "8d1e551f-e4af-41a6-b331-e861c3af8fbe"
+                },
+                {
+                    "description": "Pad Y12 [/DDR_B_DQS0N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 125.87165,
+                        "y": 48.497605
+                    },
+                    "uuid": "3b0abe0e-85ea-4d8f-a291-06029c5f8a27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad J8 [/DDR_B_DQS0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 35.459619000000004
+                    },
+                    "uuid": "0fb3c956-b9b1-492d-acae-ff9061f91d41"
+                },
+                {
+                    "description": "Pad AA13 [/DDR_B_DQS0P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 126.93231,
+                        "y": 48.568315
+                    },
+                    "uuid": "ed30e87e-61e6-4b59-b7b3-17945d7fd547"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad K2 [/DDR_B_DQ3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 110.571246,
+                        "y": 38.676955
+                    },
+                    "uuid": "97484413-0c02-4ca4-b56a-4051ef06f88d"
+                },
+                {
+                    "description": "Pad W13 [/DDR_B_DQ3] of U2 on B.Cu",
+                    "pos": {
+                        "x": 125.94236,
+                        "y": 49.558265
+                    },
+                    "uuid": "3aae7445-999f-4a2c-ad32-cb4577d86c31"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad K4 [/DDR_B_WCK0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 109.652008,
+                        "y": 37.757716
+                    },
+                    "uuid": "eb0589b9-f13b-489c-bc50-6513416ba7b3"
+                },
+                {
+                    "description": "Pad W11 [/DDR_B_WCK0N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 124.81099,
+                        "y": 48.426894
+                    },
+                    "uuid": "10cb3284-a7cb-4c72-acd8-160b1832821e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad K5 [/DDR_B_WCK0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 109.192388,
+                        "y": 37.298097
+                    },
+                    "uuid": "cf045a8d-3ad9-4e02-8687-f141365c7a0e"
+                },
+                {
+                    "description": "Pad V12 [/DDR_B_WCK0P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 124.8817,
+                        "y": 49.487554
+                    },
+                    "uuid": "3a61d693-a100-4cf6-b929-b9e5b4bec7dc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad L2 [/DDR_B_A5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 110.111627,
+                        "y": 39.136575
+                    },
+                    "uuid": "56412652-4e4c-44f5-9aeb-f08fc5b41917"
+                },
+                {
+                    "description": "Pad P3 [/DDR_B_A5] of U2 on B.Cu",
+                    "pos": {
+                        "x": 118.305607,
+                        "y": 45.88131
+                    },
+                    "uuid": "782ac554-e37e-44d4-a874-3b2409803f5c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad M7 [/DDR_B_A6] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.353911,
+                        "y": 37.298097
+                    },
+                    "uuid": "e15839e6-d900-400f-b50b-2ef7ca5902eb"
+                },
+                {
+                    "description": "Pad R4 [/DDR_B_A6] of U2 on B.Cu",
+                    "pos": {
+                        "x": 119.366267,
+                        "y": 45.95202
+                    },
+                    "uuid": "809538f7-9822-4d89-aa61-4c0114320ced"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad N4 [/DDR_B_A3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 39.136575
+                    },
+                    "uuid": "852ffc73-d422-4725-ba82-5b4a94a1a83f"
+                },
+                {
+                    "description": "Pad P5 [/DDR_B_A3] of U2 on B.Cu",
+                    "pos": {
+                        "x": 119.436978,
+                        "y": 47.01268
+                    },
+                    "uuid": "9aafbebf-8615-4127-aa83-11181af2eb53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad N5 [/DDR_B_A2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 38.676955
+                    },
+                    "uuid": "49fa6eb3-b860-479a-a7fb-70d0e6365a67"
+                },
+                {
+                    "description": "Pad R8 [/DDR_B_A2] of U2 on B.Cu",
+                    "pos": {
+                        "x": 121.629009,
+                        "y": 48.214762
+                    },
+                    "uuid": "69d106b2-5800-4750-a410-4bc4be7989b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad N7 [/DDR_A_CS1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 37.757716
+                    },
+                    "uuid": "f329f6a1-f6ac-4c4d-817d-663bd583d0c4"
+                },
+                {
+                    "description": "Pad G6 [/DDR_A_CS1] of U2 on B.Cu",
+                    "pos": {
+                        "x": 116.53784,
+                        "y": 51.043189
+                    },
+                    "uuid": "837d1a29-75bb-4081-b8c2-b12bd6d03de4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad P2 [/DDR_A_A5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.732769,
+                        "y": 40.515433
+                    },
+                    "uuid": "1a292009-d76f-4c06-9256-0500ac332ae5"
+                },
+                {
+                    "description": "Pad H13 [/DDR_A_A5] of U2 on B.Cu",
+                    "pos": {
+                        "x": 120.992613,
+                        "y": 54.508012
+                    },
+                    "uuid": "0033bf97-afd0-48ff-9134-546761f76110"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad P4 [/DDR_A_A2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 39.596194
+                    },
+                    "uuid": "0cd340a6-36bc-4b9a-ae06-7c71e5e48a78"
+                },
+                {
+                    "description": "Pad G8 [/DDR_A_A2] of U2 on B.Cu",
+                    "pos": {
+                        "x": 117.669211,
+                        "y": 52.17456
+                    },
+                    "uuid": "003cfde0-eab0-4295-879b-99caac16d094"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad P7 [/DDR_A_CS0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.434672,
+                        "y": 38.217336
+                    },
+                    "uuid": "df2388f3-a350-4d63-810f-f1e7c8453e0f"
+                },
+                {
+                    "description": "Pad H7 [/DDR_A_CS0] of U2 on B.Cu",
+                    "pos": {
+                        "x": 117.5985,
+                        "y": 51.1139
+                    },
+                    "uuid": "3717b495-1569-4c88-b8c4-fe727f6e38a2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad R2 [/DDR_A_DQ3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 40.975052
+                    },
+                    "uuid": "a9514da8-2c3f-4df5-805c-336550a87617"
+                },
+                {
+                    "description": "Pad D3 [/DDR_A_DQ3] of U2 on B.Cu",
+                    "pos": {
+                        "x": 113.35586,
+                        "y": 50.831057
+                    },
+                    "uuid": "5a00161c-c068-4452-b4eb-14bd5d93bbb3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad T1 [/DDR_A_DQ2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.273149,
+                        "y": 41.894291
+                    },
+                    "uuid": "93055652-f4bd-4e47-a3d6-c2dbd4186605"
+                },
+                {
+                    "description": "Pad E2 [/DDR_A_DQ2] of U2 on B.Cu",
+                    "pos": {
+                        "x": 113.285149,
+                        "y": 49.770397
+                    },
+                    "uuid": "86d1b6de-656a-4ecd-89be-d3b65eeab08c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad T2 [/DDR_A_DQ1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.81353,
+                        "y": 41.434672
+                    },
+                    "uuid": "d53b6fb8-f32b-4d98-a33a-1ce1e06a517f"
+                },
+                {
+                    "description": "Pad C2 [/DDR_A_DQ1] of U2 on B.Cu",
+                    "pos": {
+                        "x": 112.295199,
+                        "y": 50.760346
+                    },
+                    "uuid": "be053e11-9d42-4804-94de-3183b89fbc76"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad U2 [/DDR_A_DQ7] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.353911,
+                        "y": 41.894291
+                    },
+                    "uuid": "9676b915-1b35-4c0c-9c4f-7da819f1546f"
+                },
+                {
+                    "description": "Pad F5 [/DDR_A_DQ7] of U2 on B.Cu",
+                    "pos": {
+                        "x": 115.47718,
+                        "y": 50.972478
+                    },
+                    "uuid": "ef2bcd1d-303a-45e6-a7d8-3370c63df12e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad U4 [/DDR_A_DQS0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.434672,
+                        "y": 40.975052
+                    },
+                    "uuid": "59f6dcfb-e331-4f30-825d-4fc7b995b5bf"
+                },
+                {
+                    "description": "Pad C4 [/DDR_A_DQS0N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 113.42657,
+                        "y": 51.891717
+                    },
+                    "uuid": "205eee4c-f45b-4b7b-99bb-9ad74a9e1827"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad U5 [/DDR_A_DQS0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 40.515433
+                    },
+                    "uuid": "3db0d96f-df1e-47cc-9b30-e21ef9d22484"
+                },
+                {
+                    "description": "Pad B3 [/DDR_A_DQS0P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 112.36591,
+                        "y": 51.821007
+                    },
+                    "uuid": "55edd132-2e53-4008-a340-73ad9ee27cb4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad V1 [/DDR_A_DQ6] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.353911,
+                        "y": 42.81353
+                    },
+                    "uuid": "5c032e0d-9af3-4043-9dfc-7d585b4423c4"
+                },
+                {
+                    "description": "Pad E6 [/DDR_A_DQ6] of U2 on B.Cu",
+                    "pos": {
+                        "x": 115.547891,
+                        "y": 52.033139
+                    },
+                    "uuid": "0569ca98-d13e-4e64-98bd-6e2081a795a4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad V2 [/DDR_A_DQ5] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 42.353911
+                    },
+                    "uuid": "32ae1289-684a-4069-8a96-a60693bd2db8"
+                },
+                {
+                    "description": "Pad C6 [/DDR_A_DQ5] of U2 on B.Cu",
+                    "pos": {
+                        "x": 114.557941,
+                        "y": 53.023088
+                    },
+                    "uuid": "b5e412f1-2e07-4c39-8cf1-61aac20e9165"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad V6 [/DDR_A_WCK0N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 40.515433
+                    },
+                    "uuid": "689689cd-3605-41b7-9cc8-d68fe5961412"
+                },
+                {
+                    "description": "Pad D5 [/DDR_A_WCK0N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 114.48723,
+                        "y": 51.962428
+                    },
+                    "uuid": "54eb7da8-f0df-4026-93c4-fff1803d4e53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad V7 [/DDR_A_WCK0P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 40.055813
+                    },
+                    "uuid": "3fb52fe6-db65-437b-83d7-57374fd0c32f"
+                },
+                {
+                    "description": "Pad E4 [/DDR_A_WCK0P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 114.41652,
+                        "y": 50.901768
+                    },
+                    "uuid": "3854bf82-237c-4278-be88-c4c0dbf1384b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad W1 [/DDR_A_DQ4] of U1 on B.Cu",
+                    "pos": {
+                        "x": 106.894291,
+                        "y": 43.273149
+                    },
+                    "uuid": "c810dd7f-c09e-4a3e-b379-55a80727a278"
+                },
+                {
+                    "description": "Pad B5 [/DDR_A_DQ4] of U2 on B.Cu",
+                    "pos": {
+                        "x": 113.497281,
+                        "y": 52.952377
+                    },
+                    "uuid": "6bd97403-19a5-470a-b29d-59494d99b219"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad W4 [/DDR_A_WCK1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.515433,
+                        "y": 41.894291
+                    },
+                    "uuid": "e45ab55d-bcad-47b2-832e-e52aa8881d02"
+                },
+                {
+                    "description": "Pad E12 [/DDR_A_WCK1P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 118.942003,
+                        "y": 55.427251
+                    },
+                    "uuid": "c9325047-16ac-458f-87d2-161aeeb51832"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad W5 [/DDR_A_WCK1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 41.434672
+                    },
+                    "uuid": "8acbcd02-ba88-4c88-a273-81894bed9532"
+                },
+                {
+                    "description": "Pad D11 [/DDR_A_WCK1N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 117.881343,
+                        "y": 55.356541
+                    },
+                    "uuid": "788e1175-0aa3-4c4c-a7c9-7bebd3a465b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad Y2 [/DDR_A_DQ13] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 43.273149
+                    },
+                    "uuid": "1fc0447a-cad3-4150-92f9-d1d5f6b6c8d1"
+                },
+                {
+                    "description": "Pad C10 [/DDR_A_DQ13] of U2 on B.Cu",
+                    "pos": {
+                        "x": 116.820683,
+                        "y": 55.28583
+                    },
+                    "uuid": "bde455ab-35e5-4d6c-9534-f4c75df9f328"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad Y4 [/DDR_A_DM0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 42.353911
+                    },
+                    "uuid": "c7a45b4d-4585-4057-8f9f-e41cd678143d"
+                },
+                {
+                    "description": "Pad A4 [/DDR_A_DM0] of U2 on B.Cu",
+                    "pos": {
+                        "x": 112.436621,
+                        "y": 52.881667
+                    },
+                    "uuid": "1d33a3fa-bf8f-474d-9efc-4529e8491a19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AA1 [/DDR_A_DQ14] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.975052,
+                        "y": 44.192388
+                    },
+                    "uuid": "7bd8d9f1-ea34-4954-97e1-bf1ed018ce6c"
+                },
+                {
+                    "description": "Pad E10 [/DDR_A_DQ14] of U2 on B.Cu",
+                    "pos": {
+                        "x": 117.810632,
+                        "y": 54.29588
+                    },
+                    "uuid": "ac1359a2-2bc8-4d2d-969e-3df9c3248ab0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AA2 [/DDR_A_DQ15] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.515433,
+                        "y": 43.732769
+                    },
+                    "uuid": "df081360-4173-45e6-b446-8ddea3f73526"
+                },
+                {
+                    "description": "Pad F11 [/DDR_A_DQ15] of U2 on B.Cu",
+                    "pos": {
+                        "x": 118.871293,
+                        "y": 54.366591
+                    },
+                    "uuid": "6edcfaa0-c052-49d3-8993-ebdbed7064cf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AA4 [/DDR_A_DQS1N] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 42.81353
+                    },
+                    "uuid": "a940bc39-ca4a-451f-b404-c620f0a412f6"
+                },
+                {
+                    "description": "Pad C12 [/DDR_A_DQS1N] of U2 on B.Cu",
+                    "pos": {
+                        "x": 117.952054,
+                        "y": 56.417201
+                    },
+                    "uuid": "1e7dc3c7-6911-4d96-a3af-d77084bb6700"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AA5 [/DDR_A_DQS1P] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.136575,
+                        "y": 42.353911
+                    },
+                    "uuid": "9dfe4a47-e16b-4e3e-8063-c769b4810937"
+                },
+                {
+                    "description": "Pad B13 [/DDR_A_DQS1P] of U2 on B.Cu",
+                    "pos": {
+                        "x": 118.022764,
+                        "y": 57.477861
+                    },
+                    "uuid": "e5737102-51f2-4929-a2a1-185b94bd236e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AB1 [/DDR_A_DQ9] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.515433,
+                        "y": 44.652008
+                    },
+                    "uuid": "bf23d0c5-975c-4fe3-8bb3-ec0c05466d23"
+                },
+                {
+                    "description": "Pad C14 [/DDR_A_DQ9] of U2 on B.Cu",
+                    "pos": {
+                        "x": 119.083425,
+                        "y": 57.548572
+                    },
+                    "uuid": "23c0e338-45f1-4c66-a69e-b9e3c2350895"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AB2 [/DDR_A_DQ8] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 44.192388
+                    },
+                    "uuid": "ec10929a-69df-4e02-992f-265e58cfdeb0"
+                },
+                {
+                    "description": "Pad D15 [/DDR_A_DQ8] of U2 on B.Cu",
+                    "pos": {
+                        "x": 120.144085,
+                        "y": 57.619282
+                    },
+                    "uuid": "90a00b2d-c74a-40ac-ba22-b0db8ef91ff5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AB4 [/DDR_A_DM1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.136575,
+                        "y": 43.273149
+                    },
+                    "uuid": "ff3144c8-bf88-473f-a44c-785b7188b20d"
+                },
+                {
+                    "description": "Pad A12 [/DDR_A_DM1] of U2 on B.Cu",
+                    "pos": {
+                        "x": 116.962104,
+                        "y": 57.40715
+                    },
+                    "uuid": "8a791ebb-f802-451b-98cf-ecb4444b3446"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AC1 [/DDR_A_DQ10] of U1 on B.Cu",
+                    "pos": {
+                        "x": 105.055813,
+                        "y": 45.111627
+                    },
+                    "uuid": "366c9c0e-347a-4999-b316-bede001e9662"
+                },
+                {
+                    "description": "Pad E14 [/DDR_A_DQ10] of U2 on B.Cu",
+                    "pos": {
+                        "x": 120.073374,
+                        "y": 56.558622
+                    },
+                    "uuid": "1b3af5b2-9d75-44bc-bbac-6ce8a5fcf3ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AC2 [/DDR_A_DQ11] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.596194,
+                        "y": 44.652008
+                    },
+                    "uuid": "e28bb1d3-5eed-424e-a67d-8a8ef102bf0c"
+                },
+                {
+                    "description": "Pad D13 [/DDR_A_DQ11] of U2 on B.Cu",
+                    "pos": {
+                        "x": 119.012714,
+                        "y": 56.487911
+                    },
+                    "uuid": "72c5216c-8910-4456-873b-55abc4d0d43a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

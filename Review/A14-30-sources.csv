@@ -1,0 +1,8 @@
+document,scope,url,SHA256
+TI TPSM82822,"pinout, selection, effective capacitance and package geometry",https://www.ti.com/lit/ds/symlink/tpsm82822.pdf,e872dfc8b0894be4c2a8a5a3c29bbfd33674d4902f157ea484f19c8765ed3167
+Rockchip RK806,"VCC13, pin 39 EXTen, master strap, NLDO1/2/3 ratings",https://www.rockchip.fr/RK806%20datasheet%20V1.0.pdf,5dad10bea53275210672bd1774d83489f16768f6d38853acd5d6685161ff9081
+FriendlyELEC CM3588 Plus 2404,"pp.3 /16 /17, reference power tree and logic owner",https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000
+Vishay TNPW,"0402 part number table, 0.1%, 25 ppm/K, ED packaging",https://www.vishay.com/docs/28758/tnpw_e3.pdf,6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5
+C0603C106M8PACTU,ordering / dimensions / electrical specifications; X5R DC bias chart p2,https://search.kemet.com/component-documentation/download/specsheet/C0603C106M8PACTU,3aea4309451667a41271bc3b4bd873cdaddd20245ab873a66d5f99b838c10fee
+C0603C226M9PACTU,ordering / dimensions / electrical specifications; X5R DC bias chart p2,https://search.kemet.com/component-documentation/download/specsheet/C0603C226M9PACTU,ca4d9da484dc32648491f10ac1e4c816ea655205844f01e798c6e9ebf76a2c8a
+C0402C102J5GACTU,ordering / dimensions / electrical specifications; X5R DC bias chart p2,https://search.kemet.com/component-documentation/download/specsheet/C0402C102J5GACTU,a8514b945272a0b7707a883248e89607be4807c1bad3ee1be14ecbdf7de1ebfa

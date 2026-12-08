@@ -1,0 +1,7 @@
+part_or_bank,bias_V,typical_curve_loss_percent,typical_each_uF,each_tolerance_and_TCC_scenario_uF,quantity,bank_scenario_uF,TI_min_effective_uF
+C210+C213,3.8,51.75,4.825,3.281,2,6.562,3
+C210+C213,4.0,54.22,4.578,3.113,2,6.226,3
+C210+C213,4.2,56.38,4.362,2.966,2,5.932,3
+C211,1.08,9.44,19.923,13.548,1,13.548,5
+C211,1.1,9.64,19.879,13.518,1,13.518,5
+C211,1.12,9.94,19.813,13.473,1,13.473,5
