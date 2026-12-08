@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-11/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T05:11:06+0800</date>
+    <source>/workspace/DATUM-12/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T05:29:46+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>DATUM A14 / RK3588 memory and boot</title>
         <company/>
-        <rev>11 - PCIe PHY analog and calibration</rev>
+        <rev>12 - LPDDR5 point-of-load distribution</rev>
         <date/>
         <source>DATUM-A14-RK3588.kicad_sch</source>
         <comment number="1" value=""/>
@@ -650,6 +650,486 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>d4abb324-af9e-5965-8c40-b2e32cda407f</tstamps>
     </comp>
+    <comp ref="C60">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e603ffb1-6a1f-5795-a517-e0b69e7a125b</tstamps>
+    </comp>
+    <comp ref="C61">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abc31750-b6c1-5f61-a39c-89849557bb1c</tstamps>
+    </comp>
+    <comp ref="C62">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2790c3c-1c35-5aeb-acc0-24467bcbe145</tstamps>
+    </comp>
+    <comp ref="C63">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73d973a2-ac95-582e-b5c4-1dc05279d92f</tstamps>
+    </comp>
+    <comp ref="C64">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>074a9359-e72c-5907-b5d8-6c40f2fa1447</tstamps>
+    </comp>
+    <comp ref="C65">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf924f6a-26cd-5bfe-9a1a-e59b044e2fbd</tstamps>
+    </comp>
+    <comp ref="C66">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79959376-5896-58c4-aad3-712051306eff</tstamps>
+    </comp>
+    <comp ref="C67">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e98647d-dac0-5fd2-b1c6-040c466f259b</tstamps>
+    </comp>
+    <comp ref="C68">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55239197-aace-5c97-99e1-968c635de683</tstamps>
+    </comp>
+    <comp ref="C69">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b86fca5f-c8f0-5c36-8efe-daba256ad31d</tstamps>
+    </comp>
+    <comp ref="C70">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c92a381-23ee-505a-bc0c-5568c384cb44</tstamps>
+    </comp>
+    <comp ref="C71">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6de5815d-b01e-5a2a-9c3a-381d4135e880</tstamps>
+    </comp>
+    <comp ref="C72">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ade44f9-00b7-5d50-a5fb-3dab22188469</tstamps>
+    </comp>
+    <comp ref="C73">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>245e6bd7-080f-5b94-a2b4-cf9a8265f519</tstamps>
+    </comp>
+    <comp ref="C74">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed9a008f-d538-5ce9-89b3-0f3329c7d26d</tstamps>
+    </comp>
+    <comp ref="C80">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3f7c2ac-6fd2-527d-9667-8a9cd03625f8</tstamps>
+    </comp>
+    <comp ref="C81">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>751cfba5-b122-549a-be4e-92e368591367</tstamps>
+    </comp>
+    <comp ref="C82">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ea12664-1336-5641-8f83-c5e6e78539b5</tstamps>
+    </comp>
+    <comp ref="C83">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3beb3753-912e-57d5-9c41-aee1d23e7407</tstamps>
+    </comp>
+    <comp ref="C84">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b2f705a-1273-5ace-8f29-9eef1809ca7c</tstamps>
+    </comp>
+    <comp ref="C85">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03cf6e19-63c4-55d3-b5f6-6b77a82d22f3</tstamps>
+    </comp>
+    <comp ref="C86">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95f60d96-cf18-561e-8681-a3e09a13b863</tstamps>
+    </comp>
+    <comp ref="C87">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a42b781d-9965-5170-af10-cc3ca96985d9</tstamps>
+    </comp>
+    <comp ref="C88">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eac754f-7509-52fd-bfbd-0f75c272ebb9</tstamps>
+    </comp>
+    <comp ref="C89">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d353b533-7d71-523c-b46c-0c2287692271</tstamps>
+    </comp>
+    <comp ref="C90">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">C0603C226M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0603C226M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32bf0a05-9862-5d76-9100-5528037ebaee</tstamps>
+    </comp>
+    <comp ref="C91">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21d419b2-d089-5a8e-bea2-aa0377c32b0c</tstamps>
+    </comp>
+    <comp ref="C92">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d1dc95d-5ce8-5855-8d51-28f92a29fd18</tstamps>
+    </comp>
+    <comp ref="C93">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ed840ed-8428-51d8-a37a-5947b36c1778</tstamps>
+    </comp>
+    <comp ref="C94">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">C0402C106M9PACTU</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="MPN" value="C0402C106M9PACTU"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e6ae014-bdec-5847-a44a-1c05550017fa</tstamps>
+    </comp>
     <comp ref="J1">
       <value>TE 1-2199119-6</value>
       <footprint>DATUM-M2:TE_1-2199119-6_M-Key_H3.2</footprint>
@@ -1108,6 +1588,126 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>1ea3be6a-b626-53c2-9960-a569f0245b71</tstamps>
     </comp>
+    <comp ref="TP11">
+      <value>DDR_VDD1</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5e0149e-ded1-56fd-b413-0d9f72a3f18c</tstamps>
+    </comp>
+    <comp ref="TP12">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0aed4c67-e3a1-5666-abcd-5256bc51110f</tstamps>
+    </comp>
+    <comp ref="TP13">
+      <value>DDR_VDD2L</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d98c871-4801-54ab-9325-9abb8c4f98b3</tstamps>
+    </comp>
+    <comp ref="TP14">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96d04d55-92e8-5560-96ea-685988aa53d0</tstamps>
+    </comp>
+    <comp ref="TP15">
+      <value>DDR_VDDQ</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec1cdebc-06e1-5d1a-bd0f-dbe28602b903</tstamps>
+    </comp>
+    <comp ref="TP16">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77838335-c7a0-59ee-9e51-649121edffe2</tstamps>
+    </comp>
+    <comp ref="TP17">
+      <value>DDR_VDD2H</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c29722c4-fe33-5c4f-a80b-77901075c254</tstamps>
+    </comp>
+    <comp ref="TP18">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ScopePad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f03dfa9f-4cc5-59d0-8e03-fa8aa3d8f9b2</tstamps>
+    </comp>
     <comp ref="U1">
       <value>RK3588</value>
       <footprint>DATUM07:RK3588_FCBGA1088</footprint>
@@ -1120,7 +1720,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a 58ffd344-66ba-5584-9f60-60159c0172a2 d7a832ed-c77b-563b-be7c-bda0043af496 844ee7f7-fddc-59f2-a20c-343ad82eccc3 5b31642d-0a61-57e1-9761-680ee05c1d8b 313e182a-221f-500f-aa7d-bb47dee5cb02 c50d86d9-8bb5-54e6-852f-69d6700bb317 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
+      <tstamps>d7a832ed-c77b-563b-be7c-bda0043af496 a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a 58ffd344-66ba-5584-9f60-60159c0172a2 844ee7f7-fddc-59f2-a20c-343ad82eccc3 5b31642d-0a61-57e1-9761-680ee05c1d8b 313e182a-221f-500f-aa7d-bb47dee5cb02 c50d86d9-8bb5-54e6-852f-69d6700bb317 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
     </comp>
     <comp ref="U2">
       <value>LPDDR5 315</value>
@@ -3011,7 +3611,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-11/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-12/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
@@ -3716,6 +4316,9 @@
       <node ref="U3" pin="H1" pinfunction="RESET_N" pintype="input"/>
     </net>
     <net code="168" name="/DDR_VDD1" class="Default">
+      <node ref="C60" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C80" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U2" pin="C1" pinfunction="VDD1" pintype="power_in"/>
       <node ref="U2" pin="C15" pinfunction="VDD1" pintype="passive"/>
       <node ref="U2" pin="Y1" pinfunction="VDD1" pintype="passive"/>
@@ -3726,6 +4329,17 @@
       <node ref="U3" pin="Y15" pinfunction="VDD1" pintype="passive"/>
     </net>
     <net code="169" name="/DDR_VDD2H" class="Default">
+      <node ref="C70" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C71" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C72" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C73" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C74" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C90" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C91" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C92" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C93" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C94" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP17" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U2" pin="A7" pinfunction="VDD2H" pintype="power_in"/>
       <node ref="U2" pin="A8" pinfunction="VDD2H" pintype="passive"/>
       <node ref="U2" pin="A9" pinfunction="VDD2H" pintype="passive"/>
@@ -3850,6 +4464,15 @@
       <node ref="U3" pin="Y9" pinfunction="VDD2H" pintype="passive"/>
     </net>
     <net code="170" name="/DDR_VDD2L" class="Default">
+      <node ref="C61" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C62" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C63" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C64" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C81" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C82" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C83" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C84" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP13" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U2" pin="A10" pinfunction="VDD2L" pintype="passive"/>
       <node ref="U2" pin="A6" pinfunction="VDD2L" pintype="power_in"/>
       <node ref="U2" pin="AA10" pinfunction="VDD2L" pintype="passive"/>
@@ -3884,12 +4507,23 @@
       <node ref="U3" pin="P2" pinfunction="VDD2L" pintype="passive"/>
     </net>
     <net code="171" name="/DDR_VDDQ" class="Default">
+      <node ref="C65" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C66" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C67" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C68" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C69" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C85" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C86" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C87" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C88" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C89" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="R4" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R5" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R6" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R7" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R8" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R9" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP15" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U1" pin="K11" pinfunction="CH1_VDDQ" pintype="power_in"/>
       <node ref="U1" pin="K12" pinfunction="CH1_VDDQ" pintype="passive"/>
       <node ref="U1" pin="K13" pinfunction="CH1_VDDQ" pintype="passive"/>
@@ -4023,6 +4657,36 @@
       <node ref="C48" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C49" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C50" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C60" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C61" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C62" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C63" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C64" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C65" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C66" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C67" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C68" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C69" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C70" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C71" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C72" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C73" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C74" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C80" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C81" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C82" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C83" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C84" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C85" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C86" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C87" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C88" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C89" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C90" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C91" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C92" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C93" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C94" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="15" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="21" pinfunction="GND" pintype="passive"/>
@@ -4044,6 +4708,10 @@
       <node ref="R35" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R40" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R41" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="TP" pintype="passive"/>
+      <node ref="TP14" pin="1" pinfunction="TP" pintype="passive"/>
+      <node ref="TP16" pin="1" pinfunction="TP" pintype="passive"/>
+      <node ref="TP18" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="TP6" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="TP8" pin="1" pinfunction="TP" pintype="passive"/>
       <node ref="U1" pin="A1" pinfunction="VSS_BALLS_1" pintype="power_in"/>

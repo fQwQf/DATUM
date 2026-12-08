@@ -1,8 +1,6 @@
-Document,URL,SHA256
-Rockchip RK3588 datasheet 1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc
-"Radxa ROCK 5B v1.3 pp18,22",https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_v13_sch.pdf,6d60e5d1fcf4bc8da905c7edc24ffecbbd976b6c0921842f307e9d1b95ebc8cf
-Vishay CRCW,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b8bb6f4665730c01d2c44bf5f308aa017ebed8cda42
-C0201C104K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0201C104K9PACTU,dfcf75aaa5aa11b5720051d836c4adcdcccd1af7e9bf1a53b08a3d4bac85b075
-C0402C105K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C105K9PACTU,78ac666af3e773c8ddad8ca9c8eec1341c64c1d3085dc04a454dcbe664da2240
-C0402C475M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C475M9PACTU,fdb1c2e9909bda0bd2f93b120b8275cf38ad2a2d52d2eca90be9482ea6d39011
-KiCad 0201 3D model,https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7
+资料及版本,来源,SHA-256,用途
+Rockchip RK3588 v1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc,球位、封装宽度及高度
+FriendlyElec Plus 2404 DXF,https://wiki.friendlyelec.com/wiki/images/1/1e/CM3588_Plus_2404_DXF.zip,01d0674cd248c19c588e731e0d55e187e9e156f4154969b5f03a799a9db80952,独立焊盘、阵列姿态、相对位置
+FriendlyElec Plus 2404 SCH,https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000,页18，双片 LPDDR5 拓扑
+C0402C106M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C106M9PACTU,5401d65419bf2147a443d35b2235d2ee465acf04d332237e0375497846b05cd8,订货号、额定值及第 2 页直流偏压曲线
+C0603C226M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0603C226M9PACTU,ca4d9da484dc32648491f10ac1e4c816ea655205844f01e798c6e9ebf76a2c8a,订货号、额定值及第 2 页直流偏压曲线
