@@ -1,13 +1,19 @@
 // Y=0 at the drawer openings. Bench-fit geometry in mm.
 use <../../shared/cad/DATUM_v44_common.scad>
 use <../../shared/cad/board-mounts.scad>
-PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails]
+PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails,pads,drive_limit,drive_gauge]
+DRIVE_H=15; // [7,9.5,15]
 $fn=36;
 centres=[40.6,115.4];
 sled_width=72.15;
 module rails() {
-    for(cx=centres, side=[-1,1])
+    for(cx=centres, side=[-1,1]) {
         translate([cx+side*32-2,2.3,6.45]) cube([4,104,8.5]);
+        for(y=[12,82]) {
+            translate([cx+side*34.5-2.7,y,13.7]) cube([5.4,12,1.25]);
+            translate([cx+side*36.825-.375,y,14.9]) cube([.75,12,.75]);
+        }
+    }
 }
 module pcb_ledges() {
     for(cx=[11,145],cy=[11,145]) difference(){
@@ -78,24 +84,71 @@ module headers(){
 module board(){
     difference(){ translate([7,7,36.7]) cube([142,142,1.6]); board_drills("Cube"); }
 }
+// Drawer coordinates: Y=0 at its exposed face, connector-end datum at Y=103.60.
+// Four pins engage the SIDE holes. They flex outward while the tray is outside the case.
+pin_y=[103.60-90.60,103.60-14.00];
+drive_floor=1.05;           // nominal assembled silicone stack
+module side_pins(bores=false) {
+    for(side=[-1,1], y=pin_y)
+        translate([sled_width/2+side*35.30,y,drive_floor+3])
+            rotate([0,-90*side,0])
+                cylinder(h=bores ? 2.25 : 1.62,
+                         d1=bores ? 2.45 : 1.6,d2=bores ? 2.45 : 1.2);
+}
 module sled(){
-    // Open rear centre for SATA power and data. Both sleds are interchangeable.
     difference(){
-        cube([sled_width,103.4,6]);
-        translate([.9,1.65,.9]) cube([70.35,101,6]);
-        translate([5,101,.9]) cube([sled_width-10,4,6]);
-        translate([9,9,-.1]) cube([sled_width-18,85,1.2]);
+        union(){
+            // Original visible face and two under-drive runners.
+            cube([sled_width,1.65,6]);
+            for(side=[-1,1]) {
+                translate([sled_width/2+side*31-3,1.60,0]) cube([6,100.9,.80]);
+                for(y=pin_y) {
+                    // The beam is free along both edges; a short bridge fixes its root.
+                    dir=y<50 ? 1 : -1;
+                    translate([sled_width/2+side*33.5-2.5,y+dir*14-1.4,0])
+                        cube([5,2.8,.85]);
+                    translate([sled_width/2+side*35.48-.595,min(y,y+dir*14)-1.4,0])
+                        cube([1.19,16.8,.85]);
+                    translate([sled_width/2+side*35.66-.415,y-1.5,0])
+                        cube([.83,3.0,5.20]);
+                }
+            }
+            for(y=[4.0,53.0,99.2])
+                translate([4,y,0]) cube([sled_width-8,3.3,.80]);
+            side_pins();
+        }
+        // Adhesive-backed silicone is cut from stock sheet and seated in these pockets.
+        for(side=[-1,1],y=pin_y)
+            translate([sled_width/2+side*31-2.1,y-3.1,.65]) cube([4.2,6.2,.5]);
     }
 }
-module drawers() {
-    for(cx=centres) translate([cx-sled_width/2,.20,14.95]) sled();
+module pads(){
+    for(side=[-1,1],y=pin_y)
+        translate([sled_width/2+side*31-2,y-3,.65]) cube([4,6,drive_floor-.65]);
 }
-module drives() {
-    for(cx=centres) translate([cx-69.85/2,2.15,15.85]) cube([69.85,100.35,15]);
+module drive_body(limit=false) {
+    width=limit ? 70.10 : 70.00;
+    depth=limit ? 100.55 : 100.36;
+    difference(){
+        translate([(sled_width-width)/2,103.60-depth,drive_floor]) cube([width,depth,DRIVE_H]);
+        side_pins(true);
+    }
 }
+module in_drawers(){
+    for(cx=centres) translate([cx-sled_width/2,.20,14.95]) children();
+}
+module drawers() { in_drawers() sled(); }
+module drives() { in_drawers() drive_body(); }
 if(PART=="shell" || PART=="assembly") color("#34383c") shell();
 if(PART=="lid" || PART=="assembly") color("#3e4246") lid();
 if(PART=="sled") sled();
+if(PART=="pads" || PART=="assembly") color("#545954") in_drawers() pads();
+if(PART=="drive_limit") in_drawers() drive_body(true);
+// Open-centre gauge for drawer intake only. No SATA mating blade on the gauge.
+if(PART=="drive_gauge") difference(){
+    drive_body(true);
+    translate([9,10,0]) cube([sled_width-18,85,DRIVE_H+2]);
+}
 if(PART=="rails") rails();
 if(PART=="assembly") color("#747984") drawers();
 if(PART=="board" || PART=="assembly") color("#27755c") board();
@@ -108,7 +161,8 @@ if(PART=="ssds" || PART=="assembly") color("#48634b")
 // Two unplugged-drive service corridors. Final plug offset depends on the actual drive.
 if(PART=="sata_space")
     for(cx=centres) {
-        translate([cx-23,102.55,16.8]) cube([46,19.5,10]);
+        // 54 mm coupon at either handed offset (+/-4.80 mm); 14 mm PCB height.
+        translate([cx-31.8,103.9,15.20]) cube([63.6,18.15,14]);
         translate([cx-11,122.05,18]) cube([22,14,12]);
         translate([cx-8,128,29.9]) cube([16,8,6.8]);
     }

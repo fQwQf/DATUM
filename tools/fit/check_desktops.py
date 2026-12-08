@@ -45,7 +45,7 @@ def netcheck(work, path, board):
 
 def check(work, model):
     entry, = (ROOT/model/"cad").glob("Para*.scad")
-    names = ("shell lid sled board fan drives headers ssds sata_space latch latch_released" if model=="Cube"
+    names = ("shell lid sled board fan drives pads headers ssds sata_space latch latch_released" if model=="Cube"
              else "base hood board pack gauge cables ssd wifi").split()
     parts = {name:render(work, entry, f'PART="{name}"') for name in names}
     structural = ["shell","lid","sled","latch"] if model=="Cube" else ["base","hood"]
@@ -96,6 +96,35 @@ def check(work, model):
         for body in [*drawers,*parts["drives"].decompose()]:
             sweep = mf.Manifold.batch_hull([body,body.translate([0,-108,0])])
             clear(sweep, parts["shell"], "loaded drawer extraction")
+        # Verify the full-width and full-depth manufacturer limit, including the
+        # physical pilot bores. The hull is a conservative bound of the extraction.
+        limit = render(work, entry, 'PART="drive_limit"')
+        for height in (7,9.5,15):
+            gauge = render(work,entry,'PART="drive_gauge"',f'DRIVE_H={height}')
+            assert len(gauge.decompose()) == 1
+            assert np.allclose(np.subtract(gauge.bounding_box()[3:], gauge.bounding_box()[:3]),
+                               [70.10,100.55,height], atol=.002)
+        # Full-body interference without the mock threaded holes must occur only at
+        # the four retaining pins per drive, otherwise the drive is just loose.
+        for body in limit.decompose():
+            lo = np.array(body.bounding_box()[:3]); hi = np.array(body.bounding_box()[3:])
+            blank = mf.Manifold.cube(hi-lo).translate(lo)
+            tips = (blank ^ parts["drawers"]).decompose()
+            assert len(tips) == 4 and all(1 < tip.volume() < 4 for tip in tips)
+        for body in limit.decompose():
+            sweep = mf.Manifold.batch_hull([body,body.translate([0,-108,0])])
+            clear(sweep, parts["shell"], "maximum drive extraction")
+        for name in ("shell","board","drawers","pads","sata_space"):
+            clear(limit, parts[name], "maximum drive/"+name)
+        # Additional lateral/vertical play does not include the compliant mounting pins.
+        for dx in (-.325,.325):
+            for dz in (0,.10):
+                for body in [*drawers,*limit.decompose()]:
+                    body = body.translate([dx,0,dz])
+                    clear(mf.Manifold.batch_hull([body,body.translate([0,-108,0])]),
+                          parts["shell"], "off-centre loaded drawer extraction")
+        print("Cube: 70.10 x 100.55 x 15.00 mm disk envelopes pass full travel "
+              "at +/-0.325 mm X and +0.10 mm Z")
         cables = parts.pop("sata_space")
         for name, part in parts.items():
             clear(cables, part, "two SATA corridors/"+name)
@@ -150,7 +179,7 @@ def draw(models, dest):
     fig, axes = plt.subplots(2,1,figsize=(10,6.1),layout="constrained")
     for ax,(model,parts),x in zip(axes,models.items(),(113,70)):
         colors = {"shell":"#444d54","base":"#444d54","hood":"#56646b","lid":"#56646b",
-                  "board":"#245d48","pack":"#91bc83","drives":"#abbac7","drawers":"#a17750",
+                  "board":"#245d48","pack":"#91bc83","pads":"#66695c","drives":"#abbac7","drawers":"#a17750",
                   "fan":"#767c83","headers":"#be8052","ssds":"#5d7998","ssd":"#5d7998","wifi":"#947e9a","latch":"#9b917d"}
         for name,solid in parts.items():
             # Rotate around Y to make X the slicing axis, then plot Y versus Z.
