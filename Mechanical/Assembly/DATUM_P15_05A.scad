@@ -2,7 +2,7 @@ module service_mark(){translate([W/2,30,1.662])rotate([180,0,0])linear_extrude(h
 include <DATUM_family.scad>
 TOUCH_MOUNT_TOP = 10.64; // upper face of the pressure-pad support
 PART = "assembly"; // assembly, bottom_cover, fascia, midframe, lid, slider
-// DATUM P15 enclosure / mechanical integration revision 04. Units in mm.
+// DATUM P15 enclosure / mechanical integration revision 05A. Units in mm.
 // SHOW_CONTEXT adds visual stand-ins for purchased assemblies.
 // Set PRIVACY_ON = false to inspect the other stop.
 SHOW_CONTEXT = true;
@@ -414,7 +414,11 @@ module moving_boot(i){
 D_HOLES=[[10,12],[W-10,12],[10,104],[W-10,104],[11,224],[W-11,224]];
 module intake_pattern(){
     // Overall field 236 x 34; a central 3 mm bridge keeps the slats connected.
-    for(i=[0:58])for(y=[175,193.5])rect(56+i*(233.6/58),y,1.4,2.4,15.5,1.8,1.15);
+    for(i=[0:58])for(y=[175,193.5]){
+        near_screw=len(search(i,[9,10,28,29,30,48,49]))>0;
+        length=y>190 && near_screw ? 9.0 : 15.5;
+        rect(56+i*(233.6/58),y,.8,2.4,length,2.4,1.15);
+    }
 }
 module rear_outlets(){
     for(s=[0,1])side_transform(s)for(i=[0:6])
@@ -440,23 +444,35 @@ module board_supports(){
 module pcb_screws(){
     for(p=concat(MB_H,IO_H)){ z=p[0]<28||p[0]>320?3.35:6.35; screw(p,z-.58,3.65,2.0,.58,z<4?3.2:2.45); }
 }
+module storage_form(x,z){
+    hull(){
+        rect(x+2,104,z,24,83.5,.0001,2.0);
+        rect(x,102,z+.65-.0001,28,87.5,.0001,4.0);
+    }
+}
 module cover(){
     difference(){
-        hull(){translate([1.10,1.10,1.65])rounded_rect(W-2.20,D-2.20,.13,2.9);
-               translate([.1,.1,2.66])rounded_rect(W-.2,D-.2,.19,3.9);}
+        union(){
+            translate([1.10,1.10,1.65])rounded_rect(W-2.20,D-2.20,.13,2.9);
+            hull(){
+                translate([1.10,1.10,1.7799])rounded_rect(W-2.20,D-2.20,.0001,2.9);
+                translate([.1,.1,2.66])rounded_rect(W-.2,D-.2,.0001,3.9);
+            }
+            translate([.1,.1,2.66])rounded_rect(W-.2,D-.2,.19,3.9);
+            for(x=[88,232])storage_form(x,1.00);
+        }
+        for(x=[88,232]){storage_form(x,2.20);rect(x,102,2.849,28,87.5,.40,4.0);}
         intake_pattern();pad_housings(.10);for(p=concat(MB_H,IO_H))hole_at(p,2.4,.60,4.35);
         for(p=D_HOLES){hole_at(p,1.52,1.6,2.7);hole_at(p,1.50,.87,4.9);}
     }
-    for(p=D_HOLES)difference(){
-        hole_at(p,2.84,.47,4.75);hole_at(p,2.82,.53,3.62);hole_at(p,2.87,.34,4.1);
-    }
+
 }
 module feet(){
     for(x=[24,W-65])for(y=[10,222])
         hull(){rect(x+.26,y+.26,.45,40.48,4.68,.20,2.32);
                rect(x,y,1.67,41,5.2,.33,2.55);}
 }
-module retainers(){for(p=D_HOLES)difference(){hole_at(p,2.95,.20,4.0);hole_at(p,2.93,.25,1.96);}}
+module retainers(){for(p=D_HOLES)difference(){hole_at(p,2.85,.35,4.5);hole_at(p,2.80,.45,2.10);}}
 module star_drive(p){
     translate([p[0],p[1],1.67])linear_extrude(height=.37)
         polygon([for(i=[0:59])let(a=i*6,r=0.62+0.14*cos(6*a))[r*cos(a),r*sin(a)]]);
@@ -507,24 +523,32 @@ module battery_pack(){difference(){
 // Modules face the removable D-panel. The PCB, packages and retention heads
 // are separate solids so orientation and screwdriver access can be inspected.
 module field_parts(){
-    for(x=[91,235])difference(){rect(x,106,5.33,22,80,.80,.65);hole_at([x+11,108.8],5.2,1.2,2.45);}
+    for(x=[91,235])difference(){rect(x,106,4.01,22,80,.80,.65);hole_at([x+11,108.8],3.80,1.25,2.45);}
     difference(){rect(145,125.2,5.13,78,29.6,1.0,.9);for(x=[149,219])hole_at([x,140],5,1.35,2.4);}
     difference(){rect(121,115,5.32,22,30,.78,.65);hole_at([132,117.8],5.18,1.20,2.45);}
 }
 module service_packages(){
-    for(x=[91,235])for(y=[116,141,165])rect(x+3.1,y,4.00,15.8,15.4,1.33,.58);
+    for(x=[91,235])for(y=[116,141,165])rect(x+3.1,y,2.68,15.8,15.4,1.33,.58);
     rect(123,122,4.39,18,19,.94,.6);
     rect(152,127,3.65,64,26,1.48,.96);
 }
 // Swaged M2 insert envelope with flange on the keyboard side of the PCB.
 module module_inserts(){
+    for(x=[102,246])difference(){hole_at([x,108.8],4.81,1.34,3.55);hole_at([x,108.8],4.80,1.37,2.12);}
     for(p=MODULE_H)difference(){
         union(){hole_at(p,6.14,1.42,2.95);hole_at(p,7.55,.37,4.0);}
         hole_at(p,6.10,1.9,1.65);
     }
 }
+module storage_sockets(){
+    for(x=[91,235])difference(){
+        rect(x+.05,182.8,3.15,21.90,7.75,3.20,.30);
+        translate([x-.2,182.4,3.95])cube([22.4,3.81,.92]);
+    }
+}
 module module_screws(){
-    for(p=[[102,108.8],[246,108.8],[132,117.8]])screw(p,4.77,3.7,2.0,.55,1.8);
+    for(x=[102,246])screw([x,108.8],3.45,3.7,2.0,.55,3.12);
+    screw([132,117.8],4.77,3.7,2.0,.55,1.8);
     for(x=[149,219])screw([x,140],4.57,3.7,2,.56,1.98);
 }
 module sinks(){for(s=[0,1])side_transform(s){
@@ -574,7 +598,7 @@ module battery_guides(){
     }
 }
 module bottom_service(offset=0,release=0){translate([0,0,-offset]){cover();feet();retainers();cover_screws(release);service_mark();}}
-module layout(){color([.22,.23,.24])touch_carrier();
+module layout(){color([.17,.19,.20])storage_sockets();color([.22,.23,.24])touch_carrier();
     color([.13,.15,.17])service_packages();color([.52,.54,.55]){module_inserts();module_screws();}color([.18,.21,.22]){speakers();fan_ducts();battery_stops();battery_guides();}
     color([.19,.30,.30])battery_pack();color([.18,.33,.25]){main_pcb();io_pcbs();}
     color([.16,.18,.19])fan_pair();color([.33,.43,.35])field_parts();

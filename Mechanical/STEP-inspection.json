@@ -1,0 +1,19 @@
+{
+  "step_reimport_valid": true,
+  "solid_count": 1,
+  "size_mm": [
+    347.8,
+    237.8,
+    1.85
+  ],
+  "volume_mm3": 93108.53,
+  "mass_g_at_density_2_70": 251.39,
+  "through_bores": 6,
+  "outside_counterbores": 6,
+  "inner_clearance_pockets": 10,
+  "feet_pockets": 4,
+  "intake_slots": 118,
+  "ssd_recess_depth_mm": 0.65,
+  "ssd_nominal_component_clearance_mm": 0.48,
+  "nominal_desk_clearance_under_pads_mm": 0.55
+}

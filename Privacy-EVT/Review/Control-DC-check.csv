@@ -1,0 +1,7 @@
+contact_state,EC_condition,HW_EN_V_ideal_DC,EC_SENSE_V_ideal_DC
+normal,pulled_high,3.2673,0.0
+normal,driven_low,3.2673,0.0
+privacy,pulled_high,0.0,1.8
+privacy,driven_low,0.0,0.0
+detached,pulled_high,0.0,1.8
+detached,driven_low,0.0,0.0

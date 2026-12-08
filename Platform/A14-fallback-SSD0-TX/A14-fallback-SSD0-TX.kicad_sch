@@ -1,0 +1,139 @@
+(kicad_sch(version 20250114)(generator eeschema)(uuid 6561a1ed-9182-552c-9c1c-027fcf3beb2f)(paper "A4")(title_block(title "A14 fallback / PCIe TX AC coupling for SSD0")(rev "05A"))(lib_symbols (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(text "A14  /  RK3588   -   SSD0 host transmit path"(at 24 24 0)(effects(font(size 2.5 2.5))(justify left))(uuid e160dcd6-56e1-5dcd-9786-9a8b090041fd))(text "Host BGA ball"(at 24 33 0)(effects(font(size 1.5 1.5))(justify left))(uuid 1fde6f0a-6629-5fb1-9c9e-dc734a14317e))(text "Series AC coupling"(at 98 33 0)(effects(font(size 1.5 1.5))(justify left))(uuid 5ff4243e-f1a6-5db9-8fb8-25e7673a8acb))(text "M-key contact"(at 209 33 0)(effects(font(size 1.5 1.5))(justify left))(uuid c7a5bced-a20d-5fa0-9032-8ba9ddc6a605))(symbol(lib_id "Device:C")(at 111.76 45.72 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid e249ea2e-67dd-5b93-ba6d-25724691ecbe)(property "Reference" "C1" (at 111.76 41.72 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 48.72 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 45.72 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C1")(unit 1)))))(text "D32"(at 24 46.22 0)(effects(font(size 1.35 1.35))(justify left))(uuid d1ac9516-0b30-55b4-9777-c82ff81178f1))(text "Pin 49"(at 213 46.22 0)(effects(font(size 1.35 1.35))(justify left))(uuid ad656aeb-31ee-5c0d-93c0-e264f463b654))(wire(pts(xy 58.42 45.72)(xy 107.95 45.72))(stroke(width 0)(type default))(uuid 3d39fbfd-6c92-58e0-9746-8220877084a0))(hierarchical_label "PCIE30_PORT0_TX0P" (shape input)(at 58.42 45.72 180)(effects(font(size 1.05 1.05))(justify right))(uuid 31a15af4-ee42-5bbe-9bdb-2b49d647bb16))(wire(pts(xy 166.37 45.72)(xy 115.57 45.72))(stroke(width 0)(type default))(uuid a365dc75-e73f-500c-90b0-5f402f7e1e0d))(hierarchical_label "MKEY_PETp0_PIN49" (shape output)(at 166.37 45.72 0)(effects(font(size 1.05 1.05))(justify left))(uuid 3e5d926b-2b27-5de8-91a1-d1cedc136dd1))(symbol(lib_id "Device:C")(at 111.76 58.42 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 8478531d-1314-52dd-a0bb-02562386042e)(property "Reference" "C2" (at 111.76 54.42 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 61.42 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 58.42 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C2")(unit 1)))))(text "D33"(at 24 58.92 0)(effects(font(size 1.35 1.35))(justify left))(uuid ac71d0ea-7447-54ec-a57d-844cf1a35e87))(text "Pin 47"(at 213 58.92 0)(effects(font(size 1.35 1.35))(justify left))(uuid 928d20ba-87f8-587f-ad81-2cc52ccadf3b))(wire(pts(xy 58.42 58.42)(xy 107.95 58.42))(stroke(width 0)(type default))(uuid 4626fc13-b4ea-5c5a-9603-a28cde99c705))(hierarchical_label "PCIE30_PORT0_TX0N" (shape input)(at 58.42 58.42 180)(effects(font(size 1.05 1.05))(justify right))(uuid 16caec5d-a55f-549a-84da-0e8ef8070873))(wire(pts(xy 166.37 58.42)(xy 115.57 58.42))(stroke(width 0)(type default))(uuid 4dcd8d7a-1b36-5ae1-90e1-61b68b3aa2af))(hierarchical_label "MKEY_PETn0_PIN47" (shape output)(at 166.37 58.42 0)(effects(font(size 1.05 1.05))(justify left))(uuid 15873a87-5686-5fd4-a6ac-430dab8f7ba2))(symbol(lib_id "Device:C")(at 111.76 71.12 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid f593e606-a42a-57b3-9df5-64b62ae79471)(property "Reference" "C3" (at 111.76 67.12 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 74.12 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 71.12 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C3")(unit 1)))))(text "C33"(at 24 71.62 0)(effects(font(size 1.35 1.35))(justify left))(uuid 5705c80c-8ff1-53ac-b6dc-ac593156f5b6))(text "Pin 37"(at 213 71.62 0)(effects(font(size 1.35 1.35))(justify left))(uuid 2c6581c8-1def-5541-a768-b58964645093))(wire(pts(xy 58.42 71.12)(xy 107.95 71.12))(stroke(width 0)(type default))(uuid 5f8271bf-3276-5379-8481-a6a893d075d9))(hierarchical_label "PCIE30_PORT0_TX1P" (shape input)(at 58.42 71.12 180)(effects(font(size 1.05 1.05))(justify right))(uuid 130f330d-1c7c-5957-8413-387b7a05e66c))(wire(pts(xy 166.37 71.12)(xy 115.57 71.12))(stroke(width 0)(type default))(uuid a891b60d-ecb4-58e0-8c95-8926599ff2af))(hierarchical_label "MKEY_PETp1_PIN37" (shape output)(at 166.37 71.12 0)(effects(font(size 1.05 1.05))(justify left))(uuid 941a2d27-6ade-544c-b4ef-e26689b133a0))(symbol(lib_id "Device:C")(at 111.76 83.82 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 7b82af30-b5bd-5f22-9dfb-98120fc3acfa)(property "Reference" "C4" (at 111.76 79.82 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 86.82 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 83.82 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C4")(unit 1)))))(text "C34"(at 24 84.32 0)(effects(font(size 1.35 1.35))(justify left))(uuid a9267e0a-40c4-5d92-a434-5e451ec1aa3e))(text "Pin 35"(at 213 84.32 0)(effects(font(size 1.35 1.35))(justify left))(uuid eed48508-71df-5c53-aafc-a3f39f5ab5e5))(wire(pts(xy 58.42 83.82)(xy 107.95 83.82))(stroke(width 0)(type default))(uuid 8f0c02fa-7a81-598f-b019-b84d6448866e))(hierarchical_label "PCIE30_PORT0_TX1N" (shape input)(at 58.42 83.82 180)(effects(font(size 1.05 1.05))(justify right))(uuid a7040fa6-f1d6-5de8-b1eb-56f35203ee01))(wire(pts(xy 166.37 83.82)(xy 115.57 83.82))(stroke(width 0)(type default))(uuid bdb9210d-4cbc-5c64-9e5f-2d39a0a42e20))(hierarchical_label "MKEY_PETn1_PIN35" (shape output)(at 166.37 83.82 0)(effects(font(size 1.05 1.05))(justify left))(uuid 6299c9f3-5a08-5e83-9340-6b9db85f4826))(symbol(lib_id "Device:C")(at 111.76 96.52 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 93711f72-ad06-5339-b86e-704f7601ddd7)(property "Reference" "C5" (at 111.76 92.52 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 99.52 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 96.52 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C5")(unit 1)))))(text "B30"(at 24 97.02 0)(effects(font(size 1.35 1.35))(justify left))(uuid 17dcd825-9101-509c-8738-c1852193970b))(text "Pin 25"(at 213 97.02 0)(effects(font(size 1.35 1.35))(justify left))(uuid 6b63cb48-35cd-597e-a83d-20eb40c65ae8))(wire(pts(xy 58.42 96.52)(xy 107.95 96.52))(stroke(width 0)(type default))(uuid 387d2c39-9c0f-5102-aad2-de609b0da804))(hierarchical_label "PCIE30_PORT1_TX0P" (shape input)(at 58.42 96.52 180)(effects(font(size 1.05 1.05))(justify right))(uuid 1f111407-766e-513f-9ac1-e73f5d92c257))(wire(pts(xy 166.37 96.52)(xy 115.57 96.52))(stroke(width 0)(type default))(uuid 8c87bc5a-4ed2-5b6f-85b5-890628e6865e))(hierarchical_label "MKEY_PETp2_PIN25" (shape output)(at 166.37 96.52 0)(effects(font(size 1.05 1.05))(justify left))(uuid c428f072-db95-55b8-8469-b82ac3034637))(symbol(lib_id "Device:C")(at 111.76 109.22 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 50d582f3-f0bd-5a3f-b014-d717978b7a7d)(property "Reference" "C6" (at 111.76 105.22 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 112.22 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 109.22 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C6")(unit 1)))))(text "A30"(at 24 109.72 0)(effects(font(size 1.35 1.35))(justify left))(uuid 542321a4-ef44-5a22-8472-ca36d77c696a))(text "Pin 23"(at 213 109.72 0)(effects(font(size 1.35 1.35))(justify left))(uuid e0e387c5-eb68-5007-9883-68f90956d37f))(wire(pts(xy 58.42 109.22)(xy 107.95 109.22))(stroke(width 0)(type default))(uuid 1a7c1f73-f575-52b4-b2c0-d1b8f7785503))(hierarchical_label "PCIE30_PORT1_TX0N" (shape input)(at 58.42 109.22 180)(effects(font(size 1.05 1.05))(justify right))(uuid 8636e1fd-63ba-5042-94c1-a23544e9350c))(wire(pts(xy 166.37 109.22)(xy 115.57 109.22))(stroke(width 0)(type default))(uuid 8c7bb015-814d-5cac-ae2b-f836a38f7ed1))(hierarchical_label "MKEY_PETn2_PIN23" (shape output)(at 166.37 109.22 0)(effects(font(size 1.05 1.05))(justify left))(uuid e6c9b0b0-ee61-51fe-a09f-13e8370c122e))(symbol(lib_id "Device:C")(at 111.76 121.92 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 8256b268-4abe-56f4-ba83-2773c53e70b9)(property "Reference" "C7" (at 111.76 117.92 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 124.92 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 121.92 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C7")(unit 1)))))(text "C29"(at 24 122.42 0)(effects(font(size 1.35 1.35))(justify left))(uuid 7a10ff75-ec72-55ea-b83b-081ab1c8e22d))(text "Pin 13"(at 213 122.42 0)(effects(font(size 1.35 1.35))(justify left))(uuid fdcc339d-edec-5c44-8cc2-c34c951267d9))(wire(pts(xy 58.42 121.92)(xy 107.95 121.92))(stroke(width 0)(type default))(uuid 6bafb9f1-7d4e-5fca-89be-2b84cc47951e))(hierarchical_label "PCIE30_PORT1_TX1P" (shape input)(at 58.42 121.92 180)(effects(font(size 1.05 1.05))(justify right))(uuid 4e90be72-2ff9-5ea1-8428-f631fb02caa8))(wire(pts(xy 166.37 121.92)(xy 115.57 121.92))(stroke(width 0)(type default))(uuid c93f24aa-b22f-58ec-b092-99a0ec536ee4))(hierarchical_label "MKEY_PETp3_PIN13" (shape output)(at 166.37 121.92 0)(effects(font(size 1.05 1.05))(justify left))(uuid 54836882-4eba-5680-8658-aa1aa0025170))(symbol(lib_id "Device:C")(at 111.76 134.62 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 0c884dfd-a712-5f65-b6a0-3f1c08304610)(property "Reference" "C8" (at 111.76 130.62 90)(effects(font(size 1.05 1.05))))(property "Value" "220nF" (at 111.76 137.62 90)(effects(font(size 1.05 1.05))))(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 111.76 134.62 90)(effects(font(size 1.05 1.05))(hide yes)))(instances(project "A14-fallback-SSD0-TX"(path "/6561a1ed-9182-552c-9c1c-027fcf3beb2f"(reference "C8")(unit 1)))))(text "B29"(at 24 135.12 0)(effects(font(size 1.35 1.35))(justify left))(uuid a106e7a8-dc1a-5ae9-bb58-d207855bda12))(text "Pin 11"(at 213 135.12 0)(effects(font(size 1.35 1.35))(justify left))(uuid 3c4a0291-e49e-55c5-89b9-0a5e4dee90f7))(wire(pts(xy 58.42 134.62)(xy 107.95 134.62))(stroke(width 0)(type default))(uuid ee53ea6f-a5a6-5c36-ba59-2698243d25f5))(hierarchical_label "PCIE30_PORT1_TX1N" (shape input)(at 58.42 134.62 180)(effects(font(size 1.05 1.05))(justify right))(uuid 443d0d56-987f-5202-abe8-bf4760baca41))(wire(pts(xy 166.37 134.62)(xy 115.57 134.62))(stroke(width 0)(type default))(uuid ba5a9d92-c795-5dce-93b2-d7f9ec0ae5f4))(hierarchical_label "MKEY_PETn3_PIN11" (shape output)(at 166.37 134.62 0)(effects(font(size 1.05 1.05))(justify left))(uuid 64c77e26-c3c9-5306-9987-3da20b29cc88))(text "Reusable sheet for eight host TX conductors. Host RX pairs are direct per the cross-reference CSV."(at 24 155 0)(effects(font(size 1.27 1.27))(justify left))(uuid 62c75959-1eb3-5352-bb30-bf1b7a2d1ce8))(text "Keep both members matched. Place capacitors on the host side and verify the launch against the final stackup."(at 24 163 0)(effects(font(size 1.27 1.27))(justify left))(uuid 5c2265e2-9369-501d-80b2-49a11acc2a72))(sheet_instances(path "/"(page "1")))(embedded_fonts no))

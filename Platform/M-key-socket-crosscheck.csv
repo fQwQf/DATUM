@@ -1,0 +1,33 @@
+platform,SoC_pin,SoC_ball,SoC_direction,M_key_signal,M_key_contact,AC_coupling_in_reference,socket_sheet / SoC_sheet
+RK3588,PCIE30_PORT0_RX0N,G34,IN,PERn0,41,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT0_RX0P,G33,IN,PERp0,43,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT0_RX1N,F33,IN,PERn1,29,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT0_RX1P,F32,IN,PERp1,31,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT0_TX0N,D33,OUT,PETn0,47,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT0_TX0P,D32,OUT,PETp0,49,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT0_TX1N,C34,OUT,PETn1,35,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT0_TX1P,C33,OUT,PETp1,37,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT1_RX0N,A32,IN,PERn2,17,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT1_RX0P,B32,IN,PERp2,19,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT1_RX1N,B31,IN,PERn3,5,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT1_RX1P,C31,IN,PERp3,7,none on host RX in reference,7 / 18
+RK3588,PCIE30_PORT1_TX0N,A30,OUT,PETn2,23,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT1_TX0P,B30,OUT,PETp2,25,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT1_TX1N,B29,OUT,PETn3,11,220 nF per line on host TX,7 / 18
+RK3588,PCIE30_PORT1_TX1P,C29,OUT,PETp3,13,220 nF per line on host TX,7 / 18
+CD8180/P1,PCIE1_RX0_N,BP17,IN,PERn0,41,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX0_P,BN17,IN,PERp0,43,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX1_N,BP16,IN,PERn1,29,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX1_P,BN16,IN,PERp1,31,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX2_N,BP14,IN,PERn2,17,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX2_P,BN14,IN,PERp2,19,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX3_N,BP13,IN,PERn3,5,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_RX3_P,BN13,IN,PERp3,7,none on host RX in reference,18 / 4
+CD8180/P1,PCIE1_TX0_N,BH19,OUT,PETn0,47,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX0_P,BG19,OUT,PETp0,49,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX1_N,BL19,OUT,PETn1,35,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX1_P,BK19,OUT,PETp1,37,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX2_N,BH17,OUT,PETn2,23,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX2_P,BG17,OUT,PETp2,25,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX3_N,BL17,OUT,PETn3,11,220 nF per line on host TX,18 / 4
+CD8180/P1,PCIE1_TX3_P,BK17,OUT,PETp3,13,220 nF per line on host TX,18 / 4

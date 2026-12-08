@@ -1,0 +1,6 @@
+PAIR ('release', 'cover_bosses') samples 22 from 0 to 21
+PAIR ('control-lock', 'locked') samples 24 from 0.25 to 6.0
+EXTRACTION FINISHED
+Blender 4.3.2
+
+Blender quit

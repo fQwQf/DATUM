@@ -1,0 +1,8 @@
+References,Qty,Manufacturer,Orderable part,Value,Assembly
+U1 U2,2,Texas Instruments,TPS22919DCKR,Dual independent power channels / SC70-6,Top SMT
+SW1,1,C&K / Littelfuse,JS202011JCQN,DPDT top-actuated / J bend,Top SMT
+C1 C3,2,Murata,GRM188R71A105KA61D,1 uF 10 V X7R 0603,Top SMT
+C2 C4,2,Murata,GRM188R71H104KA93D,100 nF 50 V X7R 0603,Top SMT
+R1,1,Yageo,RC0603FR-071KL,1 kohm 1 percent 0603,Top SMT
+R2,1,Yageo,RC0603FR-07100KL,100 kohm 1 percent 0603,Top SMT
+J1 J2 J3 J4 J5,5,Samtec,TSW-102-07-G-S,2.54 mm single-row 2-position vertical header,Top through-hole after reflow
