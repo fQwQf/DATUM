@@ -1,6 +1,29 @@
-# DATUM A14 / P15
+# Para 开源硬件计算机家族（v45）
 
-两款现代工具型、可维修、开源架构笔记本的 CAD、PCB、文档与试制资料。当前架构已由 `v33` 升级至 **`v44`（外观与平台定型基线）**。接手开发前请先阅读 [项目交接与待办](项目交接.md) 及 [v44 架构与外观定型决定](docs/v44-架构与外观定型决定.md)。
+> **设计哲学**：继承经典工程工具机的实用主义、可维修性与用户完全控制权（Linux / 标准 UEFI 透明、模块化易拆、长生命周期），摒弃一切怀旧噱头与溢价装饰。
+> **品牌状态**：当前暂定名 **Para**（正式商业商标命名待后续审定）。
+
+## 四机型产品矩阵
+
+| 机型 | 代号 / 目录 | 核心平台 | 形态与关键特征 |
+| :--- | :--- | :--- | :--- |
+| **Para Book Lite** | `A14/` | Rockchip RK3588（无风扇 6–8 W） | 14.0" 3:2 微楔形纯静音本，32 GB LPDDR5，72 Wh 矩形快拆电池目标 |
+| **Para Book** | `P15/` | 此芯 P1 / CD8180（28 W + UEFI） | 15.6" 16:10 全能开发本，LPCAMM2 64 GB，双 M.2，320 mm 工程键盘，94 Wh |
+| **Para Cube** | `Cube/` | 此芯 P1 / CD8180（28 W + UEFI） | `156×156×68 mm` 磁吸免工具 4× NVMe + 双 2.5" SATA3 混合 NAS + 开源 BMC/KVM |
+| **Para Box** | `Box/` | Rockchip RK3572（1 W 典型 / 3.5 W 峰值） | `118×82×18 mm` 纯平无鳍口袋工程盒，2.5 kV 隔离总线 + 15 Wh UPS（目标 0 ms、7–12 h） |
+
+## 工程入口
+
+| 机型 | 机械 CAD | PCB | 参考图与设计记录 |
+|---|---|---|---|
+| Book Lite · A14 | [现货总装](A14/cad/A14-stock-retail.scad) · [71.61 Wh 前移试排](A14/cad/A14-lemur-fit.scad) | [短板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [RK3588 详细工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [试排截面](docs/engineering/a14-lemur-fit.png) · [现货与分区厚度证据](docs/engineering/a14-lemur-fit.md) |
+| Book · P15 | [整机 CAD](P15/cad/DATUM_P15_v44_CD8180.scad) | [主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) | [笔记本定型外观](docs/images/DATUM_v43_Final_Exterior_CAD.png) |
+| Cube v1.1 | [机壳](Cube/cad/Para_Cube_v1.1.scad) | [CD8180 主板定位](Cube/pcb/Para_Cube_v1.1_CD8180_Mainboard.kicad_pcb) | [CAD 图](docs/images/Para_Cube_Box_v1.2_CAD_Render.png) · [BOM 与电源树](Cube/BOM_PowerTree.md) |
+| Box v1.2 | [机壳](Box/cad/Para_Box_v1.2_RK3572.scad) | [RK3572 主板定位](Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) | [PCB 蓝图](docs/images/Para_Cube_Box_v1.2_PCB_Blueprint.png) · [BOM 与电源树](Box/BOM_PowerTree.md) |
+
+Cube 和 Box 随包提供了外壳 CAD 与器件定位板，电气连接、样机性能和单件采购成本仍待验证。架构文档的 BOM 采用 1,000 台目标口径。[v45 家族架构](docs/v45-Para四机型家族架构与BOM电源树.md) · [Cube / Box 规格书 PDF](docs/Para_Cube_Box_v1.2_Design_Specification.pdf) · [项目交接与核验](项目交接.md)
+
+## 两款笔记本的开发基线
 
 **A14 现货电池开发**　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [71.61 Wh 包前移试排与截面](docs/engineering/a14-lemur-fit.md)
 
@@ -25,7 +48,7 @@
 
 ## 工程文档与历史追溯
 
-- **最新架构与外观定型**：[docs/v44-架构与外观定型决定.md](docs/v44-架构与外观定型决定.md)
+- **笔记本 v44 架构与外观定型**：[docs/v44-架构与外观定型决定.md](docs/v44-架构与外观定型决定.md)
 - **项目交接与下一步清单**：[项目交接.md](项目交接.md)
 - **v33 阶段电气记录**：[docs/重大设计决定.md](docs/重大设计决定.md)
 - **历史版本与旧版复现**：[docs/历史版本.md](docs/历史版本.md)
