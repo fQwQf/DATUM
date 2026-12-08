@@ -2,9 +2,9 @@
 
 两款现代工具型、可维修、开源架构笔记本的 CAD、PCB、文档与试制资料。当前架构已由 `v33` 升级至 **`v44`（外观与平台定型基线）**。接手开发前请先阅读 [项目交接与待办](项目交接.md) 及 [v44 架构与外观定型决定](docs/v44-架构与外观定型决定.md)。
 
-**A14 高容量开发**　[分区电池、容量与成本比较](docs/engineering/a14-zoned.md) · [楔形 / 平底 CAD](A14/cad/A14-zoned.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb)
+**A14 现货电池开发**　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb)
 
-**内部开发进度**　[两款内部布局、空间核算与采购依据](docs/engineering/internal-development.md) · [可调成本工作簿](docs/engineering/cost-model.xlsx)
+**内部开发记录**　[两款内部布局与历史量产预算](docs/engineering/internal-development.md) · [5,000 台历史成本情景](docs/engineering/cost-model.xlsx)
 
 | | A14 · 14 英寸超薄无风扇版 | P15 · 15.6 英寸全能工作站版 |
 |---|---|---|
@@ -13,10 +13,10 @@
 | **散热方案** | **纯无风扇**（1.0 mm 均热板直连全金属机身） | **28W 低噪主动风冷**（轻载停转，满载低沉静音） |
 | **三围与形态** | `308 × 218 mm`，微楔形（后 `11.8` → 前 `10.4 mm`，前缘视觉 `3.9 mm`） | `348 × 238 × 16.8 mm`（底座 `12.0` + 顶盖 `4.8 mm`） |
 | **外壳与锚点** | 曜石石墨 `#23262A` 一体全金属 · 内嵌下沉无缝转轴 · A 面位置 A 双线基准标 | 同家族曜石石墨一体金属 · 内嵌无缝转轴 · `320 mm` 扩展右侧工程导航键列 |
-| **存储与电池** | 单 M.2 2280 · [40.53 Wh 在售包试装与余量](docs/engineering/a14-battery.md) · 量产目标 72 Wh | LPCAMM2 + 双 M.2 2280 + **94 Wh** 电池（v44 架构目标 86.0%） |
+| **存储与电池** | 单 M.2 2280 · [现货试装 44.66 / 55.44 Wh](docs/engineering/a14-stock-retail.md) · 搜索目标 72 Wh | LPCAMM2 + 双 M.2 2280 + **94 Wh** 电池（v44 架构目标 86.0%） |
 | **射频天线** | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线与双托座） | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线） |
-| **v44 结构源** | [A14 v44 OpenSCAD](A14/cad/DATUM_A14_v44_Fanless.scad) · [v33 归档总装](A14/cad/assembly.scad) | [P15 v44 OpenSCAD](P15/cad/DATUM_P15_v44_CD8180.scad) · [v33 归档总装](P15/cad/assembly.scad) |
-| **v44 电路源** | [A14 v44 主板定位](A14/pcb/DATUM_A14_v44_RK3588_Fanless.kicad_pcb) · [v33 RK3588 主工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [P15 v44 主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [CD8180 屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) |
+| **v44 结构源** | [现货开发总装](A14/cad/A14-stock-retail.scad) · [v44 原板 / X12 对照](A14/cad/DATUM_A14_v44_Fanless.scad) · [v33 归档总装](A14/cad/assembly.scad) | [P15 v44 OpenSCAD](P15/cad/DATUM_P15_v44_CD8180.scad) · [v33 归档总装](P15/cad/assembly.scad) |
+| **v44 电路源** | [现货试装短板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [v44 原板定位](A14/pcb/DATUM_A14_v44_RK3588_Fanless.kicad_pcb) · [v33 RK3588 主工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [P15 v44 主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [CD8180 屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) |
 
 ## 外观与内部布局预览（v44）
 
