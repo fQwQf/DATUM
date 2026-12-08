@@ -4,6 +4,8 @@ Cube 两只 15 mm 希捷机械盘同时起转时，盘侧 +5 V 需要承担最�
 
 ![从实际 KiCad PCB 渲染的台架板。左侧为公共电源和两组使能排针，右侧为两个独立的盘侧输出。](cube-sata-power.png)
 
+**整机集成进展。** 现板已加宽两仓正极铜线。20 V 上游已建立独立 KiCad 原理图；将上游误差与实际线束一起计入，现台架开关在高温筛算中可能跌出盘端工作区。正式背板选择低阻型另行设计。[全链路预算、采购和首件判定](cube-spinup.md)
+
 ## 为什么要控制上电斜率
 
 希捷 BarraCuda 15 mm 盘手册要求盘端电压 4.75–5.25 V、允许上升时间 1–100 ms，并规定 0–30 MHz 范围内纹波最高 100 mV 峰峰值。每盘选一颗 TI TPS259620DDAR。两路 EN 各有默认下拉，可分别起动、同时起动或单路关断。故障引脚各自以 10 kΩ 上拉至板端输入电压，供示波器读取。导入主板时需另行匹配 3.3 V 管理接口。[希捷手册第 2.8 节](https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100804767j.pdf) · [TI TPS2596 数据手册](https://www.ti.com/lit/ds/symlink/tps2596.pdf)
