@@ -1,4 +1,4 @@
-net,KiCad_unconnected_items
+net,unconnected_items
 /BOOT_CLK,1
 /BOOT_CS_N,1
 /BOOT_IO0,1
@@ -153,13 +153,8 @@ net,KiCad_unconnected_items
 /DDR_D_WCK0P,1
 /DDR_D_WCK1N,1
 /DDR_D_WCK1P,1
-/DDR_RESET_N,2
 /HOST_1V8_S0,1
 /HOST_3V3_S0,1
-/HOST_ZQ_A,1
-/HOST_ZQ_B,1
-/HOST_ZQ_C,1
-/HOST_ZQ_D,1
 /PHY_DIGITAL,7
 /PHY_MIF,3
 /PHY_PLL_1V8,1
@@ -168,5 +163,3 @@ net,KiCad_unconnected_items
 /PHY_VDDQ_CKE,1
 /SSD_CLKREQ_N,1
 /SSD_WAKE_N,1
-/U2_ZQ,1
-/U3_ZQ,1

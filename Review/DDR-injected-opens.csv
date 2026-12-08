@@ -1,5 +1,0 @@
-removed_probe_via,net,baseline_unconnected,fault_unconnected,open_markers_on_target_net
-TP11.1,/DDR_VDD1,180,181,1
-TP13.1,/DDR_VDD2L,180,181,1
-TP15.1,/DDR_VDDQ,180,181,1
-TP17.1,/DDR_VDD2H,180,181,1

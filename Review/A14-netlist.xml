@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-12/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T05:29:46+0800</date>
+    <source>/workspace/DATUM-13/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T05:46:36+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>DATUM A14 / RK3588 memory and boot</title>
         <company/>
-        <rev>12 - LPDDR5 point-of-load distribution</rev>
+        <rev>13 - LPDDR5 point-of-load and ZQ calibration</rev>
         <date/>
         <source>DATUM-A14-RK3588.kicad_sch</source>
         <comment number="1" value=""/>
@@ -1190,11 +1190,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1204,11 +1206,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1218,11 +1222,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1232,11 +1238,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1246,11 +1254,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1260,11 +1270,13 @@
       <value>240R 1%</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">CRCW0402240RFKED</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="MPN" value="CRCW0402240RFKED"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -3611,7 +3623,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-12/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-13/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>

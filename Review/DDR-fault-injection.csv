@@ -1,0 +1,10 @@
+part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
+U2,H15,/U2_ZQ,surface trace,172,173,1
+U3,H15,/U3_ZQ,surface trace,172,173,1
+U1,W8,/HOST_ZQ_A,via,172,173,1
+U1,H7,/HOST_ZQ_B,via,172,173,1
+U1,G8,/HOST_ZQ_C,via,172,173,1
+U1,F18,/HOST_ZQ_D,via,172,173,1
+U1,T4,/DDR_RESET_N,via,172,173,1
+U2,H1,/DDR_RESET_N,via,172,173,1
+U3,H1,/DDR_RESET_N,via,172,173,1
