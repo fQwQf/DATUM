@@ -1,0 +1,8 @@
+reference,scope,location,sha256
+Radxa Orion O6 v1.20,"p6 DP2 ball map, p16 CON1 coupling and controls",https://dl.radxa.com/orion/o6/hw/radxa_orion_o6_v1.20_schematic.pdf,da6672932f38f3392c71ea98886564d2c4f578032bf042173a8448827f38565f
+Orion O6 assembly DXF,placement outline only at U; no BGA land field shown,https://dl.radxa.com/orion/o6/hw/,23f03a25990b43655aea64663635a434bd46bee70a8d84aaf47592e8c088e249
+CABLINE VS 20455,"candidate receptacle dimensions, pad registration",https://www.i-pex.com/product/cabline-vs,55e12379b29ca58642a4e8fa2a66715343f26e526d641bdd17cd4468c57ca417
+CABLINE VS 20453,candidate cable end and mating envelope,https://www.i-pex.com/product/cabline-vs,6dcb8ab9d04ab0aff84c03954beadd60df1bb231859121b8e52f4a927ba9caf1
+Dell XPS 15 9500,Table 17: 15.6-inch 16:10 active dimensions and 60 Hz options,https://dl.dell.com/topicspdf/xps-15-9500-laptop_users-guide_en-us.pdf,a057f2172f89fba4edb9e44749fec0c2df0bcc8db65f9950741f6b3cb029e584
+TUXEDO InfinityBook Pro 15 Gen9 AMD,BOE NE153QDM-NZ1: 15.3-inch QHD+ 240/60 Hz matte,https://www.tuxedocomputers.com/en/TUXEDO-InfinityBook-Pro-15-Gen9-AMD.tuxedo,f6ddb5b5cc4b69123b9ecfe4557e4fef7561a4490b800143a1d385dce2a983b0
+TI SN74LVC1G17 Rev Y,"pinout, electrical conditions and orderable DCKR",https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,b1c2be84689e790f5063164b7ecae3dacf1e66584ec54912b05d3e791158c08f

@@ -1,0 +1,568 @@
+lane,motion,distance_mm,obstacles_checked,total_overlap_mm3,overlap_parts,min_gap_capped_at_1mm
+0,wired base lead down,0.0,29,0,,0.24959
+0,wired base lead down,0.15,29,0,,0.39959
+0,wired base lead down,0.3,29,0,,0.40582
+0,wired base lead down,0.45,29,0,,0.33761
+0,wired base lead down,0.6,29,0,,0.28079
+0,wired base lead down,0.75,29,0,,0.25727
+0,wired base lead down,0.9,29,0,,0.23415
+0,wired base lead down,1.05,29,0,,0.21083
+0,wired base lead down,1.2,29,0,,0.20277
+0,wired base lead down,1.35,29,0,,0.20295
+0,wired base lead down,1.5,29,0,,0.20312
+0,wired base lead down,1.65,29,0,,0.20329
+0,wired base lead down,1.8,29,0,,0.20393
+0,wired base lead down,1.95,29,0,,0.2041
+0,wired base lead down,2.1,29,0,,0.21473
+0,wired base lead down,2.25,29,0,,0.238
+0,wired base lead down,2.4,29,0,,0.26128
+0,wired base lead down,2.55,29,0,,0.28533
+0,wired base lead down,2.7,29,0,,0.34507
+0,wired base lead down,2.85,29,0,,0.41301
+0,wired base lead down,3.0,29,0,,0.48094
+0,wired base lead down,3.15,29,0,,0.54888
+0,wired base lead down,3.3,29,0,,0.63077
+0,wired base lead down,3.45,29,0,,0.71162
+0,wired base lead down,3.6,29,0,,0.64352
+0,wired base lead down,3.75,29,0,,0.57542
+0,wired base lead down,3.9,29,0,,0.50732
+0,wired base lead down,4.05,29,0,,0.44487
+0,wired base lead down,4.2,29,0,,0.41609
+0,wired base lead down,4.35,29,0,,0.39262
+0,wired base lead down,4.5,29,0,,0.36915
+0,wired base lead down,4.65,29,0,,0.34999
+0,wired base lead down,4.8,29,0,,0.34999
+0,wired base lead down,4.95,29,0,,0.34999
+0,wired base lead down,5.1,29,0,,0.34999
+0,wired base lead down,5.25,29,0,,0.34999
+0,wired base lead down,5.4,29,0,,0.34999
+0,wired base lead down,5.55,29,0,,0.34999
+0,wired base lead down,5.7,29,0,,0.34999
+0,wired base lead down,5.85,29,0,,0.34999
+0,wired base lead down,6.0,29,0,,0.34999
+0,wired base lead down,6.15,29,0,,0.34999
+0,wired base lead down,6.3,29,0,,0.34999
+0,wired base lead down,6.45,29,0,,0.34999
+0,wired base lead down,6.6,29,0,,0.34999
+0,wired base lead down,6.75,29,0,,0.34999
+0,wired base lead down,6.9,29,0,,0.34999
+0,wired base lead down,7.05,29,0,,0.34999
+0,wired base lead down,7.2,29,0,,0.34999
+0,wired base lead down,7.35,29,0,,0.34999
+0,wired base lead down,7.5,29,0,,0.34999
+0,wired base lead down,7.65,29,0,,0.34999
+0,wired base lead down,7.8,29,0,,0.34999
+0,wired base lead down,7.95,29,0,,0.34999
+0,wired base lead down,8.1,29,0,,0.34999
+0,wired base lead down,8.25,29,0,,0.34999
+0,wired base lead down,8.4,29,0,,0.34999
+0,wired base lead down,8.55,29,0,,0.34999
+0,wired base lead down,8.7,29,0,,0.34999
+0,wired base lead down,8.85,29,0,,0.34999
+0,wired base lead down,9.0,29,0,,0.34999
+0,wired base lead down,9.15,29,0,,0.34999
+0,wired base lead down,9.3,29,0,,0.34999
+0,wired base lead down,9.45,29,0,,0.34999
+0,wired base lead down,9.6,29,0,,0.34999
+0,wired base lead down,9.75,29,0,,0.34999
+0,wired base lead down,9.9,29,0,,0.36133
+0,wired base lead down,10.05,29,0,,0.38479
+0,wired base lead down,10.2,29,0,,0.40826
+0,wired base lead down,10.35,29,0,,0.43216
+0,wired base lead down,10.5,29,0,,0.48462
+0,wired base lead down,10.65,29,0,,0.55272
+0,wired base lead down,10.8,29,0,,0.62082
+0,wired base lead down,10.95,29,0,,0.68892
+0,wired base lead down,11.1,29,0,,0.76164
+0,wired base lead down,11.25,29,0,,0.85328
+0,wired base lead down,11.4,29,0,,0.95799
+0,wired base lead down,11.55,29,0,,1
+0,wired base lead down,11.7,29,0,,1
+0,wired base lead down,11.85,29,0,,1
+0,wired base lead down,12.0,29,0,,1
+0,saddle down,0.0,31,0,,0.12999
+0,saddle down,0.15,31,0,,0.12999
+0,saddle down,0.3,31,0,,0.12999
+0,saddle down,0.45,31,0,,0.12999
+0,saddle down,0.6,31,0,,0.12999
+0,saddle down,0.75,31,0,,0.12999
+0,saddle down,0.9,31,0,,0.12999
+0,saddle down,1.05,31,0,,0.12999
+0,saddle down,1.2,31,0,,0.12999
+0,saddle down,1.35,31,0,,0.12999
+0,saddle down,1.5,31,0,,0.12999
+0,saddle down,1.65,31,0,,0.15383
+0,saddle down,1.8,31,0,,0.22332
+0,saddle down,1.95,31,0,,0.2
+0,saddle down,2.1,31,0,,0.2
+0,saddle down,2.25,31,0,,0.2
+0,saddle down,2.4,31,0,,0.2
+0,saddle down,2.55,31,0,,0.2
+0,saddle down,2.7,31,0,,0.2
+0,saddle down,2.85,31,0,,0.2
+0,saddle down,3.0,31,0,,0.2
+0,saddle down,3.15,31,0,,0.2
+0,saddle down,3.3,31,0,,0.2
+0,saddle down,3.45,31,0,,0.2
+0,saddle down,3.6,31,0,,0.2
+0,saddle down,3.75,31,0,,0.2
+0,saddle down,3.9,31,0,,0.2
+0,saddle down,4.05,31,0,,0.2
+0,saddle down,4.2,31,0,,0.2
+0,saddle down,4.35,31,0,,0.18452
+0,saddle down,4.5,31,0,,0.17717
+0,saddle down,4.65,31,0,,0.17001
+0,saddle down,4.8,31,0,,0.17001
+0,saddle down,4.95,31,0,,0.17001
+0,saddle down,5.1,31,0,,0.17001
+0,saddle down,5.25,31,0,,0.17001
+0,saddle down,5.4,31,0,,0.17001
+0,saddle down,5.55,31,0,,0.17001
+0,saddle down,5.7,31,0,,0.17001
+0,saddle down,5.85,31,0,,0.17001
+0,saddle down,6.0,31,0,,0.17001
+0,saddle down,6.15,31,0,,0.17001
+0,saddle down,6.3,31,0,,0.17001
+0,saddle down,6.45,31,0,,0.17001
+0,saddle down,6.6,31,0,,0.17001
+0,saddle down,6.75,31,0,,0.17001
+0,saddle down,6.9,31,0,,0.17001
+0,saddle down,7.05,31,0,,0.17001
+0,saddle down,7.2,31,0,,0.17001
+0,saddle down,7.35,31,0,,0.17001
+0,saddle down,7.5,31,0,,0.17001
+0,saddle down,7.65,31,0,,0.17001
+0,saddle down,7.8,31,0,,0.17001
+0,saddle down,7.95,31,0,,0.17001
+0,saddle down,8.1,31,0,,0.17001
+0,saddle down,8.25,31,0,,0.17001
+0,saddle down,8.4,31,0,,0.17001
+0,saddle down,8.55,31,0,,0.17001
+0,saddle down,8.7,31,0,,0.17001
+0,saddle down,8.85,31,0,,0.17001
+0,saddle down,9.0,31,0,,0.17001
+0,saddle down,9.15,31,0,,0.17001
+0,saddle down,9.3,31,0,,0.17001
+0,saddle down,9.45,31,0,,0.17001
+0,saddle down,9.6,31,0,,0.17001
+0,saddle down,9.75,31,0,,0.17001
+0,saddle down,9.9,31,0,,0.19724
+0,saddle down,10.05,31,0,,0.30233
+0,saddle down,10.2,31,0,,0.43463
+0,saddle down,10.35,31,0,,0.57568
+0,saddle down,10.5,31,0,,0.72035
+0,saddle down,10.65,31,0,,0.86684
+0,saddle down,10.8,31,0,,1
+0,saddle down,10.95,31,0,,1
+0,saddle down,11.1,31,0,,1
+0,saddle down,11.25,31,0,,1
+0,saddle down,11.4,31,0,,1
+0,saddle down,11.55,31,0,,1
+0,saddle down,11.7,31,0,,1
+0,saddle down,11.85,31,0,,1
+0,saddle down,12.0,31,0,,1
+0,wired display lead toward panel side,0.0,5,0,,0.08204
+0,wired display lead toward panel side,0.15,5,0,,0.08241
+0,wired display lead toward panel side,0.3,5,0,,0.08278
+0,wired display lead toward panel side,0.45,5,0,,0.08315
+0,wired display lead toward panel side,0.6,5,0,,0.08351
+0,wired display lead toward panel side,0.75,5,0,,0.08388
+0,wired display lead toward panel side,0.9,5,0,,0.08425
+0,wired display lead toward panel side,1.05,5,0,,0.08461
+0,wired display lead toward panel side,1.2,5,0,,0.10809
+0,wired display lead toward panel side,1.35,5,0,,0.13263
+0,wired display lead toward panel side,1.5,5,0,,0.14
+0,wired display lead toward panel side,1.65,5,0,,0.14
+0,wired display lead toward panel side,1.8,5,0,,0.14
+0,wired display lead toward panel side,1.95,5,0,,0.14
+0,wired display lead toward panel side,2.1,5,0,,0.14
+0,wired display lead toward panel side,2.25,5,0,,0.14001
+0,wired display lead toward panel side,2.4,5,0,,0.14001
+0,wired display lead toward panel side,2.55,5,0,,0.14001
+0,wired display lead toward panel side,2.7,5,0,,0.14001
+0,wired display lead toward panel side,2.85,5,0,,0.14001
+0,wired display lead toward panel side,3.0,5,0,,0.14001
+0,wired display lead toward panel side,3.15,5,0,,0.14001
+0,wired display lead toward panel side,3.3,5,0,,0.14001
+0,wired display lead toward panel side,3.45,5,0,,0.14319
+0,wired display lead toward panel side,3.6,5,0,,0.22805
+0,wired display lead toward panel side,3.75,5,0,,0.35848
+0,wired display lead toward panel side,3.9,5,0,,0.50001
+0,wired display lead toward panel side,4.05,5,0,,0.64537
+0,wired display lead toward panel side,4.2,5,0,,0.79247
+0,wired display lead toward panel side,4.35,5,0,,0.94048
+0,wired display lead toward panel side,4.5,5,0,,1
+0,wired display lead toward panel side,4.65,5,0,,1
+0,wired display lead toward panel side,4.8,5,0,,1
+0,wired display lead toward panel side,4.95,5,0,,1
+0,wired display lead toward panel side,5.1,5,0,,1
+0,wired display lead toward panel side,5.25,5,0,,1
+0,wired display lead toward panel side,5.4,5,0,,1
+0,wired display lead toward panel side,5.55,5,0,,1
+0,wired display lead toward panel side,5.7,5,0,,1
+0,wired display lead toward panel side,5.85,5,0,,1
+0,wired display lead toward panel side,6.0,5,0,,1
+0,wired display lead toward panel side,6.15,5,0,,1
+0,wired display lead toward panel side,6.3,5,0,,1
+0,wired display lead toward panel side,6.45,5,0,,1
+0,wired display lead toward panel side,6.6,5,0,,1
+0,wired display lead toward panel side,6.75,5,0,,1
+0,wired display lead toward panel side,6.9,5,0,,1
+0,wired display lead toward panel side,7.05,5,0,,1
+0,wired display lead toward panel side,7.2,5,0,,1
+0,wired display lead toward panel side,7.35,5,0,,1
+0,wired display lead toward panel side,7.5,5,0,,1
+0,wired display lead toward panel side,7.65,5,0,,1
+0,wired display lead toward panel side,7.8,5,0,,1
+0,wired display lead toward panel side,7.95,5,0,,1
+0,wired display lead toward panel side,8.1,5,0,,1
+0,wired display lead toward panel side,8.25,5,0,,1
+0,wired display lead toward panel side,8.4,5,0,,1
+0,wired display lead toward panel side,8.55,5,0,,1
+0,wired display lead toward panel side,8.7,5,0,,1
+0,wired display lead toward panel side,8.85,5,0,,1
+0,wired display lead toward panel side,9.0,5,0,,1
+0,wired display lead toward panel side,9.15,5,0,,1
+0,wired display lead toward panel side,9.3,5,0,,1
+0,wired display lead toward panel side,9.45,5,0,,1
+0,wired display lead toward panel side,9.6,5,0,,1
+0,wired display lead toward panel side,9.75,5,0,,1
+0,wired display lead toward panel side,9.9,5,0,,1
+0,wired display lead toward panel side,10.05,5,0,,1
+0,wired display lead toward panel side,10.2,5,0,,1
+0,wired display lead toward panel side,10.35,5,0,,1
+0,wired display lead toward panel side,10.5,5,0,,1
+0,wired display lead toward panel side,10.65,5,0,,1
+0,wired display lead toward panel side,10.8,5,0,,1
+0,wired display lead toward panel side,10.95,5,0,,1
+0,wired display lead toward panel side,11.1,5,0,,1
+0,wired display lead toward panel side,11.25,5,0,,1
+0,wired display lead toward panel side,11.4,5,0,,1
+0,wired display lead toward panel side,11.55,5,0,,1
+0,wired display lead toward panel side,11.7,5,0,,1
+0,wired display lead toward panel side,11.85,5,0,,1
+0,wired display lead toward panel side,12.0,5,0,,1
+1,wired base lead down,0.0,29,0,,0.4
+1,wired base lead down,0.15,29,0,,0.55
+1,wired base lead down,0.3,29,0,,0.7
+1,wired base lead down,0.45,29,0,,0.85
+1,wired base lead down,0.6,29,0,,1.0
+1,wired base lead down,0.75,29,0,,1
+1,wired base lead down,0.9,29,0,,1
+1,wired base lead down,1.05,29,0,,1
+1,wired base lead down,1.2,29,0,,1
+1,wired base lead down,1.35,29,0,,1
+1,wired base lead down,1.5,29,0,,1
+1,wired base lead down,1.65,29,0,,1
+1,wired base lead down,1.8,29,0,,1
+1,wired base lead down,1.95,29,0,,1
+1,wired base lead down,2.1,29,0,,1
+1,wired base lead down,2.25,29,0,,1
+1,wired base lead down,2.4,29,0,,1
+1,wired base lead down,2.55,29,0,,1
+1,wired base lead down,2.7,29,0,,1
+1,wired base lead down,2.85,29,0,,1
+1,wired base lead down,3.0,29,0,,1
+1,wired base lead down,3.15,29,0,,1
+1,wired base lead down,3.3,29,0,,0.9402
+1,wired base lead down,3.45,29,0,,0.85996
+1,wired base lead down,3.6,29,0,,0.79167
+1,wired base lead down,3.75,29,0,,0.72357
+1,wired base lead down,3.9,29,0,,0.65547
+1,wired base lead down,4.05,29,0,,0.59486
+1,wired base lead down,4.2,29,0,,0.56424
+1,wired base lead down,4.35,29,0,,0.54077
+1,wired base lead down,4.5,29,0,,0.51731
+1,wired base lead down,4.65,29,0,,0.5
+1,wired base lead down,4.8,29,0,,0.5
+1,wired base lead down,4.95,29,0,,0.5
+1,wired base lead down,5.1,29,0,,0.5
+1,wired base lead down,5.25,29,0,,0.5
+1,wired base lead down,5.4,29,0,,0.5
+1,wired base lead down,5.55,29,0,,0.5
+1,wired base lead down,5.7,29,0,,0.5
+1,wired base lead down,5.85,29,0,,0.5
+1,wired base lead down,6.0,29,0,,0.5
+1,wired base lead down,6.15,29,0,,0.5
+1,wired base lead down,6.3,29,0,,0.5
+1,wired base lead down,6.45,29,0,,0.5
+1,wired base lead down,6.6,29,0,,0.5
+1,wired base lead down,6.75,29,0,,0.5
+1,wired base lead down,6.9,29,0,,0.5
+1,wired base lead down,7.05,29,0,,0.5
+1,wired base lead down,7.2,29,0,,0.5
+1,wired base lead down,7.35,29,0,,0.5
+1,wired base lead down,7.5,29,0,,0.5
+1,wired base lead down,7.65,29,0,,0.5
+1,wired base lead down,7.8,29,0,,0.5
+1,wired base lead down,7.95,29,0,,0.5
+1,wired base lead down,8.1,29,0,,0.5
+1,wired base lead down,8.25,29,0,,0.5
+1,wired base lead down,8.4,29,0,,0.5
+1,wired base lead down,8.55,29,0,,0.5
+1,wired base lead down,8.7,29,0,,0.5
+1,wired base lead down,8.85,29,0,,0.5
+1,wired base lead down,9.0,29,0,,0.5
+1,wired base lead down,9.15,29,0,,0.5
+1,wired base lead down,9.3,29,0,,0.5
+1,wired base lead down,9.45,29,0,,0.5
+1,wired base lead down,9.6,29,0,,0.5
+1,wired base lead down,9.75,29,0,,0.5
+1,wired base lead down,9.9,29,0,,0.50949
+1,wired base lead down,10.05,29,0,,0.53295
+1,wired base lead down,10.2,29,0,,0.55642
+1,wired base lead down,10.35,29,0,,0.58145
+1,wired base lead down,10.5,29,0,,0.63279
+1,wired base lead down,10.65,29,0,,0.70087
+1,wired base lead down,10.8,29,0,,0.76897
+1,wired base lead down,10.95,29,0,,0.83707
+1,wired base lead down,11.1,29,0,,0.9115
+1,wired base lead down,11.25,29,0,,1
+1,wired base lead down,11.4,29,0,,1
+1,wired base lead down,11.55,29,0,,1
+1,wired base lead down,11.7,29,0,,1
+1,wired base lead down,11.85,29,0,,1
+1,wired base lead down,12.0,29,0,,1
+1,saddle down,0.0,31,0,,0.12999
+1,saddle down,0.15,31,0,,0.12999
+1,saddle down,0.3,31,0,,0.12999
+1,saddle down,0.45,31,0,,0.12999
+1,saddle down,0.6,31,0,,0.12999
+1,saddle down,0.75,31,0,,0.12999
+1,saddle down,0.9,31,0,,0.12999
+1,saddle down,1.05,31,0,,0.12999
+1,saddle down,1.2,31,0,,0.12999
+1,saddle down,1.35,31,0,,0.12999
+1,saddle down,1.5,31,0,,0.12999
+1,saddle down,1.65,31,0,,0.12999
+1,saddle down,1.8,31,0,,0.14726
+1,saddle down,1.95,31,0,,0.2
+1,saddle down,2.1,31,0,,0.2
+1,saddle down,2.25,31,0,,0.2
+1,saddle down,2.4,31,0,,0.2
+1,saddle down,2.55,31,0,,0.2
+1,saddle down,2.7,31,0,,0.2
+1,saddle down,2.85,31,0,,0.2
+1,saddle down,3.0,31,0,,0.2
+1,saddle down,3.15,31,0,,0.2
+1,saddle down,3.3,31,0,,0.2
+1,saddle down,3.45,31,0,,0.2
+1,saddle down,3.6,31,0,,0.2
+1,saddle down,3.75,31,0,,0.2
+1,saddle down,3.9,31,0,,0.2
+1,saddle down,4.05,31,0,,0.2
+1,saddle down,4.2,31,0,,0.2
+1,saddle down,4.35,31,0,,0.18452
+1,saddle down,4.5,31,0,,0.17717
+1,saddle down,4.65,31,0,,0.17001
+1,saddle down,4.8,31,0,,0.17001
+1,saddle down,4.95,31,0,,0.17001
+1,saddle down,5.1,31,0,,0.17001
+1,saddle down,5.25,31,0,,0.17001
+1,saddle down,5.4,31,0,,0.17001
+1,saddle down,5.55,31,0,,0.17001
+1,saddle down,5.7,31,0,,0.17001
+1,saddle down,5.85,31,0,,0.17001
+1,saddle down,6.0,31,0,,0.17001
+1,saddle down,6.15,31,0,,0.17001
+1,saddle down,6.3,31,0,,0.17001
+1,saddle down,6.45,31,0,,0.17001
+1,saddle down,6.6,31,0,,0.17001
+1,saddle down,6.75,31,0,,0.17001
+1,saddle down,6.9,31,0,,0.17001
+1,saddle down,7.05,31,0,,0.17001
+1,saddle down,7.2,31,0,,0.17001
+1,saddle down,7.35,31,0,,0.17001
+1,saddle down,7.5,31,0,,0.17001
+1,saddle down,7.65,31,0,,0.17001
+1,saddle down,7.8,31,0,,0.17001
+1,saddle down,7.95,31,0,,0.17001
+1,saddle down,8.1,31,0,,0.17001
+1,saddle down,8.25,31,0,,0.17001
+1,saddle down,8.4,31,0,,0.17001
+1,saddle down,8.55,31,0,,0.17001
+1,saddle down,8.7,31,0,,0.17001
+1,saddle down,8.85,31,0,,0.17001
+1,saddle down,9.0,31,0,,0.17001
+1,saddle down,9.15,31,0,,0.17001
+1,saddle down,9.3,31,0,,0.17001
+1,saddle down,9.45,31,0,,0.17001
+1,saddle down,9.6,31,0,,0.17001
+1,saddle down,9.75,31,0,,0.17001
+1,saddle down,9.9,31,0,,0.19724
+1,saddle down,10.05,31,0,,0.30233
+1,saddle down,10.2,31,0,,0.43463
+1,saddle down,10.35,31,0,,0.57568
+1,saddle down,10.5,31,0,,0.72035
+1,saddle down,10.65,31,0,,0.86684
+1,saddle down,10.8,31,0,,1
+1,saddle down,10.95,31,0,,1
+1,saddle down,11.1,31,0,,1
+1,saddle down,11.25,31,0,,1
+1,saddle down,11.4,31,0,,1
+1,saddle down,11.55,31,0,,1
+1,saddle down,11.7,31,0,,1
+1,saddle down,11.85,31,0,,1
+1,saddle down,12.0,31,0,,1
+1,wired display lead toward panel side,0.0,5,0,,0.08341
+1,wired display lead toward panel side,0.15,5,0,,0.08375
+1,wired display lead toward panel side,0.3,5,0,,0.08409
+1,wired display lead toward panel side,0.45,5,0,,0.08443
+1,wired display lead toward panel side,0.6,5,0,,0.08477
+1,wired display lead toward panel side,0.75,5,0,,0.08511
+1,wired display lead toward panel side,0.9,5,0,,0.08545
+1,wired display lead toward panel side,1.05,5,0,,0.08579
+1,wired display lead toward panel side,1.2,5,0,,0.10925
+1,wired display lead toward panel side,1.35,5,0,,0.13379
+1,wired display lead toward panel side,1.5,5,0,,0.14
+1,wired display lead toward panel side,1.65,5,0,,0.14
+1,wired display lead toward panel side,1.8,5,0,,0.14
+1,wired display lead toward panel side,1.95,5,0,,0.14
+1,wired display lead toward panel side,2.1,5,0,,0.14
+1,wired display lead toward panel side,2.25,5,0,,0.14001
+1,wired display lead toward panel side,2.4,5,0,,0.14001
+1,wired display lead toward panel side,2.55,5,0,,0.14001
+1,wired display lead toward panel side,2.7,5,0,,0.14001
+1,wired display lead toward panel side,2.85,5,0,,0.14001
+1,wired display lead toward panel side,3.0,5,0,,0.14001
+1,wired display lead toward panel side,3.15,5,0,,0.14001
+1,wired display lead toward panel side,3.3,5,0,,0.14001
+1,wired display lead toward panel side,3.45,5,0,,0.14319
+1,wired display lead toward panel side,3.6,5,0,,0.22804
+1,wired display lead toward panel side,3.75,5,0,,0.35848
+1,wired display lead toward panel side,3.9,5,0,,0.50001
+1,wired display lead toward panel side,4.05,5,0,,0.64537
+1,wired display lead toward panel side,4.2,5,0,,0.79247
+1,wired display lead toward panel side,4.35,5,0,,0.94048
+1,wired display lead toward panel side,4.5,5,0,,1
+1,wired display lead toward panel side,4.65,5,0,,1
+1,wired display lead toward panel side,4.8,5,0,,1
+1,wired display lead toward panel side,4.95,5,0,,1
+1,wired display lead toward panel side,5.1,5,0,,1
+1,wired display lead toward panel side,5.25,5,0,,1
+1,wired display lead toward panel side,5.4,5,0,,1
+1,wired display lead toward panel side,5.55,5,0,,1
+1,wired display lead toward panel side,5.7,5,0,,1
+1,wired display lead toward panel side,5.85,5,0,,1
+1,wired display lead toward panel side,6.0,5,0,,1
+1,wired display lead toward panel side,6.15,5,0,,1
+1,wired display lead toward panel side,6.3,5,0,,1
+1,wired display lead toward panel side,6.45,5,0,,1
+1,wired display lead toward panel side,6.6,5,0,,1
+1,wired display lead toward panel side,6.75,5,0,,1
+1,wired display lead toward panel side,6.9,5,0,,1
+1,wired display lead toward panel side,7.05,5,0,,1
+1,wired display lead toward panel side,7.2,5,0,,1
+1,wired display lead toward panel side,7.35,5,0,,1
+1,wired display lead toward panel side,7.5,5,0,,1
+1,wired display lead toward panel side,7.65,5,0,,1
+1,wired display lead toward panel side,7.8,5,0,,1
+1,wired display lead toward panel side,7.95,5,0,,1
+1,wired display lead toward panel side,8.1,5,0,,1
+1,wired display lead toward panel side,8.25,5,0,,1
+1,wired display lead toward panel side,8.4,5,0,,1
+1,wired display lead toward panel side,8.55,5,0,,1
+1,wired display lead toward panel side,8.7,5,0,,1
+1,wired display lead toward panel side,8.85,5,0,,1
+1,wired display lead toward panel side,9.0,5,0,,1
+1,wired display lead toward panel side,9.15,5,0,,1
+1,wired display lead toward panel side,9.3,5,0,,1
+1,wired display lead toward panel side,9.45,5,0,,1
+1,wired display lead toward panel side,9.6,5,0,,1
+1,wired display lead toward panel side,9.75,5,0,,1
+1,wired display lead toward panel side,9.9,5,0,,1
+1,wired display lead toward panel side,10.05,5,0,,1
+1,wired display lead toward panel side,10.2,5,0,,1
+1,wired display lead toward panel side,10.35,5,0,,1
+1,wired display lead toward panel side,10.5,5,0,,1
+1,wired display lead toward panel side,10.65,5,0,,1
+1,wired display lead toward panel side,10.8,5,0,,1
+1,wired display lead toward panel side,10.95,5,0,,1
+1,wired display lead toward panel side,11.1,5,0,,1
+1,wired display lead toward panel side,11.25,5,0,,1
+1,wired display lead toward panel side,11.4,5,0,,1
+1,wired display lead toward panel side,11.55,5,0,,1
+1,wired display lead toward panel side,11.7,5,0,,1
+1,wired display lead toward panel side,11.85,5,0,,1
+1,wired display lead toward panel side,12.0,5,0,,1
+both,fascia up,0.0,35,0,,0.0
+both,fascia up,0.15,35,0,,0.12999
+both,fascia up,0.3,35,0,,0.12999
+both,fascia up,0.45,35,0,,0.12999
+both,fascia up,0.6,35,0,,0.12999
+both,fascia up,0.75,35,0,,0.12999
+both,fascia up,0.9,35,0,,0.12999
+both,fascia up,1.05,35,0,,0.12999
+both,fascia up,1.2,35,0,,0.12999
+both,fascia up,1.35,35,0,,0.12999
+both,fascia up,1.5,35,0,,0.12999
+both,fascia up,1.65,35,0,,0.12999
+both,fascia up,1.8,35,0,,0.16188
+both,fascia up,1.95,35,0,,0.23719
+both,fascia up,2.1,35,0,,0.34323
+both,fascia up,2.25,35,0,,0.47361
+both,fascia up,2.4,35,0,,0.61303
+both,fascia up,2.55,35,0,,0.75651
+both,fascia up,2.7,35,0,,0.90212
+both,fascia up,2.85,35,0,,1
+both,fascia up,3.0,35,0,,1
+both,fascia up,3.15,35,0,,1
+both,fascia up,3.3,35,0,,1
+both,fascia up,3.45,35,0,,1
+both,fascia up,3.6,35,0,,1
+both,fascia up,3.75,35,0,,1
+both,fascia up,3.9,35,0,,1
+both,fascia up,4.05,35,0,,1
+both,fascia up,4.2,35,0,,1
+both,fascia up,4.35,35,0,,1
+both,fascia up,4.5,35,0,,1
+both,fascia up,4.65,35,0,,1
+both,fascia up,4.8,35,0,,1
+both,fascia up,4.95,35,0,,1
+both,fascia up,5.1,35,0,,1
+both,fascia up,5.25,35,0,,1
+both,fascia up,5.4,35,0,,1
+both,fascia up,5.55,35,0,,1
+both,fascia up,5.7,35,0,,1
+both,fascia up,5.85,35,0,,1
+both,fascia up,6.0,35,0,,1
+both,fascia up,6.15,35,0,,1
+both,fascia up,6.3,35,0,,1
+both,fascia up,6.45,35,0,,1
+both,fascia up,6.6,35,0,,1
+both,fascia up,6.75,35,0,,1
+both,fascia up,6.9,35,0,,1
+both,fascia up,7.05,35,0,,1
+both,fascia up,7.2,35,0,,1
+both,fascia up,7.35,35,0,,1
+both,fascia up,7.5,35,0,,1
+both,fascia up,7.65,35,0,,1
+both,fascia up,7.8,35,0,,1
+both,fascia up,7.95,35,0,,1
+both,fascia up,8.1,35,0,,1
+both,fascia up,8.25,35,0,,1
+both,fascia up,8.4,35,0,,1
+both,fascia up,8.55,35,0,,1
+both,fascia up,8.7,35,0,,1
+both,fascia up,8.85,35,0,,1
+both,fascia up,9.0,35,0,,1
+both,fascia up,9.15,35,0,,1
+both,fascia up,9.3,35,0,,1
+both,fascia up,9.45,35,0,,1
+both,fascia up,9.6,35,0,,1
+both,fascia up,9.75,35,0,,1
+both,fascia up,9.9,35,0,,1
+both,fascia up,10.05,35,0,,1
+both,fascia up,10.2,35,0,,1
+both,fascia up,10.35,35,0,,1
+both,fascia up,10.5,35,0,,1
+both,fascia up,10.65,35,0,,1
+both,fascia up,10.8,35,0,,1
+both,fascia up,10.95,35,0,,1
+both,fascia up,11.1,35,0,,1
+both,fascia up,11.25,35,0,,1
+both,fascia up,11.4,35,0,,1
+both,fascia up,11.55,35,0,,1
+both,fascia up,11.7,35,0,,1
+both,fascia up,11.85,35,0,,1
+both,fascia up,12.0,35,0,,1

@@ -1,0 +1,7 @@
+version,assumed_display_mass_g,closed_moment_Nm,per_side_holding_Nm_including_15pct_margin,ideal_couple_force_at_36p3mm_N
+26,200,0.62425,0.35894,9.888
+26,275,0.71383,0.41045,11.307
+26,350,0.80341,0.46196,12.726
+27,200,0.60769,0.34942,9.626
+27,275,0.69728,0.40094,11.045
+27,350,0.78686,0.45245,12.464
