@@ -1,0 +1,4 @@
+(version 1)
+(rule "Only non-plated mechanical holes at chassis seats"
+  (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('H* metal seat keepout')")
+  (constraint disallow pad))

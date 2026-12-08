@@ -46,15 +46,20 @@ def check(work, model):
         shell = render(work, entry, *settings)
         shells.append(shell)
         old = render(work, original, *settings)
+        if model == "P15":
+            from laptop_case import revised_shell
+            old = revised_shell(work,old,model)
         delta = (shell-old).volume() + (old-shell).volume()
         if delta > TOL_MM3:
             raise ValueError(f"{model} exterior changed at {angle}° by {delta} mm³")
-        print(f"{model} {angle}° exterior symmetric difference {delta:.6f} mm³")
+        print(f"{model} {angle}° unexplained shell symmetric difference {delta:.6f} mm³")
     probe = work / "part.scad"
     shapes = {}
     for part in PARTS[model]:
         probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\n$fn=36; {model.lower()}_internal_fit("{part}");\n')
         shapes[part] = render(work, probe)
+    if model == "P15":
+        shapes["screws"] = render(work,entry,'SERVICE_PART="screws"')
     for (left, a), (right, b) in combinations([("shell", shell), *shapes.items()], 2):
         volume = (a ^ b).volume()
         if volume > TOL_MM3:

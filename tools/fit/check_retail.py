@@ -7,6 +7,7 @@ import tempfile
 import manifold3d as mf
 
 from check_internals import render, TOL_MM3
+from laptop_case import revised_shell
 from check_zoned import CAD, clear, same, board_check
 
 ENTRY = CAD / "A14-stock-retail.scad"
@@ -25,6 +26,7 @@ def check(work, flat):
         return solid(f'use <{ENTRY}>\n$fn=36; retail_part({mode},"{name}");')
 
     pieces = {name: part(name) for name in PARTS}
+    pieces["screws"] = render(work,ENTRY,'SERVICE_PART="screws"')
     for (n,a),(m,b) in combinations(pieces.items(),2):
         clear(a,b,f"{n}/{m}")
     reservations = {name: part(name) for name in ("finger","keyboard_margin","harness")}
@@ -54,7 +56,7 @@ def check(work, flat):
             keyboard_skin = mf.Manifold.cube([292,48.5,.34]).translate([8,88.5,5.855])
             assert (floor-shell).volume()<TOL_MM3
             assert (keyboard_skin-shell).volume()<TOL_MM3
-        same(reference,shell,"unintended shell change")
+        same(revised_shell(work,reference,"A14"),shell,"unintended shell change")
     board_check(pieces["board"],pieces["ssd"])
     obstacles = shell + pieces["backer"] + reservations["keyboard_margin"]
     def clearance(body):

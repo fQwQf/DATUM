@@ -59,7 +59,7 @@
 
 前移版向前延长了 0.65 mm 高的底板座面，在两侧掌托下给予电池局部让位并留出 0.65 mm 顶皮。脚本对每个布局分别导出 0° / 105° 平底壳体，求扩张后整个电池投影内最先遇到的限制面，保留有意的电池干涉。另检查其余占位件、走线、提拉区，以及前移包下的连续底板。这些是装配包络测试，尚不包含完整键轴、触控板点击机构、压载试验或精确的供应商三维模型。
 
-[打开试排 CAD](../../A14/cad/A14-lemur-fit.scad) · [测量脚本](../../tools/fit/check_lemur.py)。OpenSCAD 的 `LAYOUT` 对应上表顺序为 `baseline`、`forward`、`thin`、`pad_left`、`rear_limit`。使用 `VIEW="interference"` 可单独查看计入寿命与装配后的冲突体。默认打开薄键盘前移版的内部布局。
+[打开试排 CAD](../../A14/cad/A14-lemur-fit.scad) · [测量脚本](../../tools/fit/check_lemur.py)。OpenSCAD 的 `LAYOUT` 对应上表顺序为 `baseline`、`forward`、`thin`、`pad_left`、`rear_limit`。使用 `VIEW="interference"` 可单独查看计入寿命与装配后的冲突体。默认打开原键程前移版；薄键盘只用于比较。
 
 ```sh
 build/step-env/bin/python tools/fit/check_lemur.py --drawing docs/engineering/a14-lemur-fit.png

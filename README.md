@@ -5,6 +5,8 @@
 
 **当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [大陆采购与定制](docs/engineering/china-pilot.md) · [人民币 BOM](docs/engineering/pilot-bom.csv) · [1／5 台比价表](docs/engineering/小批比价.xlsx)
 
+**笔记本主板装配**　[支座剖面、工具空间、螺钉成本及 CNC 试片](docs/engineering/laptop-board-service.md)
+
 ## 四机型产品矩阵
 
 | 机型 | 代号 / 目录 | 核心平台 | 形态与关键特征 |

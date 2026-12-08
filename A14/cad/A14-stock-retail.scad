@@ -1,3 +1,4 @@
+use <../../shared/cad/laptop-mounts.scad>
 // Stock replacement packs in the A14; units mm. Flat selects the UX360UA pack.
 use <DATUM_A14_v44_Fanless.scad>
 use <zoned-internals.scad>
@@ -31,7 +32,8 @@ module retail_part(flat,part) {
     if(part=="guides") {
         // Proposed locating stops; mounting ears and retention depend on samples.
         for(sx=[99,190]) translate([sx,y-1.15,0.75]) cube([16,0.75,1.6]);
-        for(sx=[x-0.75,x+w+0.30]) translate([sx,47,0.75]) cube([0.45,37,1.6]);
+        // On the flat base the stepped lower rim locates the wider battery sides.
+        if(!flat) for(sx=[x-0.75,x+w+0.30]) translate([sx,47,0.75]) cube([0.45,37,1.6]);
         for(sx=[36,254]) translate([sx,rear+0.25,0.75]) cube([16,0.48,1.6]);
     }
     if(part=="finger") translate([137,y-8.2,seat]) cube([34,8,2.5]);
@@ -52,10 +54,18 @@ module retail_part(flat,part) {
         if(part==n) a14_zoned(flat,n);
 }
 
-difference() {
-    a14_assembly(false,FLAT_BASE,LID_OPEN_ANGLE,false);
-    if(FLAT_BASE) retail_reliefs();
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws]
+module retail_base(flat){
+    difference(){
+        a14_base(false,flat);
+        if(flat) retail_reliefs();
+    }
 }
-if(SHOW_INTERNALS)
+if(SERVICE_PART=="lower" || SERVICE_PART=="assembly") lower_pan("A14") retail_base(FLAT_BASE);
+if(SERVICE_PART=="upper" || SERVICE_PART=="assembly") upper_case("A14") retail_base(FLAT_BASE);
+if(SERVICE_PART=="assembly") a14_lid(LID_OPEN_ANGLE);
+if(SERVICE_PART=="screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) laptop_screws("A14");
+if(SERVICE_PART=="board") retail_part(FLAT_BASE,"board");
+if(SERVICE_PART=="assembly" && SHOW_INTERNALS)
     for(n=["pack","speakers","guides","board","ssd","spreader","wifi","soc","tim","backer","contacts"])
         retail_part(FLAT_BASE,n);

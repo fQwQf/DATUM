@@ -1,3 +1,4 @@
+use <../../shared/cad/laptop-mounts.scad>
 // DATUM P15 v44 Final — Cixin P1 (CD8180, 28W TDP) Quiet Active Cooling (348 x 238 x 16.8 mm)
 // 88.92 Wh retail trial envelope (94 Wh target) + 320 mm extended engineering keyboard + LPCAMM2 + Dual M.2 2280
 include <../../shared/cad/DATUM_v44_common.scad>
@@ -5,6 +6,8 @@ use <internal-fit.scad>
 W = 348.0; D = 238.0; H_BASE = 12.0; H_LID = 4.8;
 LID_OPEN_ANGLE = 105; SHOW_INTERNALS = true; $fn = 36;
 
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws]
+module p15_base(){
 color([0.18, 0.20, 0.22]) difference(){
     datum_v44_micro_wedge_base(W, D, H_BASE, H_BASE - 0.8, 4.2, 3.4, 3.5);
     translate([1.8, 1.8, 1.0]) rounded_rect(W-3.6, D-3.6, H_BASE-2.8, 2.4);
@@ -13,7 +16,12 @@ color([0.18, 0.20, 0.22]) difference(){
     translate([95.0, 14.0,  H_BASE - 1.4]) rounded_rect(130.0, 82.0,  1.8, 1.5);
 }
 
-translate([0, D - 2.0, H_BASE + 1.05]) rotate([-LID_OPEN_ANGLE, 0, 0]) translate([0, -(D - 2.0), 0])
+}
+if(SERVICE_PART=="lower" || SERVICE_PART=="assembly") lower_pan("P15") p15_base();
+if(SERVICE_PART=="upper" || SERVICE_PART=="assembly") upper_case("P15") p15_base();
+if(SERVICE_PART=="board") p15_internal_fit("board");
+if(SERVICE_PART=="screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) laptop_screws("P15");
+if(SERVICE_PART=="assembly") translate([0, D - 2.0, H_BASE + 1.05]) rotate([-LID_OPEN_ANGLE, 0, 0]) translate([0, -(D - 2.0), 0])
     color([0.18, 0.20, 0.22]) datum_v44_lid(W, D, H_LID, 1.40, 28.0, 3.5);
 
-if (SHOW_INTERNALS) p15_internal_fit();
+if (SERVICE_PART=="assembly" && SHOW_INTERNALS) p15_internal_fit();

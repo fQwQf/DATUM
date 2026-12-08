@@ -1,8 +1,9 @@
+use <../../shared/cad/laptop-mounts.scad>
 // Packaging experiment, not a released assembly. Y=0 front; heights in mm.
 use <DATUM_A14_v44_Fanless.scad>
 use <A14-stock-retail.scad>
 use <../../shared/cad/DATUM_v44_common.scad>
-LAYOUT = "thin"; // [baseline,forward,thin,pad_left,rear_limit]
+LAYOUT = "forward"; // [baseline,forward,thin,pad_left,rear_limit]
 VIEW = "layout"; // [layout,assembly,shell,gauge,interference]
 LID_OPEN_ANGLE = 105;
 $fn = 36;
@@ -21,10 +22,10 @@ module pack(layout, screened=false) {
         cube([pack_w(),pack_d(),screened ? (t+0.127)*1.10+0.20 : t]);
 }
 
-module trial_shell(layout,angle) {
+module trial_base(layout) {
     ky=key_y(layout); px=pad_x(layout); gain=key_gain(layout);
     difference() {
-        a14_assembly(false,true,angle,false,ky,2-gain,px);
+        a14_base(false,true,ky,2-gain,px);
         if(layout=="baseline") retail_reliefs();
         else {
             translate([pack_x()-0.35,pack_y(layout)-0.25,0.65])
@@ -41,6 +42,11 @@ module trial_shell(layout,angle) {
     }
 }
 
+module trial_shell(layout,angle){
+    lower_pan("A14") trial_base(layout);
+    upper_case("A14") trial_base(layout);
+    a14_lid(angle);
+}
 module trial_part(layout,part) {
     rear=pack_y(layout)+pack_d();
     if(part=="pack") color("#639884") pack(layout);
@@ -53,6 +59,7 @@ module trial_part(layout,part) {
         if(layout=="baseline") retail_part(true,"speakers");
         else for(x=[5,284]) translate([x,8,1.1]) rounded_rect(19,76,4.4,2);
     }
+    if(part=="other") laptop_screws("A14");
     if(part=="other")
         for(n=["board","ssd","spreader","wifi","soc","tim","contacts"])
             retail_part(true,n);
