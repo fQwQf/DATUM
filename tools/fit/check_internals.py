@@ -1,0 +1,142 @@
+"""Check current internal envelopes in millimetres. Run in a clone containing the v44 commit."""
+import argparse
+from itertools import combinations
+from pathlib import Path
+import subprocess
+import tempfile
+
+import manifold3d as mf
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+BASE = "796cf7bb2d0dcf85a85056e73e80f662bd8ae9e4"
+PARTS = {
+    "A14": "pack guides backer board ssd wifi soc tim spreader contacts speakers".split(),
+    "P15": "pack board ssds ram wifi blowers fins soc tim cooler speakers".split(),
+}
+# Thin coincident contact faces rendered to float32 STL can differ by a few microns.
+TOL_MM3 = 0.02
+
+
+def render(work, entry, *settings):
+    dest = work / "mesh.stl"
+    cmd = ["openscad", "--hardwarnings", "--export-format", "binstl", "-o", str(dest)]
+    for setting in settings:
+        cmd.extend(["-D", setting])
+    subprocess.run(cmd + [str(entry)], capture_output=True, check=True)
+    dtype = [("n", "<f4", 3), ("p", "<f4", (3, 3)), ("attr", "<u2")]
+    triangles = np.fromfile(dest, dtype=dtype, offset=84)["p"]
+    vertices, indices = np.unique(triangles.reshape(-1, 3), axis=0, return_inverse=True)
+    solid = mf.Manifold(mf.Mesh(vertices, indices.reshape(-1, 3).astype("uint32")))
+    if solid.status() != mf.Error.NoError or solid.is_empty():
+        raise ValueError(f"Invalid solid in {entry}: {settings}")
+    return solid
+
+
+def check(work, model):
+    entry = next((ROOT / model / "cad").glob("*v44*.scad"))
+    original = work / "baseline" / entry.relative_to(ROOT)
+    for path in (entry, ROOT / "shared/cad/DATUM_v44_common.scad"):
+        copy = work / "baseline" / path.relative_to(ROOT)
+        copy.parent.mkdir(parents=True, exist_ok=True)
+        copy.write_bytes(subprocess.check_output(["git", "show", f"{BASE}:{path.relative_to(ROOT)}"], cwd=ROOT))
+    shells = []
+    for angle in (0, 105):
+        settings = ("SHOW_INTERNALS=false", f"LID_OPEN_ANGLE={angle}")
+        shell = render(work, entry, *settings)
+        shells.append(shell)
+        old = render(work, original, *settings)
+        delta = (shell-old).volume() + (old-shell).volume()
+        if delta > TOL_MM3:
+            raise ValueError(f"{model} exterior changed at {angle}° by {delta} mm³")
+        print(f"{model} {angle}° exterior symmetric difference {delta:.6f} mm³")
+    probe = work / "part.scad"
+    shapes = {}
+    for part in PARTS[model]:
+        probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\n$fn=36; {model.lower()}_internal_fit("{part}");\n')
+        shapes[part] = render(work, probe)
+    for (left, a), (right, b) in combinations([("shell", shell), *shapes.items()], 2):
+        volume = (a ^ b).volume()
+        if volume > TOL_MM3:
+            raise ValueError(f"{model} {left}/{right}: {volume:.5f} mm³ collision")
+    probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\n{model.lower()}_internal_fit("wire_space");\n')
+    wires = render(work, probe)
+    for name, part in shapes.items():
+        if (part ^ wires).volume() > TOL_MM3 or (part ^ shells[0]).volume() > TOL_MM3:
+            raise ValueError(f"{model} {name}: wiring reservation or closed shell interference")
+    if any((body ^ wires).volume() > TOL_MM3 for body in shells):
+        raise ValueError(f"{model} wiring intersects shell")
+    cooler = shapes.get("spreader", shapes.get("cooler"))
+    for name in ("ssd", "ssds", "wifi", "ram"):
+        if name in shapes and (shapes[name].project() ^ cooler.project()).area() > 0.01:
+            raise ValueError(f"{model} {name}: cooler overlaps vertical removal projection")
+    all_parts = mf.Manifold.batch_boolean(list(shapes.values()), mf.OpType.Add)
+    full = render(work, entry)
+    assembled = shell + all_parts
+    if (full-assembled).volume() + (assembled-full).volume() > TOL_MM3:
+        raise ValueError(f"{model} check does not cover the default assembly")
+    w,d,r,h = (304.8,214.8,2.2,5) if model == "A14" else (344.4,234.4,2.4,9.2)
+    xy = w*d - (4-np.pi)*r*r
+    print(f"{model} XY union {all_parts.project().area():.1f}/{xy:.1f} mm²; "
+          f"XYZ union {all_parts.volume()/1000:.1f}/{xy*h/1000:.1f} cm³")
+    return shapes
+
+
+def check_board(shape):
+    import pcbnew
+    board = pcbnew.LoadBoard(str(next((ROOT/"P15/pcb").glob("*v44*.kicad_pcb"))))
+    outline = pcbnew.SHAPE_POLY_SET()
+    if not board.GetBoardPolygonOutlines(outline) or outline.OutlineCount() != 1:
+        raise ValueError("Open or disconnected P15 PCB outline")
+    edge = outline.Outline(0)
+    points = [[37+pcbnew.ToMM(p.x), 222-pcbnew.ToMM(p.y)] for p in edge.CPoints()]
+    profile = mf.CrossSection([np.array(points)], mf.FillRule.EvenOdd)
+    delta = (profile-shape.project()).area() + (shape.project()-profile).area()
+    if delta > 0.02:
+        raise ValueError(f"PCB/SCAD profile difference {delta} mm²")
+    footprints = []
+    for footprint in board.GetFootprints():
+        rect, = list(footprint.GraphicalItems())
+        box = rect.GetBoundingBox()
+        x,y = pcbnew.ToMM(box.GetLeft()),pcbnew.ToMM(box.GetBottom())
+        bounds = mf.CrossSection.square([pcbnew.ToMM(box.GetWidth()),pcbnew.ToMM(box.GetHeight())]).translate([37+x,222-y])
+        if (bounds-profile).area() > 0.01:
+            raise ValueError(footprint.GetReference()+" exceeds board outline")
+        footprints.append((footprint.GetReference(),bounds))
+    for (left,a),(right,b) in combinations(footprints,2):
+        if (a ^ b).area() > 0.01:
+            raise ValueError(f"{left}/{right}: overlapping placement rectangles")
+    print(f"P15 KiCad profile difference {delta:.6f} mm²; {len(footprints)} placement rectangles clear")
+
+
+def draw(models, filename):
+    from matplotlib import pyplot as plt
+    from matplotlib.patches import Rectangle, Patch
+    colors = {"pack":"#9fcda7","board":"#91b4d4","blowers":"#b2b6ba","fins":"#bd8e6b",
+              "spreader":"#d58856","cooler":"#d58856","speakers":"#9d948c",
+              "ssd":"#526b88","ssds":"#526b88","wifi":"#866d92","ram":"#928a52"}
+    fig, axes = plt.subplots(1,2,figsize=(12.8,5.8),sharex=True,sharey=True,layout="constrained")
+    for ax,(model,parts) in zip(axes,models.items()):
+        w,d = (308,218) if model=="A14" else (348,238)
+        ax.add_patch(Rectangle((0,0),w,d,facecolor="#f3f1ee",edgecolor="#555",lw=1))
+        for name in colors:
+            if name not in parts:
+                continue
+            for contour in parts[name].project().to_polygons():
+                ax.fill(contour[:,0],contour[:,1],color=colors[name],ec="#464747",linewidth=.55)
+        ax.set(xlim=(-7,355),ylim=(-6,245),aspect="equal",title=f"{model}   ·   {w} × {d} mm",xlabel="X (mm)")
+    axes[0].set_ylabel("Y (mm)   ·   hinge at rear")
+    legend=[("pack","Battery"),("board","Mainboard"),("ssd","SSD"),("wifi","Wi-Fi"),("ram","LPCAMM2"),("blowers","Blowers"),("cooler","Thermal path"),("fins","Fins"),("speakers","Speakers")]
+    fig.legend(handles=[Patch(facecolor=colors[key],label=name) for key,name in legend],loc="outside lower center",ncol=5,frameon=False)
+    fig.savefig(filename,dpi=150)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--drawing", type=Path)
+    args = parser.parse_args()
+    with tempfile.TemporaryDirectory() as tmp:
+        models = {m:check(Path(tmp),m) for m in PARTS}
+        check_board(models["P15"]["board"])
+        if args.drawing:
+            draw(models,args.drawing)
