@@ -1,0 +1,5 @@
+(footprint "Kelvin_land_1p2" (version 20241229) (generator pcbnew) (layer "F.Cu")
+ (attr smd board_only exclude_from_bom exclude_from_pos_files)
+ (property "Reference" "TP" (at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .6 .6)(thickness .1))))
+ (property "Value" "Probe" (at 0 0)(layer "F.Fab")(hide yes)(effects(font(size .6 .6)(thickness .1))))
+ (pad "1" smd circle(at 0 0)(size 1.2 1.2)(layers "F.Cu" "F.Mask")(solder_mask_margin .04)))

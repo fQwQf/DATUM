@@ -30,3 +30,13 @@
  (condition "A.Type == 'Via' && (A.NetName == '/DDR_?_CLK?' || (A.NetName == '/DDR_B_CS?' || A.NetName == '/DDR_C_CS?'))")
  (constraint via_diameter (min 0.40mm) (opt 0.40mm) (max 0.40mm))
  (constraint hole_size (min 0.20mm) (opt 0.20mm) (max 0.20mm)))
+
+(rule "CA A_A1 U1.T7 Track"
+ (layer "B.Cu")
+ (condition "(A.Type == 'Track' && A.NetName == '/DDR_A_A1' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'T7') || (B.Type == 'Track' && B.NetName == '/DDR_A_A1' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'T7')")
+ (constraint clearance (min 0.11mm)))
+
+(rule "CA A_A1 U1.T7 Via"
+ (layer "B.Cu")
+ (condition "(A.Type == 'Via' && A.NetName == '/DDR_A_A1' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'T7') || (B.Type == 'Via' && B.NetName == '/DDR_A_A1' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'T7')")
+ (constraint clearance (min 0.15mm)))

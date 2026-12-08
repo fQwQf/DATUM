@@ -21,7 +21,7 @@ for layer,thick in re.findall(r'\(layer "([^"]+)"\s+\(type "[^"]+"\)\s+\(thickne
  v=float(thick)
  if '.Cu' in layer:pos[b.GetLayerID(layer)]=h+v/2
  h+=v
-planes={k.F_Cu:[k.In1_Cu],k.In5_Cu:[k.In4_Cu,k.In6_Cu],k.In7_Cu:[k.In6_Cu,k.In8_Cu]}
+planes={k.B_Cu:[k.In8_Cu],k.F_Cu:[k.In1_Cu],k.In5_Cu:[k.In4_Cu,k.In6_Cu],k.In7_Cu:[k.In6_Cu,k.In8_Cu]}
 delay={b.GetLayerID(row['layer']):float(row['delay_ps_per_mm']) for row in read(r/'DDR-B1-impedance.csv') if row['scenario']=='nominal' and row['mode']=='single'}
 vias_g=[v for v in tracks if isinstance(v,k.PCB_VIA) and v.GetNetname()=='/GND']
 rows=[];rr=[];trans=[];pathdata=[];allvias=[];gaps=[];rne=[];elig=[]
@@ -75,7 +75,7 @@ for item in data:
       missing+=length/N
       if all(math.dist(p,pt(v.GetPosition()))>.85e6 for v in ms if v.IsOnLayer(l)):far+=length/N
    rr.append([n,b.GetLayerName(l),b.GetLayerName(gl),round(lens[l],5),round(missing,5),round(far,5)])
-  if local:assert all(abs(t.GetWidth()/1e6-{k.F_Cu:.137,k.In5_Cu:.120,k.In7_Cu:.124}[l])<1e-7 for t in local)
+  if local and l!=k.B_Cu:assert all(abs(t.GetWidth()/1e6-{k.F_Cu:.137,k.In5_Cu:.120,k.In7_Cu:.124}[l])<1e-7 for t in local)
  rows.append([n,ports[0][1],ports[1][0],ports[1][1],len(ts),len(ms),round(planar,6),round(vertical,5),round(flight,4),clock[bank],round(flight-clock[bank],4),round(lens[k.In1_Cu]+lens[k.In8_Cu],5),'+'.join(b.GetLayerName(l) for l in planes if lens[l]>0)])
 assert len(elig)==28 and rows
 save('DDR-CA-checked.csv',['net','CPU_ball','DRAM','DRAM_ball','segments','vias','planar_mm','used_vertical_mm','estimated_board_ps','CK_ps','CA_minus_CK_ps','L2_L9_launch_trace_mm','trunk_layers'],rows)
@@ -84,3 +84,12 @@ save('DDR-CA-transitions.csv',['net','x_mm','y_mm','used_top','used_bottom','ver
 save('DDR-CA-segments.csv',['net','layer','width_mm','x1','y1','x2','y2'],pathdata)
 save('DDR-CA-vias.csv',['net','x_mm','y_mm','start','end','land_mm','hole_mm'],allvias)
 print(len(rows),'of 28 CA nets; segments',len(pathdata),'vias',len(allvias),'max remote missing ground',max(row[-1] for row in rr))
+
+# Preserve the common stackup comparison above and report the measured bottom linewidth adjustment separately.
+surface={float(v['nominal_width_mm']):float(v['ps_per_mm']) for v in read(r/'DDR-CA-surface-model.csv') if v['case']=='nominal'}
+corrections=Counter()
+for n,layer,width,x1,y1,x2,y2 in pathdata:
+ if layer=='B.Cu':
+  corrections[n]+=math.dist((x1,y1),(x2,y2))*(surface[width]-5.95317)
+save('DDR-CA-width-corrected-flight.csv',['net','common_model_CA_minus_CK_ps','in_plane_width_adjustment_ps','width_corrected_CA_minus_CK_ps'],
+     [[row[0],row[10],round(corrections[row[0]],5),round(row[10]+corrections[row[0]],4)] for row in rows])

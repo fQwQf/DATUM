@@ -1,0 +1,22 @@
+KiCad层名,层类型,设计标称厚度_mm
+F.Mask,Top Solder Mask,0.014
+F.Cu,copper,0.025
+dielectric 1,prepreg,0.055
+In1.Cu,copper,0.012
+dielectric 2,core,0.087
+In2.Cu,copper,0.012
+dielectric 3,prepreg,0.093
+In3.Cu,copper,0.012
+dielectric 4,core,0.08
+In4.Cu,copper,0.012
+dielectric 5,prepreg,0.096
+In5.Cu,copper,0.012
+dielectric 6,core,0.08
+In6.Cu,copper,0.012
+dielectric 7,prepreg,0.093
+In7.Cu,copper,0.012
+dielectric 8,core,0.087
+In8.Cu,copper,0.012
+dielectric 9,prepreg,0.055
+B.Cu,copper,0.025
+B.Mask,Bottom Solder Mask,0.014

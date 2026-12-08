@@ -1,5 +1,4 @@
 net,KiCad_missing_connections
-/DDR_A_A1,1
 /DDR_A_A2,1
 /DDR_A_A5,1
 /DDR_A_CS0,1
@@ -32,7 +31,6 @@ net,KiCad_missing_connections
 /DDR_A_WCK1P,1
 /DDR_B_A2,1
 /DDR_B_A3,1
-/DDR_B_A4,1
 /DDR_B_A5,1
 /DDR_B_A6,1
 /DDR_B_DM0,1
@@ -48,7 +46,6 @@ net,KiCad_missing_connections
 /DDR_B_DQS0P,1
 /DDR_B_WCK0N,1
 /DDR_B_WCK0P,1
-/DDR_C_A0,1
 /DDR_C_A1,1
 /DDR_C_A3,1
 /DDR_C_DM0,1

@@ -31,13 +31,17 @@ def calc(w,s,t,lo,hi,outer=False,h=.003,er=3.8):
 from pathlib import Path
 import csv
 base=Path(__file__).resolve().parent
-rows=[]
-for lay,t,a,b,out,w1,w2 in [('In5.Cu',.012,.096,.080,False,.120,.115),('In7.Cu',.012,.093,.087,False,.124,.119),('F.Cu',.025,.055,.4,True,.137,.130)]:
- for kind,w,spacing in [('single',w1,.90),('pair',w2,w2+.215)]:
-  for case,h,dw,dh,er in [('nominal',.00125,0,0,3.8),('low_Z',.002,.005,-.003,3.95),('high_Z',.002,-.005,.003,3.65)]:
-   width=w+dw;low=a+dh;high=b+(0 if out else dh)
-   c=cap(width,spacing,t,low,high,er,out,h);air=cap(width,spacing,t,low,high,1,out,h) if out else c/er
-   Z=1/(C0*math.sqrt(c*air))/(2 if kind=='single' else 1)
-   rows.append([lay,kind,case,width,spacing,er,h,round(Z,3),round(math.sqrt(c/air)/C0*1e9,5)])
-with (base/'DDR-B1-impedance.csv').open('w') as f:
- writer=csv.writer(f);writer.writerow(['layer','mode','scenario','width_mm','centre_spacing_mm','Er','mesh_mm','Z_ohm','delay_ps_per_mm']);writer.writerows(rows)
+def main():
+ rows=[]
+ for lay,t,a,b,out,w1,w2 in [('In5.Cu',.012,.096,.080,False,.120,.115),('In7.Cu',.012,.093,.087,False,.124,.119),('F.Cu',.025,.055,.4,True,.137,.130)]:
+  for kind,w,spacing in [('single',w1,.90),('pair',w2,w2+.215)]:
+   for case,h,dw,dh,er in [('nominal',.00125,0,0,3.8),('low_Z',.002,.005,-.003,3.95),('high_Z',.002,-.005,.003,3.65)]:
+    width=w+dw;low=a+dh;high=b+(0 if out else dh)
+    c=cap(width,spacing,t,low,high,er,out,h);air=cap(width,spacing,t,low,high,1,out,h) if out else c/er
+    Z=1/(C0*math.sqrt(c*air))/(2 if kind=='single' else 1)
+    rows.append([lay,kind,case,width,spacing,er,h,round(Z,3),round(math.sqrt(c/air)/C0*1e9,5)])
+ with (base/'DDR-B1-impedance.csv').open('w') as f:
+  writer=csv.writer(f);writer.writerow(['layer','mode','scenario','width_mm','centre_spacing_mm','Er','mesh_mm','Z_ohm','delay_ps_per_mm']);writer.writerows(rows)
+
+if __name__ == '__main__':
+ main()

@@ -1,0 +1,5 @@
+chain,pcb_y_mm,cells,outer_L9_L10_micro,L2_L9_buried,inner_L8_L9_micro,planar_between_sense_junctions_mm
+REF,3.4,8,0,0,0,33
+OUT,8.1,8,16,0,0,33
+CORE,12.8,8,16,16,0,33
+HDI,17.5,8,16,0,16,33

@@ -1,9 +1,9 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T08:25:13+0800 **
+** Created on 2026-12-08T08:55:56+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 111 unconnected pads **
+** Found 108 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114.7078 mm, 34.5404 mm): Pad A2 [/DDR_C_DQ10] of U1 on B.Cu
@@ -230,10 +230,6 @@
     @(122.7629 mm, 27.5165 mm): Pad E4 [/DDR_C_WCK0P] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(107.3539 mm, 32.7019 mm): Pad G12 [/DDR_C_A0] of U1 on B.Cu
-    @(121.7730 mm, 26.5265 mm): Pad G4 [/DDR_C_A0] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(106.8943 mm, 32.2423 mm): Pad G13 [/DDR_D_A2] of U1 on B.Cu
     @(120.0759 mm, 20.3040 mm): Pad R8 [/DDR_D_A2] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -284,10 +280,6 @@
     Local override; error
     @(108.2731 mm, 35.4596 mm): Pad J8 [/DDR_B_DQS0P] of U1 on B.Cu
     @(126.9323 mm, 48.5683 mm): Pad AA13 [/DDR_B_DQS0P] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(111.0309 mm, 39.1366 mm): Pad K1 [/DDR_B_A4] of U1 on B.Cu
-    @(120.4976 mm, 47.0834 mm): Pad R6 [/DDR_B_A4] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(110.5712 mm, 38.6770 mm): Pad K2 [/DDR_B_DQ3] of U1 on B.Cu
@@ -352,10 +344,6 @@
     Local override; error
     @(107.8135 mm, 41.4347 mm): Pad T2 [/DDR_A_DQ1] of U1 on B.Cu
     @(112.2952 mm, 50.7603 mm): Pad C2 [/DDR_A_DQ1] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(105.0558 mm, 38.6770 mm): Pad T8 [/DDR_A_A1] of U1 on B.Cu
-    @(116.4671 mm, 49.9825 mm): Pad H5 [/DDR_A_A1] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.8135 mm, 42.3539 mm): Pad U1 [/DDR_A_DQ0] of U1 on B.Cu

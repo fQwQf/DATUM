@@ -51,8 +51,8 @@ def holes(file):
 
 copper = {name: gerber(sfx)[0] for name,sfx in [('F.Cu','gtl'),('In1.Cu','g1'),('In2.Cu','g2'),('In3.Cu','g3'),('In4.Cu','g4'),('In5.Cu','g5'),('In6.Cu','g6'),('In7.Cu','g7'),('In8.Cu','g8'),('B.Cu','gbl')]}
 mask, paste = [gerber(s)[1] for s in ['gbs','gbp']]
-spans = {('F.Cu','In1.Cu'):'front-in1', ('In1.Cu','In8.Cu'):'in1-in8', ('In8.Cu','B.Cu'):'in8-back',('F.Cu','B.Cu'):'3588'}
-drills = {s: holes(next(art.glob('*'+s+'.drl'))) for s in spans.values()}
+spans = {('F.Cu','In1.Cu'):'front-in1', ('In1.Cu','In8.Cu'):'in1-in8', ('In8.Cu','B.Cu'):'in8-back',('F.Cu','B.Cu'):'3588',('In7.Cu','In8.Cu'):'in7-in8'}
+drills = {s: holes(next(art.glob('*'+s+'.drl'))) for s in spans.values() if list(art.glob('*'+s+'.drl'))}
 checked = []
 signals = {r['net'] for r in rows('DDR-CA-checked.csv')}
 def endpoints(r):
@@ -67,8 +67,10 @@ for r in rows('DDR-CA-segments.csv'):
 assert native == {(layer,key) for layer,paths in copper.items() for key in paths if key[0] in signals}
 for r in rows('DDR-CA-vias.csv'):
     span = spans[r['start'],r['end']]
-    q = tuple(round(float(r[x])*1000) for x in ('x_mm','y_mm'))
-    assert drills[span][q] == float(r['hole_mm'])
+    q = tuple(float(r[x])*1000 for x in ('x_mm','y_mm'))
+    # Excellon uses 1 um coordinates. At a half-step either rounding direction is valid.
+    matches = [diam for pos,diam in drills[span].items() if max(abs(a-b) for a,b in zip(pos,q)) <= .500001]
+    assert matches == [float(r['hole_mm'])], (span,q,matches)
     checked.append([r['net'],'drill',span,r['hole_mm'],r['x_mm'],r['y_mm'],'',''])
 for r in rows('DDR-CA-checked.csv'):
     for ref,ball in [('U1',r['CPU_ball']),(r['DRAM'],r['DRAM_ball'])]:
@@ -80,7 +82,7 @@ for r in rows('DDR-CA-checked.csv'):
             checked.append([r['net'],label,'B',size,*[v/1e6 for v in p],'',''])
 for r in rows('DDR-CA-core-feed.csv'):
     assert copper['F.Cu']['/VDD_DDR_S0', endpoints(r)] == f"C,{float(r['width_mm']):.6f}"
-for r in rows('DDR-CA-ground-stitches.csv'):
+for r in rows('DDR-CA-ground-stitches.csv') + rows('DDR-CA-22-added-ground.csv'):
     assert drills['3588'][tuple(round(1000*float(r[x])) for x in ('pcb_x_mm','pcb_y_mm'))] == .20
 with (review/'DDR-CA-CAM.csv').open('w') as f:
     w = csv.writer(f)

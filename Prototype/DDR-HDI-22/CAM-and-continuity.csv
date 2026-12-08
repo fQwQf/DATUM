@@ -1,0 +1,5 @@
+chain,sense_junction_length_mm,Gerber_segments,verified_drills,verified_mask_contacts,cut_left_graph_nodes,cut_right_graph_nodes
+REF,33.0,21,0,4,9,13
+OUT,33.0,21,16,4,17,21
+CORE,33.0,37,32,4,31,39
+HDI,33.0,37,32,4,31,39
