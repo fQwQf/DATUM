@@ -1,0 +1,222 @@
+{
+  "Base_edp_rec": {
+    "scad": "display_receptacle_envelope()"
+  },
+  "Base_edp_plug": {
+    "scad": "display_plug_envelope()"
+  },
+  "Base_fanout0": {
+    "scad": "edp_fan(0.0)"
+  },
+  "Base_rfs": {
+    "scad": "rf_plugs()"
+  },
+  "Base_coax": {
+    "scad": "rf_branches()"
+  },
+  "Base_caps26": {
+    "scad": "display_passives()"
+  },
+  "Base_lamp": {
+    "scad": "light_pipe()"
+  },
+  "Base_mark": {
+    "scad": "service_mark()"
+  },
+  "Base_io_metals": {
+    "scad": "io_metals()"
+  },
+  "Base_base": {
+    "scad": "shell_base()"
+  },
+  "Base_upper": {
+    "scad": "service_caps()"
+  },
+  "Base_saddle0": {
+    "part": "prototypes/P15/P15-Saddles-26/P26-301-EDP.step",
+    "translate": [
+      184,
+      227.45,
+      7.7
+    ]
+  },
+  "Base_saddle1": {
+    "part": "prototypes/P15/P15-Saddles-26/A25-301-EDP.step",
+    "translate": [
+      104,
+      227.45,
+      7.7
+    ]
+  },
+  "Base_cs": {
+    "scad": "for(l=lanes)upper_guard_screws(l)"
+  },
+  "Base_fork": {
+    "scad": "for(s=[0,1])side_transform(s)base_leaf()"
+  },
+  "Base_pins": {
+    "scad": "for(s=[0,1])side_transform(s)spindle()"
+  },
+  "Base_endbolt": {
+    "scad": "for(s=[0,1])side_transform(s)shaft_retainer()"
+  },
+  "Base_bs": {
+    "scad": "for(s=[0,1])side_transform(s)base_screws()"
+  },
+  "Base_c0": {
+    "scad": "lane_tube(0)"
+  },
+  "Base_c1": {
+    "scad": "lane_tube(1)"
+  },
+  "Base_fixed0": {
+    "scad": "fixed_collar(lanes[0])"
+  },
+  "Base_fixed1": {
+    "scad": "fixed_collar(lanes[1])"
+  },
+  "Base_cover": {
+    "scad": "cover()"
+  },
+  "Base_main_pcb": {
+    "scad": "main_pcb()"
+  },
+  "Base_io_pcbs": {
+    "scad": "io_pcbs()"
+  },
+  "Base_fan_ducts": {
+    "scad": "fan_ducts()"
+  },
+  "Base_fan_pair": {
+    "scad": "fan_pair()"
+  },
+  "Base_sinks": {
+    "scad": "sinks()"
+  },
+  "Base_board_supports": {
+    "scad": "board_supports()"
+  },
+  "Base_cover_bosses": {
+    "scad": "cover_bosses()"
+  },
+  "Base_pcb_screws": {
+    "scad": "pcb_screws()"
+  },
+  "Base_field_parts": {
+    "scad": "field_parts()"
+  },
+  "Base_service_packages": {
+    "scad": "service_packages()"
+  },
+  "Base_storage_sockets": {
+    "scad": "storage_sockets()"
+  },
+  "Base_module_inserts": {
+    "scad": "module_inserts()"
+  },
+  "Base_module_screws": {
+    "scad": "module_screws()"
+  },
+  "Base_key_tray": {
+    "scad": "key_tray()"
+  },
+  "Base_keycaps": {
+    "scad": "keycaps()"
+  },
+  "Base_privacy_cap": {
+    "scad": "privacy_cap()"
+  },
+  "Base_privacy_track": {
+    "scad": "privacy_track()"
+  },
+  "Base_signal_inlay": {
+    "scad": "signal_inlay()"
+  },
+  "Base_touch_surface": {
+    "scad": "touch_surface()"
+  },
+  "Base_touch_carrier": {
+    "scad": "touch_carrier()"
+  },
+  "Base_speakers": {
+    "scad": "speakers()"
+  },
+  "Base_battery_pack": {
+    "scad": "battery_pack()"
+  },
+  "Base_battery_guides": {
+    "scad": "battery_guides()"
+  },
+  "Base_battery_stops": {
+    "scad": "battery_stops()"
+  },
+  "Base_retainers": {
+    "scad": "retainers()"
+  },
+  "Base_feet": {
+    "scad": "feet()"
+  },
+  "Base_cover_screws": {
+    "scad": "cover_screws()"
+  },
+  "Base_hpd27": {
+    "scad": "hpd_components()"
+  },
+  "Display_lid": {
+    "scad": "shell_lid()"
+  },
+  "Display_glass": {
+    "scad": "glass()"
+  },
+  "Display_rail": {
+    "scad": "for(s=[0,1])side_transform(s)lid_rail()"
+  },
+  "Display_ls": {
+    "scad": "for(s=[0,1])side_transform(s)lid_screws()"
+  },
+  "Display_nut": {
+    "scad": "for(s=[0,1])side_transform(s)nutstrip()"
+  },
+  "Display_m0": {
+    "scad": "lane_tube(0,true)"
+  },
+  "Display_m1": {
+    "scad": "lane_tube(1,true)"
+  },
+  "Display_tail0": {
+    "scad": "tail_collar(lanes[0])"
+  },
+  "Display_tail1": {
+    "scad": "tail_collar(lanes[1])"
+  },
+  "Display_keeper0": {
+    "scad": "lid_keepers(lanes[0])"
+  },
+  "Display_keeper1": {
+    "scad": "lid_keepers(lanes[1])"
+  },
+  "Display_boots": {
+    "scad": "for(i=[0,1])moving_boot(i)"
+  },
+  "Display_trim": {
+    "scad": "inner_trim()"
+  },
+  "Display_cam": {
+    "scad": "camera_window()"
+  },
+  "Display_panel": {
+    "scad": "panel_body()"
+  },
+  "Display_pf": {
+    "scad": "panel_fasteners()"
+  },
+  "Display_frontpads": {
+    "scad": "panel_pads_front()"
+  },
+  "Display_backpads": {
+    "scad": "panel_pads_back()"
+  },
+  "Display_sidepads": {
+    "scad": "edge_pads()"
+  }
+}

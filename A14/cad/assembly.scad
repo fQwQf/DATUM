@@ -812,7 +812,9 @@ module back_parts(){
 }
 // Display service pull is measured parallel to the main PCB. Interface volumes are candidates.
 DISPLAY_WITHDRAW=0;
-if(PART=="interface_fit"){
+// The STEP exporter includes the definitions and selects one component at a time.
+if(PART=="step_component") {}
+else if(PART=="interface_fit"){
     color([.12,.29,.22,.48])import("assets/PCBA-mesh-23/board.stl",convexity=12);
     color([.16,.30,.24,.6])wifi();
     connector_study(DISPLAY_WITHDRAW);rf_interface();

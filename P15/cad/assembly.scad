@@ -926,7 +926,9 @@ module panel_service_view(spread=0){
     color(STEEL)translate([0,0,-74*spread])panel_fasteners();
 }
 DISPLAY_WITHDRAW=0;
-if(PART=="panel_limit")panel_limit();
+// The STEP exporter includes the definitions and selects one component at a time.
+if(PART=="step_component") {}
+else if(PART=="panel_limit")panel_limit();
 else if(PART=="panel_bezel")panel_frame();
 else if(PART=="panel_fasteners")panel_fasteners();
 else if(PART=="panel_body")panel_body();

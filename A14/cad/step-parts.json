@@ -1,0 +1,376 @@
+{
+  "Base_deck": {
+    "scad": "deck()"
+  },
+  "Base_case": {
+    "scad": "cover()"
+  },
+  "Base_cs": {
+    "scad": "for(l=lanes)upper_guard_screws(l)"
+  },
+  "Base_fork": {
+    "scad": "for(s=[0,1])side_transform(s)bracket_frame()base_leaf()"
+  },
+  "Base_pin": {
+    "scad": "for(s=[0,1])side_transform(s)bracket_frame()spindle()"
+  },
+  "Base_endbolt": {
+    "scad": "for(s=[0,1])side_transform(s)bracket_frame()shaft_retainer()"
+  },
+  "Base_screws": {
+    "scad": "for(s=[0,1])side_transform(s)bracket_frame()base_screws()"
+  },
+  "Base_c0": {
+    "scad": "lane_tube(0)"
+  },
+  "Base_c1": {
+    "scad": "lane_tube(1)"
+  },
+  "Base_fixed0": {
+    "scad": "fixed_collar(lanes[0])"
+  },
+  "Base_fixed1": {
+    "scad": "fixed_collar(lanes[1])"
+  },
+  "Base_saddle0": {
+    "part": "prototypes/A14/A14-Saddles-25/A25-301-EDP.step",
+    "translate": [
+      160,
+      207.45,
+      4.85
+    ]
+  },
+  "Base_saddle1": {
+    "part": "prototypes/A14/A14-Saddles-25/A25-301-RF.step",
+    "translate": [
+      84,
+      207.45,
+      4.85
+    ]
+  },
+  "Base_upper": {
+    "scad": "service_caps()"
+  },
+  "Base_spreader": {
+    "scad": "spreader()"
+  },
+  "Base_heatpipe": {
+    "scad": "heatpipe()"
+  },
+  "Base_pipe_bond": {
+    "scad": "pipe_bond()"
+  },
+  "Base_wifi": {
+    "scad": "wifi()"
+  },
+  "Base_pcb_screws": {
+    "scad": "pcb_screws()"
+  },
+  "Base_thermal_anchor": {
+    "scad": "thermal_anchor()"
+  },
+  "Base_thermal_springs": {
+    "scad": "thermal_springs()"
+  },
+  "Base_thermal_screws": {
+    "scad": "thermal_screws()"
+  },
+  "Base_interconnects": {
+    "scad": "interconnects()"
+  },
+  "Base_ssd": {
+    "scad": "ssd()"
+  },
+  "Base_ssd_anchor": {
+    "scad": "ssd_anchor()"
+  },
+  "Base_ssd_screw": {
+    "scad": "ssd_screw()"
+  },
+  "Base_thermal_pad": {
+    "scad": "thermal_pad()"
+  },
+  "Base_phy_film": {
+    "scad": "phy_film()"
+  },
+  "Base_finstack": {
+    "scad": "finstack()"
+  },
+  "Base_battery": {
+    "scad": "battery()"
+  },
+  "Base_speakers": {
+    "scad": "speakers()"
+  },
+  "Base_fan": {
+    "scad": "fan()"
+  },
+  "Base_duct": {
+    "scad": "duct()"
+  },
+  "Base_io_left": {
+    "scad": "io_left()"
+  },
+  "Base_io_right": {
+    "scad": "io_right()"
+  },
+  "Base_battery_latches": {
+    "scad": "battery_latches()"
+  },
+  "Base_port_models": {
+    "scad": "port_models()"
+  },
+  "Base_cover_screws": {
+    "scad": "cover_screws()"
+  },
+  "Base_feet": {
+    "scad": "feet()"
+  },
+  "Base_keycaps": {
+    "scad": "keycaps()"
+  },
+  "Base_key_tray": {
+    "scad": "key_tray()"
+  },
+  "Base_touch_surface": {
+    "scad": "touch_surface()"
+  },
+  "Base_touch_carrier": {
+    "scad": "touch_carrier()"
+  },
+  "Base_privacy_cap": {
+    "scad": "privacy_cap()"
+  },
+  "Base_privacy_track": {
+    "scad": "privacy_track()"
+  },
+  "Base_signal_inlay": {
+    "scad": "signal_inlay()"
+  },
+  "Base_lamp": {
+    "scad": "light_pipe()"
+  },
+  "Base_mark": {
+    "scad": "service_mark()"
+  },
+  "Display_lid": {
+    "scad": "screen_shell()"
+  },
+  "Display_glass": {
+    "scad": "active_screen()"
+  },
+  "Display_rail": {
+    "scad": "for(s=[0,1])side_transform(s)screen_frame()lid_rail()"
+  },
+  "Display_ls": {
+    "scad": "for(s=[0,1])side_transform(s)screen_frame()lid_screws()"
+  },
+  "Display_nut": {
+    "scad": "for(s=[0,1])side_transform(s)screen_frame()nutstrip()"
+  },
+  "Display_m0": {
+    "scad": "lane_tube(0,true)"
+  },
+  "Display_m1": {
+    "scad": "lane_tube(1,true)"
+  },
+  "Display_tail0": {
+    "scad": "tail_collar(lanes[0])"
+  },
+  "Display_tail1": {
+    "scad": "tail_collar(lanes[1])"
+  },
+  "Display_keeper0": {
+    "scad": "lid_keepers(lanes[0])"
+  },
+  "Display_keeper1": {
+    "scad": "lid_keepers(lanes[1])"
+  },
+  "Display_boots": {
+    "scad": "for(i=[0:1])moving_boot(i)"
+  },
+  "Display_trim": {
+    "scad": "inner_trim()"
+  },
+  "Display_cam": {
+    "scad": "camera_window()"
+  },
+  "Display_antenna": {
+    "scad": "antenna_windows()"
+  },
+  "PCBA_board": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/board.stl"
+  },
+  "PCBA_soc": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/soc.stl"
+  },
+  "PCBA_socket": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/socket.stl"
+  },
+  "PCBA_logic": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/logic.stl"
+  },
+  "PCBA_memory": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/memory.stl"
+  },
+  "PCBA_resistors": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/resistors.stl"
+  },
+  "PCBA_capacitors": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/capacitors.stl"
+  },
+  "PCBA_phy_front": {
+    "mesh": "A14/cad/assets/PCBA-mesh-23/phy_front.stl"
+  },
+  "PCBA_29_pmic": {
+    "board_centres_mm": [
+      [
+        93.2,
+        -58.0,
+        -0.475
+      ]
+    ]
+  },
+  "PCBA_29_choke": {
+    "board_centres_mm": [
+      [
+        99.32,
+        -58.7,
+        -0.775
+      ]
+    ]
+  },
+  "PCBA_29_caps": {
+    "board_centres_mm": [
+      [
+        99.38,
+        -55.05,
+        -0.475
+      ],
+      [
+        87.6,
+        -56.18,
+        -0.225
+      ],
+      [
+        87.2,
+        -57.2,
+        -0.225
+      ],
+      [
+        101.82,
+        -55.05,
+        -0.475
+      ],
+      [
+        99.05,
+        -62.72,
+        -0.225
+      ],
+      [
+        105.0,
+        -55.1,
+        -0.325
+      ],
+      [
+        87.6,
+        -55.18,
+        -0.225
+      ],
+      [
+        103.53,
+        -55.05,
+        -0.475
+      ],
+      [
+        87.6,
+        -58.24,
+        -0.225
+      ]
+    ]
+  },
+  "PCBA_29_resistors": {
+    "board_centres_mm": [
+      [
+        105.75,
+        -50.3,
+        -0.25
+      ],
+      [
+        99.05,
+        -61.58,
+        -0.25
+      ]
+    ]
+  },
+  "PCBA_30_module": {
+    "board_centres_mm": [
+      [
+        87.25,
+        -51.5,
+        -0.625
+      ]
+    ]
+  },
+  "PCBA_30_caps": {
+    "board_centres_mm": [
+      [
+        91.45,
+        -51.0,
+        -0.325
+      ],
+      [
+        84.35,
+        -55.13,
+        -0.475
+      ],
+      [
+        87.25,
+        -48.85,
+        -0.475
+      ],
+      [
+        84.35,
+        -53.4,
+        -0.475
+      ]
+    ]
+  },
+  "PCBA_30_resistors": {
+    "board_centres_mm": [
+      [
+        93.55,
+        -51.52,
+        -0.25
+      ],
+      [
+        90.05,
+        -51.0,
+        -0.25
+      ],
+      [
+        84.5,
+        -50.75,
+        -0.25
+      ]
+    ]
+  },
+  "PCBA_C214": {
+    "board_centres_mm": [
+      [
+        93.4,
+        -53.03,
+        -0.475
+      ]
+    ]
+  },
+  "PCBA_C215": {
+    "board_centres_mm": [
+      [
+        90.15,
+        -53.03,
+        -0.475
+      ]
+    ]
+  }
+}

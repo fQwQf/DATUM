@@ -11,3 +11,7 @@ fp-info-cache
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Local STEP exporter and assembly output
+/build/step-env/
+/build/step/
