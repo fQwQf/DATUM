@@ -4,6 +4,33 @@
 
 ![俯视布局及纵向放大的中央剖面，红色为键盘重叠区域](a14-lemur-fit.png)
 
+## 现货包的厚度证据与选型状态
+
+**2026-12-09 核查决定。** 平底 A14 继续按原键盘堆叠和 1.5 mm 级键程评估 Lemur 包。能核实整包的公制目录尺寸，两个受限区的实物高度仍待证实。保留现有 CAD 的整包包络；55.44 Wh ASUS 包继续作为后备，尚未切换。
+
+| 资料 | 核对结果 | 对局部厚度的证据 |
+|---|---|---|
+| [BatteryClerk 商品](https://batteryclerk.com/products/system76-system-76-lemur-pro-10-system-76-lemur-pro-9-laptop-and-notebook-replacement-battery)及[同页商品数据](https://batteryclerk.com/products/system76-system-76-lemur-pro-10-system-76-lemur-pro-9-laptop-and-notebook-replacement-battery.js) | 销售 SKU 为 CS-THM240HB.2，条码 4894128224143。商品照片标签为 CS-THM240HB / L140BAT-4，71.61 Wh | 正面可识别出线长边，无带尺寸的侧剖面或测厚读数。后缀未被证明代表独立结构版本。 |
+| [Batteries4Pro 同条码规格](https://www.batteries4pro.com/en/multimedia/Computers/3,35411-7-7v-9-3ah-li-po-battery-for-thunderobot-mixbook-air-4894128224143.html)及[Rocket Distributing 同型号规格](https://www.rocketdistributing.com/products/cameron-sino-cs-thm240hb-battery) | 两家均列 **248.00 × 99.60 × 5.40 mm**。5.40 mm 换算为 0.213 英寸，零售页显示为 0.21 英寸，两者相符 | 整包名义长宽高。两家可能使用同一目录，无法由此推断边缘、中心或保护板凸点的高度。 |
+| [System76 Lemur Pro 9](https://system76.com/tech-docs/models/lemp9/repairs#replacing-the-main-battery)及[Pro 10 原厂维修手册](https://system76.com/tech-docs/models/lemp10/repairs#replacing-the-main-battery) | 原厂包型号 L140BAT-4，原件号 6-87-L140S-72B01。拆机图可见整包、线束和原机固定位置 | 没有带高度基准的横截面或分区测点。手册说明胶带将电池固定在泡棉支承上，不能将装机照片里的间隙换算成包厚。 |
+| [SCHENKER VIA 14 E20 下载页](https://download.schenker-tech.de/package/schenker-via-14-id-svi14e20/)中的 L140CU/L141CU Service Manual 和 UN 38.3 Battery Test Summary | 服务手册第 2-5、2-6 页（PDF 第 27、28 页）为两种电池的拆卸照片。测试摘要第 1 页列 GETAC L140BAT-4，73 Wh、304 g；上述零售包为 71.61 Wh、目录重 275 g | 协议型号可用于追溯。原厂件与替换件的厂家及标称参数有别，资料中也没有目标替换包的高度分布。 |
+| [Cameron Sino 公开下载中心](https://www.cameronsino.com/download-center.html) | 可见目录、产品图片、宣传资料及电池指引入口 | 在所查公开资料中未取得这个包的受控机械图、STEP 或带测点的拆机实测。 |
+
+### 收到什么数据才能重做试排
+
+按前移、原键盘、触控板居中的 CAD 对齐。电池装在 Y=3.20 mm 处，**出线长边朝主板**。下表是新包的**允许上限**，不能作为电池实际轮廓输入。行内坐标以电池安装姿态的左前角为原点，朝主板为正 Y。尺寸单位为 mm。
+
+| 需要证实的包面范围 | 新包最高点距共同支承面的允许值 |
+|---|---:|
+| 键盘前排下方，沿出线长边向内约 14.4 的整条，覆盖全包宽 | **≤ 3.70**，原键盘 |
+| 触控板补强件下方，约 X=58.0–190.0、Y=0.8–83.8（补强件外接矩形） | **≤ 4.88** |
+
+两个界限都按 (限制面 Z − 座面 0.775 − 装配预算 0.20 − 目标净隙 0.50) ÷ 1.10 计算，保守向下取至 0.01。原键盘限制面 Z=5.55，触控板补强件 Z=6.85。此前的 **3.97 mm** 只适用于键盘模组底面额外抬高 0.30 mm 的试验。10% 增厚是筛选假设，寿命末期尺寸和批次公差优先以厂家数据为准。
+
+可采用有料号和版次、标明支承面与出线方向的厂家分区截面，或有来料标签和方向标记的同款完整新包高度图。实测应以实际支承面为零位，在不挤压包体的条件下记录两区最高点、台阶边界、保护板和出线根部的凸起，并注明测量误差。单点夹测无法覆盖 248 mm 宽的整条；若底面也有台阶，局部两面间的厚度还需换算成相对同一支承面的上表面高度。
+
+5.40 mm 落在原 CAD 使用的目录取整上限 5.461 mm 以内，公制长、深也在原筛选外接矩形以内。本次复核了原五种布局；这些整包数据不足以在键盘或触控板下削出任何台阶。收到可定位的轮廓后，按共同支承面更新实体，在平面每侧 0.10 mm 偏移、开盖与合盖条件下重新查全包干涉。只要两个关键区域仍无可靠数据，维持“待确认”。
+
 ## 从原位到布局极限
 
 下表单位均为 mm。新包余量对照商品标称厚度；筛选余量另计目录取整、寿命增厚和装配公差。正数为剩余空间，负数为侵入。最后一列为达到项目额外 0.50 mm 间隙仍需增加的净高。键盘下的限制面包含 0.30 mm 键盘装配与下挠预留。
