@@ -1,9 +1,9 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T06:45:11+0800 **
+** Created on 2026-12-08T07:25:36+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 149 unconnected pads **
+** Found 137 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114.7078 mm, 34.5404 mm): Pad A2 [/DDR_C_DQ10] of U1 on B.Cu
@@ -40,14 +40,6 @@
     Local override; error
     @(111.0309 mm, 30.8634 mm): Pad A10 [/DDR_C_A4] of U1 on B.Cu
     @(125.1671 mm, 23.1324 mm): Pad G10 [/DDR_C_A4] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(110.1116 mm, 29.9442 mm): Pad A12 [/DDR_C_CLKN] of U1 on B.Cu
-    @(123.6114 mm, 22.7081 mm): Pad J9 [/DDR_C_CLKN] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.6520 mm, 29.4846 mm): Pad A13 [/DDR_D_CLKN] of U1 on B.Cu
-    @(120.5002 mm, 21.8596 mm): Pad N7 [/DDR_D_CLKN] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(108.7328 mm, 28.5653 mm): Pad A15 [/DDR_D_A4] of U1 on B.Cu
@@ -122,14 +114,6 @@
     @(126.3692 mm, 20.9404 mm): Pad H13 [/DDR_C_A5] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(109.6520 mm, 30.4038 mm): Pad B12 [/DDR_C_CLKP] of U1 on B.Cu
-    @(124.1064 mm, 23.2031 mm): Pad H9 [/DDR_C_CLKP] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.1924 mm, 29.9442 mm): Pad B13 [/DDR_D_CLKP] of U1 on B.Cu
-    @(120.0052 mm, 21.3646 mm): Pad P7 [/DDR_D_CLKP] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(108.7328 mm, 29.4846 mm): Pad B14 [/DDR_D_A5] of U1 on B.Cu
     @(117.7425 mm, 23.6274 mm): Pad P3 [/DDR_D_A5] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -186,10 +170,6 @@
     @(126.2985 mm, 22.0010 mm): Pad G12 [/DDR_C_A6] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(109.1924 mm, 31.7827 mm): Pad D11 [/DDR_C_CS0] of U1 on B.Cu
-    @(122.9750 mm, 24.3345 mm): Pad H7 [/DDR_C_CS0] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(108.2731 mm, 30.8634 mm): Pad D13 [/DDR_C_A3] of U1 on B.Cu
     @(125.2378 mm, 22.0717 mm): Pad H11 [/DDR_C_A3] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -228,10 +208,6 @@
     Local override; error
     @(109.6520 mm, 33.1615 mm): Pad E9 [/DDR_C_DQS0P] of U1 on B.Cu
     @(123.6822 mm, 29.5671 mm): Pad B3 [/DDR_C_DQS0P] of U3 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(108.7328 mm, 32.2423 mm): Pad E11 [/DDR_C_CS1] of U1 on B.Cu
-    @(122.9043 mm, 25.3951 mm): Pad G6 [/DDR_C_CS1] of U3 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.8135 mm, 31.3230 mm): Pad E13 [/DDR_C_A2] of U1 on B.Cu
@@ -370,14 +346,6 @@
     @(118.3056 mm, 45.8813 mm): Pad P3 [/DDR_B_A5] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(109.1924 mm, 38.2173 mm): Pad L4 [/DDR_B_CS1] of U1 on B.Cu
-    @(122.7604 mm, 49.3461 mm): Pad R10 [/DDR_B_CS1] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(108.7328 mm, 37.7577 mm): Pad L5 [/DDR_B_CS0] of U1 on B.Cu
-    @(121.6997 mm, 49.2754 mm): Pad P9 [/DDR_B_CS0] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(104.5962 mm, 34.5404 mm): Pad M13 [/PHY_VDDQ_CK] of U1 on B.Cu
     @(106.4347 mm, 35.4596 mm): Pad L10 [/PHY_VDDQ_CK] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -426,14 +394,6 @@
     @(103.2173 mm, 32.2423 mm): Pad L17 [/PHY_MIF] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(110.1116 mm, 40.0558 mm): Pad M1 [/DDR_B_CLKN] of U1 on B.Cu
-    @(120.0734 mm, 48.6390 mm): Pad N7 [/DDR_B_CLKN] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.6520 mm, 39.5962 mm): Pad M2 [/DDR_B_CLKP] of U1 on B.Cu
-    @(120.5683 mm, 48.1441 mm): Pad P7 [/DDR_B_CLKP] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(108.2731 mm, 38.2173 mm): Pad M5 [/DDR_B_A1] of U1 on B.Cu
     @(122.8311 mm, 50.4068 mm): Pad P11 [/DDR_B_A1] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -444,14 +404,6 @@
     Local override; error
     @(106.8943 mm, 36.8385 mm): Pad M8 [/DDR_B_A0] of U1 on B.Cu
     @(123.8918 mm, 50.4775 mm): Pad R12 [/DDR_B_A0] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.6520 mm, 40.5154 mm): Pad N1 [/DDR_A_CLKN] of U1 on B.Cu
-    @(119.2248 mm, 51.7503 mm): Pad J9 [/DDR_A_CLKN] of U2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.1924 mm, 40.0558 mm): Pad N2 [/DDR_A_CLKP] of U1 on B.Cu
-    @(118.7299 mm, 52.2453 mm): Pad H9 [/DDR_A_CLKP] of U2 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(108.2731 mm, 39.1366 mm): Pad N4 [/DDR_B_A3] of U1 on B.Cu

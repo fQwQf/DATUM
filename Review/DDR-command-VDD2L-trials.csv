@@ -1,0 +1,5 @@
+candidate,B_CS1_copper_layer,B_CS1_planar_mm,endpoints_reachable_from_U2_N2,expected_endpoints,supply_probe_reachable,U2_P2_reachable
+17 baseline,,0,41,41,True,True
+18 rejected outer CS1,F.Cu,18.01917,2,41,False,True
+18 internal CS1 trial,In5.Cu,19.46898,41,41,True,True
+18 final outer CS1,F.Cu,18.55316,41,41,True,True

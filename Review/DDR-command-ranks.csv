@@ -1,0 +1,5 @@
+rank,clock_mean_board_ps,rank_board_ps,rank_minus_clock_ps
+B_CS0,105.0585,120.4312,15.3727
+B_CS1,105.0585,121.4651,16.4066
+C_CS0,122.4245,122.4244,-0.0001
+C_CS1,122.4245,122.4245,0.0

@@ -1,0 +1,5 @@
+pair,layer,continuous_parallel_run_mm,edge_gap_mm,planar_skew_mm,model_skew_ps
+A_CLK,In7.Cu,8.40179,0.215,4e-06,0.0
+B_CLK,In5.Cu,5.75231,0.215,4e-06,0.0
+C_CLK,In7.Cu,9.63456,0.215,1.1e-05,0.0
+D_CLK,In5.Cu,10.79149,0.215,2e-06,0.0
