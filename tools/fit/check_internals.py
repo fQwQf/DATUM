@@ -66,6 +66,25 @@ def check(work, model):
             raise ValueError(f"{model} {name}: wiring reservation or closed shell interference")
     if any((body ^ wires).volume() > TOL_MM3 for body in shells):
         raise ValueError(f"{model} wiring intersects shell")
+    if model == "A14":
+        def battery_fixture(name):
+            probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\na14_internal_fit("{name}");\n')
+            return render(work, probe)
+
+        gauge = battery_fixture("pack_gauge")
+        finger = battery_fixture("finger_space")
+        obstacles = [*shells, wires, *(body for name, body in shapes.items() if name != "pack")]
+        for fixture in (gauge, finger):
+            if any((fixture ^ body).volume() > TOL_MM3 for body in obstacles):
+                raise ValueError("A14 battery tolerance or pull-tab envelope obstructed")
+        if (gauge ^ finger).volume() > TOL_MM3 or (shapes["pack"]-gauge).volume() > TOL_MM3:
+            raise ValueError("A14 pack, gauge and pull-tab reservations disagree")
+        backer_z = shapes["backer"].bounding_box()[2]
+        nominal = backer_z - shapes["pack"].bounding_box()[5]
+        remaining = backer_z - gauge.bounding_box()[5]
+        if remaining < 0.50:
+            raise ValueError(f"A14 residual battery clearance {remaining:.3f} mm")
+        print(f"A14 pack clearance to backer: nominal {nominal:.3f} mm, screened {remaining:.3f} mm")
     cooler = shapes.get("spreader", shapes.get("cooler"))
     for name in ("ssd", "ssds", "wifi", "ram"):
         if name in shapes and (shapes[name].project() ^ cooler.project()).area() > 0.01:

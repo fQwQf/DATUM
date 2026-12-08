@@ -1,5 +1,5 @@
 // DATUM A14 v44 Final — Fanless RK3588 Micro-Wedge (308 x 218 mm | Rear 11.8 mm -> Front 10.4 mm, 3.9 mm visual lip)
-// Zero fan, zero bottom intake vents, 72 Wh standard rectangular latch battery (254 x 96 x 4.65 mm)
+// Zero fan, zero bottom intake vents, CS-LVT120NB 40.53 Wh fit study; production capacity target 72 Wh
 include <../../shared/cad/DATUM_v44_common.scad>
 use <internal-fit.scad>
 W = 308.0; D = 218.0; H_REAR = 8.2; H_FRONT = 6.8; H_LID = 3.6;
