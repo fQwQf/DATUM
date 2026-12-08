@@ -18,10 +18,14 @@ Box,无线样件,WAV-23516,深圳微雪电子,大陆商家人民币基价,94.00,
 Cube,风扇四针 J101,47053-1000,贸泽中国／立创或华秋询同料,人民币渠道价／发货仓待核,4.6330,1,查询时在线目录显示有货,https://www.mouser.cn/zh/c/?q=47053-1000,直通接口；不含线束,,,
 Cube,主机四针 J102,B4B-XH-A(LF)(SN),贸泽中国／立创或华秋询同料,人民币渠道价／发货仓待核,1.4803,1,查询时在线目录显示有货,https://www.mouser.cn/zh/c/?q=B4B-XH-A,白色 JST XH 直针；核对镀层与方向,,,
 Box,网口机械筛选,TM21R-5C-88-LP(50),贸泽中国；套图核对,人民币渠道价／发货仓待核,58.4775,1,有货；当前后窗淘汰,https://www.mouser.cn/zh/c/?q=TM21R-5C-88-LP,Cat5e；推荐开口含锁扣槽总高14.7，大于12.0；不计入装机,,,
-Box,网口备查,L829-1J1T-43,贸泽中国／国内授权渠道询同料,人民币渠道价／发货仓待核,64.0258,1,有货；图纸和装配待核,https://www.mouser.cn/zh/c/?q=L829-1J1T-43,集成千兆磁性体；单机2个参考128.05元，10件价54.4321/个，未选入装机,,,
+Box,双千兆网口无电试装,L829-1J1T-43,贸泽中国／国内授权渠道询同料,人民币渠道价／发货仓待核,64.0258,1,中国区目录有货；具体厂图、焊盘与试排已核,https://www.mouser.cn/zh/c/?q=L829-1J1T-43,每台2个，10件54.4321/个；顶部弹片、实样装拆及千兆链路待验,,,
 Cube,风扇现货第二来源,TL-C12015,利民大陆零售渠道,国内待询,,,厂家外廓120×120×15；国内零售价格、库存待核,https://www.thermalright.com/product/tl-c12015/,核对4针、螺孔、振动、线长和噪声后决定,,,
 Box,处理器和PMIC,RK3572 + 配套PMIC,瑞芯微大陆授权渠道／板卡方案商,国内待询,,,未获可采购料号组合、交期和封装资料,https://www.rock-chips.com/,保留目标平台，不用其它瑞芯微型号报价代填,,,
 Box,试排备选电池,CS-MUM412XL,大陆按 BN43 交叉号寻找现货，核实同版轮廓和日期码,境外价折算／国内待询,139.41,,境外同料可订；大陆同版与货龄待确认,https://batteryclerk.com/products/xiaomi-note-4x-china-version-redmi-note-4x-c-replacement-battery,3.85 V × 4 Ah；77.72 × 65.28 × 3.56 mm，未冻结接头、尺寸公差或装机,USD,20.89,https://batteryclerk.com/products/xiaomi-note-4x-china-version-redmi-note-4x-c-replacement-battery
 A14/P15,四颗主板螺钉；计价单位为袋,SSHS-M2-4,NBK 苏州或同尺寸国产现货,日本未税袋价折算／大陆待询,78.09,,10颗/袋；大陆 MOQ、库存待询,https://www.nbk1560.com/zh-CN/products/specialscrew/nedzicom/lowsmallheadscrew/SSHS/SSHS-M2/SSHS-M2-4/,P15直接使用；A14修短至头下长3.00并验牙；每机4颗；不含运税和加工,JPY,1880,https://www.nbk1560.com/products/specialscrew/nedzicom/lowsmallheadscrew/SSHS/SSHS-M2/SSHS-M2-4/
 A14/P15,底盖螺钉价格对照,SSCZS-M2-5,NBK 苏州,日方未税折人民币；大陆待询,14.54,,十字0号；仅对照，未选入装机,https://www.nbk1560.com/zh-CN/products/specialscrew/nedzicom/captivescrew/SSCZS/SSCZS-M2/SSCZS-M2-5/,头径3、头高0.6，与T5模板不符；日目录按支,JPY,350,https://www.nbk1560.comproducts/specialscrew/nedzicom/captivescrew/SSCZS/SSCZS-M2/SSCZS-M2-5/
 A14/P15,底盖锁附与防丢,T5 M2×5 缩颈样钉 + PA66 垫圈,大陆笔记本维修供应或小批二次加工,待同图人民币报价,,,每台六套；未核实匹配货号,,两款合计12/60套；见 laptop-cover-retention.md，和主板四钉分开,,,
+Box,Box网口板间插头,DF40C-40DP-0.4V(51),贸泽中国／大陆授权商比价,人民币渠道价／发货仓待核,12.0797,1,公开目录有货,https://www.mouser.cn/zh/c/?q=DF40C-40DP-0.4V%2851%29,每台1，单件与五件同档，厂图与试装焊盘已核,,,
+Box,Box网口板间母座,DF40HC(3.0)-40DS-0.4V(51),贸泽中国／大陆授权商比价,人民币渠道价／发货仓待核,14.803,1,公开目录有货,https://www.mouser.cn/zh/c/?q=DF40HC%283.0%29-40DS-0.4V%2851%29,每台1，3.0 mm堆叠候选；量规及配对导通待验,,,
+Box,网口淘汰对照,615008150121,贸泽中国／大陆授权商比价,人民币渠道价／发货仓待核,24.2385,1,公开目录有货,https://www.mouser.cn/zh/c/?q=615008150121,Cat 3；不用于双千兆装机,,,
+Box,双网口试排电池,CS-CAS310SL.1,大陆按 APP00240 核对同后缀、标签与排线,境外零售价折算／大陆待询,163.43,,目录可单件订购，国内尚无核实到手价,https://batteryclerk.com/products/cat-s31-replacement-battery,3.85 V、3900 mAh，计入假设后主板下余约 0.56 mm；接口及充电上限待验,USD,24.49,https://batteryclerk.com/products/cat-s31-replacement-battery

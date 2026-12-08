@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Para_LAN")(type "KiCad")(uri "${KIPRJMOD}/Para_LAN.pretty")(options "")(descr "Box LAN fit"))
+)

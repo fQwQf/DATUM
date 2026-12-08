@@ -58,3 +58,5 @@
 ![下沉试排经过第一个网口中心的截面，红色表示占用电池净空](box-rj45-trial.png)
 
 另一条保留双网口的路径是重新排电池。已查到适配红米 Note 4X 中国版的 CS-MUM412XL（交叉号 BN43），3.85 V × 4 Ah = 15.40 Wh，目录约 77.72 × 65.28 × 3.56 mm，折算 ¥139.41。其较短长边给向右侧重排提供了机会。大陆售卖的 BN43 需核实确切尺寸、出线、批次和货龄，再检查螺柱、卡扣、维修与安全间隙。保留为待试排料，未计入上述采购小计。[替换包规格与交叉号](https://batteryclerk.com/products/xiaomi-note-4x-china-version-redmi-note-4x-c-replacement-battery)
+
+后续试排取得 Bel Rev K 尺寸图，已完成低位子板和现货短包。单台两个网口加板间连接器参考 ¥154.93，电池另计。[成本、几何与加工包](box-dual-lan.md)

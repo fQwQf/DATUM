@@ -1,0 +1,81 @@
+"""Export the Box's passive LAN fit board and notched mainboard placement study."""
+import argparse
+from pathlib import Path
+import subprocess
+import tempfile
+from zipfile import ZipFile, ZIP_DEFLATED
+
+import pcbnew as k
+
+ROOT = Path(__file__).resolve().parents[2]
+DIRECTORY = ROOT/"Box/pcb/dual-lan"
+CARD = DIRECTORY/"Box-dual-LAN-fit.kicad_pcb"
+MAIN = DIRECTORY.parent/"Para_Box_v1.2_RK3572_Mainboard.kicad_pcb"
+
+
+def point(x,y):
+    return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
+
+
+def export_placement(output):
+    board=k.LoadBoard(str(MAIN))
+    for item in list(board.GetDrawings()):
+        if item.GetLayer()==k.Edge_Cuts:
+            board.Delete(item)
+    outline=[(0,0),(7,0),(7,21.1),(57,21.1),(57,0),(110,0),(110,74),(0,74)]
+    for a,b in zip(outline,outline[1:]+outline[:1]):
+        edge=k.PCB_SHAPE(board)
+        edge.SetShape(k.SHAPE_T_SEGMENT)
+        edge.SetStart(point(*a))
+        edge.SetEnd(point(*b))
+        edge.SetWidth(k.FromMM(.15))
+        edge.SetLayer(k.Edge_Cuts)
+        board.Add(edge)
+    for fp in list(board.GetFootprints()):
+        if fp.GetReference() in ("J_LAN1","J_LAN2"):
+            board.Delete(fp)
+        elif fp.GetReference()=="U1":
+            fp.SetPosition(point(56,33.5))
+    # The mate is on the bottom of the mainboard. Preserve its assembly envelope
+    # until a controlled receptacle land pattern and pin orientation are approved.
+    area=k.PCB_SHAPE(board)
+    area.SetShape(k.SHAPE_T_RECT)
+    area.SetStart(point(58.5,6.5))
+    area.SetEnd(point(70.5,11.5))
+    area.SetWidth(k.FromMM(.1))
+    area.SetLayer(k.B_Fab)
+    board.Add(area)
+    title=board.GetTitleBlock()
+    title.SetTitle("Para Box | LAN cutout study | placement only")
+    board.SetTitleBlock(title)
+    k.SaveBoard(str(output),board)
+
+
+def main(dest):
+    dest.mkdir(parents=True,exist_ok=True)
+    export_placement(dest/"Box-main-LAN-placement.kicad_pcb")
+    with tempfile.TemporaryDirectory() as tmp:
+        work=Path(tmp)
+        subprocess.run(["kicad-cli","pcb","drc","--exit-code-violations","-o",str(work/"drc.rpt"),str(CARD)],check=True)
+        subprocess.run(["kicad-cli","pcb","export","gerbers","-l","F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts","-o",str(work),str(CARD)],check=True)
+        subprocess.run(["kicad-cli","pcb","export","drill","--excellon-separate-th","--excellon-units","mm","-o",str(work),str(CARD)],check=True)
+        drills=list(work.glob("*.drl"))
+        assert len(drills)==2 and (work/(CARD.stem+"-F_Paste.gtp")).is_file()
+        # Verify that the plots contain both ports, their alignment pegs and all three M2 holes.
+        for path in drills:
+            hits=[line for line in path.read_text().splitlines() if line.startswith("X")]
+            assert len(hits)==(7 if path.name.endswith("-NPTH.drl") else 38),(path,hits)
+        archive=dest/"Box-LAN-unpowered-fit-Gerber.zip"
+        with ZipFile(archive,"w",ZIP_DEFLATED) as z:
+            for path in sorted(work.iterdir()):
+                if path.suffix!=".rpt":
+                    z.write(path,path.name)
+        with ZipFile(archive) as z:
+            assert z.testzip() is None
+        print(f"{archive.name}: 38 PTH, 7 NPTH; no signal traces")
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output",type=Path)
+    main(parser.parse_args().output)

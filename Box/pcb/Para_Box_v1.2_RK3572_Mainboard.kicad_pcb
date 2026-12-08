@@ -91,4 +91,8 @@
   )
   (gr_rect (start 5 33) (end 85 55) (stroke (width 0.1) (type solid)) (fill none) (layer "Dwgs.User") (tstamp b5500b26-1b4b-5515-b15c-d6fc3c1b838d))
   (gr_rect (start 87 20) (end 109 50) (stroke (width 0.1) (type solid)) (fill none) (layer "Dwgs.User") (tstamp 0ad93ef4-b823-518c-a9f1-945f20be08e6))
+  (gr_line (start 7 0) (end 7 21.1) (stroke (width 0.14) (type dash)) (layer "Cmts.User") (tstamp a50069ac-681c-5f60-84f0-0bd36ed89b91))
+  (gr_line (start 7 21.1) (end 57 21.1) (stroke (width 0.14) (type dash)) (layer "Cmts.User") (tstamp 3d063c3a-71a0-59d8-ab19-0b56900ae602))
+  (gr_line (start 57 21.1) (end 57 0) (stroke (width 0.14) (type dash)) (layer "Cmts.User") (tstamp 7b3762e8-5f12-5064-ba37-97fe1b85d12d))
+  (gr_text "BEL LAN TRIAL - OPTIONAL ROUTED BAY" (at 31 19.7) (layer "Cmts.User") (effects (font (size .8 .8) (thickness .12))) (tstamp 960ba666-ad07-54a1-a8a2-b38a42784336))
 )
