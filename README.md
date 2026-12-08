@@ -3,7 +3,7 @@
 > **设计哲学**：继承经典工程工具机的实用主义、可维修性与用户完全控制权（Linux / 标准 UEFI 透明、模块化易拆、长生命周期），摒弃一切怀旧噱头与溢价装饰。
 > **品牌状态**：当前暂定名 **Para**（正式商业商标命名待后续审定）。
 
-**当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [单件采购表](docs/engineering/pilot-bom.csv)
+**当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [大陆采购与定制](docs/engineering/china-pilot.md) · [人民币 BOM](docs/engineering/pilot-bom.csv) · [1／5 台比价表](docs/engineering/小批比价.xlsx)
 
 ## 四机型产品矩阵
 
