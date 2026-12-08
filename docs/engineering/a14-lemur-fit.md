@@ -18,7 +18,7 @@
 
 原线束现已在前移布局中按约 98 mm 的照片投影试排；同步检查原位与前拔 5 mm 的包络。[接头与拆卸截面数据](laptop-battery-leads.md)
 
-[A4 横向一比一来料测量图](a14-battery-inspection.svg)可随样品记录最高点与批次。
+[A4 横向一比一来料测量图](a14-battery-inspection.svg)已覆盖八个区域，包括补强边带与两侧掌托。来样可用[全幅高度检查与分体检具](a14-pack-inspection.md)复算。
 
 ### 收到什么数据才能重做试排
 

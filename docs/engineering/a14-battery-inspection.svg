@@ -1,24 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
-  <title>A14 电池来样高度图 · CS-THM240HB.2 · A4 横向 1:1</title>
-  <defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse" x="24" y="148.6"><path d="M0 10V0H10" stroke="#a6b4b1" stroke-width=".15" fill="none"/></pattern></defs>
-  <rect width="297" height="210" fill="white"/>
-  <g font-family="Noto Sans CJK SC,sans-serif" fill="#213738">
-    <text x="24" y="16" font-size="6.8" font-weight="bold">A14 平底版 · 电池来样高度记录</text>
-    <text x="24" y="25" font-size="3.5">CS-THM240HB.2　｜　原键盘　｜　以实际安装支承面为 Z 零位，装机姿态俯视　｜　尺寸单位 mm</text>
-    <text x="24" y="39" font-size="3.5">出线长边朝后／主板侧 ↑</text>
-    <rect x="24" y="49" width="248" height="99.6" fill="#f3f5f3" stroke="#243f3b" stroke-width=".45"/>
-    <rect x="24" y="49" width="248" height="14.4" fill="#f0d7c3"/>
-    <rect x="82" y="64.8" width="132" height="83" fill="#c9ded8"/>
-    <rect x="24" y="49" width="248" height="99.6" fill="url(#grid)"/>
-    <text x="28" y="58.2" font-size="3.6">沿出线边扫全宽，深 14.4　｜　键盘区允许最高 3.70</text>
-    <text x="86" y="79" font-size="3.7">触控板补强覆盖区　｜　允许最高 4.88</text>
-    <text x="86" y="86" font-size="3.3">X 58–190　Y 0.8–83.8</text>
-    <path d="M22 148.6H30 M24 150.6V142" fill="none" stroke="#183e3d" stroke-width=".55"/>
-    <text x="24" y="156" font-size="3.5">左前角 (0,0)　　X 向右，Y 向上。标注台阶、接头、耳位与两区最高点，并另附全包高度图。</text>
-    <text x="24" y="167" font-size="3.5">样品条码／批次 ____________________　量具／误差 ______________　测量日期 _______________</text>
-    <text x="24" y="177" font-size="3.5">键盘区最高 __________　触控区最高 __________　全包最高 __________　支承位置 ______________</text>
-    <text x="24" y="188" font-size="3.2">按 100% 实际大小打印。先用直尺核对下方标尺，再以完整新包无压力测高。记录读数及误差上界。</text>
-    <path d="M24 194V199 M24 196.5H124 M124 194V199" stroke="#243f3b" stroke-width=".5" fill="none"/>
-    <text x="129" y="198" font-size="3.2">100.00 mm　｜　外框为目录 248.0 × 99.6，供对位</text>
-  </g>
-</svg>
+<title>A14 电池样品 · 全幅分区高度记录</title>
+<rect width="297" height="210" fill="white"/>
+<g font-family="Noto Sans CJK SC,Noto Sans CJK JP,sans-serif" fill="#253b3b">
+<text x="24" y="15" font-size="6.3" font-weight="bold">A14 平底版 · 电池样品高度记录</text>
+<text x="24" y="23" font-size="3.2" font-weight="normal">CS-THM240HB.2　原键盘／触控板居中　单位 mm　按共同安装支承面测最高点</text>
+<text x="24" y="35" font-size="3.4" font-weight="bold">出线长边朝主板 ↑</text>
+<text x="168" y="35" font-size="3" font-weight="normal">色块为来料检验分区，数值为新包允许上限</text>
+<rect x="24" y="42.30500000000001" width="248.031" height="14.694999999999993" fill="#ebc3ae" stroke="#4f6866" stroke-width=".11"/>
+<text x="109.0155" y="49.6525" font-size="3.7" font-weight="bold">K　≤ 3.70</text>
+<rect x="24" y="57" width="56.7" height="85" fill="#e8eae2" stroke="#4f6866" stroke-width=".11"/>
+<text x="40.35" y="99.5" font-size="3.7" font-weight="bold">PL　≤ 5.52</text>
+<rect x="215.3" y="57" width="56.730999999999995" height="85" fill="#e8eae2" stroke="#4f6866" stroke-width=".11"/>
+<text x="231.6655" y="99.5" font-size="3.7" font-weight="bold">PR　≤ 5.52</text>
+<rect x="80.7" y="57" width="1.0" height="85" fill="#d9bd72" stroke="#4f6866" stroke-width=".11"/>
+<rect x="214.3" y="57" width="1.0" height="85" fill="#d9bd72" stroke="#4f6866" stroke-width=".11"/>
+<rect x="81.7" y="141.5" width="132.60000000000002" height="0.5" fill="#d9bd72" stroke="#4f6866" stroke-width=".11"/>
+<rect x="81.7" y="57" width="132.60000000000002" height="0.9000000000000057" fill="#d9bd72" stroke="#4f6866" stroke-width=".11"/>
+<rect x="81.7" y="57.900000000000006" width="132.60000000000002" height="83.6" fill="#bddbd3" stroke="#4f6866" stroke-width=".11"/>
+<text x="109.0" y="99.7" font-size="3.7" font-weight="bold">T　≤ 4.88</text>
+<path d="M146.5 50h3 M148 48.5v3" stroke="#243936" stroke-width=".22" fill="none"/>
+<text x="150" y="48.6" font-size="2.8" font-weight="normal">K1</text>
+<path d="M146.5 100h3 M148 98.5v3" stroke="#243936" stroke-width=".22" fill="none"/>
+<text x="150" y="98.6" font-size="2.8" font-weight="normal">T1</text>
+<text x="24" y="149" font-size="3" font-weight="normal">(0,0) 设计包络左前角　X 向右，Y 向主板。包体、台阶和凸起均以同一安装姿态扫描。</text>
+<text x="24" y="157" font-size="3.1" font-weight="bold">金色窄边限高 5.15 mm。RL / RR 为左、右边，RF / RB 为前、后边；每条分别取整区最高值。</text>
+<text x="24" y="165" font-size="3.2" font-weight="normal">键盘检验带自 Y=85.0 至后缘，含平面误差。扫描区末端超出样品外缘的部分为空。</text>
+<text x="24" y="173" font-size="3.2" font-weight="normal">新包高度上界 = 全区最高读数 + Z 测量误差上界。分区尺寸见随附 CSV；遮挡或漏扫记为未完成。</text>
+<text x="24" y="182" font-size="3.2" font-weight="normal">样品批次 ____________________　支承／出线方向 ______________　测量设备及误差 ______________</text>
+<text x="24" y="191" font-size="3" font-weight="normal">以实际大小打印，先验 100 mm 标尺。纸张用于定位；高度零位取实际安装支承面。</text>
+<path d="M24 195v5 M24 197.5h100 M124 195v5" stroke="#334d48" stroke-width=".45"/>
+<text x="129" y="199" font-size="3.2" font-weight="bold">100.00 mm</text>
+</g></svg>

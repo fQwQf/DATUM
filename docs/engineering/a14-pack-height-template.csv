@@ -1,0 +1,9 @@
+region,xmin_mm,ymin_mm,xmax_mm,ymax_mm,sample_id,whole_region_scanned,max_height_mm,upper_error_mm,registration_error_mm,scan_reference
+K,0,85,248.031,99.695,,,,,,
+PL,0,0,56.7,85,,,,,,
+PR,191.3,0,248.031,85,,,,,,
+RL,56.7,0,57.7,85,,,,,,
+RR,190.3,0,191.3,85,,,,,,
+RF,57.7,0,190.3,0.5,,,,,,
+RB,57.7,84.1,190.3,85,,,,,,
+T,57.7,0.5,190.3,84.1,,,,,,
