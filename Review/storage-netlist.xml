@@ -1,0 +1,935 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/DATUM-06/Electrical/A14-RK3572-Storage.kicad_sch</source>
+    <date>2026-12-08T02:26:13+0800</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>A14 / RK3572 carrier / NVMe SSD0</title>
+        <company/>
+        <rev>06 - interface study</rev>
+        <date/>
+        <source>A14-RK3572-Storage.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>AC option</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c808eca7-f747-58d3-804b-497d9aeaf41f</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>AC option</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce173907-ca64-5a90-8bbf-6e6fd47a17ee</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>1nF 50V</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e3ad550-51e1-5aa1-9faf-778421bc2be2</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>1nF 50V</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eecf545-501d-5ccd-b51b-481b1f30d945</tstamps>
+    </comp>
+    <comp ref="D11">
+      <value>ESD5B5.0ST1G</value>
+      <footprint>Diode_SMD:D_SOD-523</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="TVS" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ac98ef2-5084-5db8-83e9-d12a90f3fa38</tstamps>
+    </comp>
+    <comp ref="D12">
+      <value>ESD5B5.0ST1G</value>
+      <footprint>Diode_SMD:D_SOD-523</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="TVS" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42c9a1f8-e806-5376-935b-b91fd7c10971</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>TE 1-2199119-6</value>
+      <footprint>DATUM-M2:TE_1-2199119-6_M-Key_H3.2</footprint>
+      <fields>
+        <field name="Footprint">DATUM-M2:TE_1-2199119-6_M-Key_H3.2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="M2-TE-2199119" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>219d4ba7-4e6c-5090-851b-74068921ece1</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7f87013-a228-5b91-893c-a183e9246767</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c60b57d-b193-53fb-a74a-84559e7eed80</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef080cff-0252-53d8-8bf3-bf20f8913615</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>22R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e79d7ae-7fb9-5503-aaf4-f0d5effcbfe4</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>22R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53b40e08-0709-5438-9853-5e88f34ce59a</tstamps>
+    </comp>
+    <comp ref="TP10">
+      <value>RESET_N</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0cb48f1-3ebf-5603-bc74-e1f91f3a88aa</tstamps>
+    </comp>
+    <comp ref="TP11">
+      <value>MASKROM_N</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25cc5244-657b-53d3-96c1-2bb10e06f031</tstamps>
+    </comp>
+    <comp ref="TP12">
+      <value>RECOVERY_N</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>465df0d5-1141-5d8f-bf38-524ac9017800</tstamps>
+    </comp>
+    <comp ref="TP13">
+      <value>UART0_TX</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20ba2e17-f344-503c-85a5-6dd6bbfd92c6</tstamps>
+    </comp>
+    <comp ref="TP14">
+      <value>UART0_RX</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc40cbd3-36d7-5f5f-ac44-d8ae183a9612</tstamps>
+    </comp>
+    <comp ref="TP15">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e0b4351-12e7-58ee-9ac6-7aad1d51622a</tstamps>
+    </comp>
+    <comp ref="TP16">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48e2ffad-bcac-5236-9ea3-918af96c8fea</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>EAI3572-Core-L</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM06" part="EAI3572-Core-L" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="A14-RK3572-Storage.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fad90ae8-ecd1-5911-8b5f-49b299a4c385 d29a48f2-447a-5749-9533-799c1b73d4d7 06b69be1-2dc1-5a5f-92c5-ee96fd1e8784</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="DATUM06" part="Cap">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Cap</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM06" part="EAI3572-Core-L">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">EAI3572-Core-L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MIPI_DPHY_CSI1_RX_CLKN" type="passive"/>
+        <pin num="2" name="MIPI_DPHY_CSI1_RX_CLKP" type="passive"/>
+        <pin num="3" name="MIPI_DPHY_CSI0_RX_D1N" type="passive"/>
+        <pin num="4" name="MIPI_DPHY_CSI0_RX_D1P" type="passive"/>
+        <pin num="5" name="MIPI_DPHY_CSI0_RX_D3P" type="passive"/>
+        <pin num="6" name="MIPI_DPHY_CSI0_RX_D3N" type="passive"/>
+        <pin num="7" name="MIPI_DPHY_CSI0_RX_D2N" type="passive"/>
+        <pin num="8" name="MIPI_DPHY_CSI0_RX_D2P" type="passive"/>
+        <pin num="9" name="MIPI_DPHY_CSI0_RX_CLKP" type="passive"/>
+        <pin num="10" name="MIPI_DPHY_CSI0_RX_CLKN" type="passive"/>
+        <pin num="11" name="MIPI_DPHY_CSI0_RX_D0N" type="passive"/>
+        <pin num="12" name="MIPI_DPHY_CSI0_RX_D0P" type="passive"/>
+        <pin num="13" name="GND" type="power_in"/>
+        <pin num="14" name="MIPI_DPHY_CSI2_RX_D3P" type="passive"/>
+        <pin num="15" name="MIPI_DPHY_CSI2_RX_D3N" type="passive"/>
+        <pin num="16" name="MIPI_DPHY_CSI2_RX_D2N" type="passive"/>
+        <pin num="17" name="MIPI_DPHY_CSI2_RX_D2P" type="passive"/>
+        <pin num="18" name="MIPI_DPHY_CSI2_RX_CLKP" type="passive"/>
+        <pin num="19" name="MIPI_DPHY_CSI2_RX_CLKN" type="passive"/>
+        <pin num="20" name="MIPI_DPHY_CSI2_RX_D0N" type="passive"/>
+        <pin num="21" name="MIPI_DPHY_CSI2_RX_D0P" type="passive"/>
+        <pin num="22" name="MIPI_DPHY_CSI2_RX_D1P" type="passive"/>
+        <pin num="23" name="MIPI_DPHY_CSI2_RX_D1N" type="passive"/>
+        <pin num="24" name="MIPI_DPHY_CSI3_RX_CLKP" type="passive"/>
+        <pin num="25" name="MIPI_DPHY_CSI3_RX_CLKN" type="passive"/>
+        <pin num="26" name="GND" type="power_in"/>
+        <pin num="27" name="USB_DRD1_ID" type="passive"/>
+        <pin num="28" name="USB_DRD1_VBUSDET" type="passive"/>
+        <pin num="29" name="USB_DRD0_ID" type="passive"/>
+        <pin num="30" name="USB_DRD0_VBUSDET" type="passive"/>
+        <pin num="31" name="GND" type="power_in"/>
+        <pin num="32" name="SDMMC0_D1" type="passive"/>
+        <pin num="33" name="SDMMC0_D2" type="passive"/>
+        <pin num="34" name="SDMMC0_DET_L" type="passive"/>
+        <pin num="35" name="SDMMC0_D3" type="passive"/>
+        <pin num="36" name="SDMMC0_CMD" type="passive"/>
+        <pin num="37" name="SDMMC0_CLK" type="passive"/>
+        <pin num="38" name="SDMMC0_D0" type="passive"/>
+        <pin num="39" name="UART0_TX_M0_DEBUG" type="passive"/>
+        <pin num="40" name="UART0_RX_M0_DEBUG" type="passive"/>
+        <pin num="41" name="REF_CLK0_OUT" type="passive"/>
+        <pin num="42" name="GND" type="power_in"/>
+        <pin num="43" name="GPIO4_C1_D" type="passive"/>
+        <pin num="44" name="GPIO4_C0_D" type="passive"/>
+        <pin num="45" name="UART8_RX_M1" type="passive"/>
+        <pin num="46" name="UART8_TX_M1" type="passive"/>
+        <pin num="47" name="GND" type="power_in"/>
+        <pin num="48" name="GPIO1_D6_d" type="passive"/>
+        <pin num="49" name="GND" type="power_in"/>
+        <pin num="50" name="GND" type="power_in"/>
+        <pin num="51" name="GND" type="power_in"/>
+        <pin num="52" name="GND" type="power_in"/>
+        <pin num="53" name="GND" type="power_in"/>
+        <pin num="54" name="GND" type="power_in"/>
+        <pin num="55" name="GND" type="power_in"/>
+        <pin num="56" name="GND" type="power_in"/>
+        <pin num="57" name="VCC5V_SYS" type="power_in"/>
+        <pin num="58" name="VCC5V_SYS" type="power_in"/>
+        <pin num="59" name="VCC5V_SYS" type="power_in"/>
+        <pin num="60" name="VCC5V_SYS" type="power_in"/>
+        <pin num="61" name="VCC5V_SYS" type="power_in"/>
+        <pin num="62" name="VCC5V_SYS" type="power_in"/>
+        <pin num="63" name="VCC5V_SYS" type="power_in"/>
+        <pin num="64" name="VCC5V_SYS" type="power_in"/>
+        <pin num="65" name="UART2_TX_M0" type="passive"/>
+        <pin num="66" name="UART2_RX_M0" type="passive"/>
+        <pin num="67" name="UART2_CTSN_M0" type="passive"/>
+        <pin num="68" name="UART2_RTSN_M0" type="passive"/>
+        <pin num="69" name="PWM1_CH1_M0" type="passive"/>
+        <pin num="70" name="PWM1_CH0_M0" type="passive"/>
+        <pin num="71" name="I2C1_SDA_M0" type="passive"/>
+        <pin num="72" name="I2C1_SCL_M0" type="passive"/>
+        <pin num="73" name="I2C3_SDA_M1" type="passive"/>
+        <pin num="74" name="I2C3_SCL_M1" type="passive"/>
+        <pin num="75" name="GPIO0_C5_d" type="passive"/>
+        <pin num="76" name="GPIO1_D5_d" type="passive"/>
+        <pin num="77" name="UART1_TX_M0" type="passive"/>
+        <pin num="78" name="UART1_RX_M0" type="passive"/>
+        <pin num="79" name="RESET_L" type="passive"/>
+        <pin num="80" name="PWRON_L" type="passive"/>
+        <pin num="81" name="SDMMC1_PWREN_81" type="passive"/>
+        <pin num="82" name="SDMMC1_PWREN_82" type="passive"/>
+        <pin num="83" name="SDMMC1_D0" type="passive"/>
+        <pin num="84" name="SDMMC1_D2" type="passive"/>
+        <pin num="85" name="SDMMC1_CMD" type="passive"/>
+        <pin num="86" name="SDMMC1_DETN_M0" type="passive"/>
+        <pin num="87" name="SDMMC1_CLK" type="passive"/>
+        <pin num="88" name="SDMMC1_D3" type="passive"/>
+        <pin num="89" name="GND" type="power_in"/>
+        <pin num="90" name="SARADC_VIN4" type="passive"/>
+        <pin num="91" name="SARADC_VIN5" type="passive"/>
+        <pin num="92" name="SARADC_VIN7" type="passive"/>
+        <pin num="93" name="SARADC_VIN1_KEY/RECOVERY" type="passive"/>
+        <pin num="94" name="SARADC_VIN2" type="passive"/>
+        <pin num="95" name="SARADC_VIN3" type="passive"/>
+        <pin num="96" name="SARADC_VIN0_BOOT" type="passive"/>
+        <pin num="97" name="I2C6_SDA_M0" type="passive"/>
+        <pin num="98" name="I2C6_SCL_M0" type="passive"/>
+        <pin num="99" name="GND" type="power_in"/>
+        <pin num="100" name="HDMI_TX_SBDP" type="passive"/>
+        <pin num="101" name="HDMI_TX_SBDN" type="passive"/>
+        <pin num="102" name="HDMI_TX_D3P" type="passive"/>
+        <pin num="103" name="HDMI_TX_D3N" type="passive"/>
+        <pin num="104" name="HDMI_TX_D0P" type="passive"/>
+        <pin num="105" name="HDMI_TX_D0N" type="passive"/>
+        <pin num="106" name="HDMI_TX_D1P" type="passive"/>
+        <pin num="107" name="HDMI_TX_D1N" type="passive"/>
+        <pin num="108" name="HDMI_TX_D2P" type="passive"/>
+        <pin num="109" name="HDMI_TX_D2N" type="passive"/>
+        <pin num="110" name="GND" type="power_in"/>
+        <pin num="111" name="MIPI_DPHY_DSI_TX_D1P" type="passive"/>
+        <pin num="112" name="MIPI_DPHY_DSI_TX_D1N" type="passive"/>
+        <pin num="113" name="MIPI_DPHY_DSI_TX_CLKN" type="passive"/>
+        <pin num="114" name="MIPI_DPHY_DSI_TX_CLKP" type="passive"/>
+        <pin num="115" name="MIPI_DPHY_DSI_TX_D2P" type="passive"/>
+        <pin num="116" name="MIPI_DPHY_DSI_TX_D2N" type="passive"/>
+        <pin num="117" name="MIPI_DPHY_DSI_TX_D3N" type="passive"/>
+        <pin num="118" name="MIPI_DPHY_DSI_TX_D3P" type="passive"/>
+        <pin num="119" name="MIPI_DPHY_DSI_TX_D0P" type="passive"/>
+        <pin num="120" name="MIPI_DPHY_DSI_TX_D0N" type="passive"/>
+        <pin num="121" name="GMAC1_MCLK_M0" type="passive"/>
+        <pin num="122" name="GMAC1_CLK1_25M_OUT_M0" type="passive"/>
+        <pin num="123" name="GMAC1_MDC_M0" type="passive"/>
+        <pin num="124" name="GMAC1_MDIO_M0" type="passive"/>
+        <pin num="125" name="GMAC1_TXD2_M0_125" type="passive"/>
+        <pin num="126" name="GMAC1_TXD2_M0_126" type="passive"/>
+        <pin num="127" name="GMAC1_TXD0_M0" type="passive"/>
+        <pin num="128" name="GMAC1_TXCTL_M0" type="passive"/>
+        <pin num="129" name="GMAC1_TXCLK_M0" type="passive"/>
+        <pin num="130" name="GMAC1_TXD3_M0" type="passive"/>
+        <pin num="131" name="GMAC1_RXD1_M0" type="passive"/>
+        <pin num="132" name="GMAC1_RXD2_M0" type="passive"/>
+        <pin num="133" name="GMAC1_RXD3_M0" type="passive"/>
+        <pin num="134" name="GMAC1_RXD0_M0" type="passive"/>
+        <pin num="135" name="GMAC1_RXCTL_M0" type="passive"/>
+        <pin num="136" name="GMAC1_RXCLK_M0" type="passive"/>
+        <pin num="137" name="GND" type="power_in"/>
+        <pin num="138" name="PCIE1_REFCLKN" type="output"/>
+        <pin num="139" name="PCIE1_REFCLKP" type="output"/>
+        <pin num="140" name="PCIE1_TXP" type="output"/>
+        <pin num="141" name="PCIE1_TXN" type="output"/>
+        <pin num="142" name="PCIE1_RXN" type="input"/>
+        <pin num="143" name="PCIE1_RXP" type="input"/>
+        <pin num="144" name="GND" type="power_in"/>
+        <pin num="145" name="USB_DRD1_SSRXN" type="passive"/>
+        <pin num="146" name="USB_DRD1_SSRXP" type="passive"/>
+        <pin num="147" name="USB_DRD1_SSTXP" type="passive"/>
+        <pin num="148" name="USB_DRD1_SSTXN" type="passive"/>
+        <pin num="149" name="GND" type="power_in"/>
+        <pin num="150" name="PCIE0_TXN_M0" type="passive"/>
+        <pin num="151" name="PCIE0_TXP_M0" type="passive"/>
+        <pin num="152" name="PCIE0_RXN_M0" type="passive"/>
+        <pin num="153" name="PCIE0_RXP_M0" type="passive"/>
+        <pin num="154" name="PCIE0_REFCLKN_M0" type="passive"/>
+        <pin num="155" name="PCIE0_REFCLKP_M0" type="passive"/>
+        <pin num="156" name="GND" type="power_in"/>
+        <pin num="157" name="USB_DRD1_DM" type="passive"/>
+        <pin num="158" name="USB_DRD1_DP" type="passive"/>
+        <pin num="159" name="USB_DRD0_DP" type="passive"/>
+        <pin num="160" name="USB_DRD0_DM" type="passive"/>
+        <pin num="161" name="GMAC0_TXCTL" type="passive"/>
+        <pin num="162" name="GMAC0_TXD1" type="passive"/>
+        <pin num="163" name="GMAC0_TXD0" type="passive"/>
+        <pin num="164" name="GMAC0_TXD3" type="passive"/>
+        <pin num="165" name="GMAC0_TXD2" type="passive"/>
+        <pin num="166" name="GMAC0_MDC" type="passive"/>
+        <pin num="167" name="GMAC0_MDIO" type="passive"/>
+        <pin num="168" name="GMAC0_MCLKINOUT" type="passive"/>
+        <pin num="169" name="GMAC0_TXCLK" type="passive"/>
+        <pin num="170" name="GMAC0_RXCTL" type="passive"/>
+        <pin num="171" name="GMAC0_RXCLK" type="passive"/>
+        <pin num="172" name="GMAC0_RXD0" type="passive"/>
+        <pin num="173" name="GMAC0_RXD3" type="passive"/>
+        <pin num="174" name="GMAC0_RXD1" type="passive"/>
+        <pin num="175" name="GMAC0_RXD2" type="passive"/>
+        <pin num="176" name="PWM2_CH6_M0" type="passive"/>
+        <pin num="177" name="GPIO2_B4_d" type="passive"/>
+        <pin num="178" name="UART6_TX_M0" type="passive"/>
+        <pin num="179" name="UART6_RX_M0" type="passive"/>
+        <pin num="180" name="UART11_TX_M1" type="passive"/>
+        <pin num="181" name="UART11_RX_M1" type="passive"/>
+        <pin num="182" name="GND" type="power_in"/>
+        <pin num="183" name="UART9_RX_M2" type="passive"/>
+        <pin num="184" name="UART9_TX_M2" type="passive"/>
+        <pin num="185" name="SAI2_MCLK_M0" type="passive"/>
+        <pin num="186" name="SAI2_LRCK_M0" type="passive"/>
+        <pin num="187" name="SAI2_SDI_M0" type="passive"/>
+        <pin num="188" name="SAI2_SDO_M0" type="passive"/>
+        <pin num="189" name="SAI2_SCLK_M0" type="passive"/>
+        <pin num="190" name="GND" type="power_in"/>
+        <pin num="191" name="GPIO3_C5_d" type="passive"/>
+        <pin num="192" name="UART5_RX_M0" type="passive"/>
+        <pin num="193" name="UART5_TX_M0" type="passive"/>
+        <pin num="194" name="GPIO3_C6_d" type="passive"/>
+        <pin num="195" name="GPIO3_D0_d" type="passive"/>
+        <pin num="196" name="I2C2_SCL_M3" type="passive"/>
+        <pin num="197" name="I2C2_SDA_M3" type="passive"/>
+        <pin num="198" name="PCIE0_CLKREQN_M3" type="passive"/>
+        <pin num="199" name="HDMI_TX_CEC_M0" type="passive"/>
+        <pin num="200" name="CAM_CLK2_OUT_M0" type="passive"/>
+        <pin num="201" name="CAM_CLK1_OUT_M0" type="passive"/>
+        <pin num="202" name="I2C7_SCL_M3" type="passive"/>
+        <pin num="203" name="I2C7_SDA_M3" type="passive"/>
+        <pin num="204" name="CAM_CLK0_OUT_M0" type="passive"/>
+        <pin num="205" name="GPIO3_D6_d" type="passive"/>
+        <pin num="206" name="PCIE1_CLKREQn_M3_L" type="input"/>
+        <pin num="207" name="PCIE1_PERSTn_L" type="output"/>
+        <pin num="208" name="I2C5_SDA_M3" type="passive"/>
+        <pin num="209" name="I2C5_SCL_M3" type="passive"/>
+        <pin num="210" name="I2C4_SCL_M3" type="passive"/>
+        <pin num="211" name="I2C4_SDA_M3" type="passive"/>
+        <pin num="212" name="GPIO3_C7_d" type="passive"/>
+        <pin num="213" name="HDMI_TX_HPDIN" type="passive"/>
+        <pin num="214" name="PDM_CLK0_M0" type="passive"/>
+        <pin num="215" name="PDM_SDI3_M0" type="passive"/>
+        <pin num="216" name="PDM_CLK1_M0" type="passive"/>
+        <pin num="217" name="PDM_SDI2_M0" type="passive"/>
+        <pin num="218" name="PDM_SDI1_M0" type="passive"/>
+        <pin num="219" name="PDM_SDI0_M0" type="passive"/>
+        <pin num="220" name="GMAC0_CLK0_25M_OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM06" part="M2-TE-2199119">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">M2-TE-2199119</field>
+        <field name="Footprint">DATUM-M2:TE_1-2199119-6_M-Key_H3.2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3.3V" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="3.3V" type="passive"/>
+        <pin num="5" name="PERn3" type="passive"/>
+        <pin num="6" name="NC" type="passive"/>
+        <pin num="7" name="PERp3" type="passive"/>
+        <pin num="8" name="NC" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="DAS/~{DSS}/~{LED1}" type="passive"/>
+        <pin num="11" name="PETn3" type="passive"/>
+        <pin num="12" name="3.3V" type="passive"/>
+        <pin num="13" name="PETp3" type="passive"/>
+        <pin num="14" name="3.3V" type="passive"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="3.3V" type="passive"/>
+        <pin num="17" name="PERn2" type="passive"/>
+        <pin num="18" name="3.3V" type="passive"/>
+        <pin num="19" name="PERp2" type="passive"/>
+        <pin num="20" name="NC" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="NC" type="passive"/>
+        <pin num="23" name="PETn2" type="passive"/>
+        <pin num="24" name="NC" type="passive"/>
+        <pin num="25" name="PETp2" type="passive"/>
+        <pin num="26" name="NC" type="passive"/>
+        <pin num="27" name="GND" type="passive"/>
+        <pin num="28" name="NC" type="passive"/>
+        <pin num="29" name="PERn1" type="passive"/>
+        <pin num="30" name="NC" type="passive"/>
+        <pin num="31" name="PERp1" type="passive"/>
+        <pin num="32" name="NC" type="passive"/>
+        <pin num="33" name="GND" type="passive"/>
+        <pin num="34" name="NC" type="passive"/>
+        <pin num="35" name="PETn1" type="passive"/>
+        <pin num="36" name="NC" type="passive"/>
+        <pin num="37" name="PETp1" type="passive"/>
+        <pin num="38" name="DEVSLP" type="passive"/>
+        <pin num="39" name="GND" type="passive"/>
+        <pin num="40" name="NC" type="passive"/>
+        <pin num="41" name="PERn0/SATA-B+" type="passive"/>
+        <pin num="42" name="NC" type="passive"/>
+        <pin num="43" name="PERp0/SATA-B-" type="passive"/>
+        <pin num="44" name="NC" type="passive"/>
+        <pin num="45" name="GND" type="passive"/>
+        <pin num="46" name="NC" type="passive"/>
+        <pin num="47" name="PETn0/SATA-A-" type="passive"/>
+        <pin num="48" name="NC" type="passive"/>
+        <pin num="49" name="PETp0/SATA-A+" type="passive"/>
+        <pin num="50" name="~{PERST}" type="passive"/>
+        <pin num="51" name="GND" type="passive"/>
+        <pin num="52" name="~{CLKREQ}" type="passive"/>
+        <pin num="53" name="REFCLKn" type="passive"/>
+        <pin num="54" name="~{PEWAKE}" type="passive"/>
+        <pin num="55" name="REFCLKp" type="passive"/>
+        <pin num="56" name="NC" type="passive"/>
+        <pin num="57" name="GND" type="passive"/>
+        <pin num="58" name="NC" type="passive"/>
+        <pin num="67" name="NC" type="passive"/>
+        <pin num="68" name="SUSCLK" type="passive"/>
+        <pin num="69" name="PEDET" type="passive"/>
+        <pin num="70" name="3.3V" type="passive"/>
+        <pin num="71" name="GND" type="passive"/>
+        <pin num="72" name="3.3V" type="passive"/>
+        <pin num="73" name="GND" type="passive"/>
+        <pin num="74" name="3.3V" type="passive"/>
+        <pin num="75" name="GND" type="passive"/>
+        <pin num="MP" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM06" part="Probe">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Probe</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM06" part="Res">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Res</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM06" part="TVS">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="DATUM06">
+      <uri>/workspace/DATUM-06/Electrical/DATUM06.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CORE_5V" class="Default">
+      <node ref="U1" pin="57" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="58" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="59" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="60" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="61" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="62" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="63" pinfunction="VCC5V_SYS" pintype="power_in"/>
+      <node ref="U1" pin="64" pinfunction="VCC5V_SYS" pintype="power_in"/>
+    </net>
+    <net code="2" name="/CORE_SSD_TX_N" class="Default">
+      <node ref="C2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="141" pinfunction="PCIE1_TXN" pintype="output"/>
+    </net>
+    <net code="3" name="/CORE_SSD_TX_P" class="Default">
+      <node ref="C1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="140" pinfunction="PCIE1_TXP" pintype="output"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="C11" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="15" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="21" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="27" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="33" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="39" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="45" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="51" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="57" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="71" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="73" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="75" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="MP" pinfunction="SHIELD" pintype="passive"/>
+      <node ref="TP15" pin="1" pintype="passive"/>
+      <node ref="TP16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="110" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="137" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="144" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="149" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="156" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="182" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="190" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="26" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="31" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="42" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="47" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="50" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="51" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="52" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="53" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="54" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="55" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="56" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="89" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="99" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="5" name="/MASKROM_N" class="Default">
+      <node ref="C11" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="96" pinfunction="SARADC_VIN0_BOOT" pintype="passive"/>
+    </net>
+    <net code="6" name="/RECOVERY_N" class="Default">
+      <node ref="C12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="93" pinfunction="SARADC_VIN1_KEY/RECOVERY" pintype="passive"/>
+    </net>
+    <net code="7" name="/RESET_N" class="Default">
+      <node ref="R10" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="79" pinfunction="RESET_L" pintype="passive"/>
+    </net>
+    <net code="8" name="/SSD_3V3" class="Default">
+      <node ref="J1" pin="12" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="16" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="70" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="72" pinfunction="3.3V" pintype="passive"/>
+      <node ref="J1" pin="74" pinfunction="3.3V" pintype="passive"/>
+    </net>
+    <net code="9" name="/SSD_CLKREQ_N" class="Default">
+      <node ref="J1" pin="52" pinfunction="~{CLKREQ}" pintype="passive"/>
+      <node ref="U1" pin="206" pinfunction="PCIE1_CLKREQn_M3_L" pintype="input"/>
+    </net>
+    <net code="10" name="/SSD_PEDET" class="Default">
+      <node ref="J1" pin="69" pinfunction="PEDET" pintype="passive"/>
+    </net>
+    <net code="11" name="/SSD_PERST_N" class="Default">
+      <node ref="J1" pin="50" pinfunction="~{PERST}" pintype="passive"/>
+      <node ref="U1" pin="207" pinfunction="PCIE1_PERSTn_L" pintype="output"/>
+    </net>
+    <net code="12" name="/SSD_REFCLK_N" class="Default">
+      <node ref="J1" pin="53" pinfunction="REFCLKn" pintype="passive"/>
+      <node ref="U1" pin="138" pinfunction="PCIE1_REFCLKN" pintype="output"/>
+    </net>
+    <net code="13" name="/SSD_REFCLK_P" class="Default">
+      <node ref="J1" pin="55" pinfunction="REFCLKp" pintype="passive"/>
+      <node ref="U1" pin="139" pinfunction="PCIE1_REFCLKP" pintype="output"/>
+    </net>
+    <net code="14" name="/SSD_RX_N" class="Default">
+      <node ref="J1" pin="41" pinfunction="PERn0/SATA-B+" pintype="passive"/>
+      <node ref="U1" pin="142" pinfunction="PCIE1_RXN" pintype="input"/>
+    </net>
+    <net code="15" name="/SSD_RX_P" class="Default">
+      <node ref="J1" pin="43" pinfunction="PERp0/SATA-B-" pintype="passive"/>
+      <node ref="U1" pin="143" pinfunction="PCIE1_RXP" pintype="input"/>
+    </net>
+    <net code="16" name="/SSD_TX_N" class="Default">
+      <node ref="C2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J1" pin="47" pinfunction="PETn0/SATA-A-" pintype="passive"/>
+    </net>
+    <net code="17" name="/SSD_TX_P" class="Default">
+      <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J1" pin="49" pinfunction="PETp0/SATA-A+" pintype="passive"/>
+    </net>
+    <net code="18" name="/SSD_WAKE_N" class="Default">
+      <node ref="J1" pin="54" pinfunction="~{PEWAKE}" pintype="passive"/>
+    </net>
+    <net code="19" name="/TP_MASKROM_N" class="Default">
+      <node ref="D11" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP11" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/TP_RECOVERY_N" class="Default">
+      <node ref="D12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/TP_RESET_N" class="Default">
+      <node ref="R10" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="/TP_UART0_RX" class="Default">
+      <node ref="R14" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP14" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="/TP_UART0_TX" class="Default">
+      <node ref="R13" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP13" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/UART0_RX" class="Default">
+      <node ref="R14" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="UART0_RX_M0_DEBUG" pintype="passive"/>
+    </net>
+    <net code="25" name="/UART0_TX" class="Default">
+      <node ref="R13" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="UART0_TX_M0_DEBUG" pintype="passive"/>
+    </net>
+    <net code="26" name="unconnected-(J1-DAS/~{DSS}/~{LED1}-Pad10)" class="Default">
+      <node ref="J1" pin="10" pinfunction="DAS/~{DSS}/~{LED1}" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(J1-DEVSLP-Pad38)" class="Default">
+      <node ref="J1" pin="38" pinfunction="DEVSLP" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(J1-NC-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(J1-NC-Pad8)" class="Default">
+      <node ref="J1" pin="8" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(J1-NC-Pad20)" class="Default">
+      <node ref="J1" pin="20" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(J1-NC-Pad22)" class="Default">
+      <node ref="J1" pin="22" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(J1-NC-Pad24)" class="Default">
+      <node ref="J1" pin="24" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(J1-NC-Pad26)" class="Default">
+      <node ref="J1" pin="26" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(J1-NC-Pad28)" class="Default">
+      <node ref="J1" pin="28" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(J1-NC-Pad30)" class="Default">
+      <node ref="J1" pin="30" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(J1-NC-Pad32)" class="Default">
+      <node ref="J1" pin="32" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J1-NC-Pad34)" class="Default">
+      <node ref="J1" pin="34" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J1-NC-Pad36)" class="Default">
+      <node ref="J1" pin="36" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J1-NC-Pad40)" class="Default">
+      <node ref="J1" pin="40" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J1-NC-Pad42)" class="Default">
+      <node ref="J1" pin="42" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J1-NC-Pad44)" class="Default">
+      <node ref="J1" pin="44" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J1-NC-Pad46)" class="Default">
+      <node ref="J1" pin="46" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J1-NC-Pad48)" class="Default">
+      <node ref="J1" pin="48" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J1-NC-Pad56)" class="Default">
+      <node ref="J1" pin="56" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(J1-NC-Pad58)" class="Default">
+      <node ref="J1" pin="58" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J1-NC-Pad67)" class="Default">
+      <node ref="J1" pin="67" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J1-PERn1-Pad29)" class="Default">
+      <node ref="J1" pin="29" pinfunction="PERn1" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(J1-PERn2-Pad17)" class="Default">
+      <node ref="J1" pin="17" pinfunction="PERn2" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J1-PERn3-Pad5)" class="Default">
+      <node ref="J1" pin="5" pinfunction="PERn3" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(J1-PERp1-Pad31)" class="Default">
+      <node ref="J1" pin="31" pinfunction="PERp1" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(J1-PERp2-Pad19)" class="Default">
+      <node ref="J1" pin="19" pinfunction="PERp2" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(J1-PERp3-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="PERp3" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(J1-PETn1-Pad35)" class="Default">
+      <node ref="J1" pin="35" pinfunction="PETn1" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(J1-PETn2-Pad23)" class="Default">
+      <node ref="J1" pin="23" pinfunction="PETn2" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(J1-PETn3-Pad11)" class="Default">
+      <node ref="J1" pin="11" pinfunction="PETn3" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(J1-PETp1-Pad37)" class="Default">
+      <node ref="J1" pin="37" pinfunction="PETp1" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(J1-PETp2-Pad25)" class="Default">
+      <node ref="J1" pin="25" pinfunction="PETp2" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(J1-PETp3-Pad13)" class="Default">
+      <node ref="J1" pin="13" pinfunction="PETp3" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J1-SUSCLK-Pad68)" class="Default">
+      <node ref="J1" pin="68" pinfunction="SUSCLK" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

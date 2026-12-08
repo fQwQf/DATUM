@@ -1,0 +1,5 @@
+9e584f428d468f0f4e0ab91da0faeabb6f60c631f8ce9cb8afd3e3abca90fd78  EAI3572-Core-L module data, API JSON for /document_details/39/1704
+42d338a4caea0455adfc3bbb6cda0fbd83fa124f76b2e136dbf64e6657866040  EAI PCIe 2.1, document 39/1949 HTML body
+6c0a0c57b14e4f79bc5bb92c0128c9db5204d8725260c065d0ee46a31d4449ad  EAI thermal application note 39/1809 HTML body
+20374c45c29d12b5ed00476c0879c6441090221f90d0390a743fbc540c684afb  EAI minimum system 39/1964 HTML body
+b864ce613a2f782efeed3840ae59e57d0f65e7119e321b1656fdc5cdf958028f  https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock_5b%2B_schematic_v1.21.pdf
