@@ -493,6 +493,28 @@ module passives(){for(p=[
     [194.1000,155.8000,-45.000],
     [182.2000,167.6000,-45.000]
 ])chip_envelope(p[0],p[1],1.05,.55,.55,p[2]);}
+module clock_parts(){
+    chip_envelope(150,133,5.15,5.15,1.05,0); // U5
+    chip_envelope(145.45,131.75,1.7,1.3,0.85,0); // Y1
+    chip_envelope(140.5,131,1.55,1.55,0.85,0); // U6
+    chip_envelope(136,134,3.1,3.05,1.5,0); // U7
+    chip_envelope(142.5,131.1,1.66,0.86,0.9,90); // C20
+    chip_envelope(140.7,133.3,1.05,0.55,0.55,0); // C21
+    chip_envelope(132.8,133.8,1.66,0.86,0.9,90); // C22
+    chip_envelope(137.3,137.1,1.66,0.86,0.9,0); // C23
+    chip_envelope(145.25,130.22,1.05,0.55,0.55,0); // C24
+    chip_envelope(146,133.7,1.05,0.55,0.55,90); // C25
+    chip_envelope(144.9,135.9,1.05,0.55,0.55,0); // C26
+    chip_envelope(146.45,136.85,1.05,0.55,0.55,0); // C27
+    chip_envelope(152.5,136.55,1.05,0.55,0.55,0); // C28
+    chip_envelope(155.8,132.95,1.05,0.55,0.55,0); // C29
+    chip_envelope(152.4,129.25,1.05,0.55,0.55,0); // C30
+    chip_envelope(148,137.7,1.05,0.55,0.55,90); // R20
+    chip_envelope(149.25,137.7,1.05,0.55,0.55,90); // R21
+    chip_envelope(141,128.6,1.05,0.55,0.55,0); // R22
+    chip_envelope(135.8,131.25,1.05,0.55,0.55,0); // R23
+    chip_envelope(137.9,131.25,1.05,0.55,0.55,0); // R24
+}
 module nor(){chip_envelope(146,144,8.25,5.4,2.16,0);}
 // Lapped heatpipe seat. The last 18.5 mm of centreline lies inside the shoe.
 module lap_outline(r,z,h){hull()for(x=[152,175.5])translate([x,155,z])cylinder(r=r,h=h);}
@@ -530,7 +552,7 @@ module layout(){color([.57,.59,.60]){thermal_anchor();thermal_springs();thermal_
     color([.72,.51,.28])interconnects();
     color([0.16,0.30,0.32])battery();color([0.16,0.35,0.26]){mainboard();io_left();io_right();}
     color([0.26,0.28,0.31]){fan();duct();speakers();}color([0.27,0.45,0.36]){ssd();wifi();}
-    color([0.18,0.19,0.20]){soc();ram();nor();passives();battery_latches();}
+    color([0.18,0.19,0.20]){soc();ram();nor();passives();clock_parts();battery_latches();}
     color([0.67,0.44,0.25]){heatpipe();pipe_bond();spreader();finstack();}color([0.60,0.63,0.65])port_models();
 }
 

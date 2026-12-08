@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-07/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T03:33:30+0800</date>
+    <source>/workspace/DATUM-08/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T03:49:44+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>DATUM A14 / RK3588 memory and boot</title>
         <company/>
-        <rev>07 - engineering layout</rev>
+        <rev>08 - storage clock domain</rev>
         <date/>
         <source>DATUM-A14-RK3588.kicad_sch</source>
         <comment number="1" value=""/>
@@ -192,6 +192,160 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>d3731a79-ca7f-5d79-a388-02fd1f8e2520</tstamps>
     </comp>
+    <comp ref="C20">
+      <value>10nF C0G 5%</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01b1fa0f-6f00-5453-bf9d-d176a0d21011</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>184ad8bb-adc4-5710-b685-9594eb2a46dd</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>2.2uF X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6fcf5b0a-71e3-5b4e-afba-12696c160287</tstamps>
+    </comp>
+    <comp ref="C23">
+      <value>2.2uF X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76c00c99-f3a5-5e94-a7c5-56d02d377686</tstamps>
+    </comp>
+    <comp ref="C24">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9393e0a0-739f-550d-82d9-35d7e5f95726</tstamps>
+    </comp>
+    <comp ref="C25">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26d91e54-5a37-599e-802d-0b0ae80b0b98</tstamps>
+    </comp>
+    <comp ref="C26">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>584d2cee-f8d5-54e6-accd-607fcc4aec2b</tstamps>
+    </comp>
+    <comp ref="C27">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d74d15f7-fb70-544c-a3fe-e4e5301e2716</tstamps>
+    </comp>
+    <comp ref="C28">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f32dc6c-3a3f-5fb7-b7d5-8605fa2f2bed</tstamps>
+    </comp>
+    <comp ref="C29">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>197df77a-56b8-5c1b-80f7-f90d99f2d9f3</tstamps>
+    </comp>
+    <comp ref="C30">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e974fbcd-ac5a-5bb7-80f2-8430bb72a6c4</tstamps>
+    </comp>
     <comp ref="J1">
       <value>TE 1-2199119-6</value>
       <footprint>DATUM-M2:TE_1-2199119-6_M-Key_H3.2</footprint>
@@ -332,6 +486,76 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>5068beda-94ee-54a5-87fe-e48f02e9fbc1</tstamps>
     </comp>
+    <comp ref="R20">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>148431c2-b747-5e92-8ccf-ab8d2d2c7df3</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3dc2722b-19d7-5913-8d18-e7e8f0fc51ef</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ffe4492-83aa-5e6c-b568-d6d56b6fdd5c</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>23.2k 0.1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7077b37-1989-5486-b7c9-476ca4b6fefd</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>10k 0.1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="Res" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f74c6e0f-d17e-5288-a5a4-d237a515786e</tstamps>
+    </comp>
     <comp ref="U1">
       <value>RK3588</value>
       <footprint>DATUM07:RK3588_FCBGA1088</footprint>
@@ -344,7 +568,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a d7a832ed-c77b-563b-be7c-bda0043af496 844ee7f7-fddc-59f2-a20c-343ad82eccc3 313e182a-221f-500f-aa7d-bb47dee5cb02 58ffd344-66ba-5584-9f60-60159c0172a2 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
+      <tstamps>a7bddc5b-9f17-5289-83b5-bfa6958cd847 2fe0b1a7-117f-541f-9ea2-d7b1e2cbdb4a d7a832ed-c77b-563b-be7c-bda0043af496 844ee7f7-fddc-59f2-a20c-343ad82eccc3 5b31642d-0a61-57e1-9761-680ee05c1d8b 58ffd344-66ba-5584-9f60-60159c0172a2 313e182a-221f-500f-aa7d-bb47dee5cb02 2152a94a-53ce-5f11-99e0-ae3e232b4194</tstamps>
     </comp>
     <comp ref="U2">
       <value>LPDDR5 315</value>
@@ -388,8 +612,123 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>c69db947-9280-57b0-889a-6e3f11af9378</tstamps>
     </comp>
+    <comp ref="U5">
+      <value>9FGV0441AKILFT</value>
+      <footprint>DATUM07:Renesas_NLG32P1</footprint>
+      <fields>
+        <field name="Footprint">DATUM07:Renesas_NLG32P1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="9FGV0441" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6c87294-2860-53f7-a946-aa5d0bb9aba3</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>TPS389018DSER</value>
+      <footprint>DATUM07:TI_DSE0006A</footprint>
+      <fields>
+        <field name="Footprint">DATUM07:TI_DSE0006A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="TPS389018" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d5e32f9-f463-5988-8e55-66e5eaf1ceb4</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>TLV75801PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="TLV75801P" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13601355-b75e-5699-ac68-e57ff0ed0f2a</tstamps>
+    </comp>
+    <comp ref="Y1">
+      <value>ASCO2-25.000MHZ-LS-T3</value>
+      <footprint>DATUM07:Abracon_ASCO_1612</footprint>
+      <fields>
+        <field name="Footprint">DATUM07:Abracon_ASCO_1612</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DATUM07" part="ASCO2_25M" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DATUM-A14-RK3588.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89734b84-e791-5b09-b86e-e1e7ef9b6b72</tstamps>
+    </comp>
   </components>
   <libparts>
+    <libpart lib="DATUM07" part="9FGV0441">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">9FGV0441</field>
+        <field name="Footprint">DATUM07:Renesas_NLG32P1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GNDXTAL" type="power_in"/>
+        <pin num="2" name="XIN_25" type="input"/>
+        <pin num="3" name="X2" type="output"/>
+        <pin num="4" name="VDDXTAL" type="power_in"/>
+        <pin num="5" name="VDDREF" type="power_in"/>
+        <pin num="6" name="SADR_REF" type="bidirectional"/>
+        <pin num="7" name="GNDREF" type="power_in"/>
+        <pin num="8" name="GNDDIG" type="power_in"/>
+        <pin num="9" name="VDDDIG" type="power_in"/>
+        <pin num="10" name="SCLK" type="input"/>
+        <pin num="11" name="SDATA" type="bidirectional"/>
+        <pin num="12" name="OE0_N" type="input"/>
+        <pin num="13" name="DIF0" type="output"/>
+        <pin num="14" name="DIF0_N" type="output"/>
+        <pin num="15" name="GND15" type="power_in"/>
+        <pin num="16" name="VDDO_A" type="power_in"/>
+        <pin num="17" name="OE1_N" type="input"/>
+        <pin num="18" name="DIF1" type="output"/>
+        <pin num="19" name="DIF1_N" type="output"/>
+        <pin num="20" name="GNDA" type="power_in"/>
+        <pin num="21" name="VDDA" type="power_in"/>
+        <pin num="22" name="DIF2" type="output"/>
+        <pin num="23" name="DIF2_N" type="output"/>
+        <pin num="24" name="OE2_N" type="input"/>
+        <pin num="25" name="VDDO_B" type="power_in"/>
+        <pin num="26" name="GND26" type="power_in"/>
+        <pin num="27" name="DIF3" type="output"/>
+        <pin num="28" name="DIF3_N" type="output"/>
+        <pin num="29" name="OE3_N" type="input"/>
+        <pin num="30" name="GND30" type="power_in"/>
+        <pin num="31" name="CKPWRGD_PD_N" type="input"/>
+        <pin num="32" name="SS_EN_TRI" type="input"/>
+        <pin num="33" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM07" part="ASCO2_25M">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">ASCO2_25M</field>
+        <field name="Footprint">DATUM07:Abracon_ASCO_1612</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ENABLE" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT_25M" type="output"/>
+        <pin num="4" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
     <libpart lib="DATUM07" part="Cap">
       <fields>
         <field name="Reference">C</field>
@@ -817,7 +1156,7 @@
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="A1" name="VSS_1" type="power_in"/>
+        <pin num="A1" name="VSS_BALLS_1" type="power_in"/>
         <pin num="A2" name="DQ10" type="bidirectional"/>
         <pin num="A3" name="DQ8" type="bidirectional"/>
         <pin num="A4" name="DQ14" type="bidirectional"/>
@@ -827,10 +1166,10 @@
         <pin num="A8" name="DQ0" type="bidirectional"/>
         <pin num="A9" name="DQ2" type="bidirectional"/>
         <pin num="A10" name="A4" type="output"/>
-        <pin num="A11" name="VSS_2" type="power_in"/>
+        <pin num="A11" name="VSS_BALLS_1" type="passive"/>
         <pin num="A12" name="CLKN" type="output"/>
         <pin num="A13" name="CLKN" type="output"/>
-        <pin num="A14" name="VSS_3" type="power_in"/>
+        <pin num="A14" name="VSS_BALLS_1" type="passive"/>
         <pin num="A15" name="A4" type="output"/>
         <pin num="A16" name="DQ2" type="bidirectional"/>
         <pin num="A17" name="DQ0" type="bidirectional"/>
@@ -848,102 +1187,102 @@
         <pin num="A30" name="PCIE30_PORT1_TX0N" type="output"/>
         <pin num="A32" name="PCIE30_PORT1_RX0N" type="input"/>
         <pin num="A33" name="PCIE30_PORT1_RESREF" type="passive"/>
-        <pin num="A34" name="VSS_4" type="power_in"/>
+        <pin num="A34" name="VSS_BALLS_1" type="passive"/>
         <pin num="AA1" name="DQ14" type="bidirectional"/>
         <pin num="AA2" name="DQ15" type="bidirectional"/>
-        <pin num="AA3" name="VSS_248" type="power_in"/>
+        <pin num="AA3" name="VSS_BALLS_7" type="passive"/>
         <pin num="AA4" name="DQS1N" type="bidirectional"/>
         <pin num="AA5" name="DQS1P" type="bidirectional"/>
-        <pin num="AA6" name="VSS_249" type="power_in"/>
+        <pin num="AA6" name="VSS_BALLS_7" type="passive"/>
         <pin num="AA7" name="VCCIO2_1V8" type="power_in"/>
         <pin num="AA8" name="AVSS_15" type="power_in"/>
         <pin num="AA9" name="HDMI" type="passive"/>
         <pin num="AA10" name="AVSS_16" type="power_in"/>
-        <pin num="AA11" name="VSS_250" type="power_in"/>
+        <pin num="AA11" name="VSS_BALLS_7" type="passive"/>
         <pin num="AA12" name="VDD_GPU_MEM_0" type="power_in"/>
         <pin num="AA13" name="VDD_GPU_0" type="power_in"/>
         <pin num="AA14" name="VDD_GPU_7" type="power_in"/>
         <pin num="AA15" name="VDD_GPU_11" type="power_in"/>
-        <pin num="AA16" name="VSS_251" type="power_in"/>
-        <pin num="AA17" name="VSS_252" type="power_in"/>
-        <pin num="AA18" name="VSS_253" type="power_in"/>
-        <pin num="AA19" name="VSS_254" type="power_in"/>
-        <pin num="AA20" name="VSS_255" type="power_in"/>
-        <pin num="AA21" name="VSS_256" type="power_in"/>
-        <pin num="AA22" name="VSS_257" type="power_in"/>
-        <pin num="AA23" name="VSS_258" type="power_in"/>
-        <pin num="AA24" name="VSS_259" type="power_in"/>
+        <pin num="AA16" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA17" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA18" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA19" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA20" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA21" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA22" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA23" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AA24" name="VSS_BALLS_7" type="passive"/>
         <pin num="AA25" name="MIPI_CSI1_AVCC0V75" type="passive"/>
         <pin num="AA26" name="MIPI_CSI1_AVCC1V8" type="passive"/>
         <pin num="AA27" name="HDMI_TX0_HPD_M1" type="passive"/>
         <pin num="AA28" name="GMAC1_PTP_REF_CLK" type="passive"/>
         <pin num="AA29" name="FSPI_D0_M2" type="bidirectional"/>
         <pin num="AA30" name="FSPI_D1_M2" type="bidirectional"/>
-        <pin num="AA31" name="VSS_260" type="power_in"/>
+        <pin num="AA31" name="VSS_BALLS_7" type="passive"/>
         <pin num="AA32" name="EMMC_D5" type="passive"/>
         <pin num="AA33" name="EMMC_D3" type="passive"/>
         <pin num="AA34" name="EMMC_RSTN" type="passive"/>
         <pin num="AB1" name="DQ9" type="bidirectional"/>
         <pin num="AB2" name="DQ8" type="bidirectional"/>
-        <pin num="AB3" name="VSS_261" type="power_in"/>
+        <pin num="AB3" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB4" name="DM1" type="bidirectional"/>
-        <pin num="AB5" name="VSS_262" type="power_in"/>
+        <pin num="AB5" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB6" name="AVSS_17" type="power_in"/>
         <pin num="AB7" name="AVSS_18" type="power_in"/>
         <pin num="AB8" name="AVSS_19" type="power_in"/>
         <pin num="AB9" name="HDMI" type="passive"/>
         <pin num="AB10" name="AVSS_20" type="power_in"/>
-        <pin num="AB11" name="VSS_263" type="power_in"/>
+        <pin num="AB11" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB12" name="VDD_GPU_MEM_1" type="power_in"/>
         <pin num="AB13" name="VDD_GPU_1" type="power_in"/>
         <pin num="AB14" name="VDD_GPU_6" type="power_in"/>
         <pin num="AB15" name="VDD_GPU_10" type="power_in"/>
-        <pin num="AB16" name="VSS_264" type="power_in"/>
-        <pin num="AB17" name="VSS_265" type="power_in"/>
-        <pin num="AB18" name="VSS_266" type="power_in"/>
-        <pin num="AB19" name="VSS_267" type="power_in"/>
-        <pin num="AB20" name="VSS_268" type="power_in"/>
+        <pin num="AB16" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AB17" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AB18" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AB19" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AB20" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB21" name="VDD_NPU_6" type="power_in"/>
         <pin num="AB22" name="VDD_NPU_5" type="power_in"/>
         <pin num="AB23" name="VDD_NPU_2" type="power_in"/>
-        <pin num="AB24" name="VSS_269" type="power_in"/>
+        <pin num="AB24" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB25" name="MIPI_CSI0_AVCC0V75" type="passive"/>
         <pin num="AB26" name="MIPI_CSI0_AVCC1V8" type="passive"/>
-        <pin num="AB27" name="VSS_270" type="power_in"/>
+        <pin num="AB27" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB28" name="PCIE30X4_BUTTON_RSTN" type="passive"/>
-        <pin num="AB29" name="VSS_271" type="power_in"/>
+        <pin num="AB29" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB30" name="GMAC0_PPSTRING" type="passive"/>
         <pin num="AB31" name="GMAC0_PTP_REFCLK" type="passive"/>
-        <pin num="AB32" name="VSS_272" type="power_in"/>
+        <pin num="AB32" name="VSS_BALLS_7" type="passive"/>
         <pin num="AB33" name="GMAC0_MDIO" type="passive"/>
         <pin num="AB34" name="GMAC0_MDC" type="passive"/>
         <pin num="AC1" name="DQ10" type="bidirectional"/>
         <pin num="AC2" name="DQ11" type="bidirectional"/>
-        <pin num="AC3" name="VSS_273" type="power_in"/>
-        <pin num="AC4" name="VSS_274" type="power_in"/>
+        <pin num="AC3" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AC4" name="VSS_BALLS_7" type="passive"/>
         <pin num="AC5" name="AVSS_21" type="power_in"/>
         <pin num="AC6" name="HDMI" type="passive"/>
         <pin num="AC7" name="HDMI" type="passive"/>
         <pin num="AC8" name="AVSS_22" type="power_in"/>
         <pin num="AC9" name="HDMI" type="passive"/>
         <pin num="AC10" name="AVSS_23" type="power_in"/>
-        <pin num="AC11" name="VSS_275" type="power_in"/>
-        <pin num="AC12" name="VSS_276" type="power_in"/>
+        <pin num="AC11" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AC12" name="VSS_BALLS_7" type="passive"/>
         <pin num="AC13" name="VDD_GPU_2" type="power_in"/>
         <pin num="AC14" name="VDD_GPU_5" type="power_in"/>
         <pin num="AC15" name="VDD_GPU_9" type="power_in"/>
-        <pin num="AC16" name="VSS_277" type="power_in"/>
+        <pin num="AC16" name="VSS_BALLS_7" type="passive"/>
         <pin num="AC17" name="VDD_LOGIC_5" type="power_in"/>
         <pin num="AC18" name="VDD_LOGIC_4" type="power_in"/>
         <pin num="AC19" name="VDD_LOGIC_3" type="power_in"/>
-        <pin num="AC20" name="VSS_278" type="power_in"/>
-        <pin num="AC21" name="VSS_279" type="power_in"/>
+        <pin num="AC20" name="VSS_BALLS_7" type="passive"/>
+        <pin num="AC21" name="VSS_BALLS_7" type="passive"/>
         <pin num="AC22" name="VDD_NPU_4" type="power_in"/>
         <pin num="AC23" name="VDD_NPU_1" type="power_in"/>
-        <pin num="AC24" name="VSS_280" type="power_in"/>
+        <pin num="AC24" name="VSS_BALLS_7" type="passive"/>
         <pin num="AC25" name="VCCIO6_1V8" type="power_in"/>
         <pin num="AC26" name="VCCIO6" type="power_in"/>
-        <pin num="AC27" name="VSS_281" type="power_in"/>
+        <pin num="AC27" name="VSS_BALLS_8" type="power_in"/>
         <pin num="AC28" name="GMAC1_TXD0" type="passive"/>
         <pin num="AC29" name="GMAC1_TXD1" type="passive"/>
         <pin num="AC30" name="GMAC0_PPSCLK" type="passive"/>
@@ -961,22 +1300,22 @@
         <pin num="AD8" name="AVSS_25" type="power_in"/>
         <pin num="AD9" name="HDMI" type="passive"/>
         <pin num="AD10" name="AVSS_26" type="power_in"/>
-        <pin num="AD11" name="VSS_282" type="power_in"/>
-        <pin num="AD12" name="VSS_283" type="power_in"/>
+        <pin num="AD11" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AD12" name="VSS_BALLS_8" type="passive"/>
         <pin num="AD13" name="VDD_GPU_3" type="power_in"/>
         <pin num="AD14" name="VDD_GPU_4" type="power_in"/>
         <pin num="AD15" name="VDD_GPU_8" type="power_in"/>
-        <pin num="AD16" name="VSS_284" type="power_in"/>
+        <pin num="AD16" name="VSS_BALLS_8" type="passive"/>
         <pin num="AD17" name="VDD_LOGIC_0" type="power_in"/>
         <pin num="AD18" name="VDD_LOGIC_1" type="power_in"/>
         <pin num="AD19" name="VDD_LOGIC_2" type="power_in"/>
-        <pin num="AD20" name="VSS_285" type="power_in"/>
-        <pin num="AD21" name="VSS_286" type="power_in"/>
+        <pin num="AD20" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AD21" name="VSS_BALLS_8" type="passive"/>
         <pin num="AD22" name="VDD_NPU_3" type="power_in"/>
         <pin num="AD23" name="VDD_NPU_0" type="power_in"/>
-        <pin num="AD24" name="VSS_287" type="power_in"/>
-        <pin num="AD25" name="VSS_288" type="power_in"/>
-        <pin num="AD26" name="VSS_289" type="power_in"/>
+        <pin num="AD24" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AD25" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AD26" name="VSS_BALLS_8" type="passive"/>
         <pin num="AD27" name="FSPI_D2_M2" type="bidirectional"/>
         <pin num="AD28" name="GMAC1_TXCLK" type="passive"/>
         <pin num="AD29" name="GMAC1_TXEN" type="passive"/>
@@ -987,27 +1326,27 @@
         <pin num="AD34" name="GMAC0_TXD1" type="passive"/>
         <pin num="AE1" name="SDMMC_CLK" type="passive"/>
         <pin num="AE2" name="SDMMC_CMD" type="passive"/>
-        <pin num="AE3" name="VSS_290" type="power_in"/>
+        <pin num="AE3" name="VSS_BALLS_8" type="passive"/>
         <pin num="AE4" name="HDMI_RX_VPH3V3" type="passive"/>
         <pin num="AE5" name="HDMI_RX_DVDD3V3" type="passive"/>
         <pin num="AE6" name="AVSS_27" type="power_in"/>
         <pin num="AE7" name="AVSS_28" type="power_in"/>
         <pin num="AE8" name="HDMI_RX_AVDD0V75" type="passive"/>
         <pin num="AE9" name="AVSS_29" type="power_in"/>
-        <pin num="AE11" name="VSS_291" type="power_in"/>
-        <pin num="AE12" name="VSS_292" type="power_in"/>
-        <pin num="AE13" name="VSS_293" type="power_in"/>
-        <pin num="AE14" name="VSS_294" type="power_in"/>
-        <pin num="AE15" name="VSS_295" type="power_in"/>
-        <pin num="AE16" name="VSS_296" type="power_in"/>
-        <pin num="AE18" name="VSS_297" type="power_in"/>
-        <pin num="AE19" name="VSS_298" type="power_in"/>
-        <pin num="AE20" name="VSS_299" type="power_in"/>
-        <pin num="AE21" name="VSS_300" type="power_in"/>
+        <pin num="AE11" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE12" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE13" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE14" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE15" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE16" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE18" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE19" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE20" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE21" name="VSS_BALLS_8" type="passive"/>
         <pin num="AE22" name="VDD_NPU_MEM_0" type="power_in"/>
         <pin num="AE23" name="VDD_NPU_MEM_1" type="power_in"/>
-        <pin num="AE24" name="VSS_301" type="power_in"/>
-        <pin num="AE26" name="VSS_302" type="power_in"/>
+        <pin num="AE24" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AE26" name="VSS_BALLS_8" type="passive"/>
         <pin num="AE27" name="FSPI_D3_M2" type="bidirectional"/>
         <pin num="AE28" name="GMAC1_TXER" type="passive"/>
         <pin num="AE29" name="GMAC1_MCLKINOUT" type="passive"/>
@@ -1034,15 +1373,15 @@
         <pin num="AF19" name="MIPI_D" type="passive"/>
         <pin num="AF20" name="MIPI_D" type="passive"/>
         <pin num="AF21" name="AVSS_39" type="power_in"/>
-        <pin num="AF22" name="VSS_303" type="power_in"/>
-        <pin num="AF24" name="VSS_304" type="power_in"/>
-        <pin num="AF25" name="VSS_305" type="power_in"/>
-        <pin num="AF27" name="VSS_306" type="power_in"/>
-        <pin num="AF28" name="VSS_307" type="power_in"/>
-        <pin num="AF29" name="VSS_308" type="power_in"/>
-        <pin num="AF30" name="VSS_309" type="power_in"/>
-        <pin num="AF31" name="VSS_310" type="power_in"/>
-        <pin num="AF32" name="VSS_311" type="power_in"/>
+        <pin num="AF22" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF24" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF25" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF27" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF28" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF29" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF30" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF31" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AF32" name="VSS_BALLS_8" type="passive"/>
         <pin num="AF33" name="GMAC0_TXER" type="passive"/>
         <pin num="AF34" name="GMAC0_MCLKINOUT" type="passive"/>
         <pin num="AG1" name="HDMI_TX0_SBDN" type="passive"/>
@@ -1071,7 +1410,7 @@
         <pin num="AG26" name="CIF_D10" type="passive"/>
         <pin num="AG28" name="GMAC1_RXD1" type="passive"/>
         <pin num="AG29" name="GMAC1_RXD0" type="passive"/>
-        <pin num="AG30" name="VSS_312" type="power_in"/>
+        <pin num="AG30" name="VSS_BALLS_8" type="passive"/>
         <pin num="AG31" name="MIPI_CSI1_D0P" type="passive"/>
         <pin num="AG32" name="MIPI_CSI1_D0N" type="passive"/>
         <pin num="AG33" name="MIPI_CSI0_D0P" type="passive"/>
@@ -1132,7 +1471,7 @@
         <pin num="AJ26" name="SSD_WAKE_N" type="input"/>
         <pin num="AJ27" name="SSD_PERST_N" type="output"/>
         <pin num="AJ28" name="BT1120_D13" type="passive"/>
-        <pin num="AJ30" name="VSS_313" type="power_in"/>
+        <pin num="AJ30" name="VSS_BALLS_8" type="passive"/>
         <pin num="AJ31" name="MIPI_CSI1_CLK0P" type="passive"/>
         <pin num="AJ32" name="MIPI_CSI1_CLK0N" type="passive"/>
         <pin num="AJ33" name="MIPI_CSI0_CLK0P" type="passive"/>
@@ -1163,8 +1502,8 @@
         <pin num="AK25" name="CIF_HREF" type="passive"/>
         <pin num="AK26" name="CIF_CLKIN" type="passive"/>
         <pin num="AK27" name="CIF_D5" type="passive"/>
-        <pin num="AK28" name="VSS_314" type="power_in"/>
-        <pin num="AK29" name="VSS_315" type="power_in"/>
+        <pin num="AK28" name="VSS_BALLS_8" type="passive"/>
+        <pin num="AK29" name="VSS_BALLS_8" type="passive"/>
         <pin num="AK30" name="CIF_D0" type="passive"/>
         <pin num="AK31" name="MIPI_CSI1_D2P" type="passive"/>
         <pin num="AK32" name="MIPI_CSI1_D2N" type="passive"/>
@@ -1194,7 +1533,7 @@
         <pin num="AL22" name="MIPI_DPHY1_RX_D3N" type="passive"/>
         <pin num="AL23" name="AVSS_83" type="power_in"/>
         <pin num="AL24" name="MIPI_CAMERA0_CLK_M0" type="passive"/>
-        <pin num="AL25" name="VSS_316" type="power_in"/>
+        <pin num="AL25" name="VSS_BALLS_8" type="passive"/>
         <pin num="AL26" name="SSD_CLKREQ_N" type="input"/>
         <pin num="AL27" name="CIF_D6" type="passive"/>
         <pin num="AL28" name="CIF_D4" type="passive"/>
@@ -1227,7 +1566,7 @@
         <pin num="AM27" name="CIF_D7" type="passive"/>
         <pin num="AM28" name="AVSS_93" type="power_in"/>
         <pin num="AM29" name="CIF_D2" type="passive"/>
-        <pin num="AM30" name="VSS_317" type="power_in"/>
+        <pin num="AM30" name="VSS_BALLS_8" type="passive"/>
         <pin num="AM31" name="MIPI_CSI1_CLK1P" type="passive"/>
         <pin num="AM32" name="MIPI_CSI1_CLK1N" type="passive"/>
         <pin num="AM33" name="MIPI_CSI0_CLK1P" type="passive"/>
@@ -1303,7 +1642,7 @@
         <pin num="B3" name="DQ9" type="bidirectional"/>
         <pin num="B4" name="DQ15" type="bidirectional"/>
         <pin num="B5" name="DQ13" type="bidirectional"/>
-        <pin num="B6" name="VSS_5" type="power_in"/>
+        <pin num="B6" name="VSS_BALLS_1" type="passive"/>
         <pin num="B7" name="DQ5" type="bidirectional"/>
         <pin num="B8" name="DQ7" type="bidirectional"/>
         <pin num="B9" name="DQ1" type="bidirectional"/>
@@ -1316,59 +1655,59 @@
         <pin num="B16" name="DQ1" type="bidirectional"/>
         <pin num="B17" name="DQ7" type="bidirectional"/>
         <pin num="B18" name="DQ5" type="bidirectional"/>
-        <pin num="B19" name="VSS_6" type="power_in"/>
+        <pin num="B19" name="VSS_BALLS_1" type="passive"/>
         <pin num="B20" name="DQ13" type="bidirectional"/>
         <pin num="B21" name="DQ15" type="bidirectional"/>
         <pin num="B22" name="DQ9" type="bidirectional"/>
         <pin num="B23" name="DQ11" type="bidirectional"/>
-        <pin num="B24" name="VSS_7" type="power_in"/>
+        <pin num="B24" name="VSS_BALLS_1" type="passive"/>
         <pin num="B25" name="HDMI_TX1_SCL_M2" type="passive"/>
         <pin num="B26" name="HDMI_TX0_HPD_M0" type="passive"/>
-        <pin num="B27" name="VSS_8" type="power_in"/>
+        <pin num="B27" name="VSS_BALLS_1" type="passive"/>
         <pin num="B28" name="PCIE30_PORT1_REF_CLKN" type="input"/>
         <pin num="B29" name="PCIE30_PORT1_TX1N" type="output"/>
         <pin num="B30" name="PCIE30_PORT1_TX0P" type="output"/>
         <pin num="B31" name="PCIE30_PORT1_RX1N" type="input"/>
         <pin num="B32" name="PCIE30_PORT1_RX0P" type="input"/>
-        <pin num="B33" name="VSS_9" type="power_in"/>
+        <pin num="B33" name="VSS_BALLS_1" type="passive"/>
         <pin num="B34" name="PCIE30_PORT0_RESREF" type="passive"/>
         <pin num="C1" name="DQ9" type="bidirectional"/>
         <pin num="C2" name="DQ10" type="bidirectional"/>
-        <pin num="C3" name="VSS_10" type="power_in"/>
-        <pin num="C4" name="VSS_11" type="power_in"/>
-        <pin num="C5" name="VSS_12" type="power_in"/>
-        <pin num="C6" name="VSS_13" type="power_in"/>
-        <pin num="C7" name="VSS_14" type="power_in"/>
-        <pin num="C8" name="VSS_15" type="power_in"/>
-        <pin num="C9" name="VSS_16" type="power_in"/>
-        <pin num="C10" name="VSS_17" type="power_in"/>
-        <pin num="C11" name="VSS_18" type="power_in"/>
-        <pin num="C12" name="VSS_19" type="power_in"/>
-        <pin num="C13" name="VSS_20" type="power_in"/>
-        <pin num="C14" name="VSS_21" type="power_in"/>
-        <pin num="C15" name="VSS_22" type="power_in"/>
-        <pin num="C16" name="VSS_23" type="power_in"/>
-        <pin num="C17" name="VSS_24" type="power_in"/>
-        <pin num="C18" name="VSS_25" type="power_in"/>
+        <pin num="C3" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C4" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C5" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C6" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C7" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C8" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C9" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C10" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C11" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C12" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C13" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C14" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C15" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C16" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C17" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C18" name="VSS_BALLS_1" type="passive"/>
         <pin num="C19" name="DDR_CH1_RESET_D" type="passive"/>
-        <pin num="C20" name="VSS_26" type="power_in"/>
-        <pin num="C21" name="VSS_27" type="power_in"/>
-        <pin num="C22" name="VSS_28" type="power_in"/>
-        <pin num="C23" name="VSS_29" type="power_in"/>
+        <pin num="C20" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C21" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C22" name="VSS_BALLS_1" type="passive"/>
+        <pin num="C23" name="VSS_BALLS_1" type="passive"/>
         <pin num="C24" name="HDMI_TX1_HPD_M0" type="passive"/>
         <pin num="C25" name="PDM1_SDI0_M1" type="passive"/>
-        <pin num="C26" name="VSS_30" type="power_in"/>
+        <pin num="C26" name="VSS_BALLS_1" type="passive"/>
         <pin num="C27" name="PDM1_SDI1_M1" type="passive"/>
-        <pin num="C28" name="VSS_31" type="power_in"/>
+        <pin num="C28" name="VSS_BALLS_1" type="passive"/>
         <pin num="C29" name="PCIE30_PORT1_TX1P" type="output"/>
-        <pin num="C30" name="VSS_32" type="power_in"/>
+        <pin num="C30" name="VSS_BALLS_1" type="passive"/>
         <pin num="C31" name="PCIE30_PORT1_RX1P" type="input"/>
-        <pin num="C32" name="VSS_33" type="power_in"/>
+        <pin num="C32" name="VSS_BALLS_1" type="passive"/>
         <pin num="C33" name="PCIE30_PORT0_TX1P" type="output"/>
         <pin num="C34" name="PCIE30_PORT0_TX1N" type="output"/>
         <pin num="D1" name="DQ15" type="bidirectional"/>
         <pin num="D2" name="DQ8" type="bidirectional"/>
-        <pin num="D3" name="VSS_34" type="power_in"/>
+        <pin num="D3" name="VSS_BALLS_1" type="passive"/>
         <pin num="D4" name="DM1" type="bidirectional"/>
         <pin num="D5" name="DQS1N" type="bidirectional"/>
         <pin num="D7" name="WCK1P" type="output"/>
@@ -1383,39 +1722,39 @@
         <pin num="D20" name="DM0" type="bidirectional"/>
         <pin num="D21" name="DQS1P" type="bidirectional"/>
         <pin num="D22" name="DM1" type="bidirectional"/>
-        <pin num="D23" name="VSS_35" type="power_in"/>
-        <pin num="D24" name="VSS_36" type="power_in"/>
+        <pin num="D23" name="VSS_BALLS_1" type="passive"/>
+        <pin num="D24" name="VSS_BALLS_1" type="passive"/>
         <pin num="D25" name="PDM1_SDI2_M1" type="passive"/>
         <pin num="D26" name="PDM1_SDI3_M1" type="passive"/>
         <pin num="D27" name="PDM1_CLK1_M1" type="passive"/>
         <pin num="D28" name="I2S0_SDI0" type="passive"/>
         <pin num="D29" name="PDM0_CLK0_M0" type="passive"/>
         <pin num="D30" name="I2S0_LRCK" type="passive"/>
-        <pin num="D31" name="VSS_37" type="power_in"/>
+        <pin num="D31" name="VSS_BALLS_1" type="passive"/>
         <pin num="D32" name="PCIE30_PORT0_TX0P" type="output"/>
         <pin num="D33" name="PCIE30_PORT0_TX0N" type="output"/>
         <pin num="E1" name="DQ13" type="bidirectional"/>
         <pin num="E2" name="DQ14" type="bidirectional"/>
-        <pin num="E3" name="VSS_38" type="power_in"/>
+        <pin num="E3" name="VSS_BALLS_1" type="passive"/>
         <pin num="E4" name="DM1" type="bidirectional"/>
         <pin num="E5" name="DQS1P" type="bidirectional"/>
-        <pin num="E6" name="VSS_39" type="power_in"/>
+        <pin num="E6" name="VSS_BALLS_1" type="passive"/>
         <pin num="E7" name="WCK1N" type="output"/>
-        <pin num="E8" name="VSS_40" type="power_in"/>
+        <pin num="E8" name="VSS_BALLS_1" type="passive"/>
         <pin num="E9" name="DQS0P" type="bidirectional"/>
         <pin num="E10" name="DDR_CH1_RESET_C" type="passive"/>
         <pin num="E11" name="CS1" type="output"/>
-        <pin num="E12" name="VSS_41" type="power_in"/>
+        <pin num="E12" name="VSS_BALLS_2" type="power_in"/>
         <pin num="E13" name="A2" type="output"/>
         <pin num="E14" name="A3" type="output"/>
         <pin num="E16" name="CS1" type="output"/>
         <pin num="E17" name="WCK0P" type="output"/>
-        <pin num="E18" name="VSS_42" type="power_in"/>
+        <pin num="E18" name="VSS_BALLS_2" type="passive"/>
         <pin num="E19" name="DDR_CH1_LP4" type="passive"/>
-        <pin num="E20" name="VSS_43" type="power_in"/>
+        <pin num="E20" name="VSS_BALLS_2" type="passive"/>
         <pin num="E21" name="DQS1N" type="bidirectional"/>
-        <pin num="E22" name="VSS_44" type="power_in"/>
-        <pin num="E23" name="VSS_45" type="power_in"/>
+        <pin num="E22" name="VSS_BALLS_2" type="passive"/>
+        <pin num="E23" name="VSS_BALLS_2" type="passive"/>
         <pin num="E24" name="PDM1_CLK0_M1" type="passive"/>
         <pin num="E25" name="PCIE30X1_0_CLKREQN_M2" type="passive"/>
         <pin num="E26" name="MIPI_CAMERA1_CLK_M0" type="passive"/>
@@ -1424,93 +1763,93 @@
         <pin num="E29" name="I2S0_SDO0" type="passive"/>
         <pin num="E30" name="PDM0_CLK1_M0" type="passive"/>
         <pin num="E31" name="I2S0_SCLK" type="passive"/>
-        <pin num="E32" name="VSS_46" type="power_in"/>
+        <pin num="E32" name="VSS_BALLS_2" type="passive"/>
         <pin num="E33" name="PCIE30_PORT0_REF_CLKP" type="input"/>
         <pin num="E34" name="PCIE30_PORT0_REF_CLKN" type="input"/>
         <pin num="F1" name="DQ4" type="bidirectional"/>
         <pin num="F2" name="DQ12" type="bidirectional"/>
-        <pin num="F3" name="VSS_47" type="power_in"/>
+        <pin num="F3" name="VSS_BALLS_2" type="passive"/>
         <pin num="F4" name="DQS1N" type="bidirectional"/>
         <pin num="F5" name="DQS1P" type="bidirectional"/>
-        <pin num="F7" name="VSS_48" type="power_in"/>
+        <pin num="F7" name="VSS_BALLS_2" type="passive"/>
         <pin num="F8" name="DM0" type="bidirectional"/>
-        <pin num="F9" name="VSS_49" type="power_in"/>
-        <pin num="F10" name="VSS_50" type="power_in"/>
-        <pin num="F11" name="VSS_51" type="power_in"/>
+        <pin num="F9" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F10" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F11" name="VSS_BALLS_2" type="passive"/>
         <pin num="F12" name="A1" type="output"/>
-        <pin num="F13" name="VSS_52" type="power_in"/>
-        <pin num="F14" name="VSS_53" type="power_in"/>
-        <pin num="F15" name="VSS_54" type="power_in"/>
-        <pin num="F16" name="VSS_55" type="power_in"/>
+        <pin num="F13" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F14" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F15" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F16" name="VSS_BALLS_2" type="passive"/>
         <pin num="F18" name="ZQ_D" type="passive"/>
-        <pin num="F19" name="VSS_56" type="power_in"/>
-        <pin num="F20" name="VSS_57" type="power_in"/>
-        <pin num="F21" name="VSS_58" type="power_in"/>
-        <pin num="F22" name="VSS_59" type="power_in"/>
-        <pin num="F23" name="VSS_60" type="power_in"/>
+        <pin num="F19" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F20" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F21" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F22" name="VSS_BALLS_2" type="passive"/>
+        <pin num="F23" name="VSS_BALLS_2" type="passive"/>
         <pin num="F24" name="MIPI_CAMERA3_CLK_M0" type="passive"/>
         <pin num="F25" name="MIPI_CAMERA4_CLK_M0" type="passive"/>
         <pin num="F26" name="I2S0_SDO1" type="passive"/>
         <pin num="F27" name="I2S0_SDO2" type="passive"/>
         <pin num="F28" name="I2S0_SDO3" type="passive"/>
         <pin num="F30" name="I2S0_MCLK" type="passive"/>
-        <pin num="F31" name="VSS_61" type="power_in"/>
+        <pin num="F31" name="VSS_BALLS_2" type="passive"/>
         <pin num="F32" name="PCIE30_PORT0_RX1P" type="input"/>
         <pin num="F33" name="PCIE30_PORT0_RX1N" type="input"/>
         <pin num="G1" name="DQ6" type="bidirectional"/>
         <pin num="G2" name="DQ5" type="bidirectional"/>
-        <pin num="G3" name="VSS_62" type="power_in"/>
+        <pin num="G3" name="VSS_BALLS_2" type="passive"/>
         <pin num="G4" name="DM0" type="bidirectional"/>
-        <pin num="G6" name="VSS_63" type="power_in"/>
+        <pin num="G6" name="VSS_BALLS_2" type="passive"/>
         <pin num="G8" name="ZQ_C" type="passive"/>
         <pin num="G9" name="WCK0P" type="output"/>
-        <pin num="G10" name="VSS_64" type="power_in"/>
+        <pin num="G10" name="VSS_BALLS_2" type="passive"/>
         <pin num="G11" name="DDR_CH1_LP4" type="passive"/>
         <pin num="G12" name="A0" type="output"/>
         <pin num="G13" name="A2" type="output"/>
         <pin num="G14" name="A1" type="output"/>
-        <pin num="G15" name="VSS_65" type="power_in"/>
+        <pin num="G15" name="VSS_BALLS_2" type="passive"/>
         <pin num="G16" name="DQS0N" type="bidirectional"/>
         <pin num="G18" name="WCK1N" type="output"/>
-        <pin num="G19" name="VSS_66" type="power_in"/>
+        <pin num="G19" name="VSS_BALLS_2" type="passive"/>
         <pin num="G20" name="VCCIO1_1V8" type="power_in"/>
-        <pin num="G21" name="VSS_67" type="power_in"/>
-        <pin num="G22" name="VSS_68" type="power_in"/>
+        <pin num="G21" name="VSS_BALLS_2" type="passive"/>
+        <pin num="G22" name="VSS_BALLS_2" type="passive"/>
         <pin num="G23" name="PCIE30_PORT0_AVDD1V8" type="passive"/>
         <pin num="G24" name="PCIE30_PORT0_AVDD0V75" type="passive"/>
-        <pin num="G25" name="VSS_69" type="power_in"/>
+        <pin num="G25" name="VSS_BALLS_2" type="passive"/>
         <pin num="G26" name="PDM0_SDI0_M0" type="passive"/>
         <pin num="G27" name="I2C3_SCL_M0" type="passive"/>
         <pin num="G29" name="I2C3_SDA_M0" type="passive"/>
         <pin num="G30" name="PCIE20_2_REFCLKN" type="passive"/>
         <pin num="G31" name="PCIE20_2_REFCLKP" type="passive"/>
-        <pin num="G32" name="VSS_70" type="power_in"/>
+        <pin num="G32" name="VSS_BALLS_2" type="passive"/>
         <pin num="G33" name="PCIE30_PORT0_RX0P" type="input"/>
         <pin num="G34" name="PCIE30_PORT0_RX0N" type="input"/>
         <pin num="H1" name="DQ0" type="bidirectional"/>
         <pin num="H2" name="DQ7" type="bidirectional"/>
-        <pin num="H3" name="VSS_71" type="power_in"/>
+        <pin num="H3" name="VSS_BALLS_2" type="passive"/>
         <pin num="H4" name="WCK1P" type="output"/>
         <pin num="H5" name="WCK1N" type="output"/>
-        <pin num="H6" name="VSS_72" type="power_in"/>
+        <pin num="H6" name="VSS_BALLS_2" type="passive"/>
         <pin num="H7" name="ZQ_B" type="passive"/>
         <pin num="H9" name="WCK0N" type="output"/>
-        <pin num="H10" name="VSS_73" type="power_in"/>
+        <pin num="H10" name="VSS_BALLS_2" type="passive"/>
         <pin num="H11" name="DDR_CH1_LP4" type="passive"/>
-        <pin num="H12" name="VSS_74" type="power_in"/>
+        <pin num="H12" name="VSS_BALLS_2" type="passive"/>
         <pin num="H13" name="CH1_VDDQ_CKE" type="power_in"/>
-        <pin num="H14" name="VSS_75" type="power_in"/>
+        <pin num="H14" name="VSS_BALLS_2" type="passive"/>
         <pin num="H15" name="A0" type="output"/>
         <pin num="H16" name="DQS0P" type="bidirectional"/>
         <pin num="H18" name="WCK1P" type="output"/>
-        <pin num="H19" name="VSS_76" type="power_in"/>
+        <pin num="H19" name="VSS_BALLS_2" type="passive"/>
         <pin num="H20" name="VCCIO4_1V8" type="power_in"/>
         <pin num="H21" name="VCCIO4" type="power_in"/>
-        <pin num="H22" name="VSS_77" type="power_in"/>
+        <pin num="H22" name="VSS_BALLS_2" type="passive"/>
         <pin num="H23" name="PCIE30_PORT1_AVDD1V8" type="passive"/>
         <pin num="H24" name="PCIE30_PORT1_AVDD0V75" type="passive"/>
-        <pin num="H25" name="VSS_78" type="power_in"/>
-        <pin num="H26" name="VSS_79" type="power_in"/>
+        <pin num="H25" name="VSS_BALLS_2" type="passive"/>
+        <pin num="H26" name="VSS_BALLS_2" type="passive"/>
         <pin num="H28" name="AVSS_1" type="power_in"/>
         <pin num="H29" name="PCIE20_2_TXN" type="passive"/>
         <pin num="H30" name="PCIE20_2_TXP" type="passive"/>
@@ -1519,27 +1858,27 @@
         <pin num="H33" name="PCIE20_1_REFCLKN" type="passive"/>
         <pin num="J1" name="DQ2" type="bidirectional"/>
         <pin num="J2" name="DQ1" type="bidirectional"/>
-        <pin num="J3" name="VSS_80" type="power_in"/>
-        <pin num="J4" name="VSS_81" type="power_in"/>
-        <pin num="J5" name="VSS_82" type="power_in"/>
-        <pin num="J6" name="VSS_83" type="power_in"/>
+        <pin num="J3" name="VSS_BALLS_2" type="passive"/>
+        <pin num="J4" name="VSS_BALLS_3" type="power_in"/>
+        <pin num="J5" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J6" name="VSS_BALLS_3" type="passive"/>
         <pin num="J7" name="DQS0N" type="bidirectional"/>
         <pin num="J8" name="DQS0P" type="bidirectional"/>
-        <pin num="J10" name="VSS_84" type="power_in"/>
-        <pin num="J11" name="VSS_85" type="power_in"/>
-        <pin num="J12" name="VSS_86" type="power_in"/>
-        <pin num="J13" name="VSS_87" type="power_in"/>
-        <pin num="J14" name="VSS_88" type="power_in"/>
-        <pin num="J15" name="VSS_89" type="power_in"/>
-        <pin num="J16" name="VSS_90" type="power_in"/>
-        <pin num="J18" name="VSS_91" type="power_in"/>
-        <pin num="J19" name="VSS_92" type="power_in"/>
-        <pin num="J20" name="VSS_93" type="power_in"/>
-        <pin num="J21" name="VSS_94" type="power_in"/>
-        <pin num="J22" name="VSS_95" type="power_in"/>
-        <pin num="J23" name="VSS_96" type="power_in"/>
-        <pin num="J24" name="VSS_97" type="power_in"/>
-        <pin num="J25" name="VSS_98" type="power_in"/>
+        <pin num="J10" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J11" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J12" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J13" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J14" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J15" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J16" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J18" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J19" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J20" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J21" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J22" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J23" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J24" name="VSS_BALLS_3" type="passive"/>
+        <pin num="J25" name="VSS_BALLS_3" type="passive"/>
         <pin num="J27" name="AVSS_3" type="power_in"/>
         <pin num="J28" name="AVSS_4" type="power_in"/>
         <pin num="J29" name="AVSS_5" type="power_in"/>
@@ -1550,24 +1889,24 @@
         <pin num="J34" name="PCIE20_1_RXN" type="passive"/>
         <pin num="K1" name="A4" type="output"/>
         <pin num="K2" name="DQ3" type="bidirectional"/>
-        <pin num="K3" name="VSS_99" type="power_in"/>
+        <pin num="K3" name="VSS_BALLS_3" type="passive"/>
         <pin num="K4" name="WCK0N" type="output"/>
         <pin num="K5" name="WCK0P" type="output"/>
-        <pin num="K6" name="VSS_100" type="power_in"/>
+        <pin num="K6" name="VSS_BALLS_3" type="passive"/>
         <pin num="K7" name="DDR_CH0_RESET_B" type="passive"/>
-        <pin num="K8" name="VSS_101" type="power_in"/>
-        <pin num="K9" name="VSS_102" type="power_in"/>
+        <pin num="K8" name="VSS_BALLS_3" type="passive"/>
+        <pin num="K9" name="VSS_BALLS_3" type="passive"/>
         <pin num="K11" name="CH1_VDDQ" type="power_in"/>
         <pin num="K12" name="CH1_VDDQ" type="passive"/>
         <pin num="K13" name="CH1_VDDQ" type="passive"/>
         <pin num="K14" name="CH1_VDDQ" type="passive"/>
         <pin num="K15" name="CH1_VDDQ" type="passive"/>
         <pin num="K16" name="CH1_PLL_AVDD1V8" type="power_in"/>
-        <pin num="K18" name="VSS_103" type="power_in"/>
+        <pin num="K18" name="VSS_BALLS_3" type="passive"/>
         <pin num="K19" name="VDD_LOGIC_8" type="power_in"/>
         <pin num="K20" name="VDD_LOGIC_9" type="power_in"/>
-        <pin num="K21" name="VSS_104" type="power_in"/>
-        <pin num="K22" name="VSS_105" type="power_in"/>
+        <pin num="K21" name="VSS_BALLS_3" type="passive"/>
+        <pin num="K22" name="VSS_BALLS_3" type="passive"/>
         <pin num="K23" name="VDD_CPU_BIG1_9" type="power_in"/>
         <pin num="K24" name="VDD_CPU_BIG1_0" type="power_in"/>
         <pin num="K26" name="AVSS_7" type="power_in"/>
@@ -1579,15 +1918,15 @@
         <pin num="K32" name="AVSS_9" type="power_in"/>
         <pin num="K33" name="PCIE20_1_TXP" type="passive"/>
         <pin num="K34" name="PCIE20_1_TXN" type="passive"/>
-        <pin num="L1" name="VSS_106" type="power_in"/>
+        <pin num="L1" name="VSS_BALLS_3" type="passive"/>
         <pin num="L2" name="A5" type="output"/>
-        <pin num="L3" name="VSS_107" type="power_in"/>
+        <pin num="L3" name="VSS_BALLS_3" type="passive"/>
         <pin num="L4" name="CS1" type="output"/>
         <pin num="L5" name="CS0" type="output"/>
-        <pin num="L6" name="VSS_108" type="power_in"/>
+        <pin num="L6" name="VSS_BALLS_3" type="passive"/>
         <pin num="L7" name="DDR_CH0_LP4" type="passive"/>
         <pin num="L8" name="DDR_CH0_LP4" type="passive"/>
-        <pin num="L9" name="VSS_109" type="power_in"/>
+        <pin num="L9" name="VSS_BALLS_3" type="passive"/>
         <pin num="L10" name="CH0_VDDQ_CK" type="power_in"/>
         <pin num="L11" name="CH1_VDD" type="power_in"/>
         <pin num="L12" name="CH1_VDD" type="passive"/>
@@ -1597,13 +1936,13 @@
         <pin num="L16" name="CH1_PLL_AVSS" type="power_in"/>
         <pin num="L17" name="CH1_VDD_MIF" type="power_in"/>
         <pin num="L18" name="CH1_VDD_MIF" type="passive"/>
-        <pin num="L19" name="VSS_110" type="power_in"/>
-        <pin num="L20" name="VSS_111" type="power_in"/>
-        <pin num="L21" name="VSS_112" type="power_in"/>
-        <pin num="L22" name="VSS_113" type="power_in"/>
+        <pin num="L19" name="VSS_BALLS_3" type="passive"/>
+        <pin num="L20" name="VSS_BALLS_3" type="passive"/>
+        <pin num="L21" name="VSS_BALLS_3" type="passive"/>
+        <pin num="L22" name="VSS_BALLS_3" type="passive"/>
         <pin num="L23" name="VDD_CPU_BIG1_8" type="power_in"/>
         <pin num="L24" name="VDD_CPU_BIG1_1" type="power_in"/>
-        <pin num="L25" name="VSS_114" type="power_in"/>
+        <pin num="L25" name="VSS_BALLS_3" type="passive"/>
         <pin num="L26" name="AVSS_10" type="power_in"/>
         <pin num="L27" name="PCIE20_SATA30_1_AVDD_1V8" type="passive"/>
         <pin num="L28" name="PCIE20_SATA30_1_AVDD_0V85" type="passive"/>
@@ -1614,28 +1953,28 @@
         <pin num="L33" name="PCIE20_0_REFCLKN" type="passive"/>
         <pin num="M1" name="CLKN" type="output"/>
         <pin num="M2" name="CLKP" type="output"/>
-        <pin num="M3" name="VSS_115" type="power_in"/>
+        <pin num="M3" name="VSS_BALLS_3" type="passive"/>
         <pin num="M5" name="A1" type="output"/>
-        <pin num="M6" name="VSS_116" type="power_in"/>
+        <pin num="M6" name="VSS_BALLS_3" type="passive"/>
         <pin num="M7" name="A6" type="output"/>
         <pin num="M8" name="A0" type="output"/>
-        <pin num="M9" name="VSS_117" type="power_in"/>
+        <pin num="M9" name="VSS_BALLS_3" type="passive"/>
         <pin num="M10" name="CH0_VDDQ" type="power_in"/>
         <pin num="M11" name="CH0_PLL_AVSS" type="power_in"/>
         <pin num="M12" name="CH0_PLL_AVDD1V8" type="power_in"/>
         <pin num="M13" name="CH1_VDDQ_CK" type="power_in"/>
-        <pin num="M14" name="VSS_118" type="power_in"/>
-        <pin num="M15" name="VSS_119" type="power_in"/>
+        <pin num="M14" name="VSS_BALLS_3" type="passive"/>
+        <pin num="M15" name="VSS_BALLS_3" type="passive"/>
         <pin num="M16" name="VDD_CPU_BIG0_0" type="power_in"/>
         <pin num="M17" name="VDD_CPU_BIG0_9" type="power_in"/>
-        <pin num="M18" name="VSS_120" type="power_in"/>
+        <pin num="M18" name="VSS_BALLS_3" type="passive"/>
         <pin num="M19" name="VDD_CPU_BIG0_MEM_0" type="power_in"/>
-        <pin num="M20" name="VSS_121" type="power_in"/>
+        <pin num="M20" name="VSS_BALLS_4" type="power_in"/>
         <pin num="M21" name="VDD_CPU_BIG1_MEM_0" type="power_in"/>
-        <pin num="M22" name="VSS_122" type="power_in"/>
+        <pin num="M22" name="VSS_BALLS_4" type="passive"/>
         <pin num="M23" name="VDD_CPU_BIG1_7" type="power_in"/>
         <pin num="M24" name="VDD_CPU_BIG1_2" type="power_in"/>
-        <pin num="M25" name="VSS_123" type="power_in"/>
+        <pin num="M25" name="VSS_BALLS_4" type="passive"/>
         <pin num="M26" name="AVSS_12" type="power_in"/>
         <pin num="M27" name="PCIE20_SATA30_0_AVDD_1V8" type="passive"/>
         <pin num="M28" name="PCIE20_SATA30_0_AVDD_0V85" type="passive"/>
@@ -1647,64 +1986,64 @@
         <pin num="M34" name="PCIE20_0_TXP" type="passive"/>
         <pin num="N1" name="CLKN" type="output"/>
         <pin num="N2" name="CLKP" type="output"/>
-        <pin num="N3" name="VSS_124" type="power_in"/>
+        <pin num="N3" name="VSS_BALLS_4" type="passive"/>
         <pin num="N4" name="A3" type="output"/>
         <pin num="N5" name="A2" type="output"/>
-        <pin num="N6" name="VSS_125" type="power_in"/>
+        <pin num="N6" name="VSS_BALLS_4" type="passive"/>
         <pin num="N7" name="CS1" type="output"/>
         <pin num="N8" name="CH0_VDDQ_CKE" type="power_in"/>
-        <pin num="N9" name="VSS_126" type="power_in"/>
+        <pin num="N9" name="VSS_BALLS_4" type="passive"/>
         <pin num="N10" name="CH0_VDDQ" type="passive"/>
-        <pin num="N11" name="VSS_127" type="power_in"/>
+        <pin num="N11" name="VSS_BALLS_4" type="passive"/>
         <pin num="N12" name="CH0_PLL_DVDD" type="power_in"/>
         <pin num="N13" name="CH0_VDD_MIF" type="power_in"/>
-        <pin num="N14" name="VSS_128" type="power_in"/>
-        <pin num="N15" name="VSS_129" type="power_in"/>
+        <pin num="N14" name="VSS_BALLS_4" type="passive"/>
+        <pin num="N15" name="VSS_BALLS_4" type="passive"/>
         <pin num="N16" name="VDD_CPU_BIG0_1" type="power_in"/>
         <pin num="N17" name="VDD_CPU_BIG0_8" type="power_in"/>
-        <pin num="N18" name="VSS_130" type="power_in"/>
+        <pin num="N18" name="VSS_BALLS_4" type="passive"/>
         <pin num="N19" name="VDD_CPU_BIG0_MEM_1" type="power_in"/>
-        <pin num="N20" name="VSS_131" type="power_in"/>
+        <pin num="N20" name="VSS_BALLS_4" type="passive"/>
         <pin num="N21" name="VDD_CPU_BIG1_MEM_1" type="power_in"/>
-        <pin num="N22" name="VSS_132" type="power_in"/>
+        <pin num="N22" name="VSS_BALLS_4" type="passive"/>
         <pin num="N23" name="VDD_CPU_BIG1_6" type="power_in"/>
         <pin num="N24" name="VDD_CPU_BIG1_3" type="power_in"/>
-        <pin num="N25" name="VSS_133" type="power_in"/>
-        <pin num="N26" name="VSS_134" type="power_in"/>
+        <pin num="N25" name="VSS_BALLS_4" type="passive"/>
+        <pin num="N26" name="VSS_BALLS_4" type="passive"/>
         <pin num="N27" name="OSC_1V8" type="passive"/>
         <pin num="N28" name="PMUIO1_1V8" type="passive"/>
-        <pin num="N29" name="VSS_135" type="power_in"/>
+        <pin num="N29" name="VSS_BALLS_4" type="passive"/>
         <pin num="N30" name="SPI2_MOSI_M2" type="passive"/>
         <pin num="N31" name="SPI2_CLK_M2" type="passive"/>
         <pin num="N32" name="AVSS_14" type="power_in"/>
         <pin num="N33" name="PCIE20_0_RXP" type="passive"/>
         <pin num="N34" name="PCIE20_0_RXN" type="passive"/>
-        <pin num="P1" name="VSS_136" type="power_in"/>
+        <pin num="P1" name="VSS_BALLS_4" type="passive"/>
         <pin num="P2" name="A5" type="output"/>
-        <pin num="P3" name="VSS_137" type="power_in"/>
+        <pin num="P3" name="VSS_BALLS_4" type="passive"/>
         <pin num="P4" name="A2" type="output"/>
         <pin num="P5" name="A3" type="output"/>
-        <pin num="P6" name="VSS_138" type="power_in"/>
+        <pin num="P6" name="VSS_BALLS_4" type="passive"/>
         <pin num="P7" name="CS0" type="output"/>
-        <pin num="P8" name="VSS_139" type="power_in"/>
-        <pin num="P9" name="VSS_140" type="power_in"/>
+        <pin num="P8" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P9" name="VSS_BALLS_4" type="passive"/>
         <pin num="P10" name="CH0_VDDQ" type="passive"/>
-        <pin num="P11" name="VSS_141" type="power_in"/>
+        <pin num="P11" name="VSS_BALLS_4" type="passive"/>
         <pin num="P12" name="CH0_VDD" type="power_in"/>
         <pin num="P13" name="CH0_VDD_MIF" type="passive"/>
-        <pin num="P14" name="VSS_142" type="power_in"/>
-        <pin num="P15" name="VSS_143" type="power_in"/>
+        <pin num="P14" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P15" name="VSS_BALLS_4" type="passive"/>
         <pin num="P16" name="VDD_CPU_BIG0_2" type="power_in"/>
         <pin num="P17" name="VDD_CPU_BIG0_7" type="power_in"/>
-        <pin num="P18" name="VSS_144" type="power_in"/>
-        <pin num="P19" name="VSS_145" type="power_in"/>
-        <pin num="P20" name="VSS_146" type="power_in"/>
-        <pin num="P21" name="VSS_147" type="power_in"/>
-        <pin num="P22" name="VSS_148" type="power_in"/>
+        <pin num="P18" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P19" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P20" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P21" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P22" name="VSS_BALLS_4" type="passive"/>
         <pin num="P23" name="VDD_CPU_BIG1_5" type="power_in"/>
         <pin num="P24" name="VDD_CPU_BIG1_4" type="power_in"/>
-        <pin num="P25" name="VSS_149" type="power_in"/>
-        <pin num="P26" name="VSS_150" type="power_in"/>
+        <pin num="P25" name="VSS_BALLS_4" type="passive"/>
+        <pin num="P26" name="VSS_BALLS_4" type="passive"/>
         <pin num="P27" name="PMU_0V75" type="passive"/>
         <pin num="P28" name="PMUIO2" type="passive"/>
         <pin num="P29" name="I2S1_MCLK_M1" type="passive"/>
@@ -1712,159 +2051,159 @@
         <pin num="P31" name="SDMMC_DET" type="passive"/>
         <pin num="P32" name="TSADC_SHUT_ORG" type="passive"/>
         <pin num="P33" name="REFCLK_OUT" type="passive"/>
-        <pin num="P34" name="VSS_151" type="power_in"/>
+        <pin num="P34" name="VSS_BALLS_4" type="passive"/>
         <pin num="R1" name="A4" type="output"/>
         <pin num="R2" name="DQ3" type="bidirectional"/>
-        <pin num="R3" name="VSS_152" type="power_in"/>
-        <pin num="R5" name="VSS_153" type="power_in"/>
+        <pin num="R3" name="VSS_BALLS_4" type="passive"/>
+        <pin num="R5" name="VSS_BALLS_4" type="passive"/>
         <pin num="R6" name="DDR_CH0_LP4" type="passive"/>
         <pin num="R7" name="DDR_CH0_LP4" type="passive"/>
-        <pin num="R8" name="VSS_154" type="power_in"/>
-        <pin num="R9" name="VSS_155" type="power_in"/>
+        <pin num="R8" name="VSS_BALLS_4" type="passive"/>
+        <pin num="R9" name="VSS_BALLS_4" type="passive"/>
         <pin num="R10" name="CH0_VDDQ" type="passive"/>
-        <pin num="R11" name="VSS_156" type="power_in"/>
+        <pin num="R11" name="VSS_BALLS_4" type="passive"/>
         <pin num="R12" name="CH0_VDD" type="passive"/>
-        <pin num="R13" name="VSS_157" type="power_in"/>
+        <pin num="R13" name="VSS_BALLS_4" type="passive"/>
         <pin num="R14" name="VDD_VDENC_0" type="power_in"/>
-        <pin num="R15" name="VSS_158" type="power_in"/>
+        <pin num="R15" name="VSS_BALLS_4" type="passive"/>
         <pin num="R16" name="VDD_CPU_BIG0_3" type="power_in"/>
         <pin num="R17" name="VDD_CPU_BIG0_6" type="power_in"/>
-        <pin num="R18" name="VSS_159" type="power_in"/>
-        <pin num="R19" name="VSS_160" type="power_in"/>
-        <pin num="R20" name="VSS_161" type="power_in"/>
-        <pin num="R21" name="VSS_162" type="power_in"/>
-        <pin num="R22" name="VSS_163" type="power_in"/>
-        <pin num="R23" name="VSS_164" type="power_in"/>
-        <pin num="R24" name="VSS_165" type="power_in"/>
-        <pin num="R25" name="VSS_166" type="power_in"/>
-        <pin num="R26" name="VSS_167" type="power_in"/>
+        <pin num="R18" name="VSS_BALLS_4" type="passive"/>
+        <pin num="R19" name="VSS_BALLS_4" type="passive"/>
+        <pin num="R20" name="VSS_BALLS_5" type="power_in"/>
+        <pin num="R21" name="VSS_BALLS_5" type="passive"/>
+        <pin num="R22" name="VSS_BALLS_5" type="passive"/>
+        <pin num="R23" name="VSS_BALLS_5" type="passive"/>
+        <pin num="R24" name="VSS_BALLS_5" type="passive"/>
+        <pin num="R25" name="VSS_BALLS_5" type="passive"/>
+        <pin num="R26" name="VSS_BALLS_5" type="passive"/>
         <pin num="R27" name="PMUIO2_1V8" type="passive"/>
-        <pin num="R28" name="VSS_168" type="power_in"/>
+        <pin num="R28" name="VSS_BALLS_5" type="passive"/>
         <pin num="R29" name="I2S1_SCLK_M1" type="passive"/>
         <pin num="R30" name="PDM0_CLK1_M1" type="passive"/>
         <pin num="R31" name="PMIC_SLEEP2" type="passive"/>
         <pin num="R32" name="PMIC_SLEEP1" type="passive"/>
-        <pin num="R33" name="VSS_169" type="power_in"/>
+        <pin num="R33" name="VSS_BALLS_5" type="passive"/>
         <pin num="R34" name="XIN_24M" type="passive"/>
         <pin num="T1" name="DQ2" type="bidirectional"/>
         <pin num="T2" name="DQ1" type="bidirectional"/>
-        <pin num="T3" name="VSS_170" type="power_in"/>
+        <pin num="T3" name="VSS_BALLS_5" type="passive"/>
         <pin num="T4" name="DDR_CH0_RESET_A" type="output"/>
         <pin num="T5" name="A6" type="output"/>
-        <pin num="T6" name="VSS_171" type="power_in"/>
+        <pin num="T6" name="VSS_BALLS_5" type="passive"/>
         <pin num="T7" name="A0" type="output"/>
         <pin num="T8" name="A1" type="output"/>
-        <pin num="T9" name="VSS_172" type="power_in"/>
+        <pin num="T9" name="VSS_BALLS_5" type="passive"/>
         <pin num="T10" name="CH0_VDDQ" type="passive"/>
-        <pin num="T11" name="VSS_173" type="power_in"/>
+        <pin num="T11" name="VSS_BALLS_5" type="passive"/>
         <pin num="T12" name="CH0_VDD" type="passive"/>
-        <pin num="T13" name="VSS_174" type="power_in"/>
+        <pin num="T13" name="VSS_BALLS_5" type="passive"/>
         <pin num="T14" name="VDD_VDENC_1" type="power_in"/>
-        <pin num="T15" name="VSS_175" type="power_in"/>
+        <pin num="T15" name="VSS_BALLS_5" type="passive"/>
         <pin num="T16" name="VDD_CPU_BIG0_4" type="power_in"/>
         <pin num="T17" name="VDD_CPU_BIG0_5" type="power_in"/>
-        <pin num="T18" name="VSS_176" type="power_in"/>
-        <pin num="T19" name="VSS_177" type="power_in"/>
-        <pin num="T20" name="VSS_178" type="power_in"/>
+        <pin num="T18" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T19" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T20" name="VSS_BALLS_5" type="passive"/>
         <pin num="T21" name="VDD_CPU_LIT_MEM_1" type="power_in"/>
         <pin num="T22" name="VDD_CPU_LIT_MEM_0" type="power_in"/>
-        <pin num="T23" name="VSS_179" type="power_in"/>
-        <pin num="T24" name="VSS_180" type="power_in"/>
-        <pin num="T25" name="VSS_181" type="power_in"/>
-        <pin num="T26" name="VSS_182" type="power_in"/>
-        <pin num="T27" name="VSS_183" type="power_in"/>
+        <pin num="T23" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T24" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T25" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T26" name="VSS_BALLS_5" type="passive"/>
+        <pin num="T27" name="VSS_BALLS_5" type="passive"/>
         <pin num="T28" name="I2S1_LRCK_M1" type="passive"/>
         <pin num="T29" name="I2S1_SDI1_M1" type="passive"/>
         <pin num="T30" name="PMIC_SLEEP5" type="passive"/>
         <pin num="T31" name="PDM0_CLK0_M1" type="passive"/>
         <pin num="T32" name="PMIC_SLEEP4" type="passive"/>
-        <pin num="T33" name="VSS_184" type="power_in"/>
+        <pin num="T33" name="VSS_BALLS_5" type="passive"/>
         <pin num="T34" name="XOUT_24M" type="passive"/>
         <pin num="U1" name="DQ0" type="bidirectional"/>
         <pin num="U2" name="DQ7" type="bidirectional"/>
-        <pin num="U3" name="VSS_185" type="power_in"/>
+        <pin num="U3" name="VSS_BALLS_5" type="passive"/>
         <pin num="U4" name="DQS0N" type="bidirectional"/>
         <pin num="U5" name="DQS0P" type="bidirectional"/>
         <pin num="U11" name="CH0_VDD" type="passive"/>
-        <pin num="U12" name="VSS_186" type="power_in"/>
-        <pin num="U13" name="VSS_187" type="power_in"/>
+        <pin num="U12" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U13" name="VSS_BALLS_5" type="passive"/>
         <pin num="U14" name="VDD_VDENC_2" type="power_in"/>
-        <pin num="U15" name="VSS_188" type="power_in"/>
-        <pin num="U16" name="VSS_189" type="power_in"/>
-        <pin num="U17" name="VSS_190" type="power_in"/>
+        <pin num="U15" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U16" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U17" name="VSS_BALLS_5" type="passive"/>
         <pin num="U18" name="PLL_AVDD1V8" type="passive"/>
         <pin num="U19" name="PLL_AVSS" type="passive"/>
-        <pin num="U20" name="VSS_191" type="power_in"/>
+        <pin num="U20" name="VSS_BALLS_5" type="passive"/>
         <pin num="U21" name="VDD_CPU_LIT_7" type="power_in"/>
         <pin num="U22" name="VDD_CPU_LIT_0" type="power_in"/>
-        <pin num="U23" name="VSS_192" type="power_in"/>
-        <pin num="U24" name="VSS_193" type="power_in"/>
-        <pin num="U30" name="VSS_194" type="power_in"/>
-        <pin num="U31" name="VSS_195" type="power_in"/>
+        <pin num="U23" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U24" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U30" name="VSS_BALLS_5" type="passive"/>
+        <pin num="U31" name="VSS_BALLS_5" type="passive"/>
         <pin num="U32" name="PMIC_SLEEP3" type="passive"/>
         <pin num="U33" name="LITCPU_AVS" type="passive"/>
-        <pin num="U34" name="VSS_196" type="power_in"/>
+        <pin num="U34" name="VSS_BALLS_5" type="passive"/>
         <pin num="V1" name="DQ6" type="bidirectional"/>
         <pin num="V2" name="DQ5" type="bidirectional"/>
-        <pin num="V3" name="VSS_197" type="power_in"/>
-        <pin num="V4" name="VSS_198" type="power_in"/>
-        <pin num="V5" name="VSS_199" type="power_in"/>
+        <pin num="V3" name="VSS_BALLS_5" type="passive"/>
+        <pin num="V4" name="VSS_BALLS_5" type="passive"/>
+        <pin num="V5" name="VSS_BALLS_5" type="passive"/>
         <pin num="V6" name="WCK0N" type="output"/>
         <pin num="V7" name="WCK0P" type="output"/>
-        <pin num="V8" name="VSS_200" type="power_in"/>
-        <pin num="V9" name="VSS_201" type="power_in"/>
-        <pin num="V10" name="VSS_202" type="power_in"/>
-        <pin num="V11" name="VSS_203" type="power_in"/>
+        <pin num="V8" name="VSS_BALLS_5" type="passive"/>
+        <pin num="V9" name="VSS_BALLS_6" type="power_in"/>
+        <pin num="V10" name="VSS_BALLS_6" type="passive"/>
+        <pin num="V11" name="VSS_BALLS_6" type="passive"/>
         <pin num="V12" name="VDD_VDENC_MEM_0" type="power_in"/>
         <pin num="V13" name="VDD_VDENC_MEM_1" type="power_in"/>
         <pin num="V14" name="VDD_VDENC_3" type="power_in"/>
-        <pin num="V15" name="VSS_204" type="power_in"/>
+        <pin num="V15" name="VSS_BALLS_6" type="passive"/>
         <pin num="V16" name="VDD_LOGIC_6" type="power_in"/>
         <pin num="V17" name="VDD_LOGIC_7" type="power_in"/>
-        <pin num="V18" name="VSS_205" type="power_in"/>
-        <pin num="V19" name="VSS_206" type="power_in"/>
+        <pin num="V18" name="VSS_BALLS_6" type="passive"/>
+        <pin num="V19" name="VSS_BALLS_6" type="passive"/>
         <pin num="V20" name="PLL_DVDD0V75" type="passive"/>
         <pin num="V21" name="VDD_CPU_LIT_6" type="power_in"/>
         <pin num="V22" name="VDD_CPU_LIT_1" type="power_in"/>
-        <pin num="V23" name="VSS_207" type="power_in"/>
-        <pin num="V24" name="VSS_208" type="power_in"/>
-        <pin num="V25" name="VSS_209" type="power_in"/>
+        <pin num="V23" name="VSS_BALLS_6" type="passive"/>
+        <pin num="V24" name="VSS_BALLS_6" type="passive"/>
+        <pin num="V25" name="VSS_BALLS_6" type="passive"/>
         <pin num="V26" name="EMMCIO_1V8" type="passive"/>
-        <pin num="V27" name="VSS_210" type="power_in"/>
+        <pin num="V27" name="VSS_BALLS_6" type="passive"/>
         <pin num="V28" name="I2S1_SDO3_M1" type="passive"/>
         <pin num="V29" name="I2S1_SDO2_M1" type="passive"/>
-        <pin num="V30" name="VSS_211" type="power_in"/>
+        <pin num="V30" name="VSS_BALLS_6" type="passive"/>
         <pin num="V31" name="I2S1_SDI2_M1" type="passive"/>
         <pin num="V32" name="EMMC_D2" type="passive"/>
         <pin num="V33" name="EMMC_D7" type="passive"/>
         <pin num="V34" name="EMMC_CLKOUT" type="passive"/>
         <pin num="W1" name="DQ4" type="bidirectional"/>
-        <pin num="W2" name="VSS_212" type="power_in"/>
-        <pin num="W3" name="VSS_213" type="power_in"/>
+        <pin num="W2" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W3" name="VSS_BALLS_6" type="passive"/>
         <pin num="W4" name="WCK1P" type="output"/>
         <pin num="W5" name="WCK1N" type="output"/>
-        <pin num="W6" name="VSS_214" type="power_in"/>
-        <pin num="W7" name="VSS_215" type="power_in"/>
+        <pin num="W6" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W7" name="VSS_BALLS_6" type="passive"/>
         <pin num="W8" name="ZQ_A" type="passive"/>
-        <pin num="W9" name="VSS_216" type="power_in"/>
-        <pin num="W10" name="VSS_217" type="power_in"/>
-        <pin num="W11" name="VSS_218" type="power_in"/>
-        <pin num="W12" name="VSS_219" type="power_in"/>
+        <pin num="W9" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W10" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W11" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W12" name="VSS_BALLS_6" type="passive"/>
         <pin num="W13" name="VDD_VDENC_5" type="power_in"/>
         <pin num="W14" name="VDD_VDENC_4" type="power_in"/>
-        <pin num="W15" name="VSS_220" type="power_in"/>
-        <pin num="W16" name="VSS_221" type="power_in"/>
-        <pin num="W17" name="VSS_222" type="power_in"/>
-        <pin num="W18" name="VSS_223" type="power_in"/>
-        <pin num="W19" name="VSS_224" type="power_in"/>
-        <pin num="W20" name="VSS_225" type="power_in"/>
+        <pin num="W15" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W16" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W17" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W18" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W19" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W20" name="VSS_BALLS_6" type="passive"/>
         <pin num="W21" name="VDD_CPU_LIT_5" type="power_in"/>
         <pin num="W22" name="VDD_CPU_LIT_2" type="power_in"/>
-        <pin num="W23" name="VSS_226" type="power_in"/>
-        <pin num="W24" name="VSS_227" type="power_in"/>
+        <pin num="W23" name="VSS_BALLS_6" type="passive"/>
+        <pin num="W24" name="VSS_BALLS_6" type="passive"/>
         <pin num="W25" name="VCCIO5_1V8" type="power_in"/>
         <pin num="W26" name="VCCIO5" type="power_in"/>
-        <pin num="W27" name="VSS_228" type="power_in"/>
+        <pin num="W27" name="VSS_BALLS_6" type="passive"/>
         <pin num="W28" name="PMIC_SLEEP6" type="passive"/>
         <pin num="W29" name="I2S1_SDO1_M1" type="passive"/>
         <pin num="W30" name="I2S1_SDO0_M1" type="passive"/>
@@ -1874,31 +2213,31 @@
         <pin num="W34" name="EMMC_CMD" type="passive"/>
         <pin num="Y1" name="DQ12" type="bidirectional"/>
         <pin num="Y2" name="DQ13" type="bidirectional"/>
-        <pin num="Y3" name="VSS_229" type="power_in"/>
+        <pin num="Y3" name="VSS_BALLS_6" type="passive"/>
         <pin num="Y4" name="DM0" type="bidirectional"/>
-        <pin num="Y5" name="VSS_230" type="power_in"/>
-        <pin num="Y6" name="VSS_231" type="power_in"/>
+        <pin num="Y5" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y6" name="VSS_BALLS_6" type="passive"/>
         <pin num="Y7" name="VCCIO2" type="power_in"/>
-        <pin num="Y8" name="VSS_232" type="power_in"/>
-        <pin num="Y9" name="VSS_233" type="power_in"/>
-        <pin num="Y10" name="VSS_234" type="power_in"/>
-        <pin num="Y11" name="VSS_235" type="power_in"/>
-        <pin num="Y12" name="VSS_236" type="power_in"/>
-        <pin num="Y13" name="VSS_237" type="power_in"/>
-        <pin num="Y14" name="VSS_238" type="power_in"/>
-        <pin num="Y15" name="VSS_239" type="power_in"/>
-        <pin num="Y16" name="VSS_240" type="power_in"/>
-        <pin num="Y17" name="VSS_241" type="power_in"/>
-        <pin num="Y18" name="VSS_242" type="power_in"/>
-        <pin num="Y19" name="VSS_243" type="power_in"/>
-        <pin num="Y20" name="VSS_244" type="power_in"/>
+        <pin num="Y8" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y9" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y10" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y11" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y12" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y13" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y14" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y15" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y16" name="VSS_BALLS_6" type="passive"/>
+        <pin num="Y17" name="VSS_BALLS_7" type="power_in"/>
+        <pin num="Y18" name="VSS_BALLS_7" type="passive"/>
+        <pin num="Y19" name="VSS_BALLS_7" type="passive"/>
+        <pin num="Y20" name="VSS_BALLS_7" type="passive"/>
         <pin num="Y21" name="VDD_CPU_LIT_4" type="power_in"/>
         <pin num="Y22" name="VDD_CPU_LIT_3" type="power_in"/>
-        <pin num="Y23" name="VSS_245" type="power_in"/>
-        <pin num="Y24" name="VSS_246" type="power_in"/>
+        <pin num="Y23" name="VSS_BALLS_7" type="passive"/>
+        <pin num="Y24" name="VSS_BALLS_7" type="passive"/>
         <pin num="Y26" name="VCCIO3_1V8" type="power_in"/>
         <pin num="Y27" name="GMAC1_PPSCLK" type="passive"/>
-        <pin num="Y28" name="VSS_247" type="power_in"/>
+        <pin num="Y28" name="VSS_BALLS_7" type="passive"/>
         <pin num="Y29" name="GMAC1_PPSTRIG" type="passive"/>
         <pin num="Y30" name="GMAC1_MDIO" type="passive"/>
         <pin num="Y31" name="GMAC1_MDC" type="passive"/>
@@ -1918,6 +2257,39 @@
       <pins>
         <pin num="1" name="1" type="passive"/>
         <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM07" part="TLV75801P">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV75801P</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="DATUM07" part="TPS389018">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS389018</field>
+        <field name="Footprint">DATUM07:TI_DSE0006A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SENSE" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="CT" type="passive"/>
+        <pin num="6" name="RESET_N" type="open_collector"/>
       </pins>
     </libpart>
     <libpart lib="DATUM07" part="W25Q128JVS">
@@ -1942,7 +2314,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-07/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-08/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
@@ -1973,622 +2345,675 @@
       <node ref="U1" pin="AE27" pinfunction="FSPI_D3_M2" pintype="bidirectional"/>
       <node ref="U4" pin="7" pinfunction="DQ3" pintype="bidirectional"/>
     </net>
-    <net code="7" name="/CLK_SOC0_N" class="Default">
+    <net code="7" name="/CLK_1V8" class="Default">
+      <node ref="C23" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C24" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C25" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C26" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C27" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C28" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C29" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C30" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U5" pin="16" pinfunction="VDDO_A" pintype="power_in"/>
+      <node ref="U5" pin="21" pinfunction="VDDA" pintype="power_in"/>
+      <node ref="U5" pin="25" pinfunction="VDDO_B" pintype="power_in"/>
+      <node ref="U5" pin="29" pinfunction="OE3_N" pintype="input"/>
+      <node ref="U5" pin="4" pinfunction="VDDXTAL" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VDDREF" pintype="power_in"/>
+      <node ref="U5" pin="9" pinfunction="VDDDIG" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="SENSE" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="OUT" pintype="power_out"/>
+      <node ref="Y1" pin="1" pinfunction="ENABLE" pintype="input"/>
+      <node ref="Y1" pin="4" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="8" name="/CLK_DOMAIN_OK" class="Default">
+      <node ref="R22" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U5" pin="31" pinfunction="CKPWRGD_PD_N" pintype="input"/>
+      <node ref="U6" pin="6" pinfunction="RESET_N" pintype="open_collector"/>
+    </net>
+    <net code="9" name="/CLK_FB" class="Default">
+      <node ref="R23" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="4" pinfunction="FB" pintype="input"/>
+    </net>
+    <net code="10" name="/CLK_SCL" class="Default">
+      <node ref="R20" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U5" pin="10" pinfunction="SCLK" pintype="input"/>
+    </net>
+    <net code="11" name="/CLK_SDA" class="Default">
+      <node ref="R21" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U5" pin="11" pinfunction="SDATA" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/CLK_SOC0_N" class="Default">
       <node ref="U1" pin="E34" pinfunction="PCIE30_PORT0_REF_CLKN" pintype="input"/>
+      <node ref="U5" pin="14" pinfunction="DIF0_N" pintype="output"/>
     </net>
-    <net code="8" name="/CLK_SOC0_P" class="Default">
+    <net code="13" name="/CLK_SOC0_P" class="Default">
       <node ref="U1" pin="E33" pinfunction="PCIE30_PORT0_REF_CLKP" pintype="input"/>
+      <node ref="U5" pin="13" pinfunction="DIF0" pintype="output"/>
     </net>
-    <net code="9" name="/CLK_SOC1_N" class="Default">
+    <net code="14" name="/CLK_SOC1_N" class="Default">
       <node ref="U1" pin="B28" pinfunction="PCIE30_PORT1_REF_CLKN" pintype="input"/>
+      <node ref="U5" pin="19" pinfunction="DIF1_N" pintype="output"/>
     </net>
-    <net code="10" name="/CLK_SOC1_P" class="Default">
+    <net code="15" name="/CLK_SOC1_P" class="Default">
       <node ref="U1" pin="A28" pinfunction="PCIE30_PORT1_REF_CLKP" pintype="input"/>
+      <node ref="U5" pin="18" pinfunction="DIF1" pintype="output"/>
     </net>
-    <net code="11" name="/CLK_SSD_N" class="Default">
+    <net code="16" name="/CLK_SSD_N" class="Default">
       <node ref="J1" pin="53" pinfunction="REFCLKn" pintype="passive"/>
+      <node ref="U5" pin="23" pinfunction="DIF2_N" pintype="output"/>
     </net>
-    <net code="12" name="/CLK_SSD_P" class="Default">
+    <net code="17" name="/CLK_SSD_P" class="Default">
       <node ref="J1" pin="55" pinfunction="REFCLKp" pintype="passive"/>
+      <node ref="U5" pin="22" pinfunction="DIF2" pintype="output"/>
     </net>
-    <net code="13" name="/DDR_A_A0" class="Default">
+    <net code="18" name="/CLK_TDELAY" class="Default">
+      <node ref="C20" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="CT" pintype="passive"/>
+    </net>
+    <net code="19" name="/DDR_A_A0" class="Default">
       <node ref="U1" pin="T7" pinfunction="A0" pintype="output"/>
       <node ref="U2" pin="G4" pinfunction="CA0_A" pintype="input"/>
     </net>
-    <net code="14" name="/DDR_A_A1" class="Default">
+    <net code="20" name="/DDR_A_A1" class="Default">
       <node ref="U1" pin="T8" pinfunction="A1" pintype="output"/>
       <node ref="U2" pin="H5" pinfunction="CA1_A" pintype="input"/>
     </net>
-    <net code="15" name="/DDR_A_A2" class="Default">
+    <net code="21" name="/DDR_A_A2" class="Default">
       <node ref="U1" pin="P4" pinfunction="A2" pintype="output"/>
       <node ref="U2" pin="G8" pinfunction="CA2_A" pintype="input"/>
     </net>
-    <net code="16" name="/DDR_A_A3" class="Default">
+    <net code="22" name="/DDR_A_A3" class="Default">
       <node ref="U1" pin="P5" pinfunction="A3" pintype="output"/>
       <node ref="U2" pin="H11" pinfunction="CA3_A" pintype="input"/>
     </net>
-    <net code="17" name="/DDR_A_A4" class="Default">
+    <net code="23" name="/DDR_A_A4" class="Default">
       <node ref="U1" pin="R1" pinfunction="A4" pintype="output"/>
       <node ref="U2" pin="G10" pinfunction="CA4_A" pintype="input"/>
     </net>
-    <net code="18" name="/DDR_A_A5" class="Default">
+    <net code="24" name="/DDR_A_A5" class="Default">
       <node ref="U1" pin="P2" pinfunction="A5" pintype="output"/>
       <node ref="U2" pin="H13" pinfunction="CA5_A" pintype="input"/>
     </net>
-    <net code="19" name="/DDR_A_A6" class="Default">
+    <net code="25" name="/DDR_A_A6" class="Default">
       <node ref="U1" pin="T5" pinfunction="A6" pintype="output"/>
       <node ref="U2" pin="G12" pinfunction="CA6_A" pintype="input"/>
     </net>
-    <net code="20" name="/DDR_A_CLKN" class="Default">
+    <net code="26" name="/DDR_A_CLKN" class="Default">
       <node ref="U1" pin="N1" pinfunction="CLKN" pintype="output"/>
       <node ref="U2" pin="J9" pinfunction="CK_C_A" pintype="input"/>
     </net>
-    <net code="21" name="/DDR_A_CLKP" class="Default">
+    <net code="27" name="/DDR_A_CLKP" class="Default">
       <node ref="U1" pin="N2" pinfunction="CLKP" pintype="output"/>
       <node ref="U2" pin="H9" pinfunction="CK_T_A" pintype="input"/>
     </net>
-    <net code="22" name="/DDR_A_CS0" class="Default">
+    <net code="28" name="/DDR_A_CS0" class="Default">
       <node ref="U1" pin="P7" pinfunction="CS0" pintype="output"/>
       <node ref="U2" pin="H7" pinfunction="CS0_A" pintype="input"/>
     </net>
-    <net code="23" name="/DDR_A_CS1" class="Default">
+    <net code="29" name="/DDR_A_CS1" class="Default">
       <node ref="U1" pin="N7" pinfunction="CS1" pintype="output"/>
       <node ref="U2" pin="G6" pinfunction="CS1_A" pintype="input"/>
     </net>
-    <net code="24" name="/DDR_A_DM0" class="Default">
+    <net code="30" name="/DDR_A_DM0" class="Default">
       <node ref="U1" pin="Y4" pinfunction="DM0" pintype="bidirectional"/>
       <node ref="U2" pin="A4" pinfunction="DMI0_A" pintype="bidirectional"/>
     </net>
-    <net code="25" name="/DDR_A_DM1" class="Default">
+    <net code="31" name="/DDR_A_DM1" class="Default">
       <node ref="U1" pin="AB4" pinfunction="DM1" pintype="bidirectional"/>
       <node ref="U2" pin="A12" pinfunction="DMI1_A" pintype="bidirectional"/>
     </net>
-    <net code="26" name="/DDR_A_DQ0" class="Default">
+    <net code="32" name="/DDR_A_DQ0" class="Default">
       <node ref="U1" pin="U1" pinfunction="DQ0" pintype="bidirectional"/>
       <node ref="U2" pin="D1" pinfunction="DQ0_A" pintype="bidirectional"/>
     </net>
-    <net code="27" name="/DDR_A_DQ1" class="Default">
+    <net code="33" name="/DDR_A_DQ1" class="Default">
       <node ref="U1" pin="T2" pinfunction="DQ1" pintype="bidirectional"/>
       <node ref="U2" pin="C2" pinfunction="DQ1_A" pintype="bidirectional"/>
     </net>
-    <net code="28" name="/DDR_A_DQ2" class="Default">
+    <net code="34" name="/DDR_A_DQ2" class="Default">
       <node ref="U1" pin="T1" pinfunction="DQ2" pintype="bidirectional"/>
       <node ref="U2" pin="E2" pinfunction="DQ2_A" pintype="bidirectional"/>
     </net>
-    <net code="29" name="/DDR_A_DQ3" class="Default">
+    <net code="35" name="/DDR_A_DQ3" class="Default">
       <node ref="U1" pin="R2" pinfunction="DQ3" pintype="bidirectional"/>
       <node ref="U2" pin="D3" pinfunction="DQ3_A" pintype="bidirectional"/>
     </net>
-    <net code="30" name="/DDR_A_DQ4" class="Default">
+    <net code="36" name="/DDR_A_DQ4" class="Default">
       <node ref="U1" pin="W1" pinfunction="DQ4" pintype="bidirectional"/>
       <node ref="U2" pin="B5" pinfunction="DQ4_A" pintype="bidirectional"/>
     </net>
-    <net code="31" name="/DDR_A_DQ5" class="Default">
+    <net code="37" name="/DDR_A_DQ5" class="Default">
       <node ref="U1" pin="V2" pinfunction="DQ5" pintype="bidirectional"/>
       <node ref="U2" pin="C6" pinfunction="DQ5_A" pintype="bidirectional"/>
     </net>
-    <net code="32" name="/DDR_A_DQ6" class="Default">
+    <net code="38" name="/DDR_A_DQ6" class="Default">
       <node ref="U1" pin="V1" pinfunction="DQ6" pintype="bidirectional"/>
       <node ref="U2" pin="E6" pinfunction="DQ6_A" pintype="bidirectional"/>
     </net>
-    <net code="33" name="/DDR_A_DQ7" class="Default">
+    <net code="39" name="/DDR_A_DQ7" class="Default">
       <node ref="U1" pin="U2" pinfunction="DQ7" pintype="bidirectional"/>
       <node ref="U2" pin="F5" pinfunction="DQ7_A" pintype="bidirectional"/>
     </net>
-    <net code="34" name="/DDR_A_DQ8" class="Default">
+    <net code="40" name="/DDR_A_DQ8" class="Default">
       <node ref="U1" pin="AB2" pinfunction="DQ8" pintype="bidirectional"/>
       <node ref="U2" pin="D15" pinfunction="DQ8_A" pintype="bidirectional"/>
     </net>
-    <net code="35" name="/DDR_A_DQ9" class="Default">
+    <net code="41" name="/DDR_A_DQ9" class="Default">
       <node ref="U1" pin="AB1" pinfunction="DQ9" pintype="bidirectional"/>
       <node ref="U2" pin="C14" pinfunction="DQ9_A" pintype="bidirectional"/>
     </net>
-    <net code="36" name="/DDR_A_DQ10" class="Default">
+    <net code="42" name="/DDR_A_DQ10" class="Default">
       <node ref="U1" pin="AC1" pinfunction="DQ10" pintype="bidirectional"/>
       <node ref="U2" pin="E14" pinfunction="DQ10_A" pintype="bidirectional"/>
     </net>
-    <net code="37" name="/DDR_A_DQ11" class="Default">
+    <net code="43" name="/DDR_A_DQ11" class="Default">
       <node ref="U1" pin="AC2" pinfunction="DQ11" pintype="bidirectional"/>
       <node ref="U2" pin="D13" pinfunction="DQ11_A" pintype="bidirectional"/>
     </net>
-    <net code="38" name="/DDR_A_DQ12" class="Default">
+    <net code="44" name="/DDR_A_DQ12" class="Default">
       <node ref="U1" pin="Y1" pinfunction="DQ12" pintype="bidirectional"/>
       <node ref="U2" pin="B11" pinfunction="DQ12_A" pintype="bidirectional"/>
     </net>
-    <net code="39" name="/DDR_A_DQ13" class="Default">
+    <net code="45" name="/DDR_A_DQ13" class="Default">
       <node ref="U1" pin="Y2" pinfunction="DQ13" pintype="bidirectional"/>
       <node ref="U2" pin="C10" pinfunction="DQ13_A" pintype="bidirectional"/>
     </net>
-    <net code="40" name="/DDR_A_DQ14" class="Default">
+    <net code="46" name="/DDR_A_DQ14" class="Default">
       <node ref="U1" pin="AA1" pinfunction="DQ14" pintype="bidirectional"/>
       <node ref="U2" pin="E10" pinfunction="DQ14_A" pintype="bidirectional"/>
     </net>
-    <net code="41" name="/DDR_A_DQ15" class="Default">
+    <net code="47" name="/DDR_A_DQ15" class="Default">
       <node ref="U1" pin="AA2" pinfunction="DQ15" pintype="bidirectional"/>
       <node ref="U2" pin="F11" pinfunction="DQ15_A" pintype="bidirectional"/>
     </net>
-    <net code="42" name="/DDR_A_DQS0N" class="Default">
+    <net code="48" name="/DDR_A_DQS0N" class="Default">
       <node ref="U1" pin="U4" pinfunction="DQS0N" pintype="bidirectional"/>
       <node ref="U2" pin="C4" pinfunction="RDQS0_C_A" pintype="bidirectional"/>
     </net>
-    <net code="43" name="/DDR_A_DQS0P" class="Default">
+    <net code="49" name="/DDR_A_DQS0P" class="Default">
       <node ref="U1" pin="U5" pinfunction="DQS0P" pintype="bidirectional"/>
       <node ref="U2" pin="B3" pinfunction="RDQS0_T_A" pintype="bidirectional"/>
     </net>
-    <net code="44" name="/DDR_A_DQS1N" class="Default">
+    <net code="50" name="/DDR_A_DQS1N" class="Default">
       <node ref="U1" pin="AA4" pinfunction="DQS1N" pintype="bidirectional"/>
       <node ref="U2" pin="C12" pinfunction="RDQS1_C_A" pintype="bidirectional"/>
     </net>
-    <net code="45" name="/DDR_A_DQS1P" class="Default">
+    <net code="51" name="/DDR_A_DQS1P" class="Default">
       <node ref="U1" pin="AA5" pinfunction="DQS1P" pintype="bidirectional"/>
       <node ref="U2" pin="B13" pinfunction="RDQS1_T_A" pintype="bidirectional"/>
     </net>
-    <net code="46" name="/DDR_A_WCK0N" class="Default">
+    <net code="52" name="/DDR_A_WCK0N" class="Default">
       <node ref="U1" pin="V6" pinfunction="WCK0N" pintype="output"/>
       <node ref="U2" pin="D5" pinfunction="WCK0_C_A" pintype="input"/>
     </net>
-    <net code="47" name="/DDR_A_WCK0P" class="Default">
+    <net code="53" name="/DDR_A_WCK0P" class="Default">
       <node ref="U1" pin="V7" pinfunction="WCK0P" pintype="output"/>
       <node ref="U2" pin="E4" pinfunction="WCK0_T_A" pintype="input"/>
     </net>
-    <net code="48" name="/DDR_A_WCK1N" class="Default">
+    <net code="54" name="/DDR_A_WCK1N" class="Default">
       <node ref="U1" pin="W5" pinfunction="WCK1N" pintype="output"/>
       <node ref="U2" pin="D11" pinfunction="WCK1_C_A" pintype="input"/>
     </net>
-    <net code="49" name="/DDR_A_WCK1P" class="Default">
+    <net code="55" name="/DDR_A_WCK1P" class="Default">
       <node ref="U1" pin="W4" pinfunction="WCK1P" pintype="output"/>
       <node ref="U2" pin="E12" pinfunction="WCK1_T_A" pintype="input"/>
     </net>
-    <net code="50" name="/DDR_B_A0" class="Default">
+    <net code="56" name="/DDR_B_A0" class="Default">
       <node ref="U1" pin="M8" pinfunction="A0" pintype="output"/>
       <node ref="U2" pin="R12" pinfunction="CA0_B" pintype="input"/>
     </net>
-    <net code="51" name="/DDR_B_A1" class="Default">
+    <net code="57" name="/DDR_B_A1" class="Default">
       <node ref="U1" pin="M5" pinfunction="A1" pintype="output"/>
       <node ref="U2" pin="P11" pinfunction="CA1_B" pintype="input"/>
     </net>
-    <net code="52" name="/DDR_B_A2" class="Default">
+    <net code="58" name="/DDR_B_A2" class="Default">
       <node ref="U1" pin="N5" pinfunction="A2" pintype="output"/>
       <node ref="U2" pin="R8" pinfunction="CA2_B" pintype="input"/>
     </net>
-    <net code="53" name="/DDR_B_A3" class="Default">
+    <net code="59" name="/DDR_B_A3" class="Default">
       <node ref="U1" pin="N4" pinfunction="A3" pintype="output"/>
       <node ref="U2" pin="P5" pinfunction="CA3_B" pintype="input"/>
     </net>
-    <net code="54" name="/DDR_B_A4" class="Default">
+    <net code="60" name="/DDR_B_A4" class="Default">
       <node ref="U1" pin="K1" pinfunction="A4" pintype="output"/>
       <node ref="U2" pin="R6" pinfunction="CA4_B" pintype="input"/>
     </net>
-    <net code="55" name="/DDR_B_A5" class="Default">
+    <net code="61" name="/DDR_B_A5" class="Default">
       <node ref="U1" pin="L2" pinfunction="A5" pintype="output"/>
       <node ref="U2" pin="P3" pinfunction="CA5_B" pintype="input"/>
     </net>
-    <net code="56" name="/DDR_B_A6" class="Default">
+    <net code="62" name="/DDR_B_A6" class="Default">
       <node ref="U1" pin="M7" pinfunction="A6" pintype="output"/>
       <node ref="U2" pin="R4" pinfunction="CA6_B" pintype="input"/>
     </net>
-    <net code="57" name="/DDR_B_CLKN" class="Default">
+    <net code="63" name="/DDR_B_CLKN" class="Default">
       <node ref="U1" pin="M1" pinfunction="CLKN" pintype="output"/>
       <node ref="U2" pin="N7" pinfunction="CK_C_B" pintype="input"/>
     </net>
-    <net code="58" name="/DDR_B_CLKP" class="Default">
+    <net code="64" name="/DDR_B_CLKP" class="Default">
       <node ref="U1" pin="M2" pinfunction="CLKP" pintype="output"/>
       <node ref="U2" pin="P7" pinfunction="CK_T_B" pintype="input"/>
     </net>
-    <net code="59" name="/DDR_B_CS0" class="Default">
+    <net code="65" name="/DDR_B_CS0" class="Default">
       <node ref="U1" pin="L5" pinfunction="CS0" pintype="output"/>
       <node ref="U2" pin="P9" pinfunction="CS0_B" pintype="input"/>
     </net>
-    <net code="60" name="/DDR_B_CS1" class="Default">
+    <net code="66" name="/DDR_B_CS1" class="Default">
       <node ref="U1" pin="L4" pinfunction="CS1" pintype="output"/>
       <node ref="U2" pin="R10" pinfunction="CS1_B" pintype="input"/>
     </net>
-    <net code="61" name="/DDR_B_DM0" class="Default">
+    <net code="67" name="/DDR_B_DM0" class="Default">
       <node ref="U1" pin="G4" pinfunction="DM0" pintype="bidirectional"/>
       <node ref="U2" pin="AB12" pinfunction="DMI0_B" pintype="bidirectional"/>
     </net>
-    <net code="62" name="/DDR_B_DM1" class="Default">
+    <net code="68" name="/DDR_B_DM1" class="Default">
       <node ref="U1" pin="E4" pinfunction="DM1" pintype="bidirectional"/>
       <node ref="U2" pin="AB4" pinfunction="DMI1_B" pintype="bidirectional"/>
     </net>
-    <net code="63" name="/DDR_B_DQ0" class="Default">
+    <net code="69" name="/DDR_B_DQ0" class="Default">
       <node ref="U1" pin="H1" pinfunction="DQ0" pintype="bidirectional"/>
       <node ref="U2" pin="W15" pinfunction="DQ0_B" pintype="bidirectional"/>
     </net>
-    <net code="64" name="/DDR_B_DQ1" class="Default">
+    <net code="70" name="/DDR_B_DQ1" class="Default">
       <node ref="U1" pin="J2" pinfunction="DQ1" pintype="bidirectional"/>
       <node ref="U2" pin="Y14" pinfunction="DQ1_B" pintype="bidirectional"/>
     </net>
-    <net code="65" name="/DDR_B_DQ2" class="Default">
+    <net code="71" name="/DDR_B_DQ2" class="Default">
       <node ref="U1" pin="J1" pinfunction="DQ2" pintype="bidirectional"/>
       <node ref="U2" pin="V14" pinfunction="DQ2_B" pintype="bidirectional"/>
     </net>
-    <net code="66" name="/DDR_B_DQ3" class="Default">
+    <net code="72" name="/DDR_B_DQ3" class="Default">
       <node ref="U1" pin="K2" pinfunction="DQ3" pintype="bidirectional"/>
       <node ref="U2" pin="W13" pinfunction="DQ3_B" pintype="bidirectional"/>
     </net>
-    <net code="67" name="/DDR_B_DQ4" class="Default">
+    <net code="73" name="/DDR_B_DQ4" class="Default">
       <node ref="U1" pin="F1" pinfunction="DQ4" pintype="bidirectional"/>
       <node ref="U2" pin="AA11" pinfunction="DQ4_B" pintype="bidirectional"/>
     </net>
-    <net code="68" name="/DDR_B_DQ5" class="Default">
+    <net code="74" name="/DDR_B_DQ5" class="Default">
       <node ref="U1" pin="G2" pinfunction="DQ5" pintype="bidirectional"/>
       <node ref="U2" pin="Y10" pinfunction="DQ5_B" pintype="bidirectional"/>
     </net>
-    <net code="69" name="/DDR_B_DQ6" class="Default">
+    <net code="75" name="/DDR_B_DQ6" class="Default">
       <node ref="U1" pin="G1" pinfunction="DQ6" pintype="bidirectional"/>
       <node ref="U2" pin="V10" pinfunction="DQ6_B" pintype="bidirectional"/>
     </net>
-    <net code="70" name="/DDR_B_DQ7" class="Default">
+    <net code="76" name="/DDR_B_DQ7" class="Default">
       <node ref="U1" pin="H2" pinfunction="DQ7" pintype="bidirectional"/>
       <node ref="U2" pin="T11" pinfunction="DQ7_B" pintype="bidirectional"/>
     </net>
-    <net code="71" name="/DDR_B_DQ8" class="Default">
+    <net code="77" name="/DDR_B_DQ8" class="Default">
       <node ref="U1" pin="D2" pinfunction="DQ8" pintype="bidirectional"/>
       <node ref="U2" pin="W1" pinfunction="DQ8_B" pintype="bidirectional"/>
     </net>
-    <net code="72" name="/DDR_B_DQ9" class="Default">
+    <net code="78" name="/DDR_B_DQ9" class="Default">
       <node ref="U1" pin="C1" pinfunction="DQ9" pintype="bidirectional"/>
       <node ref="U2" pin="Y2" pinfunction="DQ9_B" pintype="bidirectional"/>
     </net>
-    <net code="73" name="/DDR_B_DQ10" class="Default">
+    <net code="79" name="/DDR_B_DQ10" class="Default">
       <node ref="U1" pin="C2" pinfunction="DQ10" pintype="bidirectional"/>
       <node ref="U2" pin="V2" pinfunction="DQ10_B" pintype="bidirectional"/>
     </net>
-    <net code="74" name="/DDR_B_DQ11" class="Default">
+    <net code="80" name="/DDR_B_DQ11" class="Default">
       <node ref="U1" pin="B1" pinfunction="DQ11" pintype="bidirectional"/>
       <node ref="U2" pin="W3" pinfunction="DQ11_B" pintype="bidirectional"/>
     </net>
-    <net code="75" name="/DDR_B_DQ12" class="Default">
+    <net code="81" name="/DDR_B_DQ12" class="Default">
       <node ref="U1" pin="F2" pinfunction="DQ12" pintype="bidirectional"/>
       <node ref="U2" pin="AA5" pinfunction="DQ12_B" pintype="bidirectional"/>
     </net>
-    <net code="76" name="/DDR_B_DQ13" class="Default">
+    <net code="82" name="/DDR_B_DQ13" class="Default">
       <node ref="U1" pin="E1" pinfunction="DQ13" pintype="bidirectional"/>
       <node ref="U2" pin="Y6" pinfunction="DQ13_B" pintype="bidirectional"/>
     </net>
-    <net code="77" name="/DDR_B_DQ14" class="Default">
+    <net code="83" name="/DDR_B_DQ14" class="Default">
       <node ref="U1" pin="E2" pinfunction="DQ14" pintype="bidirectional"/>
       <node ref="U2" pin="V6" pinfunction="DQ14_B" pintype="bidirectional"/>
     </net>
-    <net code="78" name="/DDR_B_DQ15" class="Default">
+    <net code="84" name="/DDR_B_DQ15" class="Default">
       <node ref="U1" pin="D1" pinfunction="DQ15" pintype="bidirectional"/>
       <node ref="U2" pin="T5" pinfunction="DQ15_B" pintype="bidirectional"/>
     </net>
-    <net code="79" name="/DDR_B_DQS0N" class="Default">
+    <net code="85" name="/DDR_B_DQS0N" class="Default">
       <node ref="U1" pin="J7" pinfunction="DQS0N" pintype="bidirectional"/>
       <node ref="U2" pin="Y12" pinfunction="RDQS0_C_B" pintype="bidirectional"/>
     </net>
-    <net code="80" name="/DDR_B_DQS0P" class="Default">
+    <net code="86" name="/DDR_B_DQS0P" class="Default">
       <node ref="U1" pin="J8" pinfunction="DQS0P" pintype="bidirectional"/>
       <node ref="U2" pin="AA13" pinfunction="RDQS0_T_B" pintype="bidirectional"/>
     </net>
-    <net code="81" name="/DDR_B_DQS1N" class="Default">
+    <net code="87" name="/DDR_B_DQS1N" class="Default">
       <node ref="U1" pin="F4" pinfunction="DQS1N" pintype="bidirectional"/>
       <node ref="U2" pin="Y4" pinfunction="RDQS1_C_B" pintype="bidirectional"/>
     </net>
-    <net code="82" name="/DDR_B_DQS1P" class="Default">
+    <net code="88" name="/DDR_B_DQS1P" class="Default">
       <node ref="U1" pin="F5" pinfunction="DQS1P" pintype="bidirectional"/>
       <node ref="U2" pin="AA3" pinfunction="RDQS1_T_B" pintype="bidirectional"/>
     </net>
-    <net code="83" name="/DDR_B_WCK0N" class="Default">
+    <net code="89" name="/DDR_B_WCK0N" class="Default">
       <node ref="U1" pin="K4" pinfunction="WCK0N" pintype="output"/>
       <node ref="U2" pin="W11" pinfunction="WCK0_C_B" pintype="input"/>
     </net>
-    <net code="84" name="/DDR_B_WCK0P" class="Default">
+    <net code="90" name="/DDR_B_WCK0P" class="Default">
       <node ref="U1" pin="K5" pinfunction="WCK0P" pintype="output"/>
       <node ref="U2" pin="V12" pinfunction="WCK0_T_B" pintype="input"/>
     </net>
-    <net code="85" name="/DDR_B_WCK1N" class="Default">
+    <net code="91" name="/DDR_B_WCK1N" class="Default">
       <node ref="U1" pin="H5" pinfunction="WCK1N" pintype="output"/>
       <node ref="U2" pin="W5" pinfunction="WCK1_C_B" pintype="input"/>
     </net>
-    <net code="86" name="/DDR_B_WCK1P" class="Default">
+    <net code="92" name="/DDR_B_WCK1P" class="Default">
       <node ref="U1" pin="H4" pinfunction="WCK1P" pintype="output"/>
       <node ref="U2" pin="V4" pinfunction="WCK1_T_B" pintype="input"/>
     </net>
-    <net code="87" name="/DDR_C_A0" class="Default">
+    <net code="93" name="/DDR_C_A0" class="Default">
       <node ref="U1" pin="G12" pinfunction="A0" pintype="output"/>
       <node ref="U3" pin="G4" pinfunction="CA0_A" pintype="input"/>
     </net>
-    <net code="88" name="/DDR_C_A1" class="Default">
+    <net code="94" name="/DDR_C_A1" class="Default">
       <node ref="U1" pin="F12" pinfunction="A1" pintype="output"/>
       <node ref="U3" pin="H5" pinfunction="CA1_A" pintype="input"/>
     </net>
-    <net code="89" name="/DDR_C_A2" class="Default">
+    <net code="95" name="/DDR_C_A2" class="Default">
       <node ref="U1" pin="E13" pinfunction="A2" pintype="output"/>
       <node ref="U3" pin="G8" pinfunction="CA2_A" pintype="input"/>
     </net>
-    <net code="90" name="/DDR_C_A3" class="Default">
+    <net code="96" name="/DDR_C_A3" class="Default">
       <node ref="U1" pin="D13" pinfunction="A3" pintype="output"/>
       <node ref="U3" pin="H11" pinfunction="CA3_A" pintype="input"/>
     </net>
-    <net code="91" name="/DDR_C_A4" class="Default">
+    <net code="97" name="/DDR_C_A4" class="Default">
       <node ref="U1" pin="A10" pinfunction="A4" pintype="output"/>
       <node ref="U3" pin="G10" pinfunction="CA4_A" pintype="input"/>
     </net>
-    <net code="92" name="/DDR_C_A5" class="Default">
+    <net code="98" name="/DDR_C_A5" class="Default">
       <node ref="U1" pin="B11" pinfunction="A5" pintype="output"/>
       <node ref="U3" pin="H13" pinfunction="CA5_A" pintype="input"/>
     </net>
-    <net code="93" name="/DDR_C_A6" class="Default">
+    <net code="99" name="/DDR_C_A6" class="Default">
       <node ref="U1" pin="D10" pinfunction="A6" pintype="output"/>
       <node ref="U3" pin="G12" pinfunction="CA6_A" pintype="input"/>
     </net>
-    <net code="94" name="/DDR_C_CLKN" class="Default">
+    <net code="100" name="/DDR_C_CLKN" class="Default">
       <node ref="U1" pin="A12" pinfunction="CLKN" pintype="output"/>
       <node ref="U3" pin="J9" pinfunction="CK_C_A" pintype="input"/>
     </net>
-    <net code="95" name="/DDR_C_CLKP" class="Default">
+    <net code="101" name="/DDR_C_CLKP" class="Default">
       <node ref="U1" pin="B12" pinfunction="CLKP" pintype="output"/>
       <node ref="U3" pin="H9" pinfunction="CK_T_A" pintype="input"/>
     </net>
-    <net code="96" name="/DDR_C_CS0" class="Default">
+    <net code="102" name="/DDR_C_CS0" class="Default">
       <node ref="U1" pin="D11" pinfunction="CS0" pintype="output"/>
       <node ref="U3" pin="H7" pinfunction="CS0_A" pintype="input"/>
     </net>
-    <net code="97" name="/DDR_C_CS1" class="Default">
+    <net code="103" name="/DDR_C_CS1" class="Default">
       <node ref="U1" pin="E11" pinfunction="CS1" pintype="output"/>
       <node ref="U3" pin="G6" pinfunction="CS1_A" pintype="input"/>
     </net>
-    <net code="98" name="/DDR_C_DM0" class="Default">
+    <net code="104" name="/DDR_C_DM0" class="Default">
       <node ref="U1" pin="F8" pinfunction="DM0" pintype="bidirectional"/>
       <node ref="U3" pin="A4" pinfunction="DMI0_A" pintype="bidirectional"/>
     </net>
-    <net code="99" name="/DDR_C_DM1" class="Default">
+    <net code="105" name="/DDR_C_DM1" class="Default">
       <node ref="U1" pin="D4" pinfunction="DM1" pintype="bidirectional"/>
       <node ref="U3" pin="A12" pinfunction="DMI1_A" pintype="bidirectional"/>
     </net>
-    <net code="100" name="/DDR_C_DQ0" class="Default">
+    <net code="106" name="/DDR_C_DQ0" class="Default">
       <node ref="U1" pin="A8" pinfunction="DQ0" pintype="bidirectional"/>
       <node ref="U3" pin="D1" pinfunction="DQ0_A" pintype="bidirectional"/>
     </net>
-    <net code="101" name="/DDR_C_DQ1" class="Default">
+    <net code="107" name="/DDR_C_DQ1" class="Default">
       <node ref="U1" pin="B9" pinfunction="DQ1" pintype="bidirectional"/>
       <node ref="U3" pin="C2" pinfunction="DQ1_A" pintype="bidirectional"/>
     </net>
-    <net code="102" name="/DDR_C_DQ2" class="Default">
+    <net code="108" name="/DDR_C_DQ2" class="Default">
       <node ref="U1" pin="A9" pinfunction="DQ2" pintype="bidirectional"/>
       <node ref="U3" pin="E2" pinfunction="DQ2_A" pintype="bidirectional"/>
     </net>
-    <net code="103" name="/DDR_C_DQ3" class="Default">
+    <net code="109" name="/DDR_C_DQ3" class="Default">
       <node ref="U1" pin="B10" pinfunction="DQ3" pintype="bidirectional"/>
       <node ref="U3" pin="D3" pinfunction="DQ3_A" pintype="bidirectional"/>
     </net>
-    <net code="104" name="/DDR_C_DQ4" class="Default">
+    <net code="110" name="/DDR_C_DQ4" class="Default">
       <node ref="U1" pin="A6" pinfunction="DQ4" pintype="bidirectional"/>
       <node ref="U3" pin="B5" pinfunction="DQ4_A" pintype="bidirectional"/>
     </net>
-    <net code="105" name="/DDR_C_DQ5" class="Default">
+    <net code="111" name="/DDR_C_DQ5" class="Default">
       <node ref="U1" pin="B7" pinfunction="DQ5" pintype="bidirectional"/>
       <node ref="U3" pin="C6" pinfunction="DQ5_A" pintype="bidirectional"/>
     </net>
-    <net code="106" name="/DDR_C_DQ6" class="Default">
+    <net code="112" name="/DDR_C_DQ6" class="Default">
       <node ref="U1" pin="A7" pinfunction="DQ6" pintype="bidirectional"/>
       <node ref="U3" pin="E6" pinfunction="DQ6_A" pintype="bidirectional"/>
     </net>
-    <net code="107" name="/DDR_C_DQ7" class="Default">
+    <net code="113" name="/DDR_C_DQ7" class="Default">
       <node ref="U1" pin="B8" pinfunction="DQ7" pintype="bidirectional"/>
       <node ref="U3" pin="F5" pinfunction="DQ7_A" pintype="bidirectional"/>
     </net>
-    <net code="108" name="/DDR_C_DQ8" class="Default">
+    <net code="114" name="/DDR_C_DQ8" class="Default">
       <node ref="U1" pin="A3" pinfunction="DQ8" pintype="bidirectional"/>
       <node ref="U3" pin="D15" pinfunction="DQ8_A" pintype="bidirectional"/>
     </net>
-    <net code="109" name="/DDR_C_DQ9" class="Default">
+    <net code="115" name="/DDR_C_DQ9" class="Default">
       <node ref="U1" pin="B3" pinfunction="DQ9" pintype="bidirectional"/>
       <node ref="U3" pin="C14" pinfunction="DQ9_A" pintype="bidirectional"/>
     </net>
-    <net code="110" name="/DDR_C_DQ10" class="Default">
+    <net code="116" name="/DDR_C_DQ10" class="Default">
       <node ref="U1" pin="A2" pinfunction="DQ10" pintype="bidirectional"/>
       <node ref="U3" pin="E14" pinfunction="DQ10_A" pintype="bidirectional"/>
     </net>
-    <net code="111" name="/DDR_C_DQ11" class="Default">
+    <net code="117" name="/DDR_C_DQ11" class="Default">
       <node ref="U1" pin="B2" pinfunction="DQ11" pintype="bidirectional"/>
       <node ref="U3" pin="D13" pinfunction="DQ11_A" pintype="bidirectional"/>
     </net>
-    <net code="112" name="/DDR_C_DQ12" class="Default">
+    <net code="118" name="/DDR_C_DQ12" class="Default">
       <node ref="U1" pin="A5" pinfunction="DQ12" pintype="bidirectional"/>
       <node ref="U3" pin="B11" pinfunction="DQ12_A" pintype="bidirectional"/>
     </net>
-    <net code="113" name="/DDR_C_DQ13" class="Default">
+    <net code="119" name="/DDR_C_DQ13" class="Default">
       <node ref="U1" pin="B5" pinfunction="DQ13" pintype="bidirectional"/>
       <node ref="U3" pin="C10" pinfunction="DQ13_A" pintype="bidirectional"/>
     </net>
-    <net code="114" name="/DDR_C_DQ14" class="Default">
+    <net code="120" name="/DDR_C_DQ14" class="Default">
       <node ref="U1" pin="A4" pinfunction="DQ14" pintype="bidirectional"/>
       <node ref="U3" pin="E10" pinfunction="DQ14_A" pintype="bidirectional"/>
     </net>
-    <net code="115" name="/DDR_C_DQ15" class="Default">
+    <net code="121" name="/DDR_C_DQ15" class="Default">
       <node ref="U1" pin="B4" pinfunction="DQ15" pintype="bidirectional"/>
       <node ref="U3" pin="F11" pinfunction="DQ15_A" pintype="bidirectional"/>
     </net>
-    <net code="116" name="/DDR_C_DQS0N" class="Default">
+    <net code="122" name="/DDR_C_DQS0N" class="Default">
       <node ref="U1" pin="D9" pinfunction="DQS0N" pintype="bidirectional"/>
       <node ref="U3" pin="C4" pinfunction="RDQS0_C_A" pintype="bidirectional"/>
     </net>
-    <net code="117" name="/DDR_C_DQS0P" class="Default">
+    <net code="123" name="/DDR_C_DQS0P" class="Default">
       <node ref="U1" pin="E9" pinfunction="DQS0P" pintype="bidirectional"/>
       <node ref="U3" pin="B3" pinfunction="RDQS0_T_A" pintype="bidirectional"/>
     </net>
-    <net code="118" name="/DDR_C_DQS1N" class="Default">
+    <net code="124" name="/DDR_C_DQS1N" class="Default">
       <node ref="U1" pin="D5" pinfunction="DQS1N" pintype="bidirectional"/>
       <node ref="U3" pin="C12" pinfunction="RDQS1_C_A" pintype="bidirectional"/>
     </net>
-    <net code="119" name="/DDR_C_DQS1P" class="Default">
+    <net code="125" name="/DDR_C_DQS1P" class="Default">
       <node ref="U1" pin="E5" pinfunction="DQS1P" pintype="bidirectional"/>
       <node ref="U3" pin="B13" pinfunction="RDQS1_T_A" pintype="bidirectional"/>
     </net>
-    <net code="120" name="/DDR_C_WCK0N" class="Default">
+    <net code="126" name="/DDR_C_WCK0N" class="Default">
       <node ref="U1" pin="H9" pinfunction="WCK0N" pintype="output"/>
       <node ref="U3" pin="D5" pinfunction="WCK0_C_A" pintype="input"/>
     </net>
-    <net code="121" name="/DDR_C_WCK0P" class="Default">
+    <net code="127" name="/DDR_C_WCK0P" class="Default">
       <node ref="U1" pin="G9" pinfunction="WCK0P" pintype="output"/>
       <node ref="U3" pin="E4" pinfunction="WCK0_T_A" pintype="input"/>
     </net>
-    <net code="122" name="/DDR_C_WCK1N" class="Default">
+    <net code="128" name="/DDR_C_WCK1N" class="Default">
       <node ref="U1" pin="E7" pinfunction="WCK1N" pintype="output"/>
       <node ref="U3" pin="D11" pinfunction="WCK1_C_A" pintype="input"/>
     </net>
-    <net code="123" name="/DDR_C_WCK1P" class="Default">
+    <net code="129" name="/DDR_C_WCK1P" class="Default">
       <node ref="U1" pin="D7" pinfunction="WCK1P" pintype="output"/>
       <node ref="U3" pin="E12" pinfunction="WCK1_T_A" pintype="input"/>
     </net>
-    <net code="124" name="/DDR_D_A0" class="Default">
+    <net code="130" name="/DDR_D_A0" class="Default">
       <node ref="U1" pin="H15" pinfunction="A0" pintype="output"/>
       <node ref="U3" pin="R12" pinfunction="CA0_B" pintype="input"/>
     </net>
-    <net code="125" name="/DDR_D_A1" class="Default">
+    <net code="131" name="/DDR_D_A1" class="Default">
       <node ref="U1" pin="G14" pinfunction="A1" pintype="output"/>
       <node ref="U3" pin="P11" pinfunction="CA1_B" pintype="input"/>
     </net>
-    <net code="126" name="/DDR_D_A2" class="Default">
+    <net code="132" name="/DDR_D_A2" class="Default">
       <node ref="U1" pin="G13" pinfunction="A2" pintype="output"/>
       <node ref="U3" pin="R8" pinfunction="CA2_B" pintype="input"/>
     </net>
-    <net code="127" name="/DDR_D_A3" class="Default">
+    <net code="133" name="/DDR_D_A3" class="Default">
       <node ref="U1" pin="E14" pinfunction="A3" pintype="output"/>
       <node ref="U3" pin="P5" pinfunction="CA3_B" pintype="input"/>
     </net>
-    <net code="128" name="/DDR_D_A4" class="Default">
+    <net code="134" name="/DDR_D_A4" class="Default">
       <node ref="U1" pin="A15" pinfunction="A4" pintype="output"/>
       <node ref="U3" pin="R6" pinfunction="CA4_B" pintype="input"/>
     </net>
-    <net code="129" name="/DDR_D_A5" class="Default">
+    <net code="135" name="/DDR_D_A5" class="Default">
       <node ref="U1" pin="B14" pinfunction="A5" pintype="output"/>
       <node ref="U3" pin="P3" pinfunction="CA5_B" pintype="input"/>
     </net>
-    <net code="130" name="/DDR_D_A6" class="Default">
+    <net code="136" name="/DDR_D_A6" class="Default">
       <node ref="U1" pin="D14" pinfunction="A6" pintype="output"/>
       <node ref="U3" pin="R4" pinfunction="CA6_B" pintype="input"/>
     </net>
-    <net code="131" name="/DDR_D_CLKN" class="Default">
+    <net code="137" name="/DDR_D_CLKN" class="Default">
       <node ref="U1" pin="A13" pinfunction="CLKN" pintype="output"/>
       <node ref="U3" pin="N7" pinfunction="CK_C_B" pintype="input"/>
     </net>
-    <net code="132" name="/DDR_D_CLKP" class="Default">
+    <net code="138" name="/DDR_D_CLKP" class="Default">
       <node ref="U1" pin="B13" pinfunction="CLKP" pintype="output"/>
       <node ref="U3" pin="P7" pinfunction="CK_T_B" pintype="input"/>
     </net>
-    <net code="133" name="/DDR_D_CS0" class="Default">
+    <net code="139" name="/DDR_D_CS0" class="Default">
       <node ref="U1" pin="D16" pinfunction="CS0" pintype="output"/>
       <node ref="U3" pin="P9" pinfunction="CS0_B" pintype="input"/>
     </net>
-    <net code="134" name="/DDR_D_CS1" class="Default">
+    <net code="140" name="/DDR_D_CS1" class="Default">
       <node ref="U1" pin="E16" pinfunction="CS1" pintype="output"/>
       <node ref="U3" pin="R10" pinfunction="CS1_B" pintype="input"/>
     </net>
-    <net code="135" name="/DDR_D_DM0" class="Default">
+    <net code="141" name="/DDR_D_DM0" class="Default">
       <node ref="U1" pin="D20" pinfunction="DM0" pintype="bidirectional"/>
       <node ref="U3" pin="AB12" pinfunction="DMI0_B" pintype="bidirectional"/>
     </net>
-    <net code="136" name="/DDR_D_DM1" class="Default">
+    <net code="142" name="/DDR_D_DM1" class="Default">
       <node ref="U1" pin="D22" pinfunction="DM1" pintype="bidirectional"/>
       <node ref="U3" pin="AB4" pinfunction="DMI1_B" pintype="bidirectional"/>
     </net>
-    <net code="137" name="/DDR_D_DQ0" class="Default">
+    <net code="143" name="/DDR_D_DQ0" class="Default">
       <node ref="U1" pin="A17" pinfunction="DQ0" pintype="bidirectional"/>
       <node ref="U3" pin="W15" pinfunction="DQ0_B" pintype="bidirectional"/>
     </net>
-    <net code="138" name="/DDR_D_DQ1" class="Default">
+    <net code="144" name="/DDR_D_DQ1" class="Default">
       <node ref="U1" pin="B16" pinfunction="DQ1" pintype="bidirectional"/>
       <node ref="U3" pin="Y14" pinfunction="DQ1_B" pintype="bidirectional"/>
     </net>
-    <net code="139" name="/DDR_D_DQ2" class="Default">
+    <net code="145" name="/DDR_D_DQ2" class="Default">
       <node ref="U1" pin="A16" pinfunction="DQ2" pintype="bidirectional"/>
       <node ref="U3" pin="V14" pinfunction="DQ2_B" pintype="bidirectional"/>
     </net>
-    <net code="140" name="/DDR_D_DQ3" class="Default">
+    <net code="146" name="/DDR_D_DQ3" class="Default">
       <node ref="U1" pin="B15" pinfunction="DQ3" pintype="bidirectional"/>
       <node ref="U3" pin="W13" pinfunction="DQ3_B" pintype="bidirectional"/>
     </net>
-    <net code="141" name="/DDR_D_DQ4" class="Default">
+    <net code="147" name="/DDR_D_DQ4" class="Default">
       <node ref="U1" pin="A19" pinfunction="DQ4" pintype="bidirectional"/>
       <node ref="U3" pin="AA11" pinfunction="DQ4_B" pintype="bidirectional"/>
     </net>
-    <net code="142" name="/DDR_D_DQ5" class="Default">
+    <net code="148" name="/DDR_D_DQ5" class="Default">
       <node ref="U1" pin="B18" pinfunction="DQ5" pintype="bidirectional"/>
       <node ref="U3" pin="Y10" pinfunction="DQ5_B" pintype="bidirectional"/>
     </net>
-    <net code="143" name="/DDR_D_DQ6" class="Default">
+    <net code="149" name="/DDR_D_DQ6" class="Default">
       <node ref="U1" pin="A18" pinfunction="DQ6" pintype="bidirectional"/>
       <node ref="U3" pin="V10" pinfunction="DQ6_B" pintype="bidirectional"/>
     </net>
-    <net code="144" name="/DDR_D_DQ7" class="Default">
+    <net code="150" name="/DDR_D_DQ7" class="Default">
       <node ref="U1" pin="B17" pinfunction="DQ7" pintype="bidirectional"/>
       <node ref="U3" pin="T11" pinfunction="DQ7_B" pintype="bidirectional"/>
     </net>
-    <net code="145" name="/DDR_D_DQ8" class="Default">
+    <net code="151" name="/DDR_D_DQ8" class="Default">
       <node ref="U1" pin="A22" pinfunction="DQ8" pintype="bidirectional"/>
       <node ref="U3" pin="W1" pinfunction="DQ8_B" pintype="bidirectional"/>
     </net>
-    <net code="146" name="/DDR_D_DQ9" class="Default">
+    <net code="152" name="/DDR_D_DQ9" class="Default">
       <node ref="U1" pin="B22" pinfunction="DQ9" pintype="bidirectional"/>
       <node ref="U3" pin="Y2" pinfunction="DQ9_B" pintype="bidirectional"/>
     </net>
-    <net code="147" name="/DDR_D_DQ10" class="Default">
+    <net code="153" name="/DDR_D_DQ10" class="Default">
       <node ref="U1" pin="A23" pinfunction="DQ10" pintype="bidirectional"/>
       <node ref="U3" pin="V2" pinfunction="DQ10_B" pintype="bidirectional"/>
     </net>
-    <net code="148" name="/DDR_D_DQ11" class="Default">
+    <net code="154" name="/DDR_D_DQ11" class="Default">
       <node ref="U1" pin="B23" pinfunction="DQ11" pintype="bidirectional"/>
       <node ref="U3" pin="W3" pinfunction="DQ11_B" pintype="bidirectional"/>
     </net>
-    <net code="149" name="/DDR_D_DQ12" class="Default">
+    <net code="155" name="/DDR_D_DQ12" class="Default">
       <node ref="U1" pin="A20" pinfunction="DQ12" pintype="bidirectional"/>
       <node ref="U3" pin="AA5" pinfunction="DQ12_B" pintype="bidirectional"/>
     </net>
-    <net code="150" name="/DDR_D_DQ13" class="Default">
+    <net code="156" name="/DDR_D_DQ13" class="Default">
       <node ref="U1" pin="B20" pinfunction="DQ13" pintype="bidirectional"/>
       <node ref="U3" pin="Y6" pinfunction="DQ13_B" pintype="bidirectional"/>
     </net>
-    <net code="151" name="/DDR_D_DQ14" class="Default">
+    <net code="157" name="/DDR_D_DQ14" class="Default">
       <node ref="U1" pin="A21" pinfunction="DQ14" pintype="bidirectional"/>
       <node ref="U3" pin="V6" pinfunction="DQ14_B" pintype="bidirectional"/>
     </net>
-    <net code="152" name="/DDR_D_DQ15" class="Default">
+    <net code="158" name="/DDR_D_DQ15" class="Default">
       <node ref="U1" pin="B21" pinfunction="DQ15" pintype="bidirectional"/>
       <node ref="U3" pin="T5" pinfunction="DQ15_B" pintype="bidirectional"/>
     </net>
-    <net code="153" name="/DDR_D_DQS0N" class="Default">
+    <net code="159" name="/DDR_D_DQS0N" class="Default">
       <node ref="U1" pin="G16" pinfunction="DQS0N" pintype="bidirectional"/>
       <node ref="U3" pin="Y12" pinfunction="RDQS0_C_B" pintype="bidirectional"/>
     </net>
-    <net code="154" name="/DDR_D_DQS0P" class="Default">
+    <net code="160" name="/DDR_D_DQS0P" class="Default">
       <node ref="U1" pin="H16" pinfunction="DQS0P" pintype="bidirectional"/>
       <node ref="U3" pin="AA13" pinfunction="RDQS0_T_B" pintype="bidirectional"/>
     </net>
-    <net code="155" name="/DDR_D_DQS1N" class="Default">
+    <net code="161" name="/DDR_D_DQS1N" class="Default">
       <node ref="U1" pin="E21" pinfunction="DQS1N" pintype="bidirectional"/>
       <node ref="U3" pin="Y4" pinfunction="RDQS1_C_B" pintype="bidirectional"/>
     </net>
-    <net code="156" name="/DDR_D_DQS1P" class="Default">
+    <net code="162" name="/DDR_D_DQS1P" class="Default">
       <node ref="U1" pin="D21" pinfunction="DQS1P" pintype="bidirectional"/>
       <node ref="U3" pin="AA3" pinfunction="RDQS1_T_B" pintype="bidirectional"/>
     </net>
-    <net code="157" name="/DDR_D_WCK0N" class="Default">
+    <net code="163" name="/DDR_D_WCK0N" class="Default">
       <node ref="U1" pin="D17" pinfunction="WCK0N" pintype="output"/>
       <node ref="U3" pin="W11" pinfunction="WCK0_C_B" pintype="input"/>
     </net>
-    <net code="158" name="/DDR_D_WCK0P" class="Default">
+    <net code="164" name="/DDR_D_WCK0P" class="Default">
       <node ref="U1" pin="E17" pinfunction="WCK0P" pintype="output"/>
       <node ref="U3" pin="V12" pinfunction="WCK0_T_B" pintype="input"/>
     </net>
-    <net code="159" name="/DDR_D_WCK1N" class="Default">
+    <net code="165" name="/DDR_D_WCK1N" class="Default">
       <node ref="U1" pin="G18" pinfunction="WCK1N" pintype="output"/>
       <node ref="U3" pin="W5" pinfunction="WCK1_C_B" pintype="input"/>
     </net>
-    <net code="160" name="/DDR_D_WCK1P" class="Default">
+    <net code="166" name="/DDR_D_WCK1P" class="Default">
       <node ref="U1" pin="H18" pinfunction="WCK1P" pintype="output"/>
       <node ref="U3" pin="V4" pinfunction="WCK1_T_B" pintype="input"/>
     </net>
-    <net code="161" name="/DDR_RESET_N" class="Default">
+    <net code="167" name="/DDR_RESET_N" class="Default">
       <node ref="U1" pin="T4" pinfunction="DDR_CH0_RESET_A" pintype="output"/>
       <node ref="U2" pin="H1" pinfunction="RESET_N" pintype="input"/>
       <node ref="U3" pin="H1" pinfunction="RESET_N" pintype="input"/>
     </net>
-    <net code="162" name="/DDR_VDD1" class="Default">
+    <net code="168" name="/DDR_VDD1" class="Default">
       <node ref="U2" pin="C1" pinfunction="VDD1" pintype="power_in"/>
       <node ref="U2" pin="C15" pinfunction="VDD1" pintype="passive"/>
       <node ref="U2" pin="Y1" pinfunction="VDD1" pintype="passive"/>
@@ -2598,7 +3023,7 @@
       <node ref="U3" pin="Y1" pinfunction="VDD1" pintype="passive"/>
       <node ref="U3" pin="Y15" pinfunction="VDD1" pintype="passive"/>
     </net>
-    <net code="163" name="/DDR_VDD2H" class="Default">
+    <net code="169" name="/DDR_VDD2H" class="Default">
       <node ref="U2" pin="A7" pinfunction="VDD2H" pintype="power_in"/>
       <node ref="U2" pin="A8" pinfunction="VDD2H" pintype="passive"/>
       <node ref="U2" pin="A9" pinfunction="VDD2H" pintype="passive"/>
@@ -2722,7 +3147,7 @@
       <node ref="U3" pin="Y7" pinfunction="VDD2H" pintype="passive"/>
       <node ref="U3" pin="Y9" pinfunction="VDD2H" pintype="passive"/>
     </net>
-    <net code="164" name="/DDR_VDD2L" class="Default">
+    <net code="170" name="/DDR_VDD2L" class="Default">
       <node ref="U2" pin="A10" pinfunction="VDD2L" pintype="passive"/>
       <node ref="U2" pin="A6" pinfunction="VDD2L" pintype="power_in"/>
       <node ref="U2" pin="AA10" pinfunction="VDD2L" pintype="passive"/>
@@ -2756,7 +3181,7 @@
       <node ref="U3" pin="P14" pinfunction="VDD2L" pintype="passive"/>
       <node ref="U3" pin="P2" pinfunction="VDD2L" pintype="passive"/>
     </net>
-    <net code="165" name="/DDR_VDDQ" class="Default">
+    <net code="171" name="/DDR_VDDQ" class="Default">
       <node ref="R4" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R5" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="R6" pin="2" pinfunction="2" pintype="passive"/>
@@ -2854,7 +3279,7 @@
       <node ref="U3" pin="Y13" pinfunction="VDDQ" pintype="passive"/>
       <node ref="U3" pin="Y3" pinfunction="VDDQ" pintype="passive"/>
     </net>
-    <net code="166" name="/FLASH_3V3_S3" class="Default">
+    <net code="172" name="/FLASH_3V3_S3" class="Default">
       <node ref="C1" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="C2" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="R1" pin="2" pinfunction="2" pintype="passive"/>
@@ -2862,10 +3287,21 @@
       <node ref="R3" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="U4" pin="8" pinfunction="VCC" pintype="power_in"/>
     </net>
-    <net code="167" name="/GND" class="Default">
+    <net code="173" name="/GND" class="Default">
       <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C27" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C28" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C29" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C30" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="C4" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="15" pinfunction="GND" pintype="passive"/>
@@ -2882,8 +3318,326 @@
       <node ref="J1" pin="75" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="9" pinfunction="GND" pintype="passive"/>
       <node ref="J1" pin="MP" pinfunction="GND" pintype="passive"/>
+      <node ref="R24" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="A1" pinfunction="VSS_BALLS_1" pintype="power_in"/>
+      <node ref="U1" pin="A11" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="A14" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="A34" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="AA11" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA16" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA17" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA18" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA19" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA20" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA21" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA22" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA23" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA24" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA3" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA31" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AA6" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB11" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB16" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB17" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB18" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB19" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB20" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB24" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB27" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB29" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB3" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB32" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AB5" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC11" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC12" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC16" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC20" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC21" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC24" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC27" pinfunction="VSS_BALLS_8" pintype="power_in"/>
+      <node ref="U1" pin="AC3" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AC4" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="AD11" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD12" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD16" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD20" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD21" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD24" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD25" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AD26" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE11" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE12" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE13" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE14" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE15" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE16" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE18" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE19" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE20" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE21" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE24" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE26" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AE3" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF22" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF24" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF25" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF27" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF28" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF29" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF30" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF31" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AF32" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AG30" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AJ30" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AK28" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AK29" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AL25" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="AM30" pinfunction="VSS_BALLS_8" pintype="passive"/>
+      <node ref="U1" pin="B19" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="B24" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="B27" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="B33" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="B6" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C10" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C11" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C12" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C13" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C14" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C15" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C16" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C17" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C18" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C20" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C21" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C22" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C23" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C26" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C28" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C3" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C30" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C32" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C4" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C5" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C6" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C7" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C8" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="C9" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="D23" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="D24" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="D3" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="D31" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="E12" pinfunction="VSS_BALLS_2" pintype="power_in"/>
+      <node ref="U1" pin="E18" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="E20" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="E22" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="E23" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="E3" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="E32" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="E6" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="E8" pinfunction="VSS_BALLS_1" pintype="passive"/>
+      <node ref="U1" pin="F10" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F11" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F13" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F14" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F15" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F16" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F19" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F20" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F21" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F22" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F23" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F3" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F31" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F7" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="F9" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G10" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G15" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G19" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G21" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G22" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G25" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G3" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G32" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="G6" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H10" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H12" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H14" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H19" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H22" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H25" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H26" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H3" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="H6" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="J10" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J11" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J12" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J13" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J14" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J15" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J16" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J18" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J19" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J20" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J21" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J22" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J23" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J24" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J25" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J3" pinfunction="VSS_BALLS_2" pintype="passive"/>
+      <node ref="U1" pin="J4" pinfunction="VSS_BALLS_3" pintype="power_in"/>
+      <node ref="U1" pin="J5" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="J6" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K18" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K21" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K22" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K3" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K6" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K8" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="K9" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L1" pinfunction="VSS_BALLS_3" pintype="passive"/>
       <node ref="U1" pin="L16" pinfunction="CH1_PLL_AVSS" pintype="power_in"/>
+      <node ref="U1" pin="L19" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L20" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L21" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L22" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L25" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L3" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L6" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="L9" pinfunction="VSS_BALLS_3" pintype="passive"/>
       <node ref="U1" pin="M11" pinfunction="CH0_PLL_AVSS" pintype="power_in"/>
+      <node ref="U1" pin="M14" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="M15" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="M18" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="M20" pinfunction="VSS_BALLS_4" pintype="power_in"/>
+      <node ref="U1" pin="M22" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="M25" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="M3" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="M6" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="M9" pinfunction="VSS_BALLS_3" pintype="passive"/>
+      <node ref="U1" pin="N11" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N14" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N15" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N18" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N20" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N22" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N25" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N26" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N29" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N3" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N6" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="N9" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P1" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P11" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P14" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P15" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P18" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P19" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P20" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P21" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P22" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P25" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P26" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P3" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P34" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P6" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P8" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="P9" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R11" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R13" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R15" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R18" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R19" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R20" pinfunction="VSS_BALLS_5" pintype="power_in"/>
+      <node ref="U1" pin="R21" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R22" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R23" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R24" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R25" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R26" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R28" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R3" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R33" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="R5" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R8" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="R9" pinfunction="VSS_BALLS_4" pintype="passive"/>
+      <node ref="U1" pin="T11" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T13" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T15" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T18" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T19" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T20" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T23" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T24" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T25" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T26" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T27" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T3" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T33" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T6" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="T9" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U12" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U13" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U15" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U16" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U17" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U20" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U23" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U24" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U3" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U30" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U31" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="U34" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="V10" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V11" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V15" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V18" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V19" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V23" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V24" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V25" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V27" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V3" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="V30" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="V4" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="V5" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="V8" pinfunction="VSS_BALLS_5" pintype="passive"/>
+      <node ref="U1" pin="V9" pinfunction="VSS_BALLS_6" pintype="power_in"/>
+      <node ref="U1" pin="W10" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W11" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W12" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W15" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W16" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W17" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W18" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W19" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W2" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W20" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W23" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W24" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W27" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W3" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W6" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W7" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="W9" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y10" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y11" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y12" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y13" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y14" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y15" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y16" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y17" pinfunction="VSS_BALLS_7" pintype="power_in"/>
+      <node ref="U1" pin="Y18" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y19" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y20" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y23" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y24" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y28" pinfunction="VSS_BALLS_7" pintype="passive"/>
+      <node ref="U1" pin="Y3" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y5" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y6" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y8" pinfunction="VSS_BALLS_6" pintype="passive"/>
+      <node ref="U1" pin="Y9" pinfunction="VSS_BALLS_6" pintype="passive"/>
       <node ref="U2" pin="A11" pinfunction="VSS" pintype="passive"/>
       <node ref="U2" pin="A5" pinfunction="VSS" pintype="passive"/>
       <node ref="U2" pin="AA12" pinfunction="VSS" pintype="passive"/>
@@ -3089,64 +3843,79 @@
       <node ref="U3" pin="Y5" pinfunction="VSS" pintype="passive"/>
       <node ref="U3" pin="Y8" pinfunction="VSS" pintype="passive"/>
       <node ref="U4" pin="4" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GNDXTAL" pintype="power_in"/>
+      <node ref="U5" pin="12" pinfunction="OE0_N" pintype="input"/>
+      <node ref="U5" pin="15" pinfunction="GND15" pintype="power_in"/>
+      <node ref="U5" pin="17" pinfunction="OE1_N" pintype="input"/>
+      <node ref="U5" pin="20" pinfunction="GNDA" pintype="power_in"/>
+      <node ref="U5" pin="24" pinfunction="OE2_N" pintype="input"/>
+      <node ref="U5" pin="26" pinfunction="GND26" pintype="power_in"/>
+      <node ref="U5" pin="30" pinfunction="GND30" pintype="power_in"/>
+      <node ref="U5" pin="32" pinfunction="SS_EN_TRI" pintype="input"/>
+      <node ref="U5" pin="33" pinfunction="EP" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="GNDREF" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="GNDDIG" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="Y1" pin="2" pinfunction="GND" pintype="power_in"/>
     </net>
-    <net code="168" name="/HOST_1V8_S0" class="Default">
+    <net code="174" name="/HOST_1V8_S0" class="Default">
       <node ref="C4" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="W25" pinfunction="VCCIO5_1V8" pintype="power_in"/>
     </net>
-    <net code="169" name="/HOST_3V3_S0" class="Default">
+    <net code="175" name="/HOST_3V3_S0" class="Default">
       <node ref="C3" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="W26" pinfunction="VCCIO5" pintype="power_in"/>
     </net>
-    <net code="170" name="/HOST_SSD_PETn0" class="Default">
+    <net code="176" name="/HOST_SSD_PETn0" class="Default">
       <node ref="C10" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="D33" pinfunction="PCIE30_PORT0_TX0N" pintype="output"/>
     </net>
-    <net code="171" name="/HOST_SSD_PETn1" class="Default">
+    <net code="177" name="/HOST_SSD_PETn1" class="Default">
       <node ref="C12" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="C34" pinfunction="PCIE30_PORT0_TX1N" pintype="output"/>
     </net>
-    <net code="172" name="/HOST_SSD_PETn2" class="Default">
+    <net code="178" name="/HOST_SSD_PETn2" class="Default">
       <node ref="C14" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="A30" pinfunction="PCIE30_PORT1_TX0N" pintype="output"/>
     </net>
-    <net code="173" name="/HOST_SSD_PETn3" class="Default">
+    <net code="179" name="/HOST_SSD_PETn3" class="Default">
       <node ref="C16" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="B29" pinfunction="PCIE30_PORT1_TX1N" pintype="output"/>
     </net>
-    <net code="174" name="/HOST_SSD_PETp0" class="Default">
+    <net code="180" name="/HOST_SSD_PETp0" class="Default">
       <node ref="C11" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="D32" pinfunction="PCIE30_PORT0_TX0P" pintype="output"/>
     </net>
-    <net code="175" name="/HOST_SSD_PETp1" class="Default">
+    <net code="181" name="/HOST_SSD_PETp1" class="Default">
       <node ref="C13" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="C33" pinfunction="PCIE30_PORT0_TX1P" pintype="output"/>
     </net>
-    <net code="176" name="/HOST_SSD_PETp2" class="Default">
+    <net code="182" name="/HOST_SSD_PETp2" class="Default">
       <node ref="C15" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="B30" pinfunction="PCIE30_PORT1_TX0P" pintype="output"/>
     </net>
-    <net code="177" name="/HOST_SSD_PETp3" class="Default">
+    <net code="183" name="/HOST_SSD_PETp3" class="Default">
       <node ref="C17" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="C29" pinfunction="PCIE30_PORT1_TX1P" pintype="output"/>
     </net>
-    <net code="178" name="/HOST_ZQ_A" class="Default">
+    <net code="184" name="/HOST_ZQ_A" class="Default">
       <node ref="R6" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="W8" pinfunction="ZQ_A" pintype="passive"/>
     </net>
-    <net code="179" name="/HOST_ZQ_B" class="Default">
+    <net code="185" name="/HOST_ZQ_B" class="Default">
       <node ref="R7" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="H7" pinfunction="ZQ_B" pintype="passive"/>
     </net>
-    <net code="180" name="/HOST_ZQ_C" class="Default">
+    <net code="186" name="/HOST_ZQ_C" class="Default">
       <node ref="R8" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="G8" pinfunction="ZQ_C" pintype="passive"/>
     </net>
-    <net code="181" name="/HOST_ZQ_D" class="Default">
+    <net code="187" name="/HOST_ZQ_D" class="Default">
       <node ref="R9" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="F18" pinfunction="ZQ_D" pintype="passive"/>
     </net>
-    <net code="182" name="/PHY_DIGITAL" class="Default">
+    <net code="188" name="/PHY_DIGITAL" class="Default">
       <node ref="U1" pin="L11" pinfunction="CH1_VDD" pintype="power_in"/>
       <node ref="U1" pin="L12" pinfunction="CH1_VDD" pintype="passive"/>
       <node ref="U1" pin="L13" pinfunction="CH1_VDD" pintype="passive"/>
@@ -3156,29 +3925,35 @@
       <node ref="U1" pin="T12" pinfunction="CH0_VDD" pintype="passive"/>
       <node ref="U1" pin="U11" pinfunction="CH0_VDD" pintype="passive"/>
     </net>
-    <net code="183" name="/PHY_MIF" class="Default">
+    <net code="189" name="/PHY_MIF" class="Default">
       <node ref="U1" pin="L17" pinfunction="CH1_VDD_MIF" pintype="power_in"/>
       <node ref="U1" pin="L18" pinfunction="CH1_VDD_MIF" pintype="passive"/>
       <node ref="U1" pin="N13" pinfunction="CH0_VDD_MIF" pintype="power_in"/>
       <node ref="U1" pin="P13" pinfunction="CH0_VDD_MIF" pintype="passive"/>
     </net>
-    <net code="184" name="/PHY_PLL_1V8" class="Default">
+    <net code="190" name="/PHY_PLL_1V8" class="Default">
       <node ref="U1" pin="K16" pinfunction="CH1_PLL_AVDD1V8" pintype="power_in"/>
       <node ref="U1" pin="M12" pinfunction="CH0_PLL_AVDD1V8" pintype="power_in"/>
     </net>
-    <net code="185" name="/PHY_PLL_DVDD" class="Default">
+    <net code="191" name="/PHY_PLL_DVDD" class="Default">
       <node ref="U1" pin="L15" pinfunction="CH1_PLL_DVDD" pintype="power_in"/>
       <node ref="U1" pin="N12" pinfunction="CH0_PLL_DVDD" pintype="power_in"/>
     </net>
-    <net code="186" name="/PHY_VDDQ_CK" class="Default">
+    <net code="192" name="/PHY_VDDQ_CK" class="Default">
       <node ref="U1" pin="L10" pinfunction="CH0_VDDQ_CK" pintype="power_in"/>
       <node ref="U1" pin="M13" pinfunction="CH1_VDDQ_CK" pintype="power_in"/>
     </net>
-    <net code="187" name="/PHY_VDDQ_CKE" class="Default">
+    <net code="193" name="/PHY_VDDQ_CKE" class="Default">
       <node ref="U1" pin="H13" pinfunction="CH1_VDDQ_CKE" pintype="power_in"/>
       <node ref="U1" pin="N8" pinfunction="CH0_VDDQ_CKE" pintype="power_in"/>
     </net>
-    <net code="188" name="/SSD_3V3" class="Default">
+    <net code="194" name="/REF_25M" class="Default">
+      <node ref="U5" pin="2" pinfunction="XIN_25" pintype="input"/>
+      <node ref="Y1" pin="3" pinfunction="OUT_25M" pintype="output"/>
+    </net>
+    <net code="195" name="/SSD_3V3" class="Default">
+      <node ref="C21" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C22" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="J1" pin="12" pinfunction="SSD_3V3" pintype="passive"/>
       <node ref="J1" pin="14" pinfunction="SSD_3V3" pintype="passive"/>
       <node ref="J1" pin="16" pinfunction="SSD_3V3" pintype="passive"/>
@@ -3188,255 +3963,271 @@
       <node ref="J1" pin="70" pinfunction="SSD_3V3" pintype="passive"/>
       <node ref="J1" pin="72" pinfunction="SSD_3V3" pintype="passive"/>
       <node ref="J1" pin="74" pinfunction="SSD_3V3" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="MR_N" pintype="input"/>
+      <node ref="U6" pin="4" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U7" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="EN" pintype="input"/>
     </net>
-    <net code="189" name="/SSD_CLKREQ_N" class="Default">
+    <net code="196" name="/SSD_CLKREQ_N" class="Default">
       <node ref="J1" pin="52" pinfunction="~{CLKREQ}" pintype="passive"/>
       <node ref="U1" pin="AL26" pinfunction="SSD_CLKREQ_N" pintype="input"/>
     </net>
-    <net code="190" name="/SSD_PEDET" class="Default">
+    <net code="197" name="/SSD_PEDET" class="Default">
       <node ref="J1" pin="69" pinfunction="PEDET" pintype="passive"/>
     </net>
-    <net code="191" name="/SSD_PERST_N" class="Default">
+    <net code="198" name="/SSD_PERST_N" class="Default">
       <node ref="J1" pin="50" pinfunction="~{PERST}" pintype="passive"/>
       <node ref="U1" pin="AJ27" pinfunction="SSD_PERST_N" pintype="output"/>
     </net>
-    <net code="192" name="/SSD_PERn0" class="Default">
+    <net code="199" name="/SSD_PERn0" class="Default">
       <node ref="J1" pin="41" pinfunction="PERn0/SATA-B+" pintype="passive"/>
       <node ref="U1" pin="G34" pinfunction="PCIE30_PORT0_RX0N" pintype="input"/>
     </net>
-    <net code="193" name="/SSD_PERn1" class="Default">
+    <net code="200" name="/SSD_PERn1" class="Default">
       <node ref="J1" pin="29" pinfunction="PERn1" pintype="passive"/>
       <node ref="U1" pin="F33" pinfunction="PCIE30_PORT0_RX1N" pintype="input"/>
     </net>
-    <net code="194" name="/SSD_PERn2" class="Default">
+    <net code="201" name="/SSD_PERn2" class="Default">
       <node ref="J1" pin="17" pinfunction="PERn2" pintype="passive"/>
       <node ref="U1" pin="A32" pinfunction="PCIE30_PORT1_RX0N" pintype="input"/>
     </net>
-    <net code="195" name="/SSD_PERn3" class="Default">
+    <net code="202" name="/SSD_PERn3" class="Default">
       <node ref="J1" pin="5" pinfunction="PERn3" pintype="passive"/>
       <node ref="U1" pin="B31" pinfunction="PCIE30_PORT1_RX1N" pintype="input"/>
     </net>
-    <net code="196" name="/SSD_PERp0" class="Default">
+    <net code="203" name="/SSD_PERp0" class="Default">
       <node ref="J1" pin="43" pinfunction="PERp0/SATA-B-" pintype="passive"/>
       <node ref="U1" pin="G33" pinfunction="PCIE30_PORT0_RX0P" pintype="input"/>
     </net>
-    <net code="197" name="/SSD_PERp1" class="Default">
+    <net code="204" name="/SSD_PERp1" class="Default">
       <node ref="J1" pin="31" pinfunction="PERp1" pintype="passive"/>
       <node ref="U1" pin="F32" pinfunction="PCIE30_PORT0_RX1P" pintype="input"/>
     </net>
-    <net code="198" name="/SSD_PERp2" class="Default">
+    <net code="205" name="/SSD_PERp2" class="Default">
       <node ref="J1" pin="19" pinfunction="PERp2" pintype="passive"/>
       <node ref="U1" pin="B32" pinfunction="PCIE30_PORT1_RX0P" pintype="input"/>
     </net>
-    <net code="199" name="/SSD_PERp3" class="Default">
+    <net code="206" name="/SSD_PERp3" class="Default">
       <node ref="J1" pin="7" pinfunction="PERp3" pintype="passive"/>
       <node ref="U1" pin="C31" pinfunction="PCIE30_PORT1_RX1P" pintype="input"/>
     </net>
-    <net code="200" name="/SSD_PETn0" class="Default">
+    <net code="207" name="/SSD_PETn0" class="Default">
       <node ref="C10" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="47" pinfunction="PETn0/SATA-A-" pintype="passive"/>
     </net>
-    <net code="201" name="/SSD_PETn1" class="Default">
+    <net code="208" name="/SSD_PETn1" class="Default">
       <node ref="C12" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="35" pinfunction="PETn1" pintype="passive"/>
     </net>
-    <net code="202" name="/SSD_PETn2" class="Default">
+    <net code="209" name="/SSD_PETn2" class="Default">
       <node ref="C14" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="23" pinfunction="PETn2" pintype="passive"/>
     </net>
-    <net code="203" name="/SSD_PETn3" class="Default">
+    <net code="210" name="/SSD_PETn3" class="Default">
       <node ref="C16" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="11" pinfunction="PETn3" pintype="passive"/>
     </net>
-    <net code="204" name="/SSD_PETp0" class="Default">
+    <net code="211" name="/SSD_PETp0" class="Default">
       <node ref="C11" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="49" pinfunction="PETp0/SATA-A+" pintype="passive"/>
     </net>
-    <net code="205" name="/SSD_PETp1" class="Default">
+    <net code="212" name="/SSD_PETp1" class="Default">
       <node ref="C13" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="37" pinfunction="PETp1" pintype="passive"/>
     </net>
-    <net code="206" name="/SSD_PETp2" class="Default">
+    <net code="213" name="/SSD_PETp2" class="Default">
       <node ref="C15" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="25" pinfunction="PETp2" pintype="passive"/>
     </net>
-    <net code="207" name="/SSD_PETp3" class="Default">
+    <net code="214" name="/SSD_PETp3" class="Default">
       <node ref="C17" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="J1" pin="13" pinfunction="PETp3" pintype="passive"/>
     </net>
-    <net code="208" name="/SSD_WAKE_N" class="Default">
+    <net code="215" name="/SSD_WAKE_N" class="Default">
       <node ref="J1" pin="54" pinfunction="~{PEWAKE}" pintype="passive"/>
       <node ref="U1" pin="AJ26" pinfunction="SSD_WAKE_N" pintype="input"/>
     </net>
-    <net code="209" name="/U2_ZQ" class="Default">
+    <net code="216" name="/U2_ZQ" class="Default">
       <node ref="R4" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U2" pin="H15" pinfunction="ZQ_A" pintype="passive"/>
     </net>
-    <net code="210" name="/U3_ZQ" class="Default">
+    <net code="217" name="/U3_ZQ" class="Default">
       <node ref="R5" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="H15" pinfunction="ZQ_A" pintype="passive"/>
     </net>
-    <net code="211" name="unconnected-(J1-DAS_DSS_LED1-Pad10)" class="Default">
+    <net code="218" name="unconnected-(J1-DAS_DSS_LED1-Pad10)" class="Default">
       <node ref="J1" pin="10" pinfunction="DAS_DSS_LED1" pintype="passive+no_connect"/>
     </net>
-    <net code="212" name="unconnected-(J1-DEVSLP-Pad38)" class="Default">
+    <net code="219" name="unconnected-(J1-DEVSLP-Pad38)" class="Default">
       <node ref="J1" pin="38" pinfunction="DEVSLP" pintype="passive+no_connect"/>
     </net>
-    <net code="213" name="unconnected-(J1-NC-Pad6)" class="Default">
+    <net code="220" name="unconnected-(J1-NC-Pad6)" class="Default">
       <node ref="J1" pin="6" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="214" name="unconnected-(J1-NC-Pad8)" class="Default">
+    <net code="221" name="unconnected-(J1-NC-Pad8)" class="Default">
       <node ref="J1" pin="8" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="215" name="unconnected-(J1-NC-Pad20)" class="Default">
+    <net code="222" name="unconnected-(J1-NC-Pad20)" class="Default">
       <node ref="J1" pin="20" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="216" name="unconnected-(J1-NC-Pad22)" class="Default">
+    <net code="223" name="unconnected-(J1-NC-Pad22)" class="Default">
       <node ref="J1" pin="22" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="217" name="unconnected-(J1-NC-Pad24)" class="Default">
+    <net code="224" name="unconnected-(J1-NC-Pad24)" class="Default">
       <node ref="J1" pin="24" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="218" name="unconnected-(J1-NC-Pad26)" class="Default">
+    <net code="225" name="unconnected-(J1-NC-Pad26)" class="Default">
       <node ref="J1" pin="26" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="219" name="unconnected-(J1-NC-Pad28)" class="Default">
+    <net code="226" name="unconnected-(J1-NC-Pad28)" class="Default">
       <node ref="J1" pin="28" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="220" name="unconnected-(J1-NC-Pad30)" class="Default">
+    <net code="227" name="unconnected-(J1-NC-Pad30)" class="Default">
       <node ref="J1" pin="30" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="221" name="unconnected-(J1-NC-Pad32)" class="Default">
+    <net code="228" name="unconnected-(J1-NC-Pad32)" class="Default">
       <node ref="J1" pin="32" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="222" name="unconnected-(J1-NC-Pad34)" class="Default">
+    <net code="229" name="unconnected-(J1-NC-Pad34)" class="Default">
       <node ref="J1" pin="34" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="223" name="unconnected-(J1-NC-Pad36)" class="Default">
+    <net code="230" name="unconnected-(J1-NC-Pad36)" class="Default">
       <node ref="J1" pin="36" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="224" name="unconnected-(J1-NC-Pad40)" class="Default">
+    <net code="231" name="unconnected-(J1-NC-Pad40)" class="Default">
       <node ref="J1" pin="40" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="225" name="unconnected-(J1-NC-Pad42)" class="Default">
+    <net code="232" name="unconnected-(J1-NC-Pad42)" class="Default">
       <node ref="J1" pin="42" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="226" name="unconnected-(J1-NC-Pad44)" class="Default">
+    <net code="233" name="unconnected-(J1-NC-Pad44)" class="Default">
       <node ref="J1" pin="44" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="227" name="unconnected-(J1-NC-Pad46)" class="Default">
+    <net code="234" name="unconnected-(J1-NC-Pad46)" class="Default">
       <node ref="J1" pin="46" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="228" name="unconnected-(J1-NC-Pad48)" class="Default">
+    <net code="235" name="unconnected-(J1-NC-Pad48)" class="Default">
       <node ref="J1" pin="48" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="229" name="unconnected-(J1-NC-Pad56)" class="Default">
+    <net code="236" name="unconnected-(J1-NC-Pad56)" class="Default">
       <node ref="J1" pin="56" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="230" name="unconnected-(J1-NC-Pad58)" class="Default">
+    <net code="237" name="unconnected-(J1-NC-Pad58)" class="Default">
       <node ref="J1" pin="58" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="231" name="unconnected-(J1-NC-Pad67)" class="Default">
+    <net code="238" name="unconnected-(J1-NC-Pad67)" class="Default">
       <node ref="J1" pin="67" pinfunction="NC" pintype="passive+no_connect"/>
     </net>
-    <net code="232" name="unconnected-(J1-SUSCLK-Pad68)" class="Default">
+    <net code="239" name="unconnected-(J1-SUSCLK-Pad68)" class="Default">
       <node ref="J1" pin="68" pinfunction="SUSCLK" pintype="passive+no_connect"/>
     </net>
-    <net code="233" name="unconnected-(U2C-DNU_1-PadA1)" class="Default">
+    <net code="240" name="unconnected-(U2C-DNU_1-PadA1)" class="Default">
       <node ref="U2" pin="A1" pinfunction="DNU_1" pintype="no_connect"/>
     </net>
-    <net code="234" name="unconnected-(U2C-DNU_2-PadA2)" class="Default">
+    <net code="241" name="unconnected-(U2C-DNU_2-PadA2)" class="Default">
       <node ref="U2" pin="A2" pinfunction="DNU_2" pintype="no_connect"/>
     </net>
-    <net code="235" name="unconnected-(U2C-DNU_3-PadA14)" class="Default">
+    <net code="242" name="unconnected-(U2C-DNU_3-PadA14)" class="Default">
       <node ref="U2" pin="A14" pinfunction="DNU_3" pintype="no_connect"/>
     </net>
-    <net code="236" name="unconnected-(U2C-DNU_4-PadA15)" class="Default">
+    <net code="243" name="unconnected-(U2C-DNU_4-PadA15)" class="Default">
       <node ref="U2" pin="A15" pinfunction="DNU_4" pintype="no_connect"/>
     </net>
-    <net code="237" name="unconnected-(U2C-DNU_5-PadB1)" class="Default">
+    <net code="244" name="unconnected-(U2C-DNU_5-PadB1)" class="Default">
       <node ref="U2" pin="B1" pinfunction="DNU_5" pintype="no_connect"/>
     </net>
-    <net code="238" name="unconnected-(U2C-DNU_6-PadB15)" class="Default">
+    <net code="245" name="unconnected-(U2C-DNU_6-PadB15)" class="Default">
       <node ref="U2" pin="B15" pinfunction="DNU_6" pintype="no_connect"/>
     </net>
-    <net code="239" name="unconnected-(U2C-DNU_7-PadAA1)" class="Default">
+    <net code="246" name="unconnected-(U2C-DNU_7-PadAA1)" class="Default">
       <node ref="U2" pin="AA1" pinfunction="DNU_7" pintype="no_connect"/>
     </net>
-    <net code="240" name="unconnected-(U2C-DNU_8-PadAA15)" class="Default">
+    <net code="247" name="unconnected-(U2C-DNU_8-PadAA15)" class="Default">
       <node ref="U2" pin="AA15" pinfunction="DNU_8" pintype="no_connect"/>
     </net>
-    <net code="241" name="unconnected-(U2C-DNU_9-PadAB1)" class="Default">
+    <net code="248" name="unconnected-(U2C-DNU_9-PadAB1)" class="Default">
       <node ref="U2" pin="AB1" pinfunction="DNU_9" pintype="no_connect"/>
     </net>
-    <net code="242" name="unconnected-(U2C-DNU_10-PadAB2)" class="Default">
+    <net code="249" name="unconnected-(U2C-DNU_10-PadAB2)" class="Default">
       <node ref="U2" pin="AB2" pinfunction="DNU_10" pintype="no_connect"/>
     </net>
-    <net code="243" name="unconnected-(U2C-DNU_11-PadAB14)" class="Default">
+    <net code="250" name="unconnected-(U2C-DNU_11-PadAB14)" class="Default">
       <node ref="U2" pin="AB14" pinfunction="DNU_11" pintype="no_connect"/>
     </net>
-    <net code="244" name="unconnected-(U2C-DNU_12-PadAB15)" class="Default">
+    <net code="251" name="unconnected-(U2C-DNU_12-PadAB15)" class="Default">
       <node ref="U2" pin="AB15" pinfunction="DNU_12" pintype="no_connect"/>
     </net>
-    <net code="245" name="unconnected-(U2C-RFU_1-PadJ4)" class="Default">
+    <net code="252" name="unconnected-(U2C-RFU_1-PadJ4)" class="Default">
       <node ref="U2" pin="J4" pinfunction="RFU_1" pintype="no_connect"/>
     </net>
-    <net code="246" name="unconnected-(U2C-RFU_2-PadJ6)" class="Default">
+    <net code="253" name="unconnected-(U2C-RFU_2-PadJ6)" class="Default">
       <node ref="U2" pin="J6" pinfunction="RFU_2" pintype="no_connect"/>
     </net>
-    <net code="247" name="unconnected-(U2C-RFU_3-PadP1)" class="Default">
+    <net code="254" name="unconnected-(U2C-RFU_3-PadP1)" class="Default">
       <node ref="U2" pin="P1" pinfunction="RFU_3" pintype="no_connect"/>
     </net>
-    <net code="248" name="unconnected-(U2C-RFU_4-PadP15)" class="Default">
+    <net code="255" name="unconnected-(U2C-RFU_4-PadP15)" class="Default">
       <node ref="U2" pin="P15" pinfunction="RFU_4" pintype="no_connect"/>
     </net>
-    <net code="249" name="unconnected-(U3C-DNU_1-PadA1)" class="Default">
+    <net code="256" name="unconnected-(U3C-DNU_1-PadA1)" class="Default">
       <node ref="U3" pin="A1" pinfunction="DNU_1" pintype="no_connect"/>
     </net>
-    <net code="250" name="unconnected-(U3C-DNU_2-PadA2)" class="Default">
+    <net code="257" name="unconnected-(U3C-DNU_2-PadA2)" class="Default">
       <node ref="U3" pin="A2" pinfunction="DNU_2" pintype="no_connect"/>
     </net>
-    <net code="251" name="unconnected-(U3C-DNU_3-PadA14)" class="Default">
+    <net code="258" name="unconnected-(U3C-DNU_3-PadA14)" class="Default">
       <node ref="U3" pin="A14" pinfunction="DNU_3" pintype="no_connect"/>
     </net>
-    <net code="252" name="unconnected-(U3C-DNU_4-PadA15)" class="Default">
+    <net code="259" name="unconnected-(U3C-DNU_4-PadA15)" class="Default">
       <node ref="U3" pin="A15" pinfunction="DNU_4" pintype="no_connect"/>
     </net>
-    <net code="253" name="unconnected-(U3C-DNU_5-PadB1)" class="Default">
+    <net code="260" name="unconnected-(U3C-DNU_5-PadB1)" class="Default">
       <node ref="U3" pin="B1" pinfunction="DNU_5" pintype="no_connect"/>
     </net>
-    <net code="254" name="unconnected-(U3C-DNU_6-PadB15)" class="Default">
+    <net code="261" name="unconnected-(U3C-DNU_6-PadB15)" class="Default">
       <node ref="U3" pin="B15" pinfunction="DNU_6" pintype="no_connect"/>
     </net>
-    <net code="255" name="unconnected-(U3C-DNU_7-PadAA1)" class="Default">
+    <net code="262" name="unconnected-(U3C-DNU_7-PadAA1)" class="Default">
       <node ref="U3" pin="AA1" pinfunction="DNU_7" pintype="no_connect"/>
     </net>
-    <net code="256" name="unconnected-(U3C-DNU_8-PadAA15)" class="Default">
+    <net code="263" name="unconnected-(U3C-DNU_8-PadAA15)" class="Default">
       <node ref="U3" pin="AA15" pinfunction="DNU_8" pintype="no_connect"/>
     </net>
-    <net code="257" name="unconnected-(U3C-DNU_9-PadAB1)" class="Default">
+    <net code="264" name="unconnected-(U3C-DNU_9-PadAB1)" class="Default">
       <node ref="U3" pin="AB1" pinfunction="DNU_9" pintype="no_connect"/>
     </net>
-    <net code="258" name="unconnected-(U3C-DNU_10-PadAB2)" class="Default">
+    <net code="265" name="unconnected-(U3C-DNU_10-PadAB2)" class="Default">
       <node ref="U3" pin="AB2" pinfunction="DNU_10" pintype="no_connect"/>
     </net>
-    <net code="259" name="unconnected-(U3C-DNU_11-PadAB14)" class="Default">
+    <net code="266" name="unconnected-(U3C-DNU_11-PadAB14)" class="Default">
       <node ref="U3" pin="AB14" pinfunction="DNU_11" pintype="no_connect"/>
     </net>
-    <net code="260" name="unconnected-(U3C-DNU_12-PadAB15)" class="Default">
+    <net code="267" name="unconnected-(U3C-DNU_12-PadAB15)" class="Default">
       <node ref="U3" pin="AB15" pinfunction="DNU_12" pintype="no_connect"/>
     </net>
-    <net code="261" name="unconnected-(U3C-RFU_1-PadJ4)" class="Default">
+    <net code="268" name="unconnected-(U3C-RFU_1-PadJ4)" class="Default">
       <node ref="U3" pin="J4" pinfunction="RFU_1" pintype="no_connect"/>
     </net>
-    <net code="262" name="unconnected-(U3C-RFU_2-PadJ6)" class="Default">
+    <net code="269" name="unconnected-(U3C-RFU_2-PadJ6)" class="Default">
       <node ref="U3" pin="J6" pinfunction="RFU_2" pintype="no_connect"/>
     </net>
-    <net code="263" name="unconnected-(U3C-RFU_3-PadP1)" class="Default">
+    <net code="270" name="unconnected-(U3C-RFU_3-PadP1)" class="Default">
       <node ref="U3" pin="P1" pinfunction="RFU_3" pintype="no_connect"/>
     </net>
-    <net code="264" name="unconnected-(U3C-RFU_4-PadP15)" class="Default">
+    <net code="271" name="unconnected-(U3C-RFU_4-PadP15)" class="Default">
       <node ref="U3" pin="P15" pinfunction="RFU_4" pintype="no_connect"/>
+    </net>
+    <net code="272" name="unconnected-(U5-DIF3-Pad27)" class="Default">
+      <node ref="U5" pin="27" pinfunction="DIF3" pintype="output+no_connect"/>
+    </net>
+    <net code="273" name="unconnected-(U5-DIF3_N-Pad28)" class="Default">
+      <node ref="U5" pin="28" pinfunction="DIF3_N" pintype="output+no_connect"/>
+    </net>
+    <net code="274" name="unconnected-(U5-SADR_REF-Pad6)" class="Default">
+      <node ref="U5" pin="6" pinfunction="SADR_REF" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="275" name="unconnected-(U5-X2-Pad3)" class="Default">
+      <node ref="U5" pin="3" pinfunction="X2" pintype="output+no_connect"/>
     </net>
   </nets>
 </export>

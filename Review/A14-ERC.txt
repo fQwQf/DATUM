@@ -1,42 +1,12 @@
-ERC report (2026-12-08T03:33:33+0800, Encoding UTF8)
+ERC report (2026-12-08T04:00:56+0800, Encoding UTF8)
 
 ***** Sheet /
-[missing_power_pin]: Symbol U1 has input power pins in units [ Unit H, Unit I, Unit J, ... ] that are not placed.
+[missing_power_pin]: Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.
     ; error
     @(280.67 mm, 243.84 mm): Symbol U1 [RK3588]
-[missing_unit]: Symbol U1 has unplaced units [ Unit H, Unit I, Unit J, ... ]
+[missing_unit]: Symbol U1 has unplaced units [ Unit I, Unit J, Unit K, ... ]
     ; warning
     @(280.67 mm, 243.84 mm): Symbol U1 [RK3588]
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(86.36 mm, 481.33 mm): Symbol U1 Pin E33 [PCIE30_PORT0_REF_CLKP, Input, Line]
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(86.36 mm, 483.87 mm): Symbol U1 Pin E34 [PCIE30_PORT0_REF_CLKN, Input, Line]
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(86.36 mm, 486.41 mm): Symbol U1 Pin A28 [PCIE30_PORT1_REF_CLKP, Input, Line]
-[label_dangling]: Label not connected to anything
-    ; error
-    @(113.03 mm, 481.33 mm): Label 'CLK_SOC0_P'
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(86.36 mm, 488.95 mm): Symbol U1 Pin B28 [PCIE30_PORT1_REF_CLKN, Input, Line]
-[label_dangling]: Label not connected to anything
-    ; error
-    @(113.03 mm, 483.87 mm): Label 'CLK_SOC0_N'
-[label_dangling]: Label not connected to anything
-    ; error
-    @(113.03 mm, 486.41 mm): Label 'CLK_SOC1_P'
-[label_dangling]: Label not connected to anything
-    ; error
-    @(113.03 mm, 488.95 mm): Label 'CLK_SOC1_N'
-[label_dangling]: Label not connected to anything
-    ; error
-    @(270.51 mm, 478.79 mm): Label 'CLK_SSD_N'
-[label_dangling]: Label not connected to anything
-    ; error
-    @(270.51 mm, 481.33 mm): Label 'CLK_SSD_P'
 [label_dangling]: Label not connected to anything
     ; error
     @(270.51 mm, 483.87 mm): Label 'SSD_PEDET'
@@ -57,13 +27,16 @@ ERC report (2026-12-08T03:33:33+0800, Encoding UTF8)
     @(520.70 mm, 231.14 mm): Symbol U2 Pin A6 [VDD2L, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
+    @(458.47 mm, 407.67 mm): Symbol U6 Pin 4 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
     @(657.86 mm, 83.82 mm): Symbol U4 Pin 8 [VCC, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(715.01 mm, 358.14 mm): Symbol U1 Pin L10 [CH0_VDDQ_CK, Power input, Line]
+    @(618.49 mm, 284.48 mm): Symbol U1 Pin A1 [VSS_BALLS_1, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(715.01 mm, 363.22 mm): Symbol U1 Pin L16 [CH1_PLL_AVSS, Power input, Line]
+    @(715.01 mm, 358.14 mm): Symbol U1 Pin L10 [CH0_VDDQ_CK, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(715.01 mm, 365.76 mm): Symbol U1 Pin K16 [CH1_PLL_AVDD1V8, Power input, Line]
@@ -83,4 +56,4 @@ ERC report (2026-12-08T03:33:33+0800, Encoding UTF8)
     ; error
     @(715.01 mm, 381.00 mm): Symbol U1 Pin H13 [CH1_VDDQ_CKE, Power input, Line]
 
- ** ERC messages: 27  Errors 26  Warnings 1
+ ** ERC messages: 18  Errors 17  Warnings 1

@@ -1,0 +1,4 @@
+/CLK_SOC0_P on In5.Cu: remove one segment from an in-memory copy, missing connections 451 -> 452.
+/CLK_SOC1_N on In7.Cu: remove one segment from an in-memory copy, missing connections 451 -> 452.
+/CLK_SSD_P on In7.Cu: remove one segment from an in-memory copy, missing connections 451 -> 452.
+CHAIN on In8.Cu: remove one segment from an in-memory copy, missing connections 0 -> 1.
