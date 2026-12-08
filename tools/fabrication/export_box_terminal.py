@@ -15,6 +15,7 @@ from export_box_lan import ROOT, export_placement
 
 FIELD = ROOT / "Box/pcb/field-io"
 CARD = FIELD / "Box-field-terminal-fit.kicad_pcb"
+SEVEN = FIELD / "Box-field-seven.kicad_pcb"
 BENCH = FIELD / "rs485/Box-RS485-bench.kicad_sch"
 
 
@@ -75,6 +76,36 @@ def check_plots(plots):
     assert holes == {(9.65, -15.75): 1.1, (24.35, -15.75): 1.1,
                      (3.5, -4.2): 2.3, (30.5, -4.2): 2.3}
     assert not re.search("^X", next(plots.glob("*-PTH.drl")).read_text(), re.M)
+
+
+def check_seven_plots(plots):
+    # KiCad plots are in native board coordinates, including the bottom-side SH footprint.
+    front = {(9500000+i*2500000, -10400000) for i in range(7)}
+    back = {(14000000+i*1000000, -6200000) for i in range(7)}
+    for suffix, expected in [("gtp", front | {(6250000,-14600000),(27750000,-14600000)}),
+                             ("gbp", back | {(12700000,-2325000),(21300000,-2325000)})]:
+        plot = next(plots.glob("*."+suffix)).read_text()
+        flashes = re.findall(r"^X(-?\d+)Y(-?\d+)D03\*", plot, re.M)
+        assert len(flashes) == len(expected) and {(int(x),int(y)) for x,y in flashes} == expected
+    nets = ["FIELD_COM", "RS485_A", "RS485_B", "CAN_H", "CAN_L", "UART_TX", "UART_RX"]
+    for ref, extension, points in [("J1","gtl",front), ("J2","gbl",back)]:
+        copper = next(plots.glob("*."+extension)).read_text()
+        for pin,(net,(x,y)) in enumerate(zip(nets,sorted(points)),1):
+            assert f"%TO.P,{ref},{pin}*%\n%TO.N,{net}*%\nX{x}Y{y}D03*" in copper
+    for kind, expected in [
+        ("NPTH",{(8.4,-15.75):1.1,(25.6,-15.75):1.1,(3.5,-4.2):2.3,(30.5,-4.2):2.3}),
+        ("PTH",{(9.5+2.5*i,-12.8):.3 for i in range(7)})]:
+        data = next(plots.glob(f"*-{kind}.drl")).read_text()
+        sizes = dict(re.findall(r"^(T\d+)C([.\d]+)$",data,re.M))
+        holes = {}
+        for line in data.splitlines():
+            if line in sizes:
+                diameter = float(sizes[line])
+            elif line.startswith("X"):
+                x,y = line[1:].split("Y")
+                holes[float(x),float(y)] = diameter
+        assert holes == expected
+    return nets
 
 
 def check_bench_board(board, netlist):
@@ -139,32 +170,55 @@ def export_bench(dest):
             assert archive.testzip() is None
 
 
-def export(dest):
+def export(dest,positions=6):
     dest.mkdir(parents=True, exist_ok=True)
-    run("pcb", "drc", "--exit-code-violations", "-o", dest / "carrier-drc.rpt", CARD)
+    card = SEVEN if positions == 7 else CARD
+    parity = []
+    if positions == 7:
+        sch = card.with_suffix(".kicad_sch")
+        run("sch", "erc", "--exit-code-violations", "-o", dest / "carrier-erc.rpt", sch)
+        run("sch", "export", "pdf", "-o", dest / "Box-seven-carrier.pdf", sch)
+        run("pcb", "export", "pos", "--smd-only", "--units", "mm", "--format", "csv",
+            "-o", dest / "carrier-SMT.csv", card)
+        parity = ["--schematic-parity"]
+    run("pcb", "drc", *parity, "--exit-code-violations", "-o", dest / "carrier-drc.rpt", card)
     run("sch", "erc", "--exit-code-violations", "-o", dest / "bench-erc.rpt", BENCH)
     run("sch", "export", "netlist", "--format", "kicadxml", "-o", dest / "bench.xml", BENCH)
     check_circuit(dest / "bench.xml")
     run("sch", "export", "pdf", "-o", dest / "Box-RS485-bench.pdf", BENCH)
-    export_placement(dest / "Box-main-placement-only.kicad_pcb", front_terminal=True)
+    export_placement(dest / "Box-main-placement-only.kicad_pcb", front_terminal=True, terminal_positions=positions)
     with tempfile.TemporaryDirectory() as folder:
         plots = Path(folder)
-        run("pcb", "export", "gerbers", "-l", PLOT_LAYERS, "-o", plots, CARD)
+        layers = PLOT_LAYERS+",B.Paste" if positions == 7 else PLOT_LAYERS
+        run("pcb", "export", "gerbers", "-l", layers, "-o", plots, card)
         run("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm",
-            "-o", plots, CARD)
-        check_plots(plots)
+            "-o", plots, card)
+        extra = set()
+        if positions == 7:
+            nets = check_seven_plots(plots)
+            with (dest/"seven-continuity.csv").open("w", newline="") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(["凤凰 J1", "JST J2", "网络", "通路实测Ω", "其余六点绝缘实测"])
+                for pin,net in enumerate(nets,1):
+                    writer.writerow([pin,pin,net,"",""])
+            extra.add(".gbp")
+        else:
+            check_plots(plots)
         files = sorted(plots.iterdir())
         assert {p.suffix for p in files} == {
-            ".gtl", ".gbl", ".gtp", ".gto", ".gbo", ".gts", ".gbs", ".gm1", ".drl", ".gbrjob"}
-        with ZipFile(dest / "Box-passive-terminal-Gerber.zip", "w", ZIP_DEFLATED) as archive:
+            ".gtl", ".gbl", ".gtp", ".gto", ".gbo", ".gts", ".gbs", ".gm1", ".drl", ".gbrjob"} | extra
+        name = "Box-seven-field-Gerber.zip" if positions == 7 else "Box-passive-terminal-Gerber.zip"
+        with ZipFile(dest / name, "w", ZIP_DEFLATED) as archive:
             for path in files:
                 archive.write(path, path.name)
             assert archive.testzip() is None
     export_bench(dest)
-    print("Verified isolated bench pin map, six terminal contacts, two solder tabs and four NPTH.")
+    print(f"Verified isolated bench pin map and {positions}-contact carrier.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    export(parser.parse_args().output)
+    parser.add_argument("--positions",type=int,choices=(6,7),default=6)
+    args=parser.parse_args()
+    export(args.output,args.positions)

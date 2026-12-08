@@ -1,5 +1,7 @@
 # Para Box 前置六位端子与隔离 RS-485 首件
 
+更新：三协议并发首件改用可拆零的七位 HH 端子。六位板及下述 RS-485 台架继续作为独立工装。[七位方案、走线和成本](box-seven-field.md)
+
 沿用 118 × 82 × 18 mm 外形、前面板开口、后方双网口与 15.02 Wh 电池试排。选择可拆零的凤凰板端座和配对插头，另做 34 × 18 mm 无源小板。隔离收发器先在独立双层台架板上验证，首轮无需支付专用端子开模费，也无需重做整张六层主板。[内部 CAD](../../Box/cad/field-terminal.scad) · [小板 KiCad](../../Box/pcb/field-io/Box-field-terminal-fit.kicad_pro) · [隔离台架 KiCad 工程](../../Box/pcb/field-io/rs485/Box-RS485-bench.kicad_pro)
 
 ## 装配和承力

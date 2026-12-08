@@ -19,3 +19,5 @@
 双网口电气开发由 [KiCad 接口工程](pcb/dual-lan/Box-LAN-interface.kicad_pro) 进入。40 针板间接口、无电检具和采购价格见[双网口设计记录](../docs/engineering/box-dual-lan.md)。
 
 前置六位端子采用现货插头和定制倒装小板。无源端子板和 RS-485 有源台架的两套 Gerber、1／5 套物料预算及六位接口限制见[现场端子首件](../docs/engineering/box-field-terminal.md)。
+
+七位三协议载板从[七位 KiCad 工程](pcb/field-io/Box-field-seven.kicad_pro)进入。外部凤凰座、内部可拆线束、两面装配和人民币预算见[七位端子开发记录](../docs/engineering/box-seven-field.md)。
