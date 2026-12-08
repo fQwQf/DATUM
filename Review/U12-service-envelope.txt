@@ -1,0 +1,4 @@
+intersections [] minimum [['heatpipe', 0, 0, 170, 1.305], ['cover', 0, 0, 918, 2.8]]
+Blender 4.3.2
+
+Blender quit

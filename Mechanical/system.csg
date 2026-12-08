@@ -7546,22 +7546,22 @@ group() {
 											}
 											group() {
 												color([0.1, 0.26, 0.2, 1]) {
-													import(file = "PCBA-mesh/board.stl", layer = "", origin = [0, 0], scale = 1, convexity = 12, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
+													import(file = "PCBA-mesh/board.stl", layer = "", origin = [0, 0], scale = 1, convexity = 12, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
 												}
 												color([0.15, 0.16, 0.17, 1]) {
-													import(file = "PCBA-mesh/socket.stl", layer = "", origin = [0, 0], scale = 1, convexity = 10, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
+													import(file = "PCBA-mesh/socket.stl", layer = "", origin = [0, 0], scale = 1, convexity = 10, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
 												}
 												color([0.16, 0.17, 0.18, 1]) {
-													import(file = "PCBA-mesh/soc.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
-													import(file = "PCBA-mesh/memory.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
-													import(file = "PCBA-mesh/logic.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
+													import(file = "PCBA-mesh/soc.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
+													import(file = "PCBA-mesh/memory.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
+													import(file = "PCBA-mesh/logic.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
 												}
 												color([0.39, 0.35, 0.29, 1]) {
-													import(file = "PCBA-mesh/capacitors.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682381);
-													import(file = "PCBA-mesh/phy_front.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682382);
+													import(file = "PCBA-mesh/capacitors.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
+													import(file = "PCBA-mesh/phy_front.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
 												}
 												color([0.22, 0.24, 0.24, 1]) {
-													import(file = "PCBA-mesh/resistors.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796682381);
+													import(file = "PCBA-mesh/resistors.stl", layer = "", origin = [0, 0], scale = 1, convexity = 1, $fn = 40, $fa = 12, $fs = 2, timestamp = 1796683524);
 												}
 											}
 											color([0.57, 0.59, 0.6, 1]) {

@@ -140,5 +140,3 @@ net,KiCad_missing_connections
 /PHY_PLL_DVDD,1
 /PHY_VDDQ_CK,1
 /PHY_VDDQ_CKE,1
-/SSD_CLKREQ_N,1
-/SSD_WAKE_N,1

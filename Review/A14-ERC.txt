@@ -1,18 +1,18 @@
-ERC report (2026-12-08T06:24:31+0800, Encoding UTF8)
+ERC report (2026-12-08T06:45:16+0800, Encoding UTF8)
 
 ***** Sheet /
 [missing_power_pin]: Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.
     ; error
-    @(280.67 mm, 101.60 mm): Symbol U1 [RK3588]
+    @(55.88 mm, 101.60 mm): Symbol U1 [RK3588]
 [missing_unit]: Symbol U1 has unplaced units [ Unit I, Unit J, Unit K, ... ]
     ; warning
-    @(280.67 mm, 101.60 mm): Symbol U1 [RK3588]
+    @(55.88 mm, 101.60 mm): Symbol U1 [RK3588]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(553.72 mm, 86.36 mm): Symbol U1 Pin W26 [VCCIO5, Power input, Line]
+    @(40.64 mm, 450.85 mm): Symbol U1 Pin AC25 [VCCIO6_1V8, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(553.72 mm, 88.90 mm): Symbol U1 Pin W25 [VCCIO5_1V8, Power input, Line]
+    @(40.64 mm, 453.39 mm): Symbol U1 Pin AC26 [VCCIO6, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(520.70 mm, 226.06 mm): Symbol U2 Pin C1 [VDD1, Power input, Line]

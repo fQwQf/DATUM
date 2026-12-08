@@ -1,17 +1,9 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T06:24:08+0800 **
+** Created on 2026-12-08T06:45:11+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 151 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(79.9750 mm, 71.5000 mm): Pad 52 [/SSD_CLKREQ_N] of J1 on B.Cu
-    @(89.8884 mm, 37.2981 mm): Pad AL26 [/SSD_CLKREQ_N] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(79.9750 mm, 71.0000 mm): Pad 54 [/SSD_WAKE_N] of J1 on B.Cu
-    @(90.8076 mm, 36.3789 mm): Pad AJ26 [/SSD_WAKE_N] of U1 on B.Cu
+** Found 149 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114.7078 mm, 34.5404 mm): Pad A2 [/DDR_C_DQ10] of U1 on B.Cu

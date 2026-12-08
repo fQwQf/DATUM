@@ -1,0 +1,13 @@
+assumed_total_pF_including_switch,state,worst_R_ohm,zero_to_70pct_us,10_to_90pct_us
+25,both_enabled,5050,0.152,0.2774
+25,host_isolated,10100,0.304,0.5548
+25,slot_isolated,10100,0.304,0.5548
+50,both_enabled,5050,0.304,0.5548
+50,host_isolated,10100,0.608,1.1096
+50,slot_isolated,10100,0.608,1.1096
+100,both_enabled,5050,0.608,1.1096
+100,host_isolated,10100,1.216,2.2192
+100,slot_isolated,10100,1.216,2.2192
+150,both_enabled,5050,0.912,1.6644
+150,host_isolated,10100,1.824,3.3288
+150,slot_isolated,10100,1.824,3.3288

@@ -1,0 +1,14 @@
+valid_host,valid_slot,PERST_released,host_drives_low,card_drives_low,switch_conducts,host_pin,slot_pin
+0,0,0,0,0,0,unpowered,unpowered
+0,1,0,0,0,0,unpowered,H
+0,1,0,0,1,0,unpowered,L
+1,0,0,0,0,0,H,unpowered
+1,0,0,1,0,0,L,unpowered
+1,1,0,0,0,0,H,H
+1,1,0,0,1,0,H,L
+1,1,0,1,0,0,L,H
+1,1,0,1,1,0,L,L
+1,1,1,0,0,1,H,H
+1,1,1,0,1,1,L,L
+1,1,1,1,0,1,L,L
+1,1,1,1,1,1,L,L

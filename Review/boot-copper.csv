@@ -7,5 +7,5 @@ net,from,to,actual_centreline_mm,layers_from_source,via_transitions,pullup
 /BOOT_IO3,U1.AE27,U4.7,41.8596,In2.Cu/B.Cu,2,R2
 /HOST_3V3_S0,U1.W26,C5.1,7.9729,In8.Cu/In3.Cu/B.Cu,3,
 /HOST_3V3_S0,U1.W26,C3.1,19.8964,In8.Cu/In3.Cu/B.Cu,3,
-/HOST_1V8_S0,U1.W25,C6.1,10.3588,In8.Cu/In2.Cu/B.Cu,3,
-/HOST_1V8_S0,U1.W25,C4.1,20.6546,In8.Cu/In3.Cu/B.Cu,3,
+/HOST_1V8_S0,U1.W25,C6.1,10.3312,In8.Cu/In2.Cu/B.Cu,3,
+/HOST_1V8_S0,U1.W25,C4.1,20.627,In8.Cu/In3.Cu/B.Cu,3,

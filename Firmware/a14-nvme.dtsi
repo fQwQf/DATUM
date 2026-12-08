@@ -40,7 +40,7 @@
 	num-lanes = <4>;
 	max-link-speed = <3>;
 	pinctrl-names = "default";
-	pinctrl-0 = <&ssd_reset_pin>;
+	pinctrl-0 = <&ssd_reset_pin &pcie30x4m1_clkreqn &pcie30x4m1_waken>;
 	/* Rockchip driver writes logical 0 to assert, logical 1 to release. */
 	reset-gpios = <&gpio4 RK_PB6 GPIO_ACTIVE_HIGH>;
 	vpcie3v3-supply = <&ssd_3v3>;

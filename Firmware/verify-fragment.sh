@@ -26,6 +26,11 @@ test "$(read_cell "$phy" data-lanes)" = "1 1 1 1"
 test "$(read_cell "$host" max-link-speed)" = 3
 test "$(fdtget "$test_dir/fixture.dtb" "$host" status)" = okay
 
+nopull=$(read_cell "$(symbol pcfg_pull_none)" phandle)
+test "$(read_cell "$host" pinctrl-0)" = "$(read_cell "$(symbol ssd_reset_pin)" phandle) $(read_cell "$(symbol pcie30x4m1_clkreqn)" phandle) $(read_cell "$(symbol pcie30x4m1_waken)" phandle)"
+test "$(read_cell "$(symbol pcie30x4m1_clkreqn)" rockchip,pins)" = "4 12 4 $nopull"
+test "$(read_cell "$(symbol pcie30x4m1_waken)" rockchip,pins)" = "4 13 4 $nopull"
+
 sfc=$(symbol sfc)
 flash="$sfc/flash@0"
 test "$(fdtget "$test_dir/fixture.dtb" "$sfc" status)" = okay
@@ -38,4 +43,4 @@ test "$(read_cell "$flash" spi-tx-bus-width)" = 1
 test "$(read_cell "$flash" vcc-supply)" = "$(read_cell "$(symbol host_3v3_s0)" phandle)"
 pinconf=$(read_cell "$(symbol pcfg_pull_up_drv_level_2)" phandle)
 test "$(read_cell "$(symbol fspim2_pins)" rockchip,pins)" = "3 5 5 $pinconf 3 20 2 $pinconf 3 0 5 $pinconf 3 1 5 $pinconf 3 2 5 $pinconf 3 3 5 $pinconf"
-echo "PCIe power, FSPI mux, six pins, CS0, 24 MHz, 1-1-4 capability and the common 3.3 V supply verified in the compiled DTB."
+echo "PCIe power, x4 M1 CLKREQ/WAKE with external pull-ups, FSPI mux, six pins, CS0, 24 MHz, 1-1-4 capability and the common 3.3 V supply verified in the compiled DTB."
