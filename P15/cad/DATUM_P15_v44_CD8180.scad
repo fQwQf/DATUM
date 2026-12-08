@@ -4,10 +4,11 @@ use <../../shared/cad/laptop-mounts.scad>
 // 88.92 Wh retail trial envelope (94 Wh target) + 320 mm extended engineering keyboard + LPCAMM2 + Dual M.2 2280
 include <../../shared/cad/DATUM_v44_common.scad>
 use <internal-fit.scad>
+use <display-lead.scad>
 W = 348.0; D = 238.0; H_BASE = 12.0; H_LID = 4.8;
 LID_OPEN_ANGLE = 105; SHOW_INTERNALS = true; $fn = 36;
 
-SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers,battery_interface]
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers,battery_interface,display_lead]
 module p15_base(){
 color([0.18, 0.20, 0.22]) difference(){
     datum_v44_micro_wedge_base(W, D, H_BASE, H_BASE - 0.8, 4.2, 3.4, 3.5);
@@ -22,13 +23,21 @@ if(SERVICE_PART=="lower" || SERVICE_PART=="assembly") lower_pan("P15") p15_base(
 if(SERVICE_PART=="upper" || SERVICE_PART=="assembly") upper_case("P15") p15_base();
 if(SERVICE_PART=="board") p15_internal_fit("board");
 if(SERVICE_PART=="screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) laptop_screws("P15");
-if(SERVICE_PART=="assembly") translate([0, D - 2.0, H_BASE + 1.05]) rotate([-LID_OPEN_ANGLE, 0, 0]) translate([0, -(D - 2.0), 0])
+module p15_lid_pose(angle){
+    translate([0,D-2,H_BASE+1.05]) rotate([-angle,0,0]) translate([0,-(D-2),0]) children();
+}
+if(SERVICE_PART=="assembly") p15_lid_pose(LID_OPEN_ANGLE)
     color([0.18, 0.20, 0.22]) datum_v44_lid(W, D, H_LID, 1.40, 28.0, 3.5);
 
 if (SERVICE_PART=="assembly" && SHOW_INTERNALS) p15_internal_fit();
 
 if(SERVICE_PART=="cover_screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_screw_set("P15");
 if(SERVICE_PART=="keepers" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_rings("P15");
+
+if(SERVICE_PART=="display_lead") {
+    for(n=["board","ssds","ram","soc","wifi","cooler"]) p15_internal_fit(n);
+    p15_edp_fixed();
+}
 
 if(SERVICE_PART=="battery_interface")
     for(n=["board","ssds","pack","battery_interface"]) p15_internal_fit(n);
