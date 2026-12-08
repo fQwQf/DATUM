@@ -8,6 +8,7 @@ b, k, out, pad, physical, nodes, fs, xc = [context[n] for n in ('b','k','out','p
 name='/VDD_DDR_S0'
 channels=[('N13','P12','P13','R12','T12','U11'),('L11','L12','L13','L14','L17','L18')]
 expected={('U1',p) for group in channels for p in group}|{('C'+str(i),'1') for i in range(100,110)}|{('TP19','1')}
+expected.update({('L200','2'),('R200','1'),('R201','1'),('C201','1'),('C202','1'),('C203','1'),('C204','1')})
 assert physical(pad('TP19',1)) == nodes[name] == expected
 ground=physical(pad('J1',1))
 assert ('TP20','1') in ground and all(('C'+str(i),'2') in ground for i in range(100,110))

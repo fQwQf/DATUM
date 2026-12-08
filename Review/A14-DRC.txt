@@ -1,5 +1,5 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T12:19:07+0800 **
+** Created on 2026-12-08T12:44:46+0800 **
 
 ** Found 0 DRC violations **
 

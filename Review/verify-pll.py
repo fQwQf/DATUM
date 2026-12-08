@@ -50,7 +50,7 @@ for ref,c in spec['relocate'].items():
  n=pad(ref,1).GetNetname();wire(n,'F.Cu',c['path']);via('/GND','top',c['cap']['g'])
  for pd in fs[ref].Pads():cam.append(('mask' if pd.GetNumber() else 'paste',pd.GetNetname(),'F',0,xy(pd.GetPosition()),None))
 pr=spec['probe'];wire('/VDDA_DDR_PLL_S0',pr.get('layer','In3.Cu'),pr['path']);via('/VDDA_DDR_PLL_S0','thru',pr['q']);via('/GND','outer',pr['g'])
-assert physical(pad('TP21',1))==nodes['/VDDA_DDR_PLL_S0']=={('U1','N12'),('U1','L15'),('TP21','1'),('C115','1'),('C117','1')}
+assert physical(pad('TP21',1))==nodes['/VDDA_DDR_PLL_S0']=={('U1','N12'),('U1','L15'),('TP21','1'),('C115','1'),('C117','1'),('C206','1'),('U20','12')}
 assert ('TP22','1') in ground and math.isclose(math.dist(pr['g'],pr['q']),2.54)
 for ref in ['TP21','TP22']:cam.append(('mask',pad(ref,1).GetNetname(),'B',0,xy(pad(ref,1).GetPosition()),None))
 write('PLL-physical.csv',['ball','cap','net','physically_reachable_pads','planar_ball_to_cap_mm','power_vias','trace_mOhm_85C','barrel_mOhm_85C','series_mOhm_85C','ground_microvia_mOhm_85C','channel_ground_ball','ground_to_cap_planar_displacement_mm'],[[round(x,6) if isinstance(x,float) else x for x in row] for row in counts])

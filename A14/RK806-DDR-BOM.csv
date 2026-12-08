@@ -1,0 +1,14 @@
+reference,value,orderable_candidate,footprint,side,pcb_x_mm,pcb_y_mm,rotation_deg,status
+U20,RK806-1,RK806-1,DATUM28:RK806_QFN68_EP,B.Cu,93.2,58.0,0.0,RK3588参考板器件，目标平台待核
+L200,470 nH,XGL3014-471MEC,DATUM28:Coilcraft_XGL3014,B.Cu,99.32,58.7,0.0,封装与数据表已校核，热与环路待测
+C200,10uF / 10V,,Capacitor_SMD:C_0603_1608Metric,B.Cu,99.38,55.05,0.0,规格占位，确切料号和封装高度待审
+C201,22uF / 6.3V,C0603C226M9PACTU,Capacitor_SMD:C_0603_1608Metric,B.Cu,101.82,55.05,90.0,项目已有候选，偏压及热验证待做
+C202,22uF / 6.3V,C0603C226M9PACTU,Capacitor_SMD:C_0603_1608Metric,B.Cu,103.53,55.05,90.0,项目已有候选，偏压及热验证待做
+C203,10uF / 6.3V,C0402C106M9PACTU,Capacitor_SMD:C_0402_1005Metric,B.Cu,105.0,55.1,90.0,项目已有候选，偏压及热验证待做
+C204,1uF / 6.3V,CL03A105MQ3CSNH,DATUM07:C_0201_PHY,B.Cu,99.05,62.72,180.0,项目已有候选，偏压及热验证待做
+C205,1uF / 6.3V,CL03A105MQ3CSNH,DATUM07:C_0201_PHY,B.Cu,87.6,56.18,180.0,项目已有候选，偏压及热验证待做
+C206,2.2uF / 6.3V,,DATUM07:C_0201_PHY,B.Cu,87.2,57.2,180.0,规格占位，确切料号和封装高度待审
+C207,2.2uF / 6.3V,,DATUM07:C_0201_PHY,B.Cu,87.6,55.18,180.0,规格占位，确切料号和封装高度待审
+C208,2.2uF / 6.3V,,DATUM07:C_0201_PHY,B.Cu,87.6,58.24,180.0,规格占位，确切料号和封装高度待审
+R200,100R,,Resistor_SMD:R_0402_1005Metric,B.Cu,99.05,61.58,180.0,规格占位，确切料号和封装高度待审
+R201,0R / LOAD,,Resistor_SMD:R_0402_1005Metric,B.Cu,105.75,50.3,-90.0,规格占位，确切料号和封装高度待审

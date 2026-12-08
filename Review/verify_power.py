@@ -11,7 +11,7 @@ for n in netlist.findall('./nets/net'):
  for p in n.findall('node'):
   r,i=p.get('ref'),p.get('pin')
   fp=b.FindFootprintByReference(r);pads=[q for q in fp.Pads() if q.GetNumber()==i]
-  assert pads and all(q.GetNetname()==n.get('name') for q in pads),(r,i)
+  assert pads and all(q.GetNetname().replace('{slash}','/')==n.get('name') for q in pads),(r,i)
   pin[r+'.'+i]=n.get('name').lstrip('/')
 expected={
 'HOST_3V3_S0':'U8.1 U8.2 U9.6 U10.5 R33.2 C32.1 C35.1 C36.1',
