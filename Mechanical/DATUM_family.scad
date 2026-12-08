@@ -35,8 +35,8 @@ module yz_extrude(x,len,profile){
     translate([x,0,0])multmatrix([[0,0,1,0],[1,0,0,0],[0,1,0,0],[0,0,0,1]])
         linear_extrude(height=len)polygon(points=profile);
 }
-module swept_elbow_clearance(i){
-    points=moving_elbow(lanes[i]);radius=lanes[i][3]+0.64;
+module swept_elbow_clearance(i,extra=0.64){
+    points=moving_elbow(lanes[i]);radius=lanes[i][3]+extra;
     // Conservative solid of revolution around the actual pivot for the covered region.
     translate([0,PIVOT_Y,PIVOT_Z])rotate([0,90,0])rotate_extrude($fn=64)
         intersection(){
@@ -53,11 +53,11 @@ module fascia_outer(){
         translate([66,PIVOT_Y-4,PIVOT_Z+0.09])cube([W-132,8,4]);
     }
 }
-module family_fascia(){
+module family_fascia(clearance=0.64){
     difference(){
         union(){
             for(l=lanes)guard(l,true);
-            difference(){fascia_outer();for(i=[0:1])swept_elbow_clearance(i);}
+            difference(){fascia_outer();for(i=[0:1])swept_elbow_clearance(i,clearance);}
             // Forward tie keeps the two access slots part of one removable cover.
             rect(67,PIVOT_Y-10,PIVOT_Z-0.77,W-134,1.45,.59,.6);
         }

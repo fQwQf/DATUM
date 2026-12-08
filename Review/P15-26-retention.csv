@@ -1,0 +1,15 @@
+lane,motion,delta,mechanical_stop_overlap_mm3
+0,axial displacement mm,-0.65,3.210069215650381
+0,axial displacement mm,0.65,3.2101634122446105
+0,roll deg,-20,2.957680194285473
+0,roll deg,20,2.8152008926738716
+0,display termination Y mm,-0.75,2.1173177362179505
+0,display termination Y mm,0.75,2.1240077582833132
+0,display termination Z mm,-0.5,1.2532048033613457
+1,axial displacement mm,-0.65,4.063883903961053
+1,axial displacement mm,0.65,4.06400315497942
+1,roll deg,-20,2.9576801942854862
+1,roll deg,20,2.8152008926738405
+1,display termination Y mm,-0.75,2.267234290761868
+1,display termination Y mm,0.75,2.275034127979227
+1,display termination Z mm,-0.5,1.2532068617435348
