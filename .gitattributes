@@ -1,0 +1,7 @@
+# Keep exact file bytes for the engineering handoff checksums on every platform.
+* -text
+*.FCStd binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.pdf binary
