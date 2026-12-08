@@ -1,0 +1,2 @@
+PCBA: 165 inherited + 2 verified capacitor bodies = 167 solids.
+105 degree assembly: 403 inherited + 2 = 405 solids. Compared absolute bounds and volume for each solid to 4 decimal places in mm and mm3. Both capacitor bodies passed OCCT geometry validation.

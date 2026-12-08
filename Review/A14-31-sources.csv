@@ -1,0 +1,4 @@
+document,scope,url,SHA256
+Rockchip RK806,"pp.16,18,24,29, communication and LDO sections; VCCA, VCCIO and PLDO6",https://www.rockchip.fr/RK806%20datasheet%20V1.0.pdf,5dad10bea53275210672bd1774d83489f16768f6d38853acd5d6685161ff9081
+FriendlyELEC CM3588 Plus 2404,"p.3 rail and retention, p.16 C2256/C2260",https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000
+KEMET C0603C105K8RACTU,"dimensions, ratings and typical DC-bias graph",https://search.kemet.com/component-documentation/download/specsheet/C0603C105K8RACTU,ef4a87cdaa88aa125f34906c91b7aa7db6214f6c42d8a690ff3888d9962ef8a9

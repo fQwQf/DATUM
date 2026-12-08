@@ -1,4 +1,4 @@
-ERC report (2026-12-08T13:01:17+0800, Encoding UTF8)
+ERC report (2026-12-08T13:23:10+0800, Encoding UTF8)
 
 ***** Sheet /
 [missing_power_pin]: Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.
@@ -42,9 +42,6 @@ ERC report (2026-12-08T13:01:17+0800, Encoding UTF8)
     @(849.63 mm, 391.16 mm): Symbol U1 Pin G24 [P0_AVDD0V75, Power input, Line]
 
 ***** Sheet /Memory power/
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(50.80 mm, 76.20 mm): Symbol U20 Pin 44 [VCC5, Power input, Line]
 [missing_input_pin]: Symbol U20 has input pins in units [ Unit C ] that are not placed.
     ; warning
     @(68.58 mm, 76.20 mm): Symbol U20 [Rockchip_RK806_1]
@@ -102,8 +99,8 @@ ERC report (2026-12-08T13:01:17+0800, Encoding UTF8)
 [pin_not_connected]: Pin not connected
     ; error
     @(337.82 mm, 180.34 mm): Symbol U20 Pin 19 [INT, Open collector, Line]
-[pin_not_connected]: Pin not connected
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(337.82 mm, 182.88 mm): Symbol U20 Pin 20 [VCCIO, Power output, Line]
+    @(337.82 mm, 190.50 mm): Symbol U20 Pin 21 [VCCA, Power input, Line]
 
- ** ERC messages: 34  Errors 31  Warnings 3
+ ** ERC messages: 33  Errors 30  Warnings 3
