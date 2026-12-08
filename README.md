@@ -2,7 +2,7 @@
 
 两款现代工具型、可维修、开源架构笔记本的 CAD、PCB、文档与试制资料。当前架构已由 `v33` 升级至 **`v44`（外观与平台定型基线）**。接手开发前请先阅读 [项目交接与待办](项目交接.md) 及 [v44 架构与外观定型决定](docs/v44-架构与外观定型决定.md)。
 
-**A14 现货电池开发**　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb)
+**A14 现货电池开发**　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [71.61 Wh 包前移试排与截面](docs/engineering/a14-lemur-fit.md)
 
 **内部开发记录**　[两款内部布局与历史量产预算](docs/engineering/internal-development.md) · [5,000 台历史成本情景](docs/engineering/cost-model.xlsx)
 
