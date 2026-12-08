@@ -1,40 +1,36 @@
 # DATUM A14 / P15
 
-两款可维修笔记本的 CAD、PCB 和试制资料。硬件设计暂停在 `v33`，两款整机均处于开发阶段。接手前请先查看[已验证范围与待办](项目交接.md)。
+两款现代工具型、可维修、开源架构笔记本的 CAD、PCB、文档与试制资料。当前架构已由 `v33` 升级至 **`v44`（外观与平台定型基线）**。接手开发前请先阅读 [项目交接与待办](项目交接.md) 及 [v44 架构与外观定型决定](docs/v44-架构与外观定型决定.md)。
 
-| | A14 · 14 英寸轻薄版 | P15 · 15.6 英寸全能版 |
+| | A14 · 14 英寸超薄无风扇版 | P15 · 15.6 英寸全能工作站版 |
 |---|---|---|
-| 整机外观 | [![A14 开盖外观](A14/images/overall.png)](A14/images/overall.png) | [![P15 开盖外观](P15/images/overall.png)](P15/images/overall.png) |
-| 整机渲染图版本 | 第 25 版 | 第 27 版 |
-| 编辑结构 | [OpenSCAD 总装](A14/cad/assembly.scad) | [OpenSCAD 总装](P15/cad/assembly.scad) |
-| 查看装配 | [105° STEP](https://github.com/fQwQf/DATUM/releases/download/cad-105-v33/DATUM-A14-assembly-105deg.step) · [主板 STEP](A14/cad/mainboard.step) | [105° STEP](https://github.com/fQwQf/DATUM/releases/download/cad-105-v33/DATUM-P15-assembly-105deg.step) · [屏盖分解图](P15/images/P15-27-panel-stack.png) |
-| 编辑电路 | [RK3588 参考主板](A14/pcb/DATUM-A14-RK3588.kicad_pro)，目标 RK3572 | [此芯 P1 参考屏口](P15/pcb/display/P15-CD8180-Display.kicad_pro)，目标 RK3688 |
-| 工程进度 | [内存逐球连接清单](A14/verification/A14-33-memory-connections.csv) · [主板 DRC](A14/verification/A14-DRC.txt) | [屏口开发说明](P15/pcb/display/屏口开发说明.md) · [开合检查](P15/verification/P15-27-hinge-sweep.csv) |
+| **定位与场景** | 极致静音便携终端（日常编码 / SSH / 现代浏览器） | 离桌主力开发机（本地编译 / 容器 / 虚拟机） |
+| **锁定 SoC 平台** | **RK3588**（4×A76 + 4×A55，最高 32GB，6–8W 软限功） | **此芯 P1 / CD8180**（8×A720 + 4×A520，最高 64GB，标准 UEFI） |
+| **散热方案** | **纯无风扇**（1.0 mm 均热板直连全金属机身） | **28W 低噪主动风冷**（轻载停转，满载低沉静音） |
+| **三围与形态** | `308 × 218 mm`，微楔形（后 `11.8` → 前 `10.4 mm`，前缘视觉 `3.9 mm`） | `348 × 238 × 16.8 mm`（底座 `12.0` + 顶盖 `4.8 mm`） |
+| **外壳与锚点** | 曜石石墨 `#23262A` 一体全金属 · 内嵌下沉无缝转轴 · A 面位置 A 双线基准标 | 同家族曜石石墨一体金属 · 内嵌无缝转轴 · `320 mm` 扩展右侧工程导航键列 |
+| **存储与电池** | 单 M.2 2280 + **72 Wh** 标准矩形无胶水卡扣电池（XY 利用率 80.3%） | LPCAMM2 + 双 M.2 2280 + **94 Wh** 电池（XY 利用率 86.0%） |
+| **射频天线** | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线与双托座） | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线） |
+| **v44 结构源** | [A14 v44 OpenSCAD](A14/cad/DATUM_A14_v44_Fanless.scad) · [v33 归档总装](A14/cad/assembly.scad) | [P15 v44 OpenSCAD](P15/cad/DATUM_P15_v44_CD8180.scad) · [v33 归档总装](P15/cad/assembly.scad) |
+| **v44 电路源** | [A14 v44 主板定位](A14/pcb/DATUM_A14_v44_RK3588_Fanless.kicad_pcb) · [v33 RK3588 主工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [P15 v44 主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [CD8180 屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) |
 
-## 下载或重新生成 105° 整机 STEP
+## 外观与内部布局预览（v44）
 
-[冻结快照 Release](https://github.com/fQwQf/DATUM/releases/tag/cad-105-v33) 附有两款整机的 STEP 和 `SHA256SUMS.txt`。A14 对应机械第 31 版，P15 对应机械第 27 版。下载两份 STEP 和校验表后，在下载目录运行 `sha256sum --check SHA256SUMS.txt` 即可核对原始附件。
+- **定稿外观渲染（A14 & P15）**：[docs/images/DATUM_v43_Final_Exterior_CAD.png](docs/images/DATUM_v43_Final_Exterior_CAD.png)
+- **内部空间最大化与微楔形对比蓝图**：[docs/images/DATUM_v44_Final_Fanless_A14_P15_Blueprint.png](docs/images/DATUM_v44_Final_Fanless_A14_P15_Blueprint.png)
 
-**从源码导出。** 要重建本次冻结版，请在标签 `cad-105-v33` 对应的工程根目录执行以下命令。要导出后续修改，则在相应工作目录执行。以下示例适用于 Debian 13。使用 OpenSCAD 2021.01、FreeCAD 1.0（含可由 Python 导入的 `FreeCAD`、`Part`、`Import` 模块）、NumPy 和 manifold3d。铭牌文字使用 DejaVu Sans。
+## 工程文档与历史追溯
 
-```sh
-sudo apt install openscad freecad-python3 python3-numpy python3-venv fonts-dejavu-core
-/usr/bin/python3 -m venv --system-site-packages build/step-env
-build/step-env/bin/python -m pip install manifold3d==3.5.5
-build/step-env/bin/python tools/step/export_assembly.py A14
-build/step-env/bin/python tools/step/export_assembly.py P15
-```
+- **最新架构与外观定型**：[docs/v44-架构与外观定型决定.md](docs/v44-架构与外观定型决定.md)
+- **项目交接与下一步清单**：[项目交接.md](项目交接.md)
+- **v33 阶段电气记录**：[docs/重大设计决定.md](docs/重大设计决定.md)
+- **历史版本与旧版复现**：[docs/历史版本.md](docs/历史版本.md)
+- **单项试制资料**：[prototypes/README.md](prototypes/README.md)
 
-结果为 `build/step/DATUM-A14-assembly-105deg.step` 和 `build/step/DATUM-P15-assembly-105deg.step`。每次可单独导出一款。FreeCAD 安装在其他位置时，可用 `FREECAD_LIB` 指向该 Python 解释器可加载的 FreeCAD 模块目录。
+两款机型共用 [shared/cad/DATUM_v44_common.scad](shared/cad/DATUM_v44_common.scad) 参数库；`v33` 历史参考主板（`A14/pcb/DATUM-A14-RK3588.kicad_pro`）与 `v27` P15 屏口工程（`P15/pcb/display/P15-CD8180-Display.kicad_pro`）继续保留作为电气细化起点。
 
-[导出脚本](tools/step/export_assembly.py) 按机型清单从 `cad/assembly.scad` 逐组生成几何，读取工程内的托座 STEP，以及 A14 的板级几何与元件网格，再按铰链基准组装。新增或替换零件组时同步更新 [A14 清单](A14/cad/step-parts.json) 或 [P15 清单](P15/cad/step-parts.json)。导出结束后，脚本重新读取 STEP，检查实体数量、有效性和总体积。Release 校验表用于下载文件；重新导出的 STEP 可能因时间戳和实体编号不同而具有不同的文件哈希。
+## 快照与试制件
 
-## 试制与资料
+v44 两份 PCB 用于板框与器件定位，详细电气设计从上表的 KiCad 工程继续。外观图沿用 v43，内部布局蓝图为 v44。两款机型目录中的 `images/overall.png` 分别保留 A14 第 25 版和 P15 第 27 版渲染。
 
-- **做首件**　[电源验证板、转轴托座、屏模组量规与试制说明](prototypes/README.md)
-- **查设计依据**　[原始规格书](docs/spec/DATUMA14P15DesignSpecification.pdf) · [最近一次重大设计决定](docs/重大设计决定.md)
-- **查旧版**　[版本索引、冻结文件清单和旧版复现方法](docs/历史版本.md)
-
-两款机型的参数源共用 [CAD 模块](shared/cad)。克隆整个仓库后，请保留 KiCad 工程随附的封装、符号、3D 模型，以及 OpenSCAD 引用的网格文件。
-
-从 P15 屏口工程导出主板 STEP 时，请安装 KiCad 9 标准 3D 元件库；阻容和 HPD 缓冲器通过 `KICAD9_3DMODEL_DIR` 引用。
+目前可下载的 105° 整机 STEP 对应 v33 冻结基线。[下载两款快照与校验表](https://github.com/fQwQf/DATUM/releases/tag/cad-105-v33) · [重新生成方法](https://github.com/fQwQf/DATUM/blob/cad-105-v33/README.md#下载或重新生成-105-整机-step) · [停用试制件与 RF 托座归档](archive/v33/README.md)
