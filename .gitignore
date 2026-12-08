@@ -15,3 +15,4 @@ __pycache__/
 # Local STEP exporter and assembly output
 /build/step-env/
 /build/step/
+/build/evt/

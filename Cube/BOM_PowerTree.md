@@ -9,7 +9,7 @@
 | `+3V3_NVME` | 高效同步降压（TPS548B28 或同级 15 A Buck） | 3.3 V / 15 A | 4× M.2 2280 NVMe 独立缓启供电（每槽限流 3.5 A） |
 | `+5V_SATA` | 双路同步降压（TPS54620 / MP2315 级联 + 电子保险丝） | 5.0 V / 8 A | 2× 2.5" SATA3 硬盘（含 15 mm 机械盘启动峰值电流 + 2× USB-A） |
 | `+3V3_AON` | 独立低静态电流 LDO/Buck（常电轨） | 3.3 V / 2 A | **开源 BMC/KVM 子系统**、PHY 唤醒、电源键逻辑（主系统关机仍在线） |
-| `+12V_FAN` | 升/降压静音 PWM 调速驱动 | 12 V / 0.5 A | 底部 120×120×15 mm 4-pin PWM 静音风扇（轻载 0 RPM 停转） |
+| `+12V_FAN` | 升/降压静音 PWM 调速驱动 | 12 V / 0.5 A | 顶盖 120×120×15 mm 4-pin PWM 静音风扇（轻载 0 RPM 停转） |
 
 ## 2. 高速总线分配校验（CD8180）
 - **PCIe Gen4 x8 上行 → PCIe Gen4 Switch（如 ASMedia ASM2812X / Broadcom PEX88024）**：扇出 **4× M.2 2280 NVMe（每槽 Gen4 x4 / x2 动态分配）**

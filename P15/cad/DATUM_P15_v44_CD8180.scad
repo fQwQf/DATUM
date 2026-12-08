@@ -1,5 +1,5 @@
 // DATUM P15 v44 Final — Cixin P1 (CD8180, 28W TDP) Quiet Active Cooling (348 x 238 x 16.8 mm)
-// 94 Wh maximized battery (294 x 88 x 6.2 mm) + 320 mm extended engineering keyboard + LPCAMM2 + Dual M.2 2280
+// 88.92 Wh retail trial envelope (94 Wh target) + 320 mm extended engineering keyboard + LPCAMM2 + Dual M.2 2280
 include <../../shared/cad/DATUM_v44_common.scad>
 use <internal-fit.scad>
 W = 348.0; D = 238.0; H_BASE = 12.0; H_LID = 4.8;

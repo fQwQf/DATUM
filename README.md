@@ -3,12 +3,14 @@
 > **设计哲学**：继承经典工程工具机的实用主义、可维修性与用户完全控制权（Linux / 标准 UEFI 透明、模块化易拆、长生命周期），摒弃一切怀旧噱头与溢价装饰。
 > **品牌状态**：当前暂定名 **Para**（正式商业商标命名待后续审定）。
 
+**当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [单件采购表](docs/engineering/pilot-bom.csv)
+
 ## 四机型产品矩阵
 
 | 机型 | 代号 / 目录 | 核心平台 | 形态与关键特征 |
 | :--- | :--- | :--- | :--- |
 | **Para Book Lite** | `A14/` | Rockchip RK3588（无风扇 6–8 W） | 14.0" 3:2 微楔形纯静音本，32 GB LPDDR5，72 Wh 矩形快拆电池目标 |
-| **Para Book** | `P15/` | 此芯 P1 / CD8180（28 W + UEFI） | 15.6" 16:10 全能开发本，LPCAMM2 64 GB，双 M.2，320 mm 工程键盘，94 Wh |
+| **Para Book** | `P15/` | 此芯 P1 / CD8180（28 W + UEFI） | 15.6" 16:10 全能开发本，LPCAMM2 64 GB，双 M.2，320 mm 工程键盘，88.92 Wh 试装／94 Wh 目标 |
 | **Para Cube** | `Cube/` | 此芯 P1 / CD8180（28 W + UEFI） | `156×156×68 mm` 磁吸免工具 4× NVMe + 双 2.5" SATA3 混合 NAS + 开源 BMC/KVM |
 | **Para Box** | `Box/` | Rockchip RK3572（1 W 典型 / 3.5 W 峰值） | `118×82×18 mm` 纯平无鳍口袋工程盒，2.5 kV 隔离总线 + 15 Wh UPS（目标 0 ms、7–12 h） |
 
@@ -21,13 +23,13 @@
 | Cube v1.1 | [机壳](Cube/cad/Para_Cube_v1.1.scad) | [CD8180 主板定位](Cube/pcb/Para_Cube_v1.1_CD8180_Mainboard.kicad_pcb) | [CAD 图](docs/images/Para_Cube_Box_v1.2_CAD_Render.png) · [BOM 与电源树](Cube/BOM_PowerTree.md) |
 | Box v1.2 | [机壳](Box/cad/Para_Box_v1.2_RK3572.scad) | [RK3572 主板定位](Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) | [PCB 蓝图](docs/images/Para_Cube_Box_v1.2_PCB_Blueprint.png) · [BOM 与电源树](Box/BOM_PowerTree.md) |
 
-Cube 和 Box 随包提供了外壳 CAD 与器件定位板，电气连接、样机性能和单件采购成本仍待验证。架构文档的 BOM 采用 1,000 台目标口径。[v45 家族架构](docs/v45-Para四机型家族架构与BOM电源树.md) · [Cube / Box 规格书 PDF](docs/Para_Cube_Box_v1.2_Design_Specification.pdf) · [项目交接与核验](项目交接.md)
+v45 原包提供了 Cube 和 Box 的外壳及定位板。架构文档的 BOM 采用 1,000 台目标口径，本轮首件价格和实际装配限制见上方试制入口。[v45 家族架构](docs/v45-Para四机型家族架构与BOM电源树.md) · [Cube / Box 规格书 PDF](docs/Para_Cube_Box_v1.2_Design_Specification.pdf) · [项目交接与核验](项目交接.md)
 
 ## 两款笔记本的开发基线
 
 **A14 现货电池开发**　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [71.61 Wh 包前移试排与截面](docs/engineering/a14-lemur-fit.md)
 
-**内部开发记录**　[两款内部布局与历史量产预算](docs/engineering/internal-development.md) · [5,000 台历史成本情景](docs/engineering/cost-model.xlsx)
+**v44 内部开发记录**　[两款内部布局与历史量产预算](docs/engineering/internal-development.md) · [5,000 台历史成本情景](docs/engineering/cost-model.xlsx)
 
 | | A14 · 14 英寸超薄无风扇版 | P15 · 15.6 英寸全能工作站版 |
 |---|---|---|
@@ -36,7 +38,7 @@ Cube 和 Box 随包提供了外壳 CAD 与器件定位板，电气连接、样�
 | **散热方案** | **纯无风扇**（1.0 mm 均热板直连全金属机身） | **28W 低噪主动风冷**（轻载停转，满载低沉静音） |
 | **三围与形态** | `308 × 218 mm`，微楔形（后 `11.8` → 前 `10.4 mm`，前缘视觉 `3.9 mm`） | `348 × 238 × 16.8 mm`（底座 `12.0` + 顶盖 `4.8 mm`） |
 | **外壳与锚点** | 曜石石墨 `#23262A` 一体全金属 · 内嵌下沉无缝转轴 · A 面位置 A 双线基准标 | 同家族曜石石墨一体金属 · 内嵌无缝转轴 · `320 mm` 扩展右侧工程导航键列 |
-| **存储与电池** | 单 M.2 2280 · [现货试装 44.66 / 55.44 Wh](docs/engineering/a14-stock-retail.md) · 搜索目标 72 Wh | LPCAMM2 + 双 M.2 2280 + **94 Wh** 电池（v44 架构目标 86.0%） |
+| **存储与电池** | 单 M.2 2280 · [现货试装 44.66 / 55.44 Wh](docs/engineering/a14-stock-retail.md) · 搜索目标 72 Wh | LPCAMM2 + 双 M.2 2280 + **88.92 Wh** 成品包试装，94 Wh 为架构目标 |
 | **射频天线** | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线与双托座） | 集成于内嵌转轴塑胶槽（取消屏顶长同轴线） |
 | **v44 结构源** | [现货开发总装](A14/cad/A14-stock-retail.scad) · [v44 原板 / X12 对照](A14/cad/DATUM_A14_v44_Fanless.scad) · [v33 归档总装](A14/cad/assembly.scad) | [P15 v44 OpenSCAD](P15/cad/DATUM_P15_v44_CD8180.scad) · [v33 归档总装](P15/cad/assembly.scad) |
 | **v44 电路源** | [现货试装短板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [v44 原板定位](A14/pcb/DATUM_A14_v44_RK3588_Fanless.kicad_pcb) · [v33 RK3588 主工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [P15 v44 主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [CD8180 屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) |

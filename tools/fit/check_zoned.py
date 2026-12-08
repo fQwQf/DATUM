@@ -7,6 +7,7 @@ import manifold3d as mf
 import numpy as np
 import pcbnew
 
+from board_mounts import with_mount_holes
 from check_internals import ROOT, TOL_MM3, render
 
 CAD = ROOT / "A14/cad"
@@ -31,9 +32,12 @@ def board_check(shape, ssd):
     def xy(p):
         return (30+pcbnew.ToMM(p.x), 202-pcbnew.ToMM(p.y))
     profile = mf.CrossSection([np.array([xy(p) for p in polys.Outline(0).CPoints()])], mf.FillRule.EvenOdd)
+    profile=with_mount_holes(pcb,profile,xy)
     assert (profile-shape.project()).area()+(shape.project()-profile).area() < .02
     rects = []
     for fp in pcb.GetFootprints():
+        if fp.GetFPID().GetLibNickname()=="MountingHole":
+            continue
         rect, = list(fp.GraphicalItems())
         box = rect.GetBoundingBox()
         x,y = xy(box.GetOrigin())

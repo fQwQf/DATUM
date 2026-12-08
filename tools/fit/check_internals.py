@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BASE = "796cf7bb2d0dcf85a85056e73e80f662bd8ae9e4"
 PARTS = {
     "A14": "pack guides backer board ssd wifi soc tim spreader contacts speakers".split(),
-    "P15": "pack board ssds ram wifi blowers fins soc tim cooler speakers".split(),
+    "P15": "pack guides board ssds ram wifi blowers fins soc tim cooler speakers".split(),
 }
 # Thin coincident contact faces rendered to float32 STL can differ by a few microns.
 TOL_MM3 = 0.02
@@ -85,6 +85,18 @@ def check(work, model):
         if remaining < 0.50:
             raise ValueError(f"A14 residual battery clearance {remaining:.3f} mm")
         print(f"A14 pack clearance to backer: nominal {nominal:.3f} mm, screened {remaining:.3f} mm")
+    if model == "P15":
+        probe.write_text(f'use <{entry.with_name("internal-fit.scad")}>\np15_internal_fit("pack_gauge");\n')
+        gauge = render(work, probe)
+        footprint = gauge.project().offset(.10)
+        pack_top = gauge.bounding_box()[5]
+        column = footprint.extrude(14).translate([0,0,1.41])
+        obstacles = [*shells, wires, *(body for name, body in shapes.items() if name != "pack")]
+        ceilings = [(column ^ body).bounding_box()[2] for body in obstacles if not (column ^ body).is_empty()]
+        free = min(ceilings) - pack_top
+        assert free >= .50, free
+        print(f"P15 screened pack clearance {free:.3f} mm; space for additional deck hardware "
+              f"with 0.50 mm running clearance {free-.50:.3f} mm")
     cooler = shapes.get("spreader", shapes.get("cooler"))
     for name in ("ssd", "ssds", "wifi", "ram"):
         if name in shapes and (shapes[name].project() ^ cooler.project()).area() > 0.01:
@@ -103,6 +115,7 @@ def check(work, model):
 
 def check_board(shape):
     import pcbnew
+    from board_mounts import with_mount_holes
     board = pcbnew.LoadBoard(str(next((ROOT/"P15/pcb").glob("*v44*.kicad_pcb"))))
     outline = pcbnew.SHAPE_POLY_SET()
     if not board.GetBoardPolygonOutlines(outline) or outline.OutlineCount() != 1:
@@ -110,11 +123,14 @@ def check_board(shape):
     edge = outline.Outline(0)
     points = [[37+pcbnew.ToMM(p.x), 222-pcbnew.ToMM(p.y)] for p in edge.CPoints()]
     profile = mf.CrossSection([np.array(points)], mf.FillRule.EvenOdd)
+    profile=with_mount_holes(board,profile,lambda p:(37+pcbnew.ToMM(p.x),222-pcbnew.ToMM(p.y)))
     delta = (profile-shape.project()).area() + (shape.project()-profile).area()
     if delta > 0.02:
         raise ValueError(f"PCB/SCAD profile difference {delta} mm²")
     footprints = []
     for footprint in board.GetFootprints():
+        if footprint.GetFPID().GetLibNickname()=="MountingHole":
+            continue
         rect, = list(footprint.GraphicalItems())
         box = rect.GetBoundingBox()
         x,y = pcbnew.ToMM(box.GetLeft()),pcbnew.ToMM(box.GetBottom())

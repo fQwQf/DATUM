@@ -1,0 +1,17 @@
+适用机型,用途,SKU,规格或店铺选项,货币,每件或每包价格,零售快照状态,证据网址,工程条件
+A14,原楔形试装,CS-MCR176SL,Default Title,USD,57.99,可加入购物车,https://batteryclerk.com/products/microsoft-surface-1769-surface-1782-surface-2-lqn-replacement-battery,44.66 Wh；7.57 V；零售新包，非 A14 电气配套证明
+A14,前移试验,CS-THM240HB.2,71.61 Wh,USD,61.39,前次核价；局部尺寸待测,https://batteryclerk.com/products/system76-system-76-lemur-pro-10-system-76-lemur-pro-9-laptop-and-notebook-replacement-battery,保留原键盘
+A14,平底后备,CS-AUX360NB,55.44 Wh,USD,57.99,前次核价；未切换,https://batteryclerk.com/products/asus-q324ua-ux360ua-ux360ua-1a-ux360ua-1b-ux360ua-replacement-battery,试装包
+A14,软件台架候选,RM120-D8E64R26,8GB / 64GB,USD,249.99,可加入购物车,https://shop.allnetchina.cn/products/radxa-cm5-1,RK3588S/S2，8+64 GB，接口不同于目标 RK3588；需载板，不计入装机
+P15,默认试装,CS-MSZ160NB,Default Title,USD,82.99,可加入购物车,https://batteryclerk.com/products/msi-creator-z16-a11ue-019es-creator-z16-a11ue-020xes-creator-z16-a11ue-021pt-creator-z16-a11ue-024ru-creator-z-laptop-and-notebook-replacement-battery,88.92 Wh；BTY-M54 替换；支耳、锁扣及充电通信待实测
+P15,薄包后备,CS-LVK210NB.1,Default Title,USD,85.49,可加入购物车,https://batteryclerk.com/products/lenovo-21kr000ajp-21kr000bjp-21kr000cjp-21kr000djp-21kr000ejp-21kr000fjp-21kr000gjp-21kr000hjp-21kr000jjp-21kr-laptop-and-notebook-replacement-battery,73.32 Wh；15.6 V；需重新试排、核对充电策略
+P15/Cube,共享台架候选,RS602-D32H1M0W0,32GB,USD,549.00,当前不可订,https://shop.allnetchina.cn/products/radxa-orion-o6n,Orion O6N 32 GB；缺货
+P15/Cube,共享台架候选,RS602-D32H1M0W0X7,32GB / 5000-5500 MT/s,USD,649.00,当前不可订,https://arace.tech/products/radxa-orion-o6n,Orion O6N 32 GB；缺货
+Cube,试装,ACFAN00187A,120 × 120 × 15 mm,EUR,9.99,厂家含税建议零售价；库存数量未核,https://www.arctic.de/en/P12-Slim-PWM-PST/ACFAN00187A,12 V / 0.12 A；400 mm 线，PST 支线须收纳
+Cube,SATA 台架,RA029,Default Title,USD,23.99,可加入购物车,https://shop.allnetchina.cn/products/radxa-m-2-to-hexa-sata-adapter,ASM1166；占一个 M Key，不能在装机成本中同时计作第五个可用端口
+Box,试装,CS-SMA207SL,Default Title,USD,22.69,可加入购物车,https://batteryclerk.com/products/samsung-galaxy-a20s-galaxy-a20s-2019-galaxy-a20s-2-replacement-battery,15.015 Wh；3.85 V，需实物确认充电终止电压、NTC 与保护限流
+Box,厚度淘汰,CS-FPE500SL,Default Title,USD,24.49,可加入购物车,https://batteryclerk.com/products/fairphone-fairphone-5-mobile-phone-replacement-battery,15.40 Wh；6.10 mm，超出板下空间
+Box,无线样件,WAV-23516,Default Title,GBP,24.50,可加入购物车,https://thepihut.com/products/ax210-wi-fi-6e-m-2-a-e-key-network-interface-card,22 × 30 × 2.4 mm；Wi-Fi 走 PCIe，蓝牙另需 USB；IPEX4
+四款,单面存储尺寸基准,SNV3S/1000G,NV3 1 TB 2280,,,厂家确认尺寸；零售价待核,https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd,22 × 80 × 2.3 mm；Cube 可裸机不配盘
+四款,共用试装耗材,PETG-002,Default Title,GBP,12.75,可加入购物车,https://thepihut.com/products/apple-red-petg-filament-1-75mm-1kg,1.75 mm 1 kg；颜色仅供样件
+四款,共用工装件,FIT0665,Default Title,GBP,11.80,可加入购物车,https://thepihut.com/products/m2-metal-mounting-kit,每盒标称60颗 M2 螺母；配套螺钉长度需验收

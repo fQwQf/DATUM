@@ -1,23 +1,131 @@
-// Para Cube v1.1 (Scheme A) — Tool-less 4-Bay All-Flash + Dual 2.5" SATA Hybrid NAS (156 x 156 x 68 mm)
-W = 156.0; D = 156.0; H = 68.0; R = 4.0; $fn = 36;
-module rounded_rect(w, d, h, r){ hull(){ translate([r,r,0]) cylinder(r=r,h=h); translate([w-r,r,0]) cylinder(r=r,h=h); translate([r,d-r,0]) cylinder(r=r,h=h); translate([w-r,d-r,0]) cylinder(r=r,h=h); } }
-color([0.08,0.09,0.10]) translate([4,4,0]) rounded_rect(W-8, D-8, 6.0, 2.5);
-color([0.18,0.20,0.22]) difference(){
-    union(){
-        hull(){ translate([4,4,6.0]) rounded_rect(W-8, D-8, 0.01, 2.5); translate([0,0,11.0]) rounded_rect(W, D, 0.01, R); }
-        translate([0,0,11.0]) rounded_rect(W, D, H - 18.5, R);
-    }
-    translate([2.2, 2.2, 6.5]) rounded_rect(W-4.4, D-4.4, H-15.0, 2.5);
-    translate([16, -1, 46]) cube([10, 5, 3.5]);
-    translate([8,  -1, 14.5]) cube([68, 105, 17.0]);
-    translate([80, -1, 14.5]) cube([68, 105, 17.0]);
-    translate([14, D-4, 39]) cube([128, 6, 15]);
+// Y=0 at the drawer openings. Bench-fit geometry in mm.
+use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/board-mounts.scad>
+PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails]
+$fn=36;
+centres=[40.6,115.4];
+sled_width=72.15;
+module rails() {
+    for(cx=centres, side=[-1,1])
+        translate([cx+side*32-2,2.3,6.45]) cube([4,104,8.5]);
 }
-color([0.18,0.20,0.22]) difference(){
-    union(){
-        translate([0,0,H-4.0]) rounded_rect(W, D, 2.5, R);
-        hull(){ translate([0,0,H-1.5]) rounded_rect(W, D, 0.01, R); translate([1.5,1.5,H-0.01]) rounded_rect(W-3, D-3, 0.01, R-1.5); }
+module pcb_ledges() {
+    for(cx=[11,145],cy=[11,145]) difference(){
+        translate([cx<78 ? 1.8 : cx-3,cy-3,32.0]) cube([12.2,6,4.7]);
+        translate([cx,cy,32.75]) cylinder(d=1.60,h=4.1);
     }
-    translate([20.0, D - 26.0, H - 0.25]) cube([22.0, 2.8, 0.5]);
-    translate([20.0, D - 32.6, H - 0.25]) cube([13.6, 2.8, 0.5]);
 }
+module corners(){
+    for(x=[4.1,151.9],y=[4.1,151.9]) translate([x,y,0]) children();
+}
+module lid_seats(){
+    corners() difference(){
+        translate([0,0,55]) cylinder(d=7.4,h=9);
+        translate([0,0,61.9]) cylinder(d=5.15,h=2.2);
+    }
+}
+module shell(){
+    union(){
+        translate([4,4,0]) rounded_rect(148,148,6,2.5);
+        difference(){
+            union(){
+                hull(){ translate([4,4,6]) rounded_rect(148,148,.01,2.5);
+                        translate([0,0,11]) rounded_rect(156,156,.01,4); }
+                translate([0,0,11]) rounded_rect(156,156,49.5,4);
+            }
+            // Offset the inside along the bevel so the walls stay connected to the floor.
+            hull(){ translate([6,6,6.5]) rounded_rect(144,144,.01,1.6);
+                    translate([2.2,2.2,11]) rounded_rect(151.6,151.6,.01,2.5); }
+            translate([2.2,2.2,11]) rounded_rect(151.6,151.6,49.7,2.5);
+            translate([16,-1,46]) cube([10,5,3.5]);
+            for(cx=centres) translate([cx-36.4,-1,14.5]) cube([72.8,105,17]);
+            translate([14,152,39]) cube([128,6,15]);
+        }
+        rails(); pcb_ledges(); lid_seats();
+        // Hidden striker under the sill of the existing rear I/O aperture.
+        translate([132.8,152.75,53.9]) cube([8.4,2.05,1.20]);
+    }
+}
+module fan_points() {
+    for(x=[25.5,130.5],y=[15.5,120.5]) translate([x,y,0]) children();
+}
+module lid(){
+    difference(){
+        union(){
+            translate([0,0,64]) rounded_rect(156,156,2.5,4);
+            hull(){ translate([0,0,66.5]) rounded_rect(156,156,.01,4);
+                    translate([1.5,1.5,67.99]) rounded_rect(153,153,.01,2.5); }
+            fan_points() translate([0,0,62]) cylinder(d=8,h=2.1);
+        }
+        translate([20,130,67.75]) cube([22,2.8,.5]);
+        translate([20,123.4,67.75]) cube([13.6,2.8,.5]);
+        corners() translate([0,0,63.95]) cylinder(d=5.15,h=2.15);
+        for(x=[132.5,140.5]) translate([x,146.5,63.9]) cylinder(d=1.6,h=3.3);
+        fan_points() translate([0,0,61.9]) cylinder(d=3.3,h=4.6);
+    }
+}
+module fan(){
+    difference(){
+        translate([18,8,47]) rounded_rect(120,120,15,3);
+        fan_points() translate([0,0,46.9]) cylinder(d=4.3,h=15.2);
+    }
+}
+// Plugged header keepouts, including the removable housings. Cable bend checked separately on sample.
+module headers(){
+    translate([108,137.5,38.3]) cube([16.5,9,18]);
+    translate([108,128.7,38.3]) cube([15.5,6.7,14]);
+}
+module board(){
+    difference(){ translate([7,7,36.7]) cube([142,142,1.6]); board_drills("Cube"); }
+}
+module sled(){
+    // Open rear centre for SATA power and data. Both sleds are interchangeable.
+    difference(){
+        cube([sled_width,103.4,6]);
+        translate([.9,1.65,.9]) cube([70.35,101,6]);
+        translate([5,101,.9]) cube([sled_width-10,4,6]);
+        translate([9,9,-.1]) cube([sled_width-18,85,1.2]);
+    }
+}
+module drawers() {
+    for(cx=centres) translate([cx-sled_width/2,.20,14.95]) sled();
+}
+module drives() {
+    for(cx=centres) translate([cx-69.85/2,2.15,15.85]) cube([69.85,100.35,15]);
+}
+if(PART=="shell" || PART=="assembly") color("#34383c") shell();
+if(PART=="lid" || PART=="assembly") color("#3e4246") lid();
+if(PART=="sled") sled();
+if(PART=="rails") rails();
+if(PART=="assembly") color("#747984") drawers();
+if(PART=="board" || PART=="assembly") color("#27755c") board();
+if(PART=="fan" || PART=="assembly") color("#585e64") fan();
+if(PART=="drives" || PART=="assembly") color("#9da5ad") drives();
+if(PART=="headers" || PART=="assembly") color("#acaa9f") headers();
+// Complete single-sided 2280 card bodies, on top of the PCB under the lift-off fan.
+if(PART=="ssds" || PART=="assembly") color("#48634b")
+    for(x=[15,41,67,93]) translate([x,9,40.1]) cube([22,80,2.3]);
+// Two unplugged-drive service corridors. Final plug offset depends on the actual drive.
+if(PART=="sata_space")
+    for(cx=centres) {
+        translate([cx-23,102.55,16.8]) cube([46,19.5,10]);
+        translate([cx-11,122.05,18]) cube([22,14,12]);
+        translate([cx-8,128,29.9]) cube([16,8,6.8]);
+    }
+
+// Separate replaceable strap under the lid, two M2 x 5 screws in blind holes.
+// Release by pressing the recessed end forward through the existing I/O aperture.
+module latch(released=false) {
+    travel = released ? .95 : 0;
+    difference() {
+        translate([130,143,62]) cube([14,9.1,2]);
+        for(x=[132.5,140.5]) translate([x,146.5,61.9]) cylinder(d=2.3,h=2.2);
+    }
+    translate([133,0,0]) rotate([90,0,90]) linear_extrude(8)
+        polygon([[150.90,62.5],[152.05,62.5],[152.05-travel,54.8],
+                 [152.05-travel,53.6],[153.30-travel,53.6],
+                 [153.30-travel,53.15],[152.05-travel,51.5],
+                 [152.05-travel,50.7],[150.90-travel,50.7]]);
+}
+if(PART=="latch" || PART=="assembly") color("#969a91") latch();
+if(PART=="latch_released") latch(true);

@@ -1,3 +1,4 @@
+use <../../shared/cad/board-mounts.scad>
 // Finished sealed pouch body sizes, not active-stack sizes. All coordinates in mm.
 use <internal-fit.scad>
 use <../../shared/cad/DATUM_v44_common.scad>
@@ -45,9 +46,12 @@ module a14_zoned(flat=false,part="all") {
         for(x=[4,284]) translate([x,5,1.1]) color([0.28,0.30,0.34]) rounded_rect(19,76,4.4,2);
     if (part=="all" || part=="backer") translate([0,0,flat ? 1.4 : 0]) a14_internal_fit("backer");
     if (part=="all" || part=="board")
-        color([0.08,0.27,0.18]) translate([30,138,1.95]) cube([248,64,0.8]);
+        color([0.08,0.27,0.18]) difference() {
+            translate([30,138,1.95]) cube([248,64,0.8]);
+            board_drills("A14");
+        }
     if (part=="all" || part=="ssd")
-        color([0.18,0.24,0.18]) translate([188,141,3.35]) cube([80,22,2.2]);
+        color([0.18,0.24,0.18]) translate([188,141,3.35]) cube([80,22,2.3]);
     if (part=="all" || part=="spreader")
         difference() { a14_internal_fit("spreader"); translate([187,140,4.3]) cube([83,25,1.6]); }
     for(name=["soc","tim","contacts","wifi"])

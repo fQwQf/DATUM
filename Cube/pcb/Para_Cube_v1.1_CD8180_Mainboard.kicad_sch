@@ -1,0 +1,234 @@
+(kicad_sch (version 20250114) (generator eeschema) (uuid a36993b2-9223-5b0a-94c6-512e7b7c4917)
+ (paper "A4")
+ (title_block (title "Cube | removable fan interface") (rev "EVT"))
+ (lib_symbols
+	(symbol "Connector_Generic:Conn_01x04"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 0 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x04_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+ )
+ (symbol (lib_id "Connector_Generic:Conn_01x04") (at 101.6 76.20 0) (unit 1) (in_bom yes) (on_board yes) (uuid 5971e3a5-c36a-55ed-bf57-01c5cca8b53a)
+  (property "Reference" "J101" (at 101.6 68.58 0) (effects (font (size 1.2 1.2)) ))
+  (property "Value" "47053-1000" (at 101.6 71.12 0) (effects (font (size 1.2 1.2)) ))
+  (property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical" (at 101.6 76.20 0) (effects (font (size 1.2 1.2)) (hide yes)))
+  (instances (project "Para_Cube_v1.1_CD8180_Mainboard" (path "/a36993b2-9223-5b0a-94c6-512e7b7c4917" (reference "J101") (unit 1)))))
+ (wire (pts (xy 76.20 73.66) (xy 96.52 73.66)) (stroke (width 0) (type default)) (uuid 835cb5e7-337f-5920-b193-cc4b8d3f52ab))
+ (global_label "GND" (shape passive) (at 76.20 73.66 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 0c2047dd-6d56-5900-b1d7-b97ac8af150f))
+ (wire (pts (xy 76.20 76.20) (xy 96.52 76.20)) (stroke (width 0) (type default)) (uuid fc6e6df6-bfa1-5dbb-83db-7e1c8e2195f4))
+ (global_label "+12V_FAN" (shape passive) (at 76.20 76.20 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 5bb5e19c-93e2-553a-8796-1ca6abb84592))
+ (wire (pts (xy 76.20 78.74) (xy 96.52 78.74)) (stroke (width 0) (type default)) (uuid aeaadb3d-d9c2-5ca7-9354-43bb48215cfc))
+ (global_label "FAN_TACH" (shape passive) (at 76.20 78.74 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 1c8d0db1-ade5-5d99-b434-1f6809460f2c))
+ (wire (pts (xy 76.20 81.28) (xy 96.52 81.28)) (stroke (width 0) (type default)) (uuid 3c426b15-5580-5439-b5f2-ae4f7e60860f))
+ (global_label "FAN_PWM" (shape passive) (at 76.20 81.28 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 4aaf4c43-8bc4-5ead-b9af-bc0ea0c11222))
+ (symbol (lib_id "Connector_Generic:Conn_01x04") (at 101.6 101.60 0) (unit 1) (in_bom yes) (on_board yes) (uuid 8588af65-d11f-5013-9a3e-e59960b44f3f)
+  (property "Reference" "J102" (at 101.6 93.98 0) (effects (font (size 1.2 1.2)) ))
+  (property "Value" "B4B-XH-A" (at 101.6 96.52 0) (effects (font (size 1.2 1.2)) ))
+  (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 101.6 101.60 0) (effects (font (size 1.2 1.2)) (hide yes)))
+  (instances (project "Para_Cube_v1.1_CD8180_Mainboard" (path "/a36993b2-9223-5b0a-94c6-512e7b7c4917" (reference "J102") (unit 1)))))
+ (wire (pts (xy 76.20 99.06) (xy 96.52 99.06)) (stroke (width 0) (type default)) (uuid f551543c-1386-5ea4-9a4b-be921046ac01))
+ (global_label "GND" (shape passive) (at 76.20 99.06 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid e966c0af-61c6-59f9-ba78-8cc6aafb063a))
+ (wire (pts (xy 76.20 101.60) (xy 96.52 101.60)) (stroke (width 0) (type default)) (uuid 2d41283f-256d-5337-974a-1075ad5e45b4))
+ (global_label "+12V_FAN" (shape passive) (at 76.20 101.60 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid ca1053ea-3078-5017-b868-a310cc485b66))
+ (wire (pts (xy 76.20 104.14) (xy 96.52 104.14)) (stroke (width 0) (type default)) (uuid 50748187-6222-505b-bdf5-c6595a1dd8d3))
+ (global_label "FAN_TACH" (shape passive) (at 76.20 104.14 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid bf13fd0e-d219-53f4-8a8a-a5454ca210ee))
+ (wire (pts (xy 76.20 106.68) (xy 96.52 106.68)) (stroke (width 0) (type default)) (uuid 02e9d57c-556d-5980-952f-77d62da1582a))
+ (global_label "FAN_PWM" (shape passive) (at 76.20 106.68 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 3d7c029d-81e4-5636-a6e4-3f634d0117b0))
+ (text "J102: regulated 12 V, tach input and open-drain PWM from the host. J101: 4-wire fan." (at 68.58 121.92 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid 8e79d38f-4f99-5076-958e-d98f8a9559c5))
+ (sheet_instances (path "/" (page "1")))
+)
