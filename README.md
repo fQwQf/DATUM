@@ -4,11 +4,12 @@
 
 | | A14 · 14 英寸轻薄版 | P15 · 15.6 英寸全能版 |
 |---|---|---|
-| 整机外观 | [![A14 开盖外观](A14/images/A14-25-overall.png)](A14/images/A14-25-overall.png) | [![P15 开盖外观](P15/images/P15-27-overall.png)](P15/images/P15-27-overall.png) |
+| 整机外观 | [![A14 开盖外观](A14/images/overall.png)](A14/images/overall.png) | [![P15 开盖外观](P15/images/overall.png)](P15/images/overall.png) |
+| 整机渲染图版本 | 第 25 版 | 第 27 版 |
 | 编辑结构 | [OpenSCAD 总装](A14/cad/assembly.scad) | [OpenSCAD 总装](P15/cad/assembly.scad) |
 | 查看装配 | [105° STEP](A14/cad/assembly-105deg.step) · [主板 STEP](A14/cad/mainboard.step) | [105° STEP](P15/cad/assembly-105deg.step) · [屏盖分解图](P15/images/P15-27-panel-stack.png) |
-| 编辑电路 | [RK3588 参考主板](A14/pcb/DATUM-A14-RK3588.kicad_pro)，目标 RK3572 | [此芯 P1 参考屏口](P15/display/P15-CD8180-Display.kicad_pro)，目标 RK3688 |
-| 工程进度 | [内存逐球连接清单](A14/verification/A14-33-memory-connections.csv) · [主板 DRC](A14/verification/A14-DRC.txt) | [屏口开发说明](P15/display/屏口开发说明.md) · [开合检查](P15/verification/P15-27-hinge-sweep.csv) |
+| 编辑电路 | [RK3588 参考主板](A14/pcb/DATUM-A14-RK3588.kicad_pro)，目标 RK3572 | [此芯 P1 参考屏口](P15/pcb/display/P15-CD8180-Display.kicad_pro)，目标 RK3688 |
+| 工程进度 | [内存逐球连接清单](A14/verification/A14-33-memory-connections.csv) · [主板 DRC](A14/verification/A14-DRC.txt) | [屏口开发说明](P15/pcb/display/屏口开发说明.md) · [开合检查](P15/verification/P15-27-hinge-sweep.csv) |
 
 ## 试制与资料
 

@@ -5,7 +5,7 @@ from collections import defaultdict
 from xml.etree import ElementTree as ET
 import pcbnew as k
 root=Path(__file__).resolve().parent.parent
-r=root/'verification';q=root/'display';p=next(q.glob('*.kicad_pcb'));b=k.LoadBoard(str(p))
+r=root/'verification';q=root/'pcb'/'display';p=next(q.glob('*.kicad_pcb'));b=k.LoadBoard(str(p))
 def cli(*args):subprocess.run(['kicad-cli',*map(str,args)],check=True,capture_output=True)
 def xy(v):return (round(v.x/1e6,6),round(v.y/1e6,6))
 fp={x.GetReference():x for x in b.GetFootprints()}

@@ -6,7 +6,7 @@ import pcbnew as k
 from scipy.spatial import ConvexHull
 import numpy as np
 r=Path(__file__).resolve().parent
-project=r.parent/'display';p=next(project.glob('*.kicad_pcb'));b=k.LoadBoard(str(p));f={v.GetReference():v for v in b.GetFootprints()};assert 'U1' not in f
+project=r.parent/'pcb'/'display';p=next(project.glob('*.kicad_pcb'));b=k.LoadBoard(str(p));f={v.GetReference():v for v in b.GetFootprints()};assert 'U1' not in f
 mm=lambda v:(v.x/1e6,v.y/1e6)
 spec=[(3,'TX3_N','B16'),(4,'TX3_P','A16'),(6,'TX2_N','B17'),(7,'TX2_P','A17'),(9,'TX1_N','B19'),(10,'TX1_P','A19'),(12,'TX0_N','B20'),(13,'TX0_P','A20'),(15,'AUX_P','J18'),(16,'AUX_N','K18')]
 def cli(*opts):subprocess.run(['kicad-cli',*map(str,opts)],capture_output=True,check=True)
