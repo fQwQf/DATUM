@@ -7,7 +7,7 @@ use <internal-fit.scad>
 W = 348.0; D = 238.0; H_BASE = 12.0; H_LID = 4.8;
 LID_OPEN_ANGLE = 105; SHOW_INTERNALS = true; $fn = 36;
 
-SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers]
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers,battery_interface]
 module p15_base(){
 color([0.18, 0.20, 0.22]) difference(){
     datum_v44_micro_wedge_base(W, D, H_BASE, H_BASE - 0.8, 4.2, 3.4, 3.5);
@@ -29,3 +29,6 @@ if (SERVICE_PART=="assembly" && SHOW_INTERNALS) p15_internal_fit();
 
 if(SERVICE_PART=="cover_screws" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_screw_set("P15");
 if(SERVICE_PART=="keepers" || (SERVICE_PART=="assembly" && SHOW_INTERNALS)) cover_rings("P15");
+
+if(SERVICE_PART=="battery_interface")
+    for(n=["board","ssds","pack","battery_interface"]) p15_internal_fit(n);

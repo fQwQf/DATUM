@@ -36,7 +36,7 @@
   (footprint "DATUM_v44:J_BATT" (layer "F.Cu") (tstamp c792c030-d2e3-4341-b004-47f850144be5) (at 124.00 57.00)
     (fp_text reference "J_BATT" (at 0 -4.80) (layer "F.SilkS") (effects (font (size 1.1 1.1) (thickness 0.18))) (tstamp 98429fcb-19d4-4798-b89d-3e8164546af2))
     (fp_text value "Battery_EVT_Pinout_TBD" (at 0 4.80) (layer "F.Fab") (effects (font (size 0.9 0.9) (thickness 0.15))) (tstamp d9c14c5e-af2d-4220-aa88-613cd5669a14))
-    (fp_rect (start -10.00 -3.00) (end 10.00 3.00) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS") (tstamp 48861184-a53f-4ccf-982e-650fee59c86b))
+    (fp_rect (start -11.50 -3.00) (end 11.50 3.00) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS") (tstamp 48861184-a53f-4ccf-982e-650fee59c86b))
   )
   (footprint "DATUM_v44:J_EDP" (layer "F.Cu") (tstamp 5a04b5a2-2e1c-4b6e-b34a-0b5fc50ff451) (at 142.00 8.00)
     (fp_text reference "J_EDP" (at 0 -4.80) (layer "F.SilkS") (effects (font (size 1.1 1.1) (thickness 0.18))) (tstamp 25260fc3-4832-4fda-9535-2bdcf8e77843))

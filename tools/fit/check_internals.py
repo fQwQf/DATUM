@@ -101,7 +101,7 @@ def check(work, model):
         ceilings = [(column ^ body).bounding_box()[2] for body in obstacles if not (column ^ body).is_empty()]
         free = min(ceilings) - pack_top
         assert free >= .50, free
-        print(f"P15 screened pack clearance {free:.3f} mm; space for additional deck hardware "
+        print(f"P15 shell/deck-only screened pack clearance {free:.3f} mm; space for additional deck hardware "
               f"with 0.50 mm running clearance {free-.50:.3f} mm")
     cooler = shapes.get("spreader", shapes.get("cooler"))
     for name in ("ssd", "ssds", "wifi", "ram"):

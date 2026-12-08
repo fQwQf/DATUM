@@ -5,8 +5,9 @@ use <DATUM_A14_v44_Fanless.scad>
 use <A14-stock-retail.scad>
 use <../../shared/cad/DATUM_v44_common.scad>
 LAYOUT = "forward"; // [baseline,forward,thin,pad_left,rear_limit]
-VIEW = "layout"; // [layout,assembly,shell,gauge,interference]
+VIEW = "layout"; // [layout,assembly,shell,gauge,interference,battery_interface]
 LID_OPEN_ANGLE = 105;
+UNPLUG_MM = 0; // [0:0.5:5]
 $fn = 36;
 
 function pack_y(layout) = layout=="baseline" ? 22.65 : 3.2;
@@ -48,6 +49,30 @@ module trial_shell(layout,angle){
     upper_case("A14") trial_base(layout);
     a14_lid(angle);
 }
+// Trial routing budget for the nine-way stock pigtail. Dimensions are design
+// allowances; bend rating, lead thickness and mating direction need a sample.
+function wire_arc(cx,cy,a,b) = [for(i=[0:12])
+    let(t=a+(b-a)*i/12) [cx+6*cos(t),cy+6*sin(t)]];
+function lead_path(rear,travel) =
+    let(right=191+travel/2) concat([[154,rear]],
+        wire_arc(160,105.5,180,90), wire_arc(right-6,117.5,-90,0),
+        wire_arc(right-6,118.7,0,90), wire_arc(160,130.7,-90,-180),
+        [[154,137-travel]]);
+
+module lemur_lead(rear,travel=0) {
+    assert(travel>=0 && travel<=5);
+    path=lead_path(rear,travel);
+    color("#345667") intersection(){
+        translate([0,0,3]) linear_extrude(1.8)
+            for(i=[1:len(path)-1]) hull()
+                for(j=[i-1,i]) translate(path[j]) circle(d=5.4,$fn=24);
+        // The root meets the sealed pack; test external routing separately.
+        translate([0,rear+.20,0]) cube([308,137-travel-rear-.20,8]);
+    }
+    color("#e0c476") translate([143.5,137-travel,2.85]) cube([21,5,2.4]);
+    color("#8f8a76") translate([142.5,142,2.75]) cube([23,6,2.5]);
+}
+
 module trial_part(layout,part) {
     rear=pack_y(layout)+pack_d();
     if(part=="pack") color("#639884") pack(layout);
@@ -73,9 +98,7 @@ module trial_part(layout,part) {
         }
         if(part=="service") translate([71,rear+0.4,0.95]) cube([25,9,2.5]);
         if(part=="cables") {
-            // Reserve space for a stock rear-facing pigtail & mating plug.
-            translate([146,rear+0.3,3]) cube([58,23,1.8]);
-            translate([146,rear+23.3,3]) cube([16,147-rear-23.3,1.8]);
+            lemur_lead(rear);
             for(x=[14,293]) translate([x,85.5,2.8]) cube([2,59.5,1.4]);
             translate([14,145,2.8]) cube([23,2,1.4]);
             translate([271,145,2.8]) cube([24,2,1.4]);
@@ -98,3 +121,8 @@ if(VIEW=="layout") {
 if(VIEW=="gauge") trial_part(LAYOUT,"gauge");
 if(VIEW=="interference") color("red")
     intersection(){ pack(LAYOUT,true); obstacles(LAYOUT,LID_OPEN_ANGLE); }
+
+if(VIEW=="battery_interface" && LAYOUT!="baseline") {
+    trial_part(LAYOUT,"pack"); trial_part(LAYOUT,"other");
+    lemur_lead(pack_y(LAYOUT)+pack_d(),UNPLUG_MM);
+}

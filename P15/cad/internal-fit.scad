@@ -7,6 +7,14 @@ module p15_board_profile() {
              [0,114],[0,56],[53,56],[55,54]]);
 }
 
+// Plug location follows the CS-MSZ160NB front photograph, scaled in XY only.
+// The saved rectangular pack gauge still includes the ears and lead root.
+module p15_battery_interface(rear) {
+    color("#e0c476") translate([204,rear+.20,4.55])
+        cube([24,110.5-rear-.20,2.7]);
+    color("#8f8a76") translate([203.5,109,4.2]) cube([25,8,3.25]);
+}
+
 module p15_internal_fit(part="all") {
     // CS-MSZ160NB (BTY-M54), nominal retail envelope, mm. Long edge with lead aft.
     pack_w=11.61*25.4+0.127;
@@ -15,9 +23,12 @@ module p15_internal_fit(part="all") {
     pack_y=4;
     rear=pack_y+pack_d;
     // Inspection only: battery lead and RF harness corridors; CAD solids reserve free space.
+    // Trial keyboard extends to the pocket floor (Z=10), with 0.30 below
+    // for assembly/deflection. Its actual flange and fasteners are unmeasured.
+    if (part=="keyboard_allowance")
+        translate([14,106,9.70]) cube([320,106,2.3]);
+    if (part=="wire_space" || part=="battery_interface") p15_battery_interface(rear);
     if (part=="wire_space") {
-        translate([162,rear+.25,4.85]) cube([69,113.8-rear-.25,1.8]);
-        translate([166,113.8,4.85]) cube([19,9,1.8]);
         translate([250,211,5.9]) cube([4.5,17,1.2]);
     }
     if (part=="all" || part=="pack" || part=="pack_gauge")
@@ -26,7 +37,9 @@ module p15_internal_fit(part="all") {
     // Side and rear location stops. The centre of the rear edge remains free for the lead.
     if (part=="all" || part=="guides") {
         for(x=[25.0,322.1]) translate([x,27,1]) cube([.9,47,2.0]);
-        for(x=[48,282]) translate([x,106.7,1]) cube([12,1,2.0]);
+        // Rear edge is recessed between the two tabs visible on the stock pack.
+        // Locate behind the tabs in X; actual tab Z and restraint loads await samples.
+        for(x=[37.5,299.0]) translate([x,106.7,1]) cube([13,1,2.0]);
     }
     if (part=="all" || part=="board")
         color([0.08,0.27,0.18]) difference() {

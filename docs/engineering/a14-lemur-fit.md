@@ -16,6 +16,8 @@
 | [SCHENKER VIA 14 E20 下载页](https://download.schenker-tech.de/package/schenker-via-14-id-svi14e20/)中的 L140CU/L141CU Service Manual 和 UN 38.3 Battery Test Summary | 服务手册第 2-5、2-6 页（PDF 第 27、28 页）为两种电池的拆卸照片。测试摘要第 1 页列 GETAC L140BAT-4，73 Wh、304 g；上述零售包为 71.61 Wh、目录重 275 g | 协议型号可用于追溯。原厂件与替换件的厂家及标称参数有别，资料中也没有目标替换包的高度分布。 |
 | [Cameron Sino 公开下载中心](https://www.cameronsino.com/download-center.html) | 可见目录、产品图片、宣传资料及电池指引入口 | 在所查公开资料中未取得这个包的受控机械图、STEP 或带测点的拆机实测。 |
 
+原线束现已在前移布局中按约 98 mm 的照片投影试排；同步检查原位与前拔 5 mm 的包络。[接头与拆卸截面数据](laptop-battery-leads.md)
+
 [A4 横向一比一来料测量图](a14-battery-inspection.svg)可随样品记录最高点与批次。
 
 ### 收到什么数据才能重做试排
