@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/dts-v1/;
+#include "rk3588.dtsi"
+/ {
+	model = "DATUM A14 compile fixture for PCIe power sequencing";
+	compatible = "datum,a14-validation-fixture", "rockchip,rk3588";
+	/* Test-only provider for the parent board's upstream rail label. */
+	host_3v3_s0: regulator-host-3v3 {
+		compatible = "regulator-fixed";
+		regulator-name = "fixture-host-3v3";
+		regulator-min-microvolt = <3300000>;
+		regulator-max-microvolt = <3300000>;
+	};
+};
+#include "a14-nvme.dtsi"

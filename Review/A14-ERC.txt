@@ -1,4 +1,4 @@
-ERC report (2026-12-08T04:00:56+0800, Encoding UTF8)
+ERC report (2026-12-08T04:31:22+0800, Encoding UTF8)
 
 ***** Sheet /
 [missing_power_pin]: Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.
@@ -7,9 +7,6 @@ ERC report (2026-12-08T04:00:56+0800, Encoding UTF8)
 [missing_unit]: Symbol U1 has unplaced units [ Unit I, Unit J, Unit K, ... ]
     ; warning
     @(280.67 mm, 243.84 mm): Symbol U1 [RK3588]
-[label_dangling]: Label not connected to anything
-    ; error
-    @(270.51 mm, 483.87 mm): Label 'SSD_PEDET'
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(553.72 mm, 86.36 mm): Symbol U1 Pin W26 [VCCIO5, Power input, Line]
@@ -27,7 +24,7 @@ ERC report (2026-12-08T04:00:56+0800, Encoding UTF8)
     @(520.70 mm, 231.14 mm): Symbol U2 Pin A6 [VDD2L, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(458.47 mm, 407.67 mm): Symbol U6 Pin 4 [VDD, Power input, Line]
+    @(88.90 mm, 647.70 mm): Symbol U8 Pin 4 [VBIAS, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(657.86 mm, 83.82 mm): Symbol U4 Pin 8 [VCC, Power input, Line]
@@ -56,4 +53,4 @@ ERC report (2026-12-08T04:00:56+0800, Encoding UTF8)
     ; error
     @(715.01 mm, 381.00 mm): Symbol U1 Pin H13 [CH1_VDDQ_CKE, Power input, Line]
 
- ** ERC messages: 18  Errors 17  Warnings 1
+ ** ERC messages: 17  Errors 16  Warnings 1

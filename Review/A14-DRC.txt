@@ -1,12 +1,12 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T04:05:18+0800 **
+** Created on 2026-12-08T04:31:21+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 451 unconnected pads **
+** Found 450 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(80.4800 mm, 43.0000 mm): Pad 1 [/HOST_3V3_S0] of C3 on B.Cu
+    @(80.5000 mm, 43.0000 mm): Track [/HOST_3V3_S0] on F.Cu, length 25.6000 mm
     @(95.4038 mm, 31.7827 mm): Pad W26 [/HOST_3V3_S0] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
@@ -78,10 +78,6 @@
     @(97.7019 mm, 23.0499 mm): Pad G33 [/SSD_PERp0] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(79.9750 mm, 72.0000 mm): Pad 50 [/SSD_PERST_N] of J1 on B.Cu
-    @(90.3480 mm, 35.9192 mm): Pad AJ27 [/SSD_PERST_N] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(79.9750 mm, 71.5000 mm): Pad 52 [/SSD_CLKREQ_N] of J1 on B.Cu
     @(89.8884 mm, 37.2981 mm): Pad AL26 [/SSD_CLKREQ_N] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
@@ -90,11 +86,11 @@
     @(90.8076 mm, 36.3789 mm): Pad AJ26 [/SSD_WAKE_N] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(66.4125 mm, 45.3650 mm): Track [/BOOT_IO2] on B.Cu, length 3.1025 mm
+    @(66.4125 mm, 45.3650 mm): Pad 3 [/BOOT_IO2] of U4 on B.Cu
     @(92.6461 mm, 33.6211 mm): Pad AD27 [/BOOT_IO2] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(73.5875 mm, 46.6350 mm): Track [/BOOT_IO3] on B.Cu, length 2.2672 mm
+    @(75.8000 mm, 46.1400 mm): Pad 1 [/BOOT_IO3] of R2 on B.Cu
     @(92.1865 mm, 34.0808 mm): Pad AE27 [/BOOT_IO3] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error

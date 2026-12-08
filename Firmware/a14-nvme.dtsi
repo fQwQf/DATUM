@@ -1,0 +1,48 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+// Board fragment. Parent DTS defines host_3v3_s0 and sequences SYS_5V_S0 before this converter.
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/pinctrl/rockchip.h>
+
+/ {
+	ssd_3v3: regulator-ssd-3v3 {
+		compatible = "regulator-fixed";
+		regulator-name = "ssd-3v3";
+		regulator-min-microvolt = <3300000>;
+		regulator-max-microvolt = <3300000>;
+		vin-supply = <&host_3v3_s0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&ssd_enable_pin>;
+		gpios = <&gpio4 RK_PA7 GPIO_ACTIVE_HIGH>;
+		enable-active-high;
+		startup-delay-us = <600000>;
+		off-on-delay-us = <250000>;
+	};
+};
+
+&pinctrl {
+	ssd-power {
+		ssd_enable_pin: ssd-enable-pin {
+			rockchip,pins = <4 RK_PA7 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+
+		ssd_reset_pin: ssd-reset-pin {
+			rockchip,pins = <4 RK_PB6 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+	};
+};
+
+&pcie30phy {
+	data-lanes = <1 1 1 1>;
+	status = "okay";
+};
+
+&pcie3x4 {
+	num-lanes = <4>;
+	max-link-speed = <3>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&ssd_reset_pin>;
+	/* Rockchip driver writes logical 0 to assert, logical 1 to release. */
+	reset-gpios = <&gpio4 RK_PB6 GPIO_ACTIVE_HIGH>;
+	vpcie3v3-supply = <&ssd_3v3>;
+	status = "okay";
+};
