@@ -1,0 +1,487 @@
+lane,part,delta_z_mm,overlap_mm3
+0,base key with cradle removed,-0.0,0
+0,"screen ferrule, keepers removed",-0.0,0
+0,retainer head in counterbore,-0.0,0
+0,base key with cradle removed,-0.15,0
+0,"screen ferrule, keepers removed",-0.15,0
+0,retainer head in counterbore,-0.15,0
+0,base key with cradle removed,-0.3,0
+0,"screen ferrule, keepers removed",-0.3,0
+0,retainer head in counterbore,-0.3,0
+0,base key with cradle removed,-0.44999999999999996,0
+0,"screen ferrule, keepers removed",-0.44999999999999996,0
+0,retainer head in counterbore,-0.44999999999999996,0
+0,base key with cradle removed,-0.6,0
+0,"screen ferrule, keepers removed",-0.6,0
+0,retainer head in counterbore,-0.6,0
+0,base key with cradle removed,-0.75,0
+0,"screen ferrule, keepers removed",-0.75,0
+0,retainer head in counterbore,-0.75,0
+0,base key with cradle removed,-0.8999999999999999,0
+0,"screen ferrule, keepers removed",-0.8999999999999999,0
+0,retainer head in counterbore,-0.8999999999999999,0
+0,base key with cradle removed,-1.05,0
+0,"screen ferrule, keepers removed",-1.05,0
+0,retainer head in counterbore,-1.05,0
+0,base key with cradle removed,-1.2,0
+0,"screen ferrule, keepers removed",-1.2,0
+0,retainer head in counterbore,-1.2,0
+0,base key with cradle removed,-1.3499999999999999,0
+0,"screen ferrule, keepers removed",-1.3499999999999999,0
+0,retainer head in counterbore,-1.3499999999999999,0
+0,base key with cradle removed,-1.5,0
+0,"screen ferrule, keepers removed",-1.5,0
+0,retainer head in counterbore,-1.5,0
+0,base key with cradle removed,-1.65,0
+0,"screen ferrule, keepers removed",-1.65,0
+0,retainer head in counterbore,-1.65,0
+0,base key with cradle removed,-1.7999999999999998,0
+0,"screen ferrule, keepers removed",-1.7999999999999998,0
+0,retainer head in counterbore,-1.7999999999999998,0
+0,base key with cradle removed,-1.95,0
+0,"screen ferrule, keepers removed",-1.95,0
+0,retainer head in counterbore,-1.95,0
+0,base key with cradle removed,-2.1,0
+0,"screen ferrule, keepers removed",-2.1,0
+0,retainer head in counterbore,-2.1,0
+0,base key with cradle removed,-2.25,0
+0,"screen ferrule, keepers removed",-2.25,0
+0,retainer head in counterbore,-2.25,0
+0,base key with cradle removed,-2.4,0
+0,"screen ferrule, keepers removed",-2.4,0
+0,retainer head in counterbore,-2.4,0
+0,base key with cradle removed,-2.55,0
+0,"screen ferrule, keepers removed",-2.55,0
+0,retainer head in counterbore,-2.55,0
+0,base key with cradle removed,-2.6999999999999997,0
+0,"screen ferrule, keepers removed",-2.6999999999999997,0
+0,retainer head in counterbore,-2.6999999999999997,0
+0,base key with cradle removed,-2.85,0
+0,"screen ferrule, keepers removed",-2.85,0
+0,retainer head in counterbore,-2.85,0
+0,base key with cradle removed,-3.0,0
+0,"screen ferrule, keepers removed",-3.0,0
+0,retainer head in counterbore,-3.0,0
+0,base key with cradle removed,-3.15,0
+0,"screen ferrule, keepers removed",-3.15,0
+0,retainer head in counterbore,-3.15,0
+0,base key with cradle removed,-3.3,0
+0,"screen ferrule, keepers removed",-3.3,0
+0,retainer head in counterbore,-3.3,0
+0,base key with cradle removed,-3.4499999999999997,0
+0,"screen ferrule, keepers removed",-3.4499999999999997,0
+0,retainer head in counterbore,-3.4499999999999997,0
+0,base key with cradle removed,-3.5999999999999996,0
+0,"screen ferrule, keepers removed",-3.5999999999999996,0
+0,retainer head in counterbore,-3.5999999999999996,0
+0,base key with cradle removed,-3.75,0
+0,"screen ferrule, keepers removed",-3.75,0
+0,retainer head in counterbore,-3.75,0
+0,base key with cradle removed,-3.9,0
+0,"screen ferrule, keepers removed",-3.9,0
+0,retainer head in counterbore,-3.9,0
+0,base key with cradle removed,-4.05,0
+0,"screen ferrule, keepers removed",-4.05,0
+0,retainer head in counterbore,-4.05,0
+0,base key with cradle removed,-4.2,0
+0,"screen ferrule, keepers removed",-4.2,0
+0,retainer head in counterbore,-4.2,0
+0,base key with cradle removed,-4.35,0
+0,"screen ferrule, keepers removed",-4.35,0
+0,retainer head in counterbore,-4.35,0
+0,base key with cradle removed,-4.5,0
+0,"screen ferrule, keepers removed",-4.5,0
+0,retainer head in counterbore,-4.5,0
+0,base key with cradle removed,-4.6499999999999995,0
+0,"screen ferrule, keepers removed",-4.6499999999999995,0
+0,retainer head in counterbore,-4.6499999999999995,0
+0,base key with cradle removed,-4.8,0
+0,"screen ferrule, keepers removed",-4.8,0
+0,retainer head in counterbore,-4.8,0
+0,base key with cradle removed,-4.95,0
+0,"screen ferrule, keepers removed",-4.95,0
+0,retainer head in counterbore,-4.95,0
+0,base key with cradle removed,-5.1,0
+0,"screen ferrule, keepers removed",-5.1,0
+0,retainer head in counterbore,-5.1,0
+0,base key with cradle removed,-5.25,0
+0,"screen ferrule, keepers removed",-5.25,0
+0,retainer head in counterbore,-5.25,0
+0,base key with cradle removed,-5.3999999999999995,0
+0,"screen ferrule, keepers removed",-5.3999999999999995,0
+0,retainer head in counterbore,-5.3999999999999995,0
+0,base key with cradle removed,-5.55,0
+0,"screen ferrule, keepers removed",-5.55,0
+0,retainer head in counterbore,-5.55,0
+0,base key with cradle removed,-5.7,0
+0,"screen ferrule, keepers removed",-5.7,0
+0,retainer head in counterbore,-5.7,0
+0,base key with cradle removed,-5.85,0
+0,"screen ferrule, keepers removed",-5.85,0
+0,retainer head in counterbore,-5.85,0
+0,base key with cradle removed,-6.0,0
+0,"screen ferrule, keepers removed",-6.0,0
+0,retainer head in counterbore,-6.0,0
+0,base key with cradle removed,-6.1499999999999995,0
+0,"screen ferrule, keepers removed",-6.1499999999999995,0
+0,retainer head in counterbore,-6.1499999999999995,0
+0,base key with cradle removed,-6.3,0
+0,"screen ferrule, keepers removed",-6.3,0
+0,retainer head in counterbore,-6.3,0
+0,base key with cradle removed,-6.45,0
+0,"screen ferrule, keepers removed",-6.45,0
+0,retainer head in counterbore,-6.45,0
+0,base key with cradle removed,-6.6,0
+0,"screen ferrule, keepers removed",-6.6,0
+0,retainer head in counterbore,-6.6,0
+0,base key with cradle removed,-6.75,0
+0,"screen ferrule, keepers removed",-6.75,0
+0,retainer head in counterbore,-6.75,0
+0,base key with cradle removed,-6.8999999999999995,0
+0,"screen ferrule, keepers removed",-6.8999999999999995,0
+0,retainer head in counterbore,-6.8999999999999995,0
+0,base key with cradle removed,-7.05,0
+0,"screen ferrule, keepers removed",-7.05,0
+0,retainer head in counterbore,-7.05,0
+0,base key with cradle removed,-7.199999999999999,0
+0,"screen ferrule, keepers removed",-7.199999999999999,0
+0,retainer head in counterbore,-7.199999999999999,0
+0,base key with cradle removed,-7.35,0
+0,"screen ferrule, keepers removed",-7.35,0
+0,retainer head in counterbore,-7.35,0
+0,base key with cradle removed,-7.5,0
+0,"screen ferrule, keepers removed",-7.5,0
+0,retainer head in counterbore,-7.5,0
+0,base key with cradle removed,-7.6499999999999995,0
+0,"screen ferrule, keepers removed",-7.6499999999999995,0
+0,retainer head in counterbore,-7.6499999999999995,0
+0,base key with cradle removed,-7.8,0
+0,"screen ferrule, keepers removed",-7.8,0
+0,retainer head in counterbore,-7.8,0
+0,base key with cradle removed,-7.949999999999999,0
+0,"screen ferrule, keepers removed",-7.949999999999999,0
+0,retainer head in counterbore,-7.949999999999999,0
+0,base key with cradle removed,-8.1,0
+0,"screen ferrule, keepers removed",-8.1,0
+0,retainer head in counterbore,-8.1,0
+0,base key with cradle removed,-8.25,0
+0,"screen ferrule, keepers removed",-8.25,0
+0,retainer head in counterbore,-8.25,0
+0,base key with cradle removed,-8.4,0
+0,"screen ferrule, keepers removed",-8.4,0
+0,retainer head in counterbore,-8.4,0
+0,base key with cradle removed,-8.549999999999999,0
+0,"screen ferrule, keepers removed",-8.549999999999999,0
+0,retainer head in counterbore,-8.549999999999999,0
+0,base key with cradle removed,-8.7,0
+0,"screen ferrule, keepers removed",-8.7,0
+0,retainer head in counterbore,-8.7,0
+0,base key with cradle removed,-8.85,0
+0,"screen ferrule, keepers removed",-8.85,0
+0,retainer head in counterbore,-8.85,0
+0,base key with cradle removed,-9.0,0
+0,"screen ferrule, keepers removed",-9.0,0
+0,retainer head in counterbore,-9.0,0
+0,base key with cradle removed,-9.15,0
+0,"screen ferrule, keepers removed",-9.15,0
+0,retainer head in counterbore,-9.15,0
+0,base key with cradle removed,-9.299999999999999,0
+0,"screen ferrule, keepers removed",-9.299999999999999,0
+0,retainer head in counterbore,-9.299999999999999,0
+0,base key with cradle removed,-9.45,0
+0,"screen ferrule, keepers removed",-9.45,0
+0,retainer head in counterbore,-9.45,0
+0,base key with cradle removed,-9.6,0
+0,"screen ferrule, keepers removed",-9.6,0
+0,retainer head in counterbore,-9.6,0
+0,base key with cradle removed,-9.75,0
+0,"screen ferrule, keepers removed",-9.75,0
+0,retainer head in counterbore,-9.75,0
+0,base key with cradle removed,-9.9,0
+0,"screen ferrule, keepers removed",-9.9,0
+0,retainer head in counterbore,-9.9,0
+0,base key with cradle removed,-10.049999999999999,0
+0,"screen ferrule, keepers removed",-10.049999999999999,0
+0,retainer head in counterbore,-10.049999999999999,0
+0,base key with cradle removed,-10.2,0
+0,"screen ferrule, keepers removed",-10.2,0
+0,retainer head in counterbore,-10.2,0
+0,base key with cradle removed,-10.35,0
+0,"screen ferrule, keepers removed",-10.35,0
+0,retainer head in counterbore,-10.35,0
+0,base key with cradle removed,-10.5,0
+0,"screen ferrule, keepers removed",-10.5,0
+0,retainer head in counterbore,-10.5,0
+0,base key with cradle removed,-10.65,0
+0,"screen ferrule, keepers removed",-10.65,0
+0,retainer head in counterbore,-10.65,0
+0,base key with cradle removed,-10.799999999999999,0
+0,"screen ferrule, keepers removed",-10.799999999999999,0
+0,retainer head in counterbore,-10.799999999999999,0
+0,base key with cradle removed,-10.95,0
+0,"screen ferrule, keepers removed",-10.95,0
+0,retainer head in counterbore,-10.95,0
+0,base key with cradle removed,-11.1,0
+0,"screen ferrule, keepers removed",-11.1,0
+0,retainer head in counterbore,-11.1,0
+0,base key with cradle removed,-11.25,0
+0,"screen ferrule, keepers removed",-11.25,0
+0,retainer head in counterbore,-11.25,0
+0,base key with cradle removed,-11.4,0
+0,"screen ferrule, keepers removed",-11.4,0
+0,retainer head in counterbore,-11.4,0
+0,base key with cradle removed,-11.549999999999999,0
+0,"screen ferrule, keepers removed",-11.549999999999999,0
+0,retainer head in counterbore,-11.549999999999999,0
+0,base key with cradle removed,-11.7,0
+0,"screen ferrule, keepers removed",-11.7,0
+0,retainer head in counterbore,-11.7,0
+0,base key with cradle removed,-11.85,0
+0,"screen ferrule, keepers removed",-11.85,0
+0,retainer head in counterbore,-11.85,0
+0,base key with cradle removed,-12.0,0
+0,"screen ferrule, keepers removed",-12.0,0
+0,retainer head in counterbore,-12.0,0
+1,base key with cradle removed,-0.0,0
+1,"screen ferrule, keepers removed",-0.0,0
+1,retainer head in counterbore,-0.0,0.0
+1,base key with cradle removed,-0.15,0
+1,"screen ferrule, keepers removed",-0.15,0
+1,retainer head in counterbore,-0.15,0
+1,base key with cradle removed,-0.3,0
+1,"screen ferrule, keepers removed",-0.3,0
+1,retainer head in counterbore,-0.3,0
+1,base key with cradle removed,-0.44999999999999996,0
+1,"screen ferrule, keepers removed",-0.44999999999999996,0
+1,retainer head in counterbore,-0.44999999999999996,0
+1,base key with cradle removed,-0.6,0
+1,"screen ferrule, keepers removed",-0.6,0
+1,retainer head in counterbore,-0.6,0
+1,base key with cradle removed,-0.75,0
+1,"screen ferrule, keepers removed",-0.75,0
+1,retainer head in counterbore,-0.75,0
+1,base key with cradle removed,-0.8999999999999999,0
+1,"screen ferrule, keepers removed",-0.8999999999999999,0
+1,retainer head in counterbore,-0.8999999999999999,0
+1,base key with cradle removed,-1.05,0
+1,"screen ferrule, keepers removed",-1.05,0
+1,retainer head in counterbore,-1.05,0
+1,base key with cradle removed,-1.2,0
+1,"screen ferrule, keepers removed",-1.2,0
+1,retainer head in counterbore,-1.2,0
+1,base key with cradle removed,-1.3499999999999999,0
+1,"screen ferrule, keepers removed",-1.3499999999999999,0
+1,retainer head in counterbore,-1.3499999999999999,0
+1,base key with cradle removed,-1.5,0
+1,"screen ferrule, keepers removed",-1.5,0
+1,retainer head in counterbore,-1.5,0
+1,base key with cradle removed,-1.65,0
+1,"screen ferrule, keepers removed",-1.65,0
+1,retainer head in counterbore,-1.65,0
+1,base key with cradle removed,-1.7999999999999998,0
+1,"screen ferrule, keepers removed",-1.7999999999999998,0
+1,retainer head in counterbore,-1.7999999999999998,0
+1,base key with cradle removed,-1.95,0
+1,"screen ferrule, keepers removed",-1.95,0
+1,retainer head in counterbore,-1.95,0
+1,base key with cradle removed,-2.1,0
+1,"screen ferrule, keepers removed",-2.1,0
+1,retainer head in counterbore,-2.1,0
+1,base key with cradle removed,-2.25,0
+1,"screen ferrule, keepers removed",-2.25,0
+1,retainer head in counterbore,-2.25,0
+1,base key with cradle removed,-2.4,0
+1,"screen ferrule, keepers removed",-2.4,0
+1,retainer head in counterbore,-2.4,0
+1,base key with cradle removed,-2.55,0
+1,"screen ferrule, keepers removed",-2.55,0
+1,retainer head in counterbore,-2.55,0
+1,base key with cradle removed,-2.6999999999999997,0
+1,"screen ferrule, keepers removed",-2.6999999999999997,0
+1,retainer head in counterbore,-2.6999999999999997,0
+1,base key with cradle removed,-2.85,0
+1,"screen ferrule, keepers removed",-2.85,0
+1,retainer head in counterbore,-2.85,0
+1,base key with cradle removed,-3.0,0
+1,"screen ferrule, keepers removed",-3.0,0
+1,retainer head in counterbore,-3.0,0
+1,base key with cradle removed,-3.15,0
+1,"screen ferrule, keepers removed",-3.15,0
+1,retainer head in counterbore,-3.15,0
+1,base key with cradle removed,-3.3,0
+1,"screen ferrule, keepers removed",-3.3,0
+1,retainer head in counterbore,-3.3,0
+1,base key with cradle removed,-3.4499999999999997,0
+1,"screen ferrule, keepers removed",-3.4499999999999997,0
+1,retainer head in counterbore,-3.4499999999999997,0
+1,base key with cradle removed,-3.5999999999999996,0
+1,"screen ferrule, keepers removed",-3.5999999999999996,0
+1,retainer head in counterbore,-3.5999999999999996,0
+1,base key with cradle removed,-3.75,0
+1,"screen ferrule, keepers removed",-3.75,0
+1,retainer head in counterbore,-3.75,0
+1,base key with cradle removed,-3.9,0
+1,"screen ferrule, keepers removed",-3.9,0
+1,retainer head in counterbore,-3.9,0
+1,base key with cradle removed,-4.05,0
+1,"screen ferrule, keepers removed",-4.05,0
+1,retainer head in counterbore,-4.05,0
+1,base key with cradle removed,-4.2,0
+1,"screen ferrule, keepers removed",-4.2,0
+1,retainer head in counterbore,-4.2,0
+1,base key with cradle removed,-4.35,0
+1,"screen ferrule, keepers removed",-4.35,0
+1,retainer head in counterbore,-4.35,0
+1,base key with cradle removed,-4.5,0
+1,"screen ferrule, keepers removed",-4.5,0
+1,retainer head in counterbore,-4.5,0
+1,base key with cradle removed,-4.6499999999999995,0
+1,"screen ferrule, keepers removed",-4.6499999999999995,0
+1,retainer head in counterbore,-4.6499999999999995,0
+1,base key with cradle removed,-4.8,0
+1,"screen ferrule, keepers removed",-4.8,0
+1,retainer head in counterbore,-4.8,0
+1,base key with cradle removed,-4.95,0
+1,"screen ferrule, keepers removed",-4.95,0
+1,retainer head in counterbore,-4.95,0
+1,base key with cradle removed,-5.1,0
+1,"screen ferrule, keepers removed",-5.1,0
+1,retainer head in counterbore,-5.1,0
+1,base key with cradle removed,-5.25,0
+1,"screen ferrule, keepers removed",-5.25,0
+1,retainer head in counterbore,-5.25,0
+1,base key with cradle removed,-5.3999999999999995,0
+1,"screen ferrule, keepers removed",-5.3999999999999995,0
+1,retainer head in counterbore,-5.3999999999999995,0
+1,base key with cradle removed,-5.55,0
+1,"screen ferrule, keepers removed",-5.55,0
+1,retainer head in counterbore,-5.55,0
+1,base key with cradle removed,-5.7,0
+1,"screen ferrule, keepers removed",-5.7,0
+1,retainer head in counterbore,-5.7,0
+1,base key with cradle removed,-5.85,0
+1,"screen ferrule, keepers removed",-5.85,0
+1,retainer head in counterbore,-5.85,0
+1,base key with cradle removed,-6.0,0
+1,"screen ferrule, keepers removed",-6.0,0
+1,retainer head in counterbore,-6.0,0
+1,base key with cradle removed,-6.1499999999999995,0
+1,"screen ferrule, keepers removed",-6.1499999999999995,0
+1,retainer head in counterbore,-6.1499999999999995,0
+1,base key with cradle removed,-6.3,0
+1,"screen ferrule, keepers removed",-6.3,0
+1,retainer head in counterbore,-6.3,0
+1,base key with cradle removed,-6.45,0
+1,"screen ferrule, keepers removed",-6.45,0
+1,retainer head in counterbore,-6.45,0
+1,base key with cradle removed,-6.6,0
+1,"screen ferrule, keepers removed",-6.6,0
+1,retainer head in counterbore,-6.6,0
+1,base key with cradle removed,-6.75,0
+1,"screen ferrule, keepers removed",-6.75,0
+1,retainer head in counterbore,-6.75,0
+1,base key with cradle removed,-6.8999999999999995,0
+1,"screen ferrule, keepers removed",-6.8999999999999995,0
+1,retainer head in counterbore,-6.8999999999999995,0
+1,base key with cradle removed,-7.05,0
+1,"screen ferrule, keepers removed",-7.05,0
+1,retainer head in counterbore,-7.05,0
+1,base key with cradle removed,-7.199999999999999,0
+1,"screen ferrule, keepers removed",-7.199999999999999,0
+1,retainer head in counterbore,-7.199999999999999,0
+1,base key with cradle removed,-7.35,0
+1,"screen ferrule, keepers removed",-7.35,0
+1,retainer head in counterbore,-7.35,0
+1,base key with cradle removed,-7.5,0
+1,"screen ferrule, keepers removed",-7.5,0
+1,retainer head in counterbore,-7.5,0
+1,base key with cradle removed,-7.6499999999999995,0
+1,"screen ferrule, keepers removed",-7.6499999999999995,0
+1,retainer head in counterbore,-7.6499999999999995,0
+1,base key with cradle removed,-7.8,0
+1,"screen ferrule, keepers removed",-7.8,0
+1,retainer head in counterbore,-7.8,0
+1,base key with cradle removed,-7.949999999999999,0
+1,"screen ferrule, keepers removed",-7.949999999999999,0
+1,retainer head in counterbore,-7.949999999999999,0
+1,base key with cradle removed,-8.1,0
+1,"screen ferrule, keepers removed",-8.1,0
+1,retainer head in counterbore,-8.1,0
+1,base key with cradle removed,-8.25,0
+1,"screen ferrule, keepers removed",-8.25,0
+1,retainer head in counterbore,-8.25,0
+1,base key with cradle removed,-8.4,0
+1,"screen ferrule, keepers removed",-8.4,0
+1,retainer head in counterbore,-8.4,0
+1,base key with cradle removed,-8.549999999999999,0
+1,"screen ferrule, keepers removed",-8.549999999999999,0
+1,retainer head in counterbore,-8.549999999999999,0
+1,base key with cradle removed,-8.7,0
+1,"screen ferrule, keepers removed",-8.7,0
+1,retainer head in counterbore,-8.7,0
+1,base key with cradle removed,-8.85,0
+1,"screen ferrule, keepers removed",-8.85,0
+1,retainer head in counterbore,-8.85,0
+1,base key with cradle removed,-9.0,0
+1,"screen ferrule, keepers removed",-9.0,0
+1,retainer head in counterbore,-9.0,0
+1,base key with cradle removed,-9.15,0
+1,"screen ferrule, keepers removed",-9.15,0
+1,retainer head in counterbore,-9.15,0
+1,base key with cradle removed,-9.299999999999999,0
+1,"screen ferrule, keepers removed",-9.299999999999999,0
+1,retainer head in counterbore,-9.299999999999999,0
+1,base key with cradle removed,-9.45,0
+1,"screen ferrule, keepers removed",-9.45,0
+1,retainer head in counterbore,-9.45,0
+1,base key with cradle removed,-9.6,0
+1,"screen ferrule, keepers removed",-9.6,0
+1,retainer head in counterbore,-9.6,0
+1,base key with cradle removed,-9.75,0
+1,"screen ferrule, keepers removed",-9.75,0
+1,retainer head in counterbore,-9.75,0
+1,base key with cradle removed,-9.9,0
+1,"screen ferrule, keepers removed",-9.9,0
+1,retainer head in counterbore,-9.9,0
+1,base key with cradle removed,-10.049999999999999,0
+1,"screen ferrule, keepers removed",-10.049999999999999,0
+1,retainer head in counterbore,-10.049999999999999,0
+1,base key with cradle removed,-10.2,0
+1,"screen ferrule, keepers removed",-10.2,0
+1,retainer head in counterbore,-10.2,0
+1,base key with cradle removed,-10.35,0
+1,"screen ferrule, keepers removed",-10.35,0
+1,retainer head in counterbore,-10.35,0
+1,base key with cradle removed,-10.5,0
+1,"screen ferrule, keepers removed",-10.5,0
+1,retainer head in counterbore,-10.5,0
+1,base key with cradle removed,-10.65,0
+1,"screen ferrule, keepers removed",-10.65,0
+1,retainer head in counterbore,-10.65,0
+1,base key with cradle removed,-10.799999999999999,0
+1,"screen ferrule, keepers removed",-10.799999999999999,0
+1,retainer head in counterbore,-10.799999999999999,0
+1,base key with cradle removed,-10.95,0
+1,"screen ferrule, keepers removed",-10.95,0
+1,retainer head in counterbore,-10.95,0
+1,base key with cradle removed,-11.1,0
+1,"screen ferrule, keepers removed",-11.1,0
+1,retainer head in counterbore,-11.1,0
+1,base key with cradle removed,-11.25,0
+1,"screen ferrule, keepers removed",-11.25,0
+1,retainer head in counterbore,-11.25,0
+1,base key with cradle removed,-11.4,0
+1,"screen ferrule, keepers removed",-11.4,0
+1,retainer head in counterbore,-11.4,0
+1,base key with cradle removed,-11.549999999999999,0
+1,"screen ferrule, keepers removed",-11.549999999999999,0
+1,retainer head in counterbore,-11.549999999999999,0
+1,base key with cradle removed,-11.7,0
+1,"screen ferrule, keepers removed",-11.7,0
+1,retainer head in counterbore,-11.7,0
+1,base key with cradle removed,-11.85,0
+1,"screen ferrule, keepers removed",-11.85,0
+1,retainer head in counterbore,-11.85,0
+1,base key with cradle removed,-12.0,0
+1,"screen ferrule, keepers removed",-12.0,0
+1,retainer head in counterbore,-12.0,0

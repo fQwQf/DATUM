@@ -1,0 +1,1087 @@
+gauge_angle_deg,stationary_part,intersection_mm3,gap_capped_at_2mm
+0,deck,0,1.43
+0,pcb_screws,0,2.0
+0,interconnects,0,2.0
+0,PCB_memory,0,2.0
+0,PCB_capacitors,0,2.0
+0,PCB substrate,0,0.405
+1,deck,0,1.43
+1,pcb_screws,0,2.0
+1,interconnects,0,2.0
+1,PCB_memory,0,2.0
+1,PCB_capacitors,0,2.0
+1,PCB substrate,0,0.405
+2,deck,0,1.4301
+2,pcb_screws,0,2.0
+2,interconnects,0,2.0
+2,PCB_memory,0,2.0
+2,PCB_capacitors,0,2.0
+2,PCB substrate,0,0.4051
+3,deck,0,1.4302
+3,pcb_screws,0,2.0
+3,interconnects,0,2.0
+3,PCB_memory,0,2.0
+3,PCB_capacitors,0,2.0
+3,PCB substrate,0,0.4052
+4,deck,0,1.4304
+4,pcb_screws,0,2.0
+4,interconnects,0,2.0
+4,PCB_memory,0,2.0
+4,PCB_capacitors,0,2.0
+4,PCB substrate,0,0.4054
+5,deck,0,1.4306
+5,pcb_screws,0,2.0
+5,interconnects,0,2.0
+5,PCB_memory,0,2.0
+5,PCB_capacitors,0,2.0
+5,PCB substrate,0,0.4056
+6,deck,0,1.4309
+6,pcb_screws,0,2.0
+6,interconnects,0,2.0
+6,PCB_memory,0,2.0
+6,PCB_capacitors,0,2.0
+6,PCB substrate,0,0.4059
+7,deck,0,1.4313
+7,pcb_screws,0,2.0
+7,interconnects,0,2.0
+7,PCB_memory,0,2.0
+7,PCB_capacitors,0,2.0
+7,PCB substrate,0,0.4063
+8,deck,0,1.4317
+8,pcb_screws,0,2.0
+8,interconnects,0,2.0
+8,PCB_memory,0,2.0
+8,PCB_capacitors,0,2.0
+8,PCB substrate,0,0.4067
+9,deck,0,1.4321
+9,pcb_screws,0,2.0
+9,interconnects,0,2.0
+9,PCB_memory,0,2.0
+9,PCB_capacitors,0,2.0
+9,PCB substrate,0,0.4071
+10,deck,0,1.4326
+10,pcb_screws,0,2.0
+10,interconnects,0,2.0
+10,PCB_memory,0,2.0
+10,PCB_capacitors,0,2.0
+10,PCB substrate,0,0.4076
+11,deck,0,1.4331
+11,pcb_screws,0,2.0
+11,interconnects,0,2.0
+11,PCB_memory,0,2.0
+11,PCB_capacitors,0,2.0
+11,PCB substrate,0,0.4081
+12,deck,0,1.4337
+12,pcb_screws,0,2.0
+12,interconnects,0,2.0
+12,PCB_memory,0,2.0
+12,PCB_capacitors,0,2.0
+12,PCB substrate,0,0.4087
+13,deck,0,1.4344
+13,pcb_screws,0,2.0
+13,interconnects,0,2.0
+13,PCB_memory,0,2.0
+13,PCB_capacitors,0,2.0
+13,PCB substrate,0,0.4094
+14,deck,0,1.435
+14,pcb_screws,0,2.0
+14,interconnects,0,2.0
+14,PCB_memory,0,2.0
+14,PCB_capacitors,0,2.0
+14,PCB substrate,0,0.41
+15,deck,0,1.4358
+15,pcb_screws,0,2.0
+15,interconnects,0,2.0
+15,PCB_memory,0,2.0
+15,PCB_capacitors,0,2.0
+15,PCB substrate,0,0.4108
+16,deck,0,1.4366
+16,pcb_screws,0,2.0
+16,interconnects,0,2.0
+16,PCB_memory,0,2.0
+16,PCB_capacitors,0,2.0
+16,PCB substrate,0,0.4116
+17,deck,0,1.4374
+17,pcb_screws,0,2.0
+17,interconnects,0,2.0
+17,PCB_memory,0,2.0
+17,PCB_capacitors,0,2.0
+17,PCB substrate,0,0.4124
+18,deck,0,1.4383
+18,pcb_screws,0,2.0
+18,interconnects,0,2.0
+18,PCB_memory,0,2.0
+18,PCB_capacitors,0,2.0
+18,PCB substrate,0,0.4133
+19,deck,0,1.4393
+19,pcb_screws,0,2.0
+19,interconnects,0,2.0
+19,PCB_memory,0,2.0
+19,PCB_capacitors,0,2.0
+19,PCB substrate,0,0.4143
+20,deck,0,1.4403
+20,pcb_screws,0,2.0
+20,interconnects,0,2.0
+20,PCB_memory,0,2.0
+20,PCB_capacitors,0,2.0
+20,PCB substrate,0,0.4153
+21,deck,0,1.4413
+21,pcb_screws,0,2.0
+21,interconnects,0,2.0
+21,PCB_memory,0,2.0
+21,PCB_capacitors,0,2.0
+21,PCB substrate,0,0.4163
+22,deck,0,1.4424
+22,pcb_screws,0,2.0
+22,interconnects,0,2.0
+22,PCB_memory,0,2.0
+22,PCB_capacitors,0,2.0
+22,PCB substrate,0,0.4174
+23,deck,0,1.4435
+23,pcb_screws,0,2.0
+23,interconnects,0,2.0
+23,PCB_memory,0,2.0
+23,PCB_capacitors,0,2.0
+23,PCB substrate,0,0.4185
+24,deck,0,1.4447
+24,pcb_screws,0,2.0
+24,interconnects,0,2.0
+24,PCB_memory,0,2.0
+24,PCB_capacitors,0,2.0
+24,PCB substrate,0,0.4197
+25,deck,0,1.4459
+25,pcb_screws,0,2.0
+25,interconnects,0,2.0
+25,PCB_memory,0,2.0
+25,PCB_capacitors,0,2.0
+25,PCB substrate,0,0.4209
+26,deck,0,1.4472
+26,pcb_screws,0,2.0
+26,interconnects,0,2.0
+26,PCB_memory,0,2.0
+26,PCB_capacitors,0,2.0
+26,PCB substrate,0,0.4222
+27,deck,0,1.4485
+27,pcb_screws,0,2.0
+27,interconnects,0,2.0
+27,PCB_memory,0,2.0
+27,PCB_capacitors,0,2.0
+27,PCB substrate,0,0.4235
+28,deck,0,1.4499
+28,pcb_screws,0,2.0
+28,interconnects,0,2.0
+28,PCB_memory,0,2.0
+28,PCB_capacitors,0,2.0
+28,PCB substrate,0,0.4249
+29,deck,0,1.4513
+29,pcb_screws,0,2.0
+29,interconnects,0,2.0
+29,PCB_memory,0,2.0
+29,PCB_capacitors,0,2.0
+29,PCB substrate,0,0.4263
+30,deck,0,1.4528
+30,pcb_screws,0,2.0
+30,interconnects,0,2.0
+30,PCB_memory,0,2.0
+30,PCB_capacitors,0,2.0
+30,PCB substrate,0,0.4278
+31,deck,0,1.4543
+31,pcb_screws,0,2.0
+31,interconnects,0,2.0
+31,PCB_memory,0,2.0
+31,PCB_capacitors,0,2.0
+31,PCB substrate,0,0.4293
+32,deck,0,1.4558
+32,pcb_screws,0,2.0
+32,interconnects,0,2.0
+32,PCB_memory,0,2.0
+32,PCB_capacitors,0,2.0
+32,PCB substrate,0,0.4308
+33,deck,0,1.4574
+33,pcb_screws,0,2.0
+33,interconnects,0,2.0
+33,PCB_memory,0,2.0
+33,PCB_capacitors,0,2.0
+33,PCB substrate,0,0.4324
+34,deck,0,1.4591
+34,pcb_screws,0,2.0
+34,interconnects,0,2.0
+34,PCB_memory,0,2.0
+34,PCB_capacitors,0,2.0
+34,PCB substrate,0,0.4341
+35,deck,0,1.4607
+35,pcb_screws,0,2.0
+35,interconnects,0,2.0
+35,PCB_memory,0,2.0
+35,PCB_capacitors,0,2.0
+35,PCB substrate,0,0.4357
+36,deck,0,1.4625
+36,pcb_screws,0,2.0
+36,interconnects,0,2.0
+36,PCB_memory,0,2.0
+36,PCB_capacitors,0,2.0
+36,PCB substrate,0,0.4375
+37,deck,0,1.4642
+37,pcb_screws,0,2.0
+37,interconnects,0,2.0
+37,PCB_memory,0,2.0
+37,PCB_capacitors,0,2.0
+37,PCB substrate,0,0.4392
+38,deck,0,1.466
+38,pcb_screws,0,2.0
+38,interconnects,0,2.0
+38,PCB_memory,0,2.0
+38,PCB_capacitors,0,2.0
+38,PCB substrate,0,0.441
+39,deck,0,1.4679
+39,pcb_screws,0,2.0
+39,interconnects,0,2.0
+39,PCB_memory,0,2.0
+39,PCB_capacitors,0,2.0
+39,PCB substrate,0,0.4429
+40,deck,0,1.4698
+40,pcb_screws,0,2.0
+40,interconnects,0,2.0
+40,PCB_memory,0,2.0
+40,PCB_capacitors,0,2.0
+40,PCB substrate,0,0.4448
+41,deck,0,1.4717
+41,pcb_screws,0,2.0
+41,interconnects,0,2.0
+41,PCB_memory,0,2.0
+41,PCB_capacitors,0,2.0
+41,PCB substrate,0,0.4467
+42,deck,0,1.4737
+42,pcb_screws,0,2.0
+42,interconnects,0,2.0
+42,PCB_memory,0,2.0
+42,PCB_capacitors,0,2.0
+42,PCB substrate,0,0.4487
+43,deck,0,1.4757
+43,pcb_screws,0,2.0
+43,interconnects,0,2.0
+43,PCB_memory,0,2.0
+43,PCB_capacitors,0,2.0
+43,PCB substrate,0,0.4507
+44,deck,0,1.4777
+44,pcb_screws,0,2.0
+44,interconnects,0,2.0
+44,PCB_memory,0,2.0
+44,PCB_capacitors,0,2.0
+44,PCB substrate,0,0.4527
+45,deck,0,1.4798
+45,pcb_screws,0,2.0
+45,interconnects,0,2.0
+45,PCB_memory,0,2.0
+45,PCB_capacitors,0,2.0
+45,PCB substrate,0,0.4548
+46,deck,0,1.4819
+46,pcb_screws,0,2.0
+46,interconnects,0,2.0
+46,PCB_memory,0,2.0
+46,PCB_capacitors,0,2.0
+46,PCB substrate,0,0.4569
+47,deck,0,1.4841
+47,pcb_screws,0,2.0
+47,interconnects,0,2.0
+47,PCB_memory,0,2.0
+47,PCB_capacitors,0,2.0
+47,PCB substrate,0,0.4591
+48,deck,0,1.4862
+48,pcb_screws,0,2.0
+48,interconnects,0,2.0
+48,PCB_memory,0,2.0
+48,PCB_capacitors,0,2.0
+48,PCB substrate,0,0.4612
+49,deck,0,1.4885
+49,pcb_screws,0,2.0
+49,interconnects,0,2.0
+49,PCB_memory,0,2.0
+49,PCB_capacitors,0,2.0
+49,PCB substrate,0,0.4635
+50,deck,0,1.4907
+50,pcb_screws,0,2.0
+50,interconnects,0,2.0
+50,PCB_memory,0,2.0
+50,PCB_capacitors,0,2.0
+50,PCB substrate,0,0.4657
+51,deck,0,1.493
+51,pcb_screws,0,2.0
+51,interconnects,0,2.0
+51,PCB_memory,0,2.0
+51,PCB_capacitors,0,2.0
+51,PCB substrate,0,0.468
+52,deck,0,1.4953
+52,pcb_screws,0,2.0
+52,interconnects,0,2.0
+52,PCB_memory,0,2.0
+52,PCB_capacitors,0,2.0
+52,PCB substrate,0,0.4703
+53,deck,0,1.4977
+53,pcb_screws,0,2.0
+53,interconnects,0,2.0
+53,PCB_memory,0,2.0
+53,PCB_capacitors,0,2.0
+53,PCB substrate,0,0.4727
+54,deck,0,1.5001
+54,pcb_screws,0,2.0
+54,interconnects,0,2.0
+54,PCB_memory,0,2.0
+54,PCB_capacitors,0,2.0
+54,PCB substrate,0,0.4751
+55,deck,0,1.5025
+55,pcb_screws,0,2.0
+55,interconnects,0,2.0
+55,PCB_memory,0,2.0
+55,PCB_capacitors,0,2.0
+55,PCB substrate,0,0.4775
+56,deck,0,1.5049
+56,pcb_screws,0,2.0
+56,interconnects,0,2.0
+56,PCB_memory,0,2.0
+56,PCB_capacitors,0,2.0
+56,PCB substrate,0,0.4799
+57,deck,0,1.5074
+57,pcb_screws,0,2.0
+57,interconnects,0,2.0
+57,PCB_memory,0,2.0
+57,PCB_capacitors,0,2.0
+57,PCB substrate,0,0.4824
+58,deck,0,1.5099
+58,pcb_screws,0,2.0
+58,interconnects,0,2.0
+58,PCB_memory,0,2.0
+58,PCB_capacitors,0,2.0
+58,PCB substrate,0,0.4849
+59,deck,0,1.5124
+59,pcb_screws,0,2.0
+59,interconnects,0,2.0
+59,PCB_memory,0,2.0
+59,PCB_capacitors,0,2.0
+59,PCB substrate,0,0.4874
+60,deck,0,1.515
+60,pcb_screws,0,2.0
+60,interconnects,0,2.0
+60,PCB_memory,0,2.0
+60,PCB_capacitors,0,2.0
+60,PCB substrate,0,0.49
+61,deck,0,1.5176
+61,pcb_screws,0,2.0
+61,interconnects,0,2.0
+61,PCB_memory,0,2.0
+61,PCB_capacitors,0,2.0
+61,PCB substrate,0,0.4926
+62,deck,0,1.5202
+62,pcb_screws,0,2.0
+62,interconnects,0,2.0
+62,PCB_memory,0,2.0
+62,PCB_capacitors,0,2.0
+62,PCB substrate,0,0.4952
+63,deck,0,1.5228
+63,pcb_screws,0,2.0
+63,interconnects,0,2.0
+63,PCB_memory,0,2.0
+63,PCB_capacitors,0,2.0
+63,PCB substrate,0,0.4978
+64,deck,0,1.5255
+64,pcb_screws,0,2.0
+64,interconnects,0,2.0
+64,PCB_memory,0,2.0
+64,PCB_capacitors,0,2.0
+64,PCB substrate,0,0.5005
+65,deck,0,1.5282
+65,pcb_screws,0,2.0
+65,interconnects,0,2.0
+65,PCB_memory,0,2.0
+65,PCB_capacitors,0,2.0
+65,PCB substrate,0,0.5032
+66,deck,0,1.5309
+66,pcb_screws,0,2.0
+66,interconnects,0,2.0
+66,PCB_memory,0,2.0
+66,PCB_capacitors,0,2.0
+66,PCB substrate,0,0.5059
+67,deck,0,1.5336
+67,pcb_screws,0,2.0
+67,interconnects,0,2.0
+67,PCB_memory,0,2.0
+67,PCB_capacitors,0,2.0
+67,PCB substrate,0,0.5086
+68,deck,0,1.5363
+68,pcb_screws,0,2.0
+68,interconnects,0,2.0
+68,PCB_memory,0,2.0
+68,PCB_capacitors,0,2.0
+68,PCB substrate,0,0.5113
+69,deck,0,1.5391
+69,pcb_screws,0,2.0
+69,interconnects,0,2.0
+69,PCB_memory,0,2.0
+69,PCB_capacitors,0,2.0
+69,PCB substrate,0,0.5141
+70,deck,0,1.5419
+70,pcb_screws,0,2.0
+70,interconnects,0,2.0
+70,PCB_memory,0,2.0
+70,PCB_capacitors,0,2.0
+70,PCB substrate,0,0.5169
+71,deck,0,1.5447
+71,pcb_screws,0,2.0
+71,interconnects,0,2.0
+71,PCB_memory,0,2.0
+71,PCB_capacitors,0,2.0
+71,PCB substrate,0,0.5197
+72,deck,0,1.5475
+72,pcb_screws,0,2.0
+72,interconnects,0,2.0
+72,PCB_memory,0,2.0
+72,PCB_capacitors,0,2.0
+72,PCB substrate,0,0.5225
+73,deck,0,1.5503
+73,pcb_screws,0,2.0
+73,interconnects,0,2.0
+73,PCB_memory,0,2.0
+73,PCB_capacitors,0,2.0
+73,PCB substrate,0,0.5253
+74,deck,0,1.5531
+74,pcb_screws,0,2.0
+74,interconnects,0,2.0
+74,PCB_memory,0,2.0
+74,PCB_capacitors,0,2.0
+74,PCB substrate,0,0.5281
+75,deck,0,1.556
+75,pcb_screws,0,2.0
+75,interconnects,0,2.0
+75,PCB_memory,0,2.0
+75,PCB_capacitors,0,2.0
+75,PCB substrate,0,0.531
+76,deck,0,1.5589
+76,pcb_screws,0,2.0
+76,interconnects,0,2.0
+76,PCB_memory,0,2.0
+76,PCB_capacitors,0,2.0
+76,PCB substrate,0,0.5339
+77,deck,0,1.5618
+77,pcb_screws,0,2.0
+77,interconnects,0,2.0
+77,PCB_memory,0,2.0
+77,PCB_capacitors,0,2.0
+77,PCB substrate,0,0.5368
+78,deck,0,1.5647
+78,pcb_screws,0,2.0
+78,interconnects,0,2.0
+78,PCB_memory,0,2.0
+78,PCB_capacitors,0,2.0
+78,PCB substrate,0,0.5397
+79,deck,0,1.5676
+79,pcb_screws,0,2.0
+79,interconnects,0,2.0
+79,PCB_memory,0,2.0
+79,PCB_capacitors,0,2.0
+79,PCB substrate,0,0.5426
+80,deck,0,1.5705
+80,pcb_screws,0,2.0
+80,interconnects,0,2.0
+80,PCB_memory,0,2.0
+80,PCB_capacitors,0,2.0
+80,PCB substrate,0,0.5455
+81,deck,0,1.5734
+81,pcb_screws,0,2.0
+81,interconnects,0,2.0
+81,PCB_memory,0,2.0
+81,PCB_capacitors,0,2.0
+81,PCB substrate,0,0.5484
+82,deck,0,1.5763
+82,pcb_screws,0,2.0
+82,interconnects,0,2.0
+82,PCB_memory,0,2.0
+82,PCB_capacitors,0,2.0
+82,PCB substrate,0,0.5513
+83,deck,0,1.5793
+83,pcb_screws,0,2.0
+83,interconnects,0,2.0
+83,PCB_memory,0,2.0
+83,PCB_capacitors,0,2.0
+83,PCB substrate,0,0.5543
+84,deck,0,1.5822
+84,pcb_screws,0,2.0
+84,interconnects,0,2.0
+84,PCB_memory,0,2.0
+84,PCB_capacitors,0,2.0
+84,PCB substrate,0,0.5572
+85,deck,0,1.5852
+85,pcb_screws,0,2.0
+85,interconnects,0,2.0
+85,PCB_memory,0,2.0
+85,PCB_capacitors,0,2.0
+85,PCB substrate,0,0.5602
+86,deck,0,1.5881
+86,pcb_screws,0,2.0
+86,interconnects,0,2.0
+86,PCB_memory,0,2.0
+86,PCB_capacitors,0,2.0
+86,PCB substrate,0,0.5631
+87,deck,0,1.5911
+87,pcb_screws,0,2.0
+87,interconnects,0,2.0
+87,PCB_memory,0,2.0
+87,PCB_capacitors,0,2.0
+87,PCB substrate,0,0.5661
+88,deck,0,1.5941
+88,pcb_screws,0,2.0
+88,interconnects,0,2.0
+88,PCB_memory,0,2.0
+88,PCB_capacitors,0,2.0
+88,PCB substrate,0,0.5691
+89,deck,0,1.597
+89,pcb_screws,0,2.0
+89,interconnects,0,2.0
+89,PCB_memory,0,2.0
+89,PCB_capacitors,0,2.0
+89,PCB substrate,0,0.572
+90,deck,0,1.6
+90,pcb_screws,0,2.0
+90,interconnects,0,2.0
+90,PCB_memory,0,2.0
+90,PCB_capacitors,0,2.0
+90,PCB substrate,0,0.575
+91,deck,0,1.597
+91,pcb_screws,0,2.0
+91,interconnects,0,2.0
+91,PCB_memory,0,2.0
+91,PCB_capacitors,0,2.0
+91,PCB substrate,0,0.572
+92,deck,0,1.5941
+92,pcb_screws,0,2.0
+92,interconnects,0,2.0
+92,PCB_memory,0,2.0
+92,PCB_capacitors,0,2.0
+92,PCB substrate,0,0.5691
+93,deck,0,1.5911
+93,pcb_screws,0,2.0
+93,interconnects,0,2.0
+93,PCB_memory,0,2.0
+93,PCB_capacitors,0,2.0
+93,PCB substrate,0,0.5661
+94,deck,0,1.5881
+94,pcb_screws,0,2.0
+94,interconnects,0,2.0
+94,PCB_memory,0,2.0
+94,PCB_capacitors,0,2.0
+94,PCB substrate,0,0.5631
+95,deck,0,1.5852
+95,pcb_screws,0,2.0
+95,interconnects,0,2.0
+95,PCB_memory,0,2.0
+95,PCB_capacitors,0,2.0
+95,PCB substrate,0,0.5602
+96,deck,0,1.5822
+96,pcb_screws,0,2.0
+96,interconnects,0,2.0
+96,PCB_memory,0,2.0
+96,PCB_capacitors,0,2.0
+96,PCB substrate,0,0.5572
+97,deck,0,1.5793
+97,pcb_screws,0,2.0
+97,interconnects,0,2.0
+97,PCB_memory,0,2.0
+97,PCB_capacitors,0,2.0
+97,PCB substrate,0,0.5543
+98,deck,0,1.5763
+98,pcb_screws,0,2.0
+98,interconnects,0,2.0
+98,PCB_memory,0,2.0
+98,PCB_capacitors,0,2.0
+98,PCB substrate,0,0.5513
+99,deck,0,1.5734
+99,pcb_screws,0,2.0
+99,interconnects,0,2.0
+99,PCB_memory,0,2.0
+99,PCB_capacitors,0,2.0
+99,PCB substrate,0,0.5484
+100,deck,0,1.5705
+100,pcb_screws,0,2.0
+100,interconnects,0,2.0
+100,PCB_memory,0,2.0
+100,PCB_capacitors,0,2.0
+100,PCB substrate,0,0.5455
+101,deck,0,1.5676
+101,pcb_screws,0,2.0
+101,interconnects,0,2.0
+101,PCB_memory,0,2.0
+101,PCB_capacitors,0,2.0
+101,PCB substrate,0,0.5426
+102,deck,0,1.5647
+102,pcb_screws,0,2.0
+102,interconnects,0,2.0
+102,PCB_memory,0,2.0
+102,PCB_capacitors,0,2.0
+102,PCB substrate,0,0.5397
+103,deck,0,1.5618
+103,pcb_screws,0,2.0
+103,interconnects,0,2.0
+103,PCB_memory,0,2.0
+103,PCB_capacitors,0,2.0
+103,PCB substrate,0,0.5368
+104,deck,0,1.5589
+104,pcb_screws,0,2.0
+104,interconnects,0,2.0
+104,PCB_memory,0,2.0
+104,PCB_capacitors,0,2.0
+104,PCB substrate,0,0.5339
+105,deck,0,1.556
+105,pcb_screws,0,2.0
+105,interconnects,0,2.0
+105,PCB_memory,0,2.0
+105,PCB_capacitors,0,2.0
+105,PCB substrate,0,0.531
+106,deck,0,1.5531
+106,pcb_screws,0,2.0
+106,interconnects,0,2.0
+106,PCB_memory,0,2.0
+106,PCB_capacitors,0,2.0
+106,PCB substrate,0,0.5281
+107,deck,0,1.5503
+107,pcb_screws,0,2.0
+107,interconnects,0,2.0
+107,PCB_memory,0,2.0
+107,PCB_capacitors,0,2.0
+107,PCB substrate,0,0.5253
+108,deck,0,1.5475
+108,pcb_screws,0,2.0
+108,interconnects,0,2.0
+108,PCB_memory,0,2.0
+108,PCB_capacitors,0,2.0
+108,PCB substrate,0,0.5225
+109,deck,0,1.5447
+109,pcb_screws,0,2.0
+109,interconnects,0,2.0
+109,PCB_memory,0,2.0
+109,PCB_capacitors,0,2.0
+109,PCB substrate,0,0.5197
+110,deck,0,1.5419
+110,pcb_screws,0,2.0
+110,interconnects,0,2.0
+110,PCB_memory,0,2.0
+110,PCB_capacitors,0,2.0
+110,PCB substrate,0,0.5169
+111,deck,0,1.5391
+111,pcb_screws,0,2.0
+111,interconnects,0,2.0
+111,PCB_memory,0,2.0
+111,PCB_capacitors,0,2.0
+111,PCB substrate,0,0.5141
+112,deck,0,1.5363
+112,pcb_screws,0,2.0
+112,interconnects,0,2.0
+112,PCB_memory,0,2.0
+112,PCB_capacitors,0,2.0
+112,PCB substrate,0,0.5113
+113,deck,0,1.5336
+113,pcb_screws,0,2.0
+113,interconnects,0,2.0
+113,PCB_memory,0,2.0
+113,PCB_capacitors,0,2.0
+113,PCB substrate,0,0.5086
+114,deck,0,1.5309
+114,pcb_screws,0,2.0
+114,interconnects,0,2.0
+114,PCB_memory,0,2.0
+114,PCB_capacitors,0,2.0
+114,PCB substrate,0,0.5059
+115,deck,0,1.5282
+115,pcb_screws,0,2.0
+115,interconnects,0,2.0
+115,PCB_memory,0,2.0
+115,PCB_capacitors,0,2.0
+115,PCB substrate,0,0.5032
+116,deck,0,1.5255
+116,pcb_screws,0,2.0
+116,interconnects,0,2.0
+116,PCB_memory,0,2.0
+116,PCB_capacitors,0,2.0
+116,PCB substrate,0,0.5005
+117,deck,0,1.5228
+117,pcb_screws,0,2.0
+117,interconnects,0,2.0
+117,PCB_memory,0,2.0
+117,PCB_capacitors,0,2.0
+117,PCB substrate,0,0.4978
+118,deck,0,1.5202
+118,pcb_screws,0,2.0
+118,interconnects,0,2.0
+118,PCB_memory,0,2.0
+118,PCB_capacitors,0,2.0
+118,PCB substrate,0,0.4952
+119,deck,0,1.5176
+119,pcb_screws,0,2.0
+119,interconnects,0,2.0
+119,PCB_memory,0,2.0
+119,PCB_capacitors,0,2.0
+119,PCB substrate,0,0.4926
+120,deck,0,1.515
+120,pcb_screws,0,2.0
+120,interconnects,0,2.0
+120,PCB_memory,0,2.0
+120,PCB_capacitors,0,2.0
+120,PCB substrate,0,0.49
+121,deck,0,1.5124
+121,pcb_screws,0,2.0
+121,interconnects,0,2.0
+121,PCB_memory,0,2.0
+121,PCB_capacitors,0,2.0
+121,PCB substrate,0,0.4874
+122,deck,0,1.5099
+122,pcb_screws,0,2.0
+122,interconnects,0,2.0
+122,PCB_memory,0,2.0
+122,PCB_capacitors,0,2.0
+122,PCB substrate,0,0.4849
+123,deck,0,1.5074
+123,pcb_screws,0,2.0
+123,interconnects,0,2.0
+123,PCB_memory,0,2.0
+123,PCB_capacitors,0,2.0
+123,PCB substrate,0,0.4824
+124,deck,0,1.5049
+124,pcb_screws,0,2.0
+124,interconnects,0,2.0
+124,PCB_memory,0,2.0
+124,PCB_capacitors,0,2.0
+124,PCB substrate,0,0.4799
+125,deck,0,1.5025
+125,pcb_screws,0,2.0
+125,interconnects,0,2.0
+125,PCB_memory,0,2.0
+125,PCB_capacitors,0,2.0
+125,PCB substrate,0,0.4775
+126,deck,0,1.5001
+126,pcb_screws,0,2.0
+126,interconnects,0,2.0
+126,PCB_memory,0,2.0
+126,PCB_capacitors,0,2.0
+126,PCB substrate,0,0.4751
+127,deck,0,1.4977
+127,pcb_screws,0,2.0
+127,interconnects,0,2.0
+127,PCB_memory,0,2.0
+127,PCB_capacitors,0,2.0
+127,PCB substrate,0,0.4727
+128,deck,0,1.4953
+128,pcb_screws,0,2.0
+128,interconnects,0,2.0
+128,PCB_memory,0,2.0
+128,PCB_capacitors,0,2.0
+128,PCB substrate,0,0.4703
+129,deck,0,1.493
+129,pcb_screws,0,2.0
+129,interconnects,0,2.0
+129,PCB_memory,0,2.0
+129,PCB_capacitors,0,2.0
+129,PCB substrate,0,0.468
+130,deck,0,1.4907
+130,pcb_screws,0,2.0
+130,interconnects,0,2.0
+130,PCB_memory,0,2.0
+130,PCB_capacitors,0,2.0
+130,PCB substrate,0,0.4657
+131,deck,0,1.4885
+131,pcb_screws,0,2.0
+131,interconnects,0,2.0
+131,PCB_memory,0,2.0
+131,PCB_capacitors,0,2.0
+131,PCB substrate,0,0.4635
+132,deck,0,1.4862
+132,pcb_screws,0,2.0
+132,interconnects,0,2.0
+132,PCB_memory,0,2.0
+132,PCB_capacitors,0,2.0
+132,PCB substrate,0,0.4612
+133,deck,0,1.4841
+133,pcb_screws,0,2.0
+133,interconnects,0,2.0
+133,PCB_memory,0,2.0
+133,PCB_capacitors,0,2.0
+133,PCB substrate,0,0.4591
+134,deck,0,1.4819
+134,pcb_screws,0,2.0
+134,interconnects,0,2.0
+134,PCB_memory,0,2.0
+134,PCB_capacitors,0,2.0
+134,PCB substrate,0,0.4569
+135,deck,0,1.4798
+135,pcb_screws,0,2.0
+135,interconnects,0,2.0
+135,PCB_memory,0,2.0
+135,PCB_capacitors,0,2.0
+135,PCB substrate,0,0.4548
+136,deck,0,1.4777
+136,pcb_screws,0,2.0
+136,interconnects,0,2.0
+136,PCB_memory,0,2.0
+136,PCB_capacitors,0,2.0
+136,PCB substrate,0,0.4527
+137,deck,0,1.4757
+137,pcb_screws,0,2.0
+137,interconnects,0,2.0
+137,PCB_memory,0,2.0
+137,PCB_capacitors,0,2.0
+137,PCB substrate,0,0.4507
+138,deck,0,1.4737
+138,pcb_screws,0,2.0
+138,interconnects,0,2.0
+138,PCB_memory,0,2.0
+138,PCB_capacitors,0,2.0
+138,PCB substrate,0,0.4487
+139,deck,0,1.4717
+139,pcb_screws,0,2.0
+139,interconnects,0,2.0
+139,PCB_memory,0,2.0
+139,PCB_capacitors,0,2.0
+139,PCB substrate,0,0.4467
+140,deck,0,1.4698
+140,pcb_screws,0,2.0
+140,interconnects,0,2.0
+140,PCB_memory,0,2.0
+140,PCB_capacitors,0,2.0
+140,PCB substrate,0,0.4448
+141,deck,0,1.4679
+141,pcb_screws,0,2.0
+141,interconnects,0,2.0
+141,PCB_memory,0,2.0
+141,PCB_capacitors,0,2.0
+141,PCB substrate,0,0.4429
+142,deck,0,1.466
+142,pcb_screws,0,2.0
+142,interconnects,0,2.0
+142,PCB_memory,0,2.0
+142,PCB_capacitors,0,2.0
+142,PCB substrate,0,0.441
+143,deck,0,1.4642
+143,pcb_screws,0,2.0
+143,interconnects,0,2.0
+143,PCB_memory,0,2.0
+143,PCB_capacitors,0,2.0
+143,PCB substrate,0,0.4392
+144,deck,0,1.4625
+144,pcb_screws,0,2.0
+144,interconnects,0,2.0
+144,PCB_memory,0,2.0
+144,PCB_capacitors,0,2.0
+144,PCB substrate,0,0.4375
+145,deck,0,1.4607
+145,pcb_screws,0,2.0
+145,interconnects,0,2.0
+145,PCB_memory,0,2.0
+145,PCB_capacitors,0,2.0
+145,PCB substrate,0,0.4357
+146,deck,0,1.4591
+146,pcb_screws,0,2.0
+146,interconnects,0,2.0
+146,PCB_memory,0,2.0
+146,PCB_capacitors,0,2.0
+146,PCB substrate,0,0.4341
+147,deck,0,1.4574
+147,pcb_screws,0,2.0
+147,interconnects,0,2.0
+147,PCB_memory,0,2.0
+147,PCB_capacitors,0,2.0
+147,PCB substrate,0,0.4324
+148,deck,0,1.4558
+148,pcb_screws,0,2.0
+148,interconnects,0,2.0
+148,PCB_memory,0,2.0
+148,PCB_capacitors,0,2.0
+148,PCB substrate,0,0.4308
+149,deck,0,1.4543
+149,pcb_screws,0,2.0
+149,interconnects,0,2.0
+149,PCB_memory,0,2.0
+149,PCB_capacitors,0,2.0
+149,PCB substrate,0,0.4293
+150,deck,0,1.4528
+150,pcb_screws,0,2.0
+150,interconnects,0,2.0
+150,PCB_memory,0,2.0
+150,PCB_capacitors,0,2.0
+150,PCB substrate,0,0.4278
+151,deck,0,1.4513
+151,pcb_screws,0,2.0
+151,interconnects,0,2.0
+151,PCB_memory,0,2.0
+151,PCB_capacitors,0,2.0
+151,PCB substrate,0,0.4263
+152,deck,0,1.4499
+152,pcb_screws,0,2.0
+152,interconnects,0,2.0
+152,PCB_memory,0,2.0
+152,PCB_capacitors,0,2.0
+152,PCB substrate,0,0.4249
+153,deck,0,1.4485
+153,pcb_screws,0,2.0
+153,interconnects,0,2.0
+153,PCB_memory,0,2.0
+153,PCB_capacitors,0,2.0
+153,PCB substrate,0,0.4235
+154,deck,0,1.4472
+154,pcb_screws,0,2.0
+154,interconnects,0,2.0
+154,PCB_memory,0,2.0
+154,PCB_capacitors,0,2.0
+154,PCB substrate,0,0.4222
+155,deck,0,1.4459
+155,pcb_screws,0,2.0
+155,interconnects,0,2.0
+155,PCB_memory,0,2.0
+155,PCB_capacitors,0,2.0
+155,PCB substrate,0,0.4209
+156,deck,0,1.4447
+156,pcb_screws,0,2.0
+156,interconnects,0,2.0
+156,PCB_memory,0,2.0
+156,PCB_capacitors,0,2.0
+156,PCB substrate,0,0.4197
+157,deck,0,1.4435
+157,pcb_screws,0,2.0
+157,interconnects,0,2.0
+157,PCB_memory,0,2.0
+157,PCB_capacitors,0,2.0
+157,PCB substrate,0,0.4185
+158,deck,0,1.4424
+158,pcb_screws,0,2.0
+158,interconnects,0,2.0
+158,PCB_memory,0,2.0
+158,PCB_capacitors,0,2.0
+158,PCB substrate,0,0.4174
+159,deck,0,1.4413
+159,pcb_screws,0,2.0
+159,interconnects,0,2.0
+159,PCB_memory,0,2.0
+159,PCB_capacitors,0,2.0
+159,PCB substrate,0,0.4163
+160,deck,0,1.4403
+160,pcb_screws,0,2.0
+160,interconnects,0,2.0
+160,PCB_memory,0,2.0
+160,PCB_capacitors,0,2.0
+160,PCB substrate,0,0.4153
+161,deck,0,1.4393
+161,pcb_screws,0,2.0
+161,interconnects,0,2.0
+161,PCB_memory,0,2.0
+161,PCB_capacitors,0,2.0
+161,PCB substrate,0,0.4143
+162,deck,0,1.4383
+162,pcb_screws,0,2.0
+162,interconnects,0,2.0
+162,PCB_memory,0,2.0
+162,PCB_capacitors,0,2.0
+162,PCB substrate,0,0.4133
+163,deck,0,1.4374
+163,pcb_screws,0,2.0
+163,interconnects,0,2.0
+163,PCB_memory,0,2.0
+163,PCB_capacitors,0,2.0
+163,PCB substrate,0,0.4124
+164,deck,0,1.4366
+164,pcb_screws,0,2.0
+164,interconnects,0,2.0
+164,PCB_memory,0,2.0
+164,PCB_capacitors,0,2.0
+164,PCB substrate,0,0.4116
+165,deck,0,1.4358
+165,pcb_screws,0,2.0
+165,interconnects,0,2.0
+165,PCB_memory,0,2.0
+165,PCB_capacitors,0,2.0
+165,PCB substrate,0,0.4108
+166,deck,0,1.435
+166,pcb_screws,0,2.0
+166,interconnects,0,2.0
+166,PCB_memory,0,2.0
+166,PCB_capacitors,0,2.0
+166,PCB substrate,0,0.41
+167,deck,0,1.4344
+167,pcb_screws,0,2.0
+167,interconnects,0,2.0
+167,PCB_memory,0,2.0
+167,PCB_capacitors,0,2.0
+167,PCB substrate,0,0.4094
+168,deck,0,1.4337
+168,pcb_screws,0,2.0
+168,interconnects,0,2.0
+168,PCB_memory,0,2.0
+168,PCB_capacitors,0,2.0
+168,PCB substrate,0,0.4087
+169,deck,0,1.4331
+169,pcb_screws,0,2.0
+169,interconnects,0,2.0
+169,PCB_memory,0,2.0
+169,PCB_capacitors,0,2.0
+169,PCB substrate,0,0.4081
+170,deck,0,1.4326
+170,pcb_screws,0,2.0
+170,interconnects,0,2.0
+170,PCB_memory,0,2.0
+170,PCB_capacitors,0,2.0
+170,PCB substrate,0,0.4076
+171,deck,0,1.4321
+171,pcb_screws,0,2.0
+171,interconnects,0,2.0
+171,PCB_memory,0,2.0
+171,PCB_capacitors,0,2.0
+171,PCB substrate,0,0.4071
+172,deck,0,1.4317
+172,pcb_screws,0,2.0
+172,interconnects,0,2.0
+172,PCB_memory,0,2.0
+172,PCB_capacitors,0,2.0
+172,PCB substrate,0,0.4067
+173,deck,0,1.4313
+173,pcb_screws,0,2.0
+173,interconnects,0,2.0
+173,PCB_memory,0,2.0
+173,PCB_capacitors,0,2.0
+173,PCB substrate,0,0.4063
+174,deck,0,1.4309
+174,pcb_screws,0,2.0
+174,interconnects,0,2.0
+174,PCB_memory,0,2.0
+174,PCB_capacitors,0,2.0
+174,PCB substrate,0,0.4059
+175,deck,0,1.4306
+175,pcb_screws,0,2.0
+175,interconnects,0,2.0
+175,PCB_memory,0,1.9703
+175,PCB_capacitors,0,1.7541
+175,PCB substrate,0,0.4056
+176,deck,0,1.4304
+176,pcb_screws,0,2.0
+176,interconnects,0,2.0
+176,PCB_memory,0,1.8816
+176,PCB_capacitors,0,1.4888
+176,PCB substrate,0,0.4054
+177,deck,0,1.4302
+177,pcb_screws,0,2.0
+177,interconnects,0,2.0
+177,PCB_memory,0,1.8555
+177,PCB_capacitors,0,1.2534
+177,PCB substrate,0,0.4052
+178,deck,0,1.4301
+178,pcb_screws,0,2.0
+178,interconnects,0,2.0
+178,PCB_memory,0,1.8471
+178,PCB_capacitors,0,1.0683
+178,PCB substrate,0,0.4051
+179,deck,0,1.43
+179,pcb_screws,0,2.0
+179,interconnects,0,2.0
+179,PCB_memory,0,1.8429
+179,PCB_capacitors,0,0.9633
+179,PCB substrate,0,0.405
+180,deck,0,1.43
+180,pcb_screws,0,2.0
+180,interconnects,0,2.0
+180,PCB_memory,0,1.8429
+180,PCB_capacitors,0,0.95
+180,PCB substrate,0,0.405

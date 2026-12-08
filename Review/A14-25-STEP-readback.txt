@@ -1,0 +1,7 @@
+OCCT neutral STEP readback, open angle 105 deg
+Named groups 71
+Solids 382
+Invalid 0
+Volume sum delta -0.000330 mm3
+Envelope BoundBox (-3.89688e-13, -2.36788e-12, -3.61922e-12, 308, 273.549, 216.846)
+Faceted design-exchange assembly. Dedicated prototype part STEP files control machining.

@@ -1,0 +1,2020 @@
+proxy_parallel_motion_mm,stationary_part,moving_volume,downward_travel_mm,intersection_mm3,gap_capped_at_3mm
+0.0,deck,plug envelope,0,0,1.065
+0.0,deck,fan transition,0,0,1.25
+0.0,case,plug envelope,0,0,3.0
+0.0,case,fan transition,0,0,1.19346
+0.0,spreader,plug envelope,0,0,3
+0.0,spreader,fan transition,0,0,3
+0.0,heatpipe,plug envelope,0,0,3
+0.0,heatpipe,fan transition,0,0,3
+0.0,pipe_bond,plug envelope,0,0,3
+0.0,pipe_bond,fan transition,0,0,3
+0.0,wifi,plug envelope,0,0,3
+0.0,wifi,fan transition,0,0,3
+0.0,pcb_screws,plug envelope,0,0,3.0
+0.0,pcb_screws,fan transition,0,0,3.0
+0.0,thermal_anchor,plug envelope,0,0,3
+0.0,thermal_anchor,fan transition,0,0,3
+0.0,thermal_screws,plug envelope,0,0,3
+0.0,thermal_screws,fan transition,0,0,3
+0.0,thermal_springs,plug envelope,0,0,3
+0.0,thermal_springs,fan transition,0,0,3
+0.0,interconnects,plug envelope,0,0,3.0
+0.0,interconnects,fan transition,0,0,3.0
+0.0,ssd,plug envelope,0,0,3
+0.0,ssd,fan transition,0,0,3
+0.0,ssd_anchor,plug envelope,0,0,3
+0.0,ssd_anchor,fan transition,0,0,3
+0.0,finstack,plug envelope,0,0,3
+0.0,finstack,fan transition,0,0,3
+0.0,battery,plug envelope,0,0,3
+0.0,battery,fan transition,0,0,3
+0.0,fan,plug envelope,0,0,3
+0.0,fan,fan transition,0,0,3
+0.0,speakers,plug envelope,0,0,3
+0.0,speakers,fan transition,0,0,3
+0.0,PCB_soc,plug envelope,0,0,3
+0.0,PCB_soc,fan transition,0,0,3
+0.0,PCB_memory,plug envelope,0,0,3.0
+0.0,PCB_memory,fan transition,0,0,3
+0.0,PCB_socket,plug envelope,0,0,3
+0.0,PCB_socket,fan transition,0,0,3
+0.0,PCB_resistors,plug envelope,0,0,3
+0.0,PCB_resistors,fan transition,0,0,3
+0.0,PCB_capacitors,plug envelope,0,0,3.0
+0.0,PCB_capacitors,fan transition,0,0,3
+0.0,PCB_logic,plug envelope,0,0,3
+0.0,PCB_logic,fan transition,0,0,3
+0.0,PCB substrate,fan transition,0,0,0.38371
+0.25,deck,plug envelope,0,0,1.065
+0.25,deck,fan transition,0,0,1.25
+0.25,case,plug envelope,0,0,3.0
+0.25,case,fan transition,0,0,1.19523
+0.25,spreader,plug envelope,0,0,3
+0.25,spreader,fan transition,0,0,3
+0.25,heatpipe,plug envelope,0,0,3
+0.25,heatpipe,fan transition,0,0,3
+0.25,pipe_bond,plug envelope,0,0,3
+0.25,pipe_bond,fan transition,0,0,3
+0.25,wifi,plug envelope,0,0,3
+0.25,wifi,fan transition,0,0,3
+0.25,pcb_screws,plug envelope,0,0,3.0
+0.25,pcb_screws,fan transition,0,0,3.0
+0.25,thermal_anchor,plug envelope,0,0,3
+0.25,thermal_anchor,fan transition,0,0,3
+0.25,thermal_screws,plug envelope,0,0,3
+0.25,thermal_screws,fan transition,0,0,3
+0.25,thermal_springs,plug envelope,0,0,3
+0.25,thermal_springs,fan transition,0,0,3
+0.25,interconnects,plug envelope,0,0,3.0
+0.25,interconnects,fan transition,0,0,3.0
+0.25,ssd,plug envelope,0,0,3
+0.25,ssd,fan transition,0,0,3
+0.25,ssd_anchor,plug envelope,0,0,3
+0.25,ssd_anchor,fan transition,0,0,3
+0.25,finstack,plug envelope,0,0,3
+0.25,finstack,fan transition,0,0,3
+0.25,battery,plug envelope,0,0,3
+0.25,battery,fan transition,0,0,3
+0.25,fan,plug envelope,0,0,3
+0.25,fan,fan transition,0,0,3
+0.25,speakers,plug envelope,0,0,3
+0.25,speakers,fan transition,0,0,3
+0.25,PCB_soc,plug envelope,0,0,3
+0.25,PCB_soc,fan transition,0,0,3
+0.25,PCB_memory,plug envelope,0,0,3.0
+0.25,PCB_memory,fan transition,0,0,3
+0.25,PCB_socket,plug envelope,0,0,3
+0.25,PCB_socket,fan transition,0,0,3
+0.25,PCB_resistors,plug envelope,0,0,3
+0.25,PCB_resistors,fan transition,0,0,3
+0.25,PCB_capacitors,plug envelope,0,0,3.0
+0.25,PCB_capacitors,fan transition,0,0,3
+0.25,PCB_logic,plug envelope,0,0,3
+0.25,PCB_logic,fan transition,0,0,3
+0.25,PCB substrate,fan transition,0,0,0.38329
+0.5,deck,plug envelope,0,0,1.065
+0.5,deck,fan transition,0,0,1.25
+0.5,case,plug envelope,0,0,3.0
+0.5,case,fan transition,0,0,1.19699
+0.5,spreader,plug envelope,0,0,3
+0.5,spreader,fan transition,0,0,3
+0.5,heatpipe,plug envelope,0,0,3
+0.5,heatpipe,fan transition,0,0,3
+0.5,pipe_bond,plug envelope,0,0,3
+0.5,pipe_bond,fan transition,0,0,3
+0.5,wifi,plug envelope,0,0,3
+0.5,wifi,fan transition,0,0,3
+0.5,pcb_screws,plug envelope,0,0,3.0
+0.5,pcb_screws,fan transition,0,0,3.0
+0.5,thermal_anchor,plug envelope,0,0,3
+0.5,thermal_anchor,fan transition,0,0,3
+0.5,thermal_screws,plug envelope,0,0,3
+0.5,thermal_screws,fan transition,0,0,3
+0.5,thermal_springs,plug envelope,0,0,3
+0.5,thermal_springs,fan transition,0,0,3
+0.5,interconnects,plug envelope,0,0,3.0
+0.5,interconnects,fan transition,0,0,3.0
+0.5,ssd,plug envelope,0,0,3
+0.5,ssd,fan transition,0,0,3
+0.5,ssd_anchor,plug envelope,0,0,3
+0.5,ssd_anchor,fan transition,0,0,3
+0.5,finstack,plug envelope,0,0,3
+0.5,finstack,fan transition,0,0,3
+0.5,battery,plug envelope,0,0,3
+0.5,battery,fan transition,0,0,3
+0.5,fan,plug envelope,0,0,3
+0.5,fan,fan transition,0,0,3
+0.5,speakers,plug envelope,0,0,3
+0.5,speakers,fan transition,0,0,3
+0.5,PCB_soc,plug envelope,0,0,3
+0.5,PCB_soc,fan transition,0,0,3
+0.5,PCB_memory,plug envelope,0,0,3.0
+0.5,PCB_memory,fan transition,0,0,3
+0.5,PCB_socket,plug envelope,0,0,3
+0.5,PCB_socket,fan transition,0,0,3
+0.5,PCB_resistors,plug envelope,0,0,3
+0.5,PCB_resistors,fan transition,0,0,3
+0.5,PCB_capacitors,plug envelope,0,0,3.0
+0.5,PCB_capacitors,fan transition,0,0,3
+0.5,PCB_logic,plug envelope,0,0,3
+0.5,PCB_logic,fan transition,0,0,3
+0.5,PCB substrate,fan transition,0,0,0.38301
+0.75,deck,plug envelope,0,0,1.065
+0.75,deck,fan transition,0,0,1.25
+0.75,case,plug envelope,0,0,3.0
+0.75,case,fan transition,0,0,1.19875
+0.75,spreader,plug envelope,0,0,3
+0.75,spreader,fan transition,0,0,3
+0.75,heatpipe,plug envelope,0,0,3
+0.75,heatpipe,fan transition,0,0,3
+0.75,pipe_bond,plug envelope,0,0,3
+0.75,pipe_bond,fan transition,0,0,3
+0.75,wifi,plug envelope,0,0,3
+0.75,wifi,fan transition,0,0,3
+0.75,pcb_screws,plug envelope,0,0,3.0
+0.75,pcb_screws,fan transition,0,0,3.0
+0.75,thermal_anchor,plug envelope,0,0,3
+0.75,thermal_anchor,fan transition,0,0,3
+0.75,thermal_screws,plug envelope,0,0,3
+0.75,thermal_screws,fan transition,0,0,3
+0.75,thermal_springs,plug envelope,0,0,3
+0.75,thermal_springs,fan transition,0,0,3
+0.75,interconnects,plug envelope,0,0,3.0
+0.75,interconnects,fan transition,0,0,3.0
+0.75,ssd,plug envelope,0,0,3
+0.75,ssd,fan transition,0,0,3
+0.75,ssd_anchor,plug envelope,0,0,3
+0.75,ssd_anchor,fan transition,0,0,3
+0.75,finstack,plug envelope,0,0,3
+0.75,finstack,fan transition,0,0,3
+0.75,battery,plug envelope,0,0,3
+0.75,battery,fan transition,0,0,3
+0.75,fan,plug envelope,0,0,3
+0.75,fan,fan transition,0,0,3
+0.75,speakers,plug envelope,0,0,3
+0.75,speakers,fan transition,0,0,3
+0.75,PCB_soc,plug envelope,0,0,3
+0.75,PCB_soc,fan transition,0,0,3
+0.75,PCB_memory,plug envelope,0,0,3.0
+0.75,PCB_memory,fan transition,0,0,3
+0.75,PCB_socket,plug envelope,0,0,3
+0.75,PCB_socket,fan transition,0,0,3
+0.75,PCB_resistors,plug envelope,0,0,3
+0.75,PCB_resistors,fan transition,0,0,3
+0.75,PCB_capacitors,plug envelope,0,0,3.0
+0.75,PCB_capacitors,fan transition,0,0,3
+0.75,PCB_logic,plug envelope,0,0,3
+0.75,PCB_logic,fan transition,0,0,3
+0.75,PCB substrate,fan transition,0,0,0.38276
+1.0,deck,plug envelope,0,0,1.065
+1.0,deck,fan transition,0,0,1.25
+1.0,case,plug envelope,0,0,3.0
+1.0,case,fan transition,0,0,1.20052
+1.0,spreader,plug envelope,0,0,3
+1.0,spreader,fan transition,0,0,3
+1.0,heatpipe,plug envelope,0,0,3
+1.0,heatpipe,fan transition,0,0,3
+1.0,pipe_bond,plug envelope,0,0,3
+1.0,pipe_bond,fan transition,0,0,3
+1.0,wifi,plug envelope,0,0,3
+1.0,wifi,fan transition,0,0,3
+1.0,pcb_screws,plug envelope,0,0,3.0
+1.0,pcb_screws,fan transition,0,0,3.0
+1.0,thermal_anchor,plug envelope,0,0,3
+1.0,thermal_anchor,fan transition,0,0,3
+1.0,thermal_screws,plug envelope,0,0,3
+1.0,thermal_screws,fan transition,0,0,3
+1.0,thermal_springs,plug envelope,0,0,3
+1.0,thermal_springs,fan transition,0,0,3
+1.0,interconnects,plug envelope,0,0,3.0
+1.0,interconnects,fan transition,0,0,3.0
+1.0,ssd,plug envelope,0,0,3
+1.0,ssd,fan transition,0,0,3
+1.0,ssd_anchor,plug envelope,0,0,3
+1.0,ssd_anchor,fan transition,0,0,3
+1.0,finstack,plug envelope,0,0,3
+1.0,finstack,fan transition,0,0,3
+1.0,battery,plug envelope,0,0,3
+1.0,battery,fan transition,0,0,3
+1.0,fan,plug envelope,0,0,3
+1.0,fan,fan transition,0,0,3
+1.0,speakers,plug envelope,0,0,3
+1.0,speakers,fan transition,0,0,3
+1.0,PCB_soc,plug envelope,0,0,3
+1.0,PCB_soc,fan transition,0,0,3
+1.0,PCB_memory,plug envelope,0,0,3.0
+1.0,PCB_memory,fan transition,0,0,3
+1.0,PCB_socket,plug envelope,0,0,3
+1.0,PCB_socket,fan transition,0,0,3
+1.0,PCB_resistors,plug envelope,0,0,3
+1.0,PCB_resistors,fan transition,0,0,3
+1.0,PCB_capacitors,plug envelope,0,0,3.0
+1.0,PCB_capacitors,fan transition,0,0,3
+1.0,PCB_logic,plug envelope,0,0,3
+1.0,PCB_logic,fan transition,0,0,3
+1.0,PCB substrate,fan transition,0,0,0.38249
+1.25,deck,plug envelope,0,0,1.065
+1.25,deck,fan transition,0,0,1.25
+1.25,case,plug envelope,0,0,3.0
+1.25,case,fan transition,0,0,1.20229
+1.25,spreader,plug envelope,0,0,3
+1.25,spreader,fan transition,0,0,3
+1.25,heatpipe,plug envelope,0,0,3
+1.25,heatpipe,fan transition,0,0,3
+1.25,pipe_bond,plug envelope,0,0,3
+1.25,pipe_bond,fan transition,0,0,3
+1.25,wifi,plug envelope,0,0,3
+1.25,wifi,fan transition,0,0,3
+1.25,pcb_screws,plug envelope,0,0,3.0
+1.25,pcb_screws,fan transition,0,0,3.0
+1.25,thermal_anchor,plug envelope,0,0,3
+1.25,thermal_anchor,fan transition,0,0,3
+1.25,thermal_screws,plug envelope,0,0,3
+1.25,thermal_screws,fan transition,0,0,3
+1.25,thermal_springs,plug envelope,0,0,3
+1.25,thermal_springs,fan transition,0,0,3
+1.25,interconnects,plug envelope,0,0,3.0
+1.25,interconnects,fan transition,0,0,3.0
+1.25,ssd,plug envelope,0,0,3
+1.25,ssd,fan transition,0,0,3
+1.25,ssd_anchor,plug envelope,0,0,3
+1.25,ssd_anchor,fan transition,0,0,3
+1.25,finstack,plug envelope,0,0,3
+1.25,finstack,fan transition,0,0,3
+1.25,battery,plug envelope,0,0,3
+1.25,battery,fan transition,0,0,3
+1.25,fan,plug envelope,0,0,3
+1.25,fan,fan transition,0,0,3
+1.25,speakers,plug envelope,0,0,3
+1.25,speakers,fan transition,0,0,3
+1.25,PCB_soc,plug envelope,0,0,3
+1.25,PCB_soc,fan transition,0,0,3
+1.25,PCB_memory,plug envelope,0,0,3.0
+1.25,PCB_memory,fan transition,0,0,3
+1.25,PCB_socket,plug envelope,0,0,3
+1.25,PCB_socket,fan transition,0,0,3
+1.25,PCB_resistors,plug envelope,0,0,3
+1.25,PCB_resistors,fan transition,0,0,3
+1.25,PCB_capacitors,plug envelope,0,0,3.0
+1.25,PCB_capacitors,fan transition,0,0,3
+1.25,PCB_logic,plug envelope,0,0,3
+1.25,PCB_logic,fan transition,0,0,3
+1.25,PCB substrate,fan transition,0,0,0.3822
+1.5,deck,plug envelope,0,0,1.065
+1.5,deck,fan transition,0,0,1.25
+1.5,case,plug envelope,0,0,3.0
+1.5,case,fan transition,0,0,1.20407
+1.5,spreader,plug envelope,0,0,3
+1.5,spreader,fan transition,0,0,3
+1.5,heatpipe,plug envelope,0,0,3
+1.5,heatpipe,fan transition,0,0,3
+1.5,pipe_bond,plug envelope,0,0,3
+1.5,pipe_bond,fan transition,0,0,3
+1.5,wifi,plug envelope,0,0,3
+1.5,wifi,fan transition,0,0,3
+1.5,pcb_screws,plug envelope,0,0,3.0
+1.5,pcb_screws,fan transition,0,0,3.0
+1.5,thermal_anchor,plug envelope,0,0,3
+1.5,thermal_anchor,fan transition,0,0,3
+1.5,thermal_screws,plug envelope,0,0,3
+1.5,thermal_screws,fan transition,0,0,3
+1.5,thermal_springs,plug envelope,0,0,3
+1.5,thermal_springs,fan transition,0,0,3
+1.5,interconnects,plug envelope,0,0,3.0
+1.5,interconnects,fan transition,0,0,3.0
+1.5,ssd,plug envelope,0,0,3
+1.5,ssd,fan transition,0,0,3
+1.5,ssd_anchor,plug envelope,0,0,3
+1.5,ssd_anchor,fan transition,0,0,3
+1.5,finstack,plug envelope,0,0,3
+1.5,finstack,fan transition,0,0,3
+1.5,battery,plug envelope,0,0,3
+1.5,battery,fan transition,0,0,3
+1.5,fan,plug envelope,0,0,3
+1.5,fan,fan transition,0,0,3
+1.5,speakers,plug envelope,0,0,3
+1.5,speakers,fan transition,0,0,3
+1.5,PCB_soc,plug envelope,0,0,3
+1.5,PCB_soc,fan transition,0,0,3
+1.5,PCB_memory,plug envelope,0,0,3.0
+1.5,PCB_memory,fan transition,0,0,3
+1.5,PCB_socket,plug envelope,0,0,3
+1.5,PCB_socket,fan transition,0,0,3
+1.5,PCB_resistors,plug envelope,0,0,3
+1.5,PCB_resistors,fan transition,0,0,3
+1.5,PCB_capacitors,plug envelope,0,0,3.0
+1.5,PCB_capacitors,fan transition,0,0,3
+1.5,PCB_logic,plug envelope,0,0,3
+1.5,PCB_logic,fan transition,0,0,3
+1.5,PCB substrate,fan transition,0,0,0.38191
+1.75,deck,plug envelope,0,0,1.065
+1.75,deck,fan transition,0,0,1.25
+1.75,case,plug envelope,0,0,3.0
+1.75,case,fan transition,0,0,1.20585
+1.75,spreader,plug envelope,0,0,3
+1.75,spreader,fan transition,0,0,3
+1.75,heatpipe,plug envelope,0,0,3
+1.75,heatpipe,fan transition,0,0,3
+1.75,pipe_bond,plug envelope,0,0,3
+1.75,pipe_bond,fan transition,0,0,3
+1.75,wifi,plug envelope,0,0,3
+1.75,wifi,fan transition,0,0,3
+1.75,pcb_screws,plug envelope,0,0,3.0
+1.75,pcb_screws,fan transition,0,0,3.0
+1.75,thermal_anchor,plug envelope,0,0,3
+1.75,thermal_anchor,fan transition,0,0,3
+1.75,thermal_screws,plug envelope,0,0,3
+1.75,thermal_screws,fan transition,0,0,3
+1.75,thermal_springs,plug envelope,0,0,3
+1.75,thermal_springs,fan transition,0,0,3
+1.75,interconnects,plug envelope,0,0,3.0
+1.75,interconnects,fan transition,0,0,3.0
+1.75,ssd,plug envelope,0,0,3
+1.75,ssd,fan transition,0,0,3
+1.75,ssd_anchor,plug envelope,0,0,3
+1.75,ssd_anchor,fan transition,0,0,3
+1.75,finstack,plug envelope,0,0,3
+1.75,finstack,fan transition,0,0,3
+1.75,battery,plug envelope,0,0,3
+1.75,battery,fan transition,0,0,3
+1.75,fan,plug envelope,0,0,3
+1.75,fan,fan transition,0,0,3
+1.75,speakers,plug envelope,0,0,3
+1.75,speakers,fan transition,0,0,3
+1.75,PCB_soc,plug envelope,0,0,3
+1.75,PCB_soc,fan transition,0,0,3
+1.75,PCB_memory,plug envelope,0,0,3.0
+1.75,PCB_memory,fan transition,0,0,3
+1.75,PCB_socket,plug envelope,0,0,3
+1.75,PCB_socket,fan transition,0,0,3
+1.75,PCB_resistors,plug envelope,0,0,3
+1.75,PCB_resistors,fan transition,0,0,3
+1.75,PCB_capacitors,plug envelope,0,0,3.0
+1.75,PCB_capacitors,fan transition,0,0,3
+1.75,PCB_logic,plug envelope,0,0,3
+1.75,PCB_logic,fan transition,0,0,3
+1.75,PCB substrate,fan transition,0,0,0.38161
+2.0,deck,plug envelope,0,0,1.065
+2.0,deck,fan transition,0,0,1.25
+2.0,case,plug envelope,0,0,3.0
+2.0,case,fan transition,0,0,1.20763
+2.0,spreader,plug envelope,0,0,3
+2.0,spreader,fan transition,0,0,3
+2.0,heatpipe,plug envelope,0,0,3
+2.0,heatpipe,fan transition,0,0,3
+2.0,pipe_bond,plug envelope,0,0,3
+2.0,pipe_bond,fan transition,0,0,3
+2.0,wifi,plug envelope,0,0,3
+2.0,wifi,fan transition,0,0,3
+2.0,pcb_screws,plug envelope,0,0,3.0
+2.0,pcb_screws,fan transition,0,0,3.0
+2.0,thermal_anchor,plug envelope,0,0,3
+2.0,thermal_anchor,fan transition,0,0,3
+2.0,thermal_screws,plug envelope,0,0,3
+2.0,thermal_screws,fan transition,0,0,3
+2.0,thermal_springs,plug envelope,0,0,3
+2.0,thermal_springs,fan transition,0,0,3
+2.0,interconnects,plug envelope,0,0,3.0
+2.0,interconnects,fan transition,0,0,3.0
+2.0,ssd,plug envelope,0,0,3
+2.0,ssd,fan transition,0,0,3
+2.0,ssd_anchor,plug envelope,0,0,3
+2.0,ssd_anchor,fan transition,0,0,3
+2.0,finstack,plug envelope,0,0,3
+2.0,finstack,fan transition,0,0,3
+2.0,battery,plug envelope,0,0,3
+2.0,battery,fan transition,0,0,3
+2.0,fan,plug envelope,0,0,3
+2.0,fan,fan transition,0,0,3
+2.0,speakers,plug envelope,0,0,3
+2.0,speakers,fan transition,0,0,3
+2.0,PCB_soc,plug envelope,0,0,3
+2.0,PCB_soc,fan transition,0,0,3
+2.0,PCB_memory,plug envelope,0,0,3.0
+2.0,PCB_memory,fan transition,0,0,3
+2.0,PCB_socket,plug envelope,0,0,3
+2.0,PCB_socket,fan transition,0,0,3
+2.0,PCB_resistors,plug envelope,0,0,3
+2.0,PCB_resistors,fan transition,0,0,3
+2.0,PCB_capacitors,plug envelope,0,0,3.0
+2.0,PCB_capacitors,fan transition,0,0,3
+2.0,PCB_logic,plug envelope,0,0,3
+2.0,PCB_logic,fan transition,0,0,3
+2.0,PCB substrate,fan transition,0,0,0.38126
+2.25,deck,plug envelope,0,0,1.065
+2.25,deck,fan transition,0,0,1.25
+2.25,case,plug envelope,0,0,3.0
+2.25,case,fan transition,0,0,1.20941
+2.25,spreader,plug envelope,0,0,3
+2.25,spreader,fan transition,0,0,3
+2.25,heatpipe,plug envelope,0,0,3
+2.25,heatpipe,fan transition,0,0,3
+2.25,pipe_bond,plug envelope,0,0,3
+2.25,pipe_bond,fan transition,0,0,3
+2.25,wifi,plug envelope,0,0,3
+2.25,wifi,fan transition,0,0,3
+2.25,pcb_screws,plug envelope,0,0,3.0
+2.25,pcb_screws,fan transition,0,0,3.0
+2.25,thermal_anchor,plug envelope,0,0,3
+2.25,thermal_anchor,fan transition,0,0,3
+2.25,thermal_screws,plug envelope,0,0,3
+2.25,thermal_screws,fan transition,0,0,3
+2.25,thermal_springs,plug envelope,0,0,3
+2.25,thermal_springs,fan transition,0,0,3
+2.25,interconnects,plug envelope,0,0,3.0
+2.25,interconnects,fan transition,0,0,3.0
+2.25,ssd,plug envelope,0,0,3
+2.25,ssd,fan transition,0,0,3
+2.25,ssd_anchor,plug envelope,0,0,3
+2.25,ssd_anchor,fan transition,0,0,3
+2.25,finstack,plug envelope,0,0,3
+2.25,finstack,fan transition,0,0,3
+2.25,battery,plug envelope,0,0,3
+2.25,battery,fan transition,0,0,3
+2.25,fan,plug envelope,0,0,3
+2.25,fan,fan transition,0,0,3
+2.25,speakers,plug envelope,0,0,3
+2.25,speakers,fan transition,0,0,3
+2.25,PCB_soc,plug envelope,0,0,3
+2.25,PCB_soc,fan transition,0,0,3
+2.25,PCB_memory,plug envelope,0,0,3.0
+2.25,PCB_memory,fan transition,0,0,3
+2.25,PCB_socket,plug envelope,0,0,3
+2.25,PCB_socket,fan transition,0,0,3
+2.25,PCB_resistors,plug envelope,0,0,3
+2.25,PCB_resistors,fan transition,0,0,3
+2.25,PCB_capacitors,plug envelope,0,0,3.0
+2.25,PCB_capacitors,fan transition,0,0,3
+2.25,PCB_logic,plug envelope,0,0,3
+2.25,PCB_logic,fan transition,0,0,3
+2.25,PCB substrate,fan transition,0,0,0.38096
+2.5,deck,plug envelope,0,0,1.065
+2.5,deck,fan transition,0,0,1.25
+2.5,case,plug envelope,0,0,3.0
+2.5,case,fan transition,0,0,1.2112
+2.5,spreader,plug envelope,0,0,3
+2.5,spreader,fan transition,0,0,3
+2.5,heatpipe,plug envelope,0,0,3
+2.5,heatpipe,fan transition,0,0,3
+2.5,pipe_bond,plug envelope,0,0,3
+2.5,pipe_bond,fan transition,0,0,3
+2.5,wifi,plug envelope,0,0,3
+2.5,wifi,fan transition,0,0,3
+2.5,pcb_screws,plug envelope,0,0,3.0
+2.5,pcb_screws,fan transition,0,0,3.0
+2.5,thermal_anchor,plug envelope,0,0,3
+2.5,thermal_anchor,fan transition,0,0,3
+2.5,thermal_screws,plug envelope,0,0,3
+2.5,thermal_screws,fan transition,0,0,3
+2.5,thermal_springs,plug envelope,0,0,3
+2.5,thermal_springs,fan transition,0,0,3
+2.5,interconnects,plug envelope,0,0,3.0
+2.5,interconnects,fan transition,0,0,3.0
+2.5,ssd,plug envelope,0,0,3
+2.5,ssd,fan transition,0,0,3
+2.5,ssd_anchor,plug envelope,0,0,3
+2.5,ssd_anchor,fan transition,0,0,3
+2.5,finstack,plug envelope,0,0,3
+2.5,finstack,fan transition,0,0,3
+2.5,battery,plug envelope,0,0,3
+2.5,battery,fan transition,0,0,3
+2.5,fan,plug envelope,0,0,3
+2.5,fan,fan transition,0,0,3
+2.5,speakers,plug envelope,0,0,3
+2.5,speakers,fan transition,0,0,3
+2.5,PCB_soc,plug envelope,0,0,3
+2.5,PCB_soc,fan transition,0,0,3
+2.5,PCB_memory,plug envelope,0,0,3.0
+2.5,PCB_memory,fan transition,0,0,3
+2.5,PCB_socket,plug envelope,0,0,3
+2.5,PCB_socket,fan transition,0,0,3
+2.5,PCB_resistors,plug envelope,0,0,3
+2.5,PCB_resistors,fan transition,0,0,3
+2.5,PCB_capacitors,plug envelope,0,0,3.0
+2.5,PCB_capacitors,fan transition,0,0,3
+2.5,PCB_logic,plug envelope,0,0,3
+2.5,PCB_logic,fan transition,0,0,3
+2.5,PCB substrate,fan transition,0,0,0.38056
+2.75,deck,plug envelope,0,0,1.065
+2.75,deck,fan transition,0,0,1.25
+2.75,case,plug envelope,0,0,3.0
+2.75,case,fan transition,0,0,1.21299
+2.75,spreader,plug envelope,0,0,3
+2.75,spreader,fan transition,0,0,3
+2.75,heatpipe,plug envelope,0,0,3
+2.75,heatpipe,fan transition,0,0,3
+2.75,pipe_bond,plug envelope,0,0,3
+2.75,pipe_bond,fan transition,0,0,3
+2.75,wifi,plug envelope,0,0,3
+2.75,wifi,fan transition,0,0,3
+2.75,pcb_screws,plug envelope,0,0,3.0
+2.75,pcb_screws,fan transition,0,0,3.0
+2.75,thermal_anchor,plug envelope,0,0,3
+2.75,thermal_anchor,fan transition,0,0,3
+2.75,thermal_screws,plug envelope,0,0,3
+2.75,thermal_screws,fan transition,0,0,3
+2.75,thermal_springs,plug envelope,0,0,3
+2.75,thermal_springs,fan transition,0,0,3
+2.75,interconnects,plug envelope,0,0,3.0
+2.75,interconnects,fan transition,0,0,3.0
+2.75,ssd,plug envelope,0,0,3
+2.75,ssd,fan transition,0,0,3
+2.75,ssd_anchor,plug envelope,0,0,3
+2.75,ssd_anchor,fan transition,0,0,3
+2.75,finstack,plug envelope,0,0,3
+2.75,finstack,fan transition,0,0,3
+2.75,battery,plug envelope,0,0,3
+2.75,battery,fan transition,0,0,3
+2.75,fan,plug envelope,0,0,3
+2.75,fan,fan transition,0,0,3
+2.75,speakers,plug envelope,0,0,3
+2.75,speakers,fan transition,0,0,3
+2.75,PCB_soc,plug envelope,0,0,3
+2.75,PCB_soc,fan transition,0,0,3
+2.75,PCB_memory,plug envelope,0,0,3.0
+2.75,PCB_memory,fan transition,0,0,3
+2.75,PCB_socket,plug envelope,0,0,3
+2.75,PCB_socket,fan transition,0,0,3
+2.75,PCB_resistors,plug envelope,0,0,3
+2.75,PCB_resistors,fan transition,0,0,3
+2.75,PCB_capacitors,plug envelope,0,0,3.0
+2.75,PCB_capacitors,fan transition,0,0,3
+2.75,PCB_logic,plug envelope,0,0,3
+2.75,PCB_logic,fan transition,0,0,3
+2.75,PCB substrate,fan transition,0,0,0.38018
+3.0,deck,plug envelope,0,0,1.065
+3.0,deck,fan transition,0,0,1.25
+3.0,case,plug envelope,0,0,3.0
+3.0,case,fan transition,0,0,1.21479
+3.0,spreader,plug envelope,0,0,3
+3.0,spreader,fan transition,0,0,3
+3.0,heatpipe,plug envelope,0,0,3
+3.0,heatpipe,fan transition,0,0,3
+3.0,pipe_bond,plug envelope,0,0,3
+3.0,pipe_bond,fan transition,0,0,3
+3.0,wifi,plug envelope,0,0,3
+3.0,wifi,fan transition,0,0,3
+3.0,pcb_screws,plug envelope,0,0,3.0
+3.0,pcb_screws,fan transition,0,0,3.0
+3.0,thermal_anchor,plug envelope,0,0,3
+3.0,thermal_anchor,fan transition,0,0,3
+3.0,thermal_screws,plug envelope,0,0,3
+3.0,thermal_screws,fan transition,0,0,3
+3.0,thermal_springs,plug envelope,0,0,3
+3.0,thermal_springs,fan transition,0,0,3
+3.0,interconnects,plug envelope,0,0,3.0
+3.0,interconnects,fan transition,0,0,3.0
+3.0,ssd,plug envelope,0,0,3
+3.0,ssd,fan transition,0,0,3
+3.0,ssd_anchor,plug envelope,0,0,3
+3.0,ssd_anchor,fan transition,0,0,3
+3.0,finstack,plug envelope,0,0,3
+3.0,finstack,fan transition,0,0,3
+3.0,battery,plug envelope,0,0,3
+3.0,battery,fan transition,0,0,3
+3.0,fan,plug envelope,0,0,3
+3.0,fan,fan transition,0,0,3
+3.0,speakers,plug envelope,0,0,3
+3.0,speakers,fan transition,0,0,3
+3.0,PCB_soc,plug envelope,0,0,3
+3.0,PCB_soc,fan transition,0,0,3
+3.0,PCB_memory,plug envelope,0,0,3.0
+3.0,PCB_memory,fan transition,0,0,3
+3.0,PCB_socket,plug envelope,0,0,3
+3.0,PCB_socket,fan transition,0,0,3
+3.0,PCB_resistors,plug envelope,0,0,3
+3.0,PCB_resistors,fan transition,0,0,3
+3.0,PCB_capacitors,plug envelope,0,0,3.0
+3.0,PCB_capacitors,fan transition,0,0,3
+3.0,PCB_logic,plug envelope,0,0,3
+3.0,PCB_logic,fan transition,0,0,3
+3.0,PCB substrate,fan transition,0,0,0.37982
+3.25,deck,plug envelope,0,0,1.065
+3.25,deck,fan transition,0,0,1.25
+3.25,case,plug envelope,0,0,3.0
+3.25,case,fan transition,0,0,1.21658
+3.25,spreader,plug envelope,0,0,3
+3.25,spreader,fan transition,0,0,3
+3.25,heatpipe,plug envelope,0,0,3
+3.25,heatpipe,fan transition,0,0,3
+3.25,pipe_bond,plug envelope,0,0,3
+3.25,pipe_bond,fan transition,0,0,3
+3.25,wifi,plug envelope,0,0,3
+3.25,wifi,fan transition,0,0,3
+3.25,pcb_screws,plug envelope,0,0,3.0
+3.25,pcb_screws,fan transition,0,0,3.0
+3.25,thermal_anchor,plug envelope,0,0,3
+3.25,thermal_anchor,fan transition,0,0,3
+3.25,thermal_screws,plug envelope,0,0,3
+3.25,thermal_screws,fan transition,0,0,3
+3.25,thermal_springs,plug envelope,0,0,3
+3.25,thermal_springs,fan transition,0,0,3
+3.25,interconnects,plug envelope,0,0,3.0
+3.25,interconnects,fan transition,0,0,3.0
+3.25,ssd,plug envelope,0,0,3
+3.25,ssd,fan transition,0,0,3
+3.25,ssd_anchor,plug envelope,0,0,3
+3.25,ssd_anchor,fan transition,0,0,3
+3.25,finstack,plug envelope,0,0,3
+3.25,finstack,fan transition,0,0,3
+3.25,battery,plug envelope,0,0,3
+3.25,battery,fan transition,0,0,3
+3.25,fan,plug envelope,0,0,3
+3.25,fan,fan transition,0,0,3
+3.25,speakers,plug envelope,0,0,3
+3.25,speakers,fan transition,0,0,3
+3.25,PCB_soc,plug envelope,0,0,3
+3.25,PCB_soc,fan transition,0,0,3
+3.25,PCB_memory,plug envelope,0,0,3.0
+3.25,PCB_memory,fan transition,0,0,3
+3.25,PCB_socket,plug envelope,0,0,3
+3.25,PCB_socket,fan transition,0,0,3
+3.25,PCB_resistors,plug envelope,0,0,3
+3.25,PCB_resistors,fan transition,0,0,3
+3.25,PCB_capacitors,plug envelope,0,0,3.0
+3.25,PCB_capacitors,fan transition,0,0,3
+3.25,PCB_logic,plug envelope,0,0,3
+3.25,PCB_logic,fan transition,0,0,3
+3.25,PCB substrate,fan transition,0,0,0.37937
+3.5,deck,plug envelope,0,0,1.065
+3.5,deck,fan transition,0,0,1.25
+3.5,case,plug envelope,0,0,3.0
+3.5,case,fan transition,0,0,1.21838
+3.5,spreader,plug envelope,0,0,3
+3.5,spreader,fan transition,0,0,3
+3.5,heatpipe,plug envelope,0,0,3
+3.5,heatpipe,fan transition,0,0,3
+3.5,pipe_bond,plug envelope,0,0,3
+3.5,pipe_bond,fan transition,0,0,3
+3.5,wifi,plug envelope,0,0,3
+3.5,wifi,fan transition,0,0,3
+3.5,pcb_screws,plug envelope,0,0,3.0
+3.5,pcb_screws,fan transition,0,0,3.0
+3.5,thermal_anchor,plug envelope,0,0,3
+3.5,thermal_anchor,fan transition,0,0,3
+3.5,thermal_screws,plug envelope,0,0,3
+3.5,thermal_screws,fan transition,0,0,3
+3.5,thermal_springs,plug envelope,0,0,3
+3.5,thermal_springs,fan transition,0,0,3
+3.5,interconnects,plug envelope,0,0,3.0
+3.5,interconnects,fan transition,0,0,3.0
+3.5,ssd,plug envelope,0,0,3
+3.5,ssd,fan transition,0,0,3
+3.5,ssd_anchor,plug envelope,0,0,3
+3.5,ssd_anchor,fan transition,0,0,3
+3.5,finstack,plug envelope,0,0,3
+3.5,finstack,fan transition,0,0,3
+3.5,battery,plug envelope,0,0,3
+3.5,battery,fan transition,0,0,3
+3.5,fan,plug envelope,0,0,3
+3.5,fan,fan transition,0,0,3
+3.5,speakers,plug envelope,0,0,3
+3.5,speakers,fan transition,0,0,3
+3.5,PCB_soc,plug envelope,0,0,3
+3.5,PCB_soc,fan transition,0,0,3
+3.5,PCB_memory,plug envelope,0,0,3.0
+3.5,PCB_memory,fan transition,0,0,3
+3.5,PCB_socket,plug envelope,0,0,3
+3.5,PCB_socket,fan transition,0,0,3
+3.5,PCB_resistors,plug envelope,0,0,3
+3.5,PCB_resistors,fan transition,0,0,3
+3.5,PCB_capacitors,plug envelope,0,0,3.0
+3.5,PCB_capacitors,fan transition,0,0,3
+3.5,PCB_logic,plug envelope,0,0,3
+3.5,PCB_logic,fan transition,0,0,3
+3.5,PCB substrate,fan transition,0,0,0.37895
+3.75,deck,plug envelope,0,0,1.065
+3.75,deck,fan transition,0,0,1.25
+3.75,case,plug envelope,0,0,3.0
+3.75,case,fan transition,0,0,1.22018
+3.75,spreader,plug envelope,0,0,3
+3.75,spreader,fan transition,0,0,3
+3.75,heatpipe,plug envelope,0,0,3
+3.75,heatpipe,fan transition,0,0,3
+3.75,pipe_bond,plug envelope,0,0,3
+3.75,pipe_bond,fan transition,0,0,3
+3.75,wifi,plug envelope,0,0,3
+3.75,wifi,fan transition,0,0,3
+3.75,pcb_screws,plug envelope,0,0,3.0
+3.75,pcb_screws,fan transition,0,0,3.0
+3.75,thermal_anchor,plug envelope,0,0,3
+3.75,thermal_anchor,fan transition,0,0,3
+3.75,thermal_screws,plug envelope,0,0,3
+3.75,thermal_screws,fan transition,0,0,3
+3.75,thermal_springs,plug envelope,0,0,3
+3.75,thermal_springs,fan transition,0,0,3
+3.75,interconnects,plug envelope,0,0,3.0
+3.75,interconnects,fan transition,0,0,3.0
+3.75,ssd,plug envelope,0,0,3
+3.75,ssd,fan transition,0,0,3
+3.75,ssd_anchor,plug envelope,0,0,3
+3.75,ssd_anchor,fan transition,0,0,3
+3.75,finstack,plug envelope,0,0,3
+3.75,finstack,fan transition,0,0,3
+3.75,battery,plug envelope,0,0,3
+3.75,battery,fan transition,0,0,3
+3.75,fan,plug envelope,0,0,3
+3.75,fan,fan transition,0,0,3
+3.75,speakers,plug envelope,0,0,3
+3.75,speakers,fan transition,0,0,3
+3.75,PCB_soc,plug envelope,0,0,3
+3.75,PCB_soc,fan transition,0,0,3
+3.75,PCB_memory,plug envelope,0,0,3.0
+3.75,PCB_memory,fan transition,0,0,3
+3.75,PCB_socket,plug envelope,0,0,3
+3.75,PCB_socket,fan transition,0,0,3
+3.75,PCB_resistors,plug envelope,0,0,3
+3.75,PCB_resistors,fan transition,0,0,3
+3.75,PCB_capacitors,plug envelope,0,0,3.0
+3.75,PCB_capacitors,fan transition,0,0,3
+3.75,PCB_logic,plug envelope,0,0,3
+3.75,PCB_logic,fan transition,0,0,3
+3.75,PCB substrate,fan transition,0,0,0.37852
+4.0,deck,plug envelope,0,0,1.065
+4.0,deck,fan transition,0,0,1.25
+4.0,case,plug envelope,0,0,3.0
+4.0,case,fan transition,0,0,1.22197
+4.0,spreader,plug envelope,0,0,3
+4.0,spreader,fan transition,0,0,3
+4.0,heatpipe,plug envelope,0,0,3
+4.0,heatpipe,fan transition,0,0,3
+4.0,pipe_bond,plug envelope,0,0,3
+4.0,pipe_bond,fan transition,0,0,3
+4.0,wifi,plug envelope,0,0,3
+4.0,wifi,fan transition,0,0,3
+4.0,pcb_screws,plug envelope,0,0,3.0
+4.0,pcb_screws,fan transition,0,0,3.0
+4.0,thermal_anchor,plug envelope,0,0,3
+4.0,thermal_anchor,fan transition,0,0,3
+4.0,thermal_screws,plug envelope,0,0,3
+4.0,thermal_screws,fan transition,0,0,3
+4.0,thermal_springs,plug envelope,0,0,3
+4.0,thermal_springs,fan transition,0,0,3
+4.0,interconnects,plug envelope,0,0,3.0
+4.0,interconnects,fan transition,0,0,3.0
+4.0,ssd,plug envelope,0,0,3
+4.0,ssd,fan transition,0,0,3
+4.0,ssd_anchor,plug envelope,0,0,3
+4.0,ssd_anchor,fan transition,0,0,3
+4.0,finstack,plug envelope,0,0,3
+4.0,finstack,fan transition,0,0,3
+4.0,battery,plug envelope,0,0,3
+4.0,battery,fan transition,0,0,3
+4.0,fan,plug envelope,0,0,3
+4.0,fan,fan transition,0,0,3
+4.0,speakers,plug envelope,0,0,3
+4.0,speakers,fan transition,0,0,3
+4.0,PCB_soc,plug envelope,0,0,3
+4.0,PCB_soc,fan transition,0,0,3
+4.0,PCB_memory,plug envelope,0,0,3.0
+4.0,PCB_memory,fan transition,0,0,3
+4.0,PCB_socket,plug envelope,0,0,3
+4.0,PCB_socket,fan transition,0,0,3
+4.0,PCB_resistors,plug envelope,0,0,3
+4.0,PCB_resistors,fan transition,0,0,3
+4.0,PCB_capacitors,plug envelope,0,0,3.0
+4.0,PCB_capacitors,fan transition,0,0,3
+4.0,PCB_logic,plug envelope,0,0,3
+4.0,PCB_logic,fan transition,0,0,3
+4.0,PCB substrate,fan transition,0,0,0.37803
+4.25,deck,plug envelope,0,0,1.065
+4.25,deck,fan transition,0,0,1.25
+4.25,case,plug envelope,0,0,3.0
+4.25,case,fan transition,0,0,1.22378
+4.25,spreader,plug envelope,0,0,3
+4.25,spreader,fan transition,0,0,3
+4.25,heatpipe,plug envelope,0,0,3
+4.25,heatpipe,fan transition,0,0,3
+4.25,pipe_bond,plug envelope,0,0,3
+4.25,pipe_bond,fan transition,0,0,3
+4.25,wifi,plug envelope,0,0,3
+4.25,wifi,fan transition,0,0,3
+4.25,pcb_screws,plug envelope,0,0,3.0
+4.25,pcb_screws,fan transition,0,0,3.0
+4.25,thermal_anchor,plug envelope,0,0,3
+4.25,thermal_anchor,fan transition,0,0,3
+4.25,thermal_screws,plug envelope,0,0,3
+4.25,thermal_screws,fan transition,0,0,3
+4.25,thermal_springs,plug envelope,0,0,3
+4.25,thermal_springs,fan transition,0,0,3
+4.25,interconnects,plug envelope,0,0,3.0
+4.25,interconnects,fan transition,0,0,3.0
+4.25,ssd,plug envelope,0,0,3
+4.25,ssd,fan transition,0,0,3
+4.25,ssd_anchor,plug envelope,0,0,3
+4.25,ssd_anchor,fan transition,0,0,3
+4.25,finstack,plug envelope,0,0,3
+4.25,finstack,fan transition,0,0,3
+4.25,battery,plug envelope,0,0,3
+4.25,battery,fan transition,0,0,3
+4.25,fan,plug envelope,0,0,3
+4.25,fan,fan transition,0,0,3
+4.25,speakers,plug envelope,0,0,3
+4.25,speakers,fan transition,0,0,3
+4.25,PCB_soc,plug envelope,0,0,3
+4.25,PCB_soc,fan transition,0,0,3
+4.25,PCB_memory,plug envelope,0,0,3.0
+4.25,PCB_memory,fan transition,0,0,3
+4.25,PCB_socket,plug envelope,0,0,3
+4.25,PCB_socket,fan transition,0,0,3
+4.25,PCB_resistors,plug envelope,0,0,3
+4.25,PCB_resistors,fan transition,0,0,3
+4.25,PCB_capacitors,plug envelope,0,0,3.0
+4.25,PCB_capacitors,fan transition,0,0,3
+4.25,PCB_logic,plug envelope,0,0,3
+4.25,PCB_logic,fan transition,0,0,3
+4.25,PCB substrate,fan transition,0,0,0.37755
+4.5,deck,plug envelope,0,0,1.065
+4.5,deck,fan transition,0,0,1.25
+4.5,case,plug envelope,0,0,3.0
+4.5,case,fan transition,0,0,1.22543
+4.5,spreader,plug envelope,0,0,3
+4.5,spreader,fan transition,0,0,3
+4.5,heatpipe,plug envelope,0,0,3
+4.5,heatpipe,fan transition,0,0,3
+4.5,pipe_bond,plug envelope,0,0,3
+4.5,pipe_bond,fan transition,0,0,3
+4.5,wifi,plug envelope,0,0,3
+4.5,wifi,fan transition,0,0,3
+4.5,pcb_screws,plug envelope,0,0,3.0
+4.5,pcb_screws,fan transition,0,0,3.0
+4.5,thermal_anchor,plug envelope,0,0,3
+4.5,thermal_anchor,fan transition,0,0,3
+4.5,thermal_screws,plug envelope,0,0,3
+4.5,thermal_screws,fan transition,0,0,3
+4.5,thermal_springs,plug envelope,0,0,3
+4.5,thermal_springs,fan transition,0,0,3
+4.5,interconnects,plug envelope,0,0,3.0
+4.5,interconnects,fan transition,0,0,3.0
+4.5,ssd,plug envelope,0,0,3
+4.5,ssd,fan transition,0,0,3
+4.5,ssd_anchor,plug envelope,0,0,3
+4.5,ssd_anchor,fan transition,0,0,3
+4.5,finstack,plug envelope,0,0,3
+4.5,finstack,fan transition,0,0,3
+4.5,battery,plug envelope,0,0,3
+4.5,battery,fan transition,0,0,3
+4.5,fan,plug envelope,0,0,3
+4.5,fan,fan transition,0,0,3
+4.5,speakers,plug envelope,0,0,3
+4.5,speakers,fan transition,0,0,3
+4.5,PCB_soc,plug envelope,0,0,3
+4.5,PCB_soc,fan transition,0,0,3
+4.5,PCB_memory,plug envelope,0,0,3.0
+4.5,PCB_memory,fan transition,0,0,3
+4.5,PCB_socket,plug envelope,0,0,3
+4.5,PCB_socket,fan transition,0,0,3
+4.5,PCB_resistors,plug envelope,0,0,3
+4.5,PCB_resistors,fan transition,0,0,3
+4.5,PCB_capacitors,plug envelope,0,0,3.0
+4.5,PCB_capacitors,fan transition,0,0,3
+4.5,PCB_logic,plug envelope,0,0,3
+4.5,PCB_logic,fan transition,0,0,3
+4.5,PCB substrate,fan transition,0,0,0.37709
+4.5,deck,post-release lead space,0.0,0,0.49196
+4.5,spreader,post-release lead space,0.0,0,3.0
+4.5,heatpipe,post-release lead space,0.0,0,3.0
+4.5,pipe_bond,post-release lead space,0.0,0,3.0
+4.5,wifi,post-release lead space,0.0,0,3
+4.5,pcb_screws,post-release lead space,0.0,0,3.0
+4.5,thermal_anchor,post-release lead space,0.0,0,3.0
+4.5,thermal_screws,post-release lead space,0.0,0,3.0
+4.5,thermal_springs,post-release lead space,0.0,0,3.0
+4.5,interconnects,post-release lead space,0.0,0,3.0
+4.5,ssd,post-release lead space,0.0,0,3
+4.5,ssd_anchor,post-release lead space,0.0,0,3
+4.5,finstack,post-release lead space,0.0,0,3
+4.5,battery,post-release lead space,0.0,0,3
+4.5,fan,post-release lead space,0.0,0,3
+4.5,speakers,post-release lead space,0.0,0,3
+4.5,PCB_soc,post-release lead space,0.0,0,3.0
+4.5,PCB_memory,post-release lead space,0.0,0,3.0
+4.5,PCB_socket,post-release lead space,0.0,0,3
+4.5,PCB_resistors,post-release lead space,0.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,0.0,0,3.0
+4.5,PCB_logic,post-release lead space,0.0,0,3
+4.5,deck,post-release lead space,0.25,0,0.37202
+4.5,spreader,post-release lead space,0.25,0,3.0
+4.5,heatpipe,post-release lead space,0.25,0,3.0
+4.5,pipe_bond,post-release lead space,0.25,0,3.0
+4.5,wifi,post-release lead space,0.25,0,3
+4.5,pcb_screws,post-release lead space,0.25,0,3.0
+4.5,thermal_anchor,post-release lead space,0.25,0,3.0
+4.5,thermal_screws,post-release lead space,0.25,0,3.0
+4.5,thermal_springs,post-release lead space,0.25,0,3.0
+4.5,interconnects,post-release lead space,0.25,0,3.0
+4.5,ssd,post-release lead space,0.25,0,3
+4.5,ssd_anchor,post-release lead space,0.25,0,3
+4.5,finstack,post-release lead space,0.25,0,3
+4.5,battery,post-release lead space,0.25,0,3
+4.5,fan,post-release lead space,0.25,0,3
+4.5,speakers,post-release lead space,0.25,0,3
+4.5,PCB_soc,post-release lead space,0.25,0,3.0
+4.5,PCB_memory,post-release lead space,0.25,0,3.0
+4.5,PCB_socket,post-release lead space,0.25,0,3
+4.5,PCB_resistors,post-release lead space,0.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,0.25,0,3.0
+4.5,PCB_logic,post-release lead space,0.25,0,3
+4.5,PCB substrate,post-release lead space,0.25,0,0.29
+4.5,deck,post-release lead space,0.5,0,0.3
+4.5,spreader,post-release lead space,0.5,0,3.0
+4.5,heatpipe,post-release lead space,0.5,0,3.0
+4.5,pipe_bond,post-release lead space,0.5,0,3.0
+4.5,wifi,post-release lead space,0.5,0,3
+4.5,pcb_screws,post-release lead space,0.5,0,3.0
+4.5,thermal_anchor,post-release lead space,0.5,0,3.0
+4.5,thermal_screws,post-release lead space,0.5,0,3.0
+4.5,thermal_springs,post-release lead space,0.5,0,3.0
+4.5,interconnects,post-release lead space,0.5,0,3.0
+4.5,ssd,post-release lead space,0.5,0,3
+4.5,ssd_anchor,post-release lead space,0.5,0,3
+4.5,finstack,post-release lead space,0.5,0,3
+4.5,battery,post-release lead space,0.5,0,3
+4.5,fan,post-release lead space,0.5,0,3
+4.5,speakers,post-release lead space,0.5,0,3
+4.5,PCB_soc,post-release lead space,0.5,0,3.0
+4.5,PCB_memory,post-release lead space,0.5,0,3.0
+4.5,PCB_socket,post-release lead space,0.5,0,3
+4.5,PCB_resistors,post-release lead space,0.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,0.5,0,3.0
+4.5,PCB_logic,post-release lead space,0.5,0,3
+4.5,PCB substrate,post-release lead space,0.5,0,0.54
+4.5,deck,post-release lead space,0.75,0,0.3
+4.5,spreader,post-release lead space,0.75,0,3.0
+4.5,heatpipe,post-release lead space,0.75,0,3.0
+4.5,pipe_bond,post-release lead space,0.75,0,3.0
+4.5,wifi,post-release lead space,0.75,0,3
+4.5,pcb_screws,post-release lead space,0.75,0,3.0
+4.5,thermal_anchor,post-release lead space,0.75,0,3.0
+4.5,thermal_screws,post-release lead space,0.75,0,3.0
+4.5,thermal_springs,post-release lead space,0.75,0,3.0
+4.5,interconnects,post-release lead space,0.75,0,3.0
+4.5,ssd,post-release lead space,0.75,0,3
+4.5,ssd_anchor,post-release lead space,0.75,0,3
+4.5,finstack,post-release lead space,0.75,0,3
+4.5,battery,post-release lead space,0.75,0,3
+4.5,fan,post-release lead space,0.75,0,3
+4.5,speakers,post-release lead space,0.75,0,3
+4.5,PCB_soc,post-release lead space,0.75,0,3.0
+4.5,PCB_memory,post-release lead space,0.75,0,3.0
+4.5,PCB_socket,post-release lead space,0.75,0,3
+4.5,PCB_resistors,post-release lead space,0.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,0.75,0,3.0
+4.5,PCB_logic,post-release lead space,0.75,0,3
+4.5,PCB substrate,post-release lead space,0.75,0,0.79
+4.5,deck,post-release lead space,1.0,0,0.3
+4.5,spreader,post-release lead space,1.0,0,3.0
+4.5,heatpipe,post-release lead space,1.0,0,3.0
+4.5,pipe_bond,post-release lead space,1.0,0,3.0
+4.5,wifi,post-release lead space,1.0,0,3
+4.5,pcb_screws,post-release lead space,1.0,0,3.0
+4.5,thermal_anchor,post-release lead space,1.0,0,3.0
+4.5,thermal_screws,post-release lead space,1.0,0,3.0
+4.5,thermal_springs,post-release lead space,1.0,0,3.0
+4.5,interconnects,post-release lead space,1.0,0,3.0
+4.5,ssd,post-release lead space,1.0,0,3
+4.5,ssd_anchor,post-release lead space,1.0,0,3
+4.5,finstack,post-release lead space,1.0,0,3
+4.5,battery,post-release lead space,1.0,0,3
+4.5,fan,post-release lead space,1.0,0,3
+4.5,speakers,post-release lead space,1.0,0,3
+4.5,PCB_soc,post-release lead space,1.0,0,3.0
+4.5,PCB_memory,post-release lead space,1.0,0,3.0
+4.5,PCB_socket,post-release lead space,1.0,0,3
+4.5,PCB_resistors,post-release lead space,1.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,1.0,0,3.0
+4.5,PCB_logic,post-release lead space,1.0,0,3
+4.5,PCB substrate,post-release lead space,1.0,0,1.04
+4.5,deck,post-release lead space,1.25,0,0.3
+4.5,spreader,post-release lead space,1.25,0,3.0
+4.5,heatpipe,post-release lead space,1.25,0,3.0
+4.5,pipe_bond,post-release lead space,1.25,0,3.0
+4.5,wifi,post-release lead space,1.25,0,3
+4.5,pcb_screws,post-release lead space,1.25,0,3.0
+4.5,thermal_anchor,post-release lead space,1.25,0,3.0
+4.5,thermal_screws,post-release lead space,1.25,0,3.0
+4.5,thermal_springs,post-release lead space,1.25,0,3.0
+4.5,interconnects,post-release lead space,1.25,0,3.0
+4.5,ssd,post-release lead space,1.25,0,3
+4.5,ssd_anchor,post-release lead space,1.25,0,3
+4.5,finstack,post-release lead space,1.25,0,3
+4.5,battery,post-release lead space,1.25,0,3
+4.5,fan,post-release lead space,1.25,0,3
+4.5,speakers,post-release lead space,1.25,0,3
+4.5,PCB_soc,post-release lead space,1.25,0,3.0
+4.5,PCB_memory,post-release lead space,1.25,0,3.0
+4.5,PCB_socket,post-release lead space,1.25,0,3
+4.5,PCB_resistors,post-release lead space,1.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,1.25,0,3.0
+4.5,PCB_logic,post-release lead space,1.25,0,3
+4.5,PCB substrate,post-release lead space,1.25,0,1.29
+4.5,deck,post-release lead space,1.5,0,0.3
+4.5,spreader,post-release lead space,1.5,0,3.0
+4.5,heatpipe,post-release lead space,1.5,0,3.0
+4.5,pipe_bond,post-release lead space,1.5,0,3.0
+4.5,wifi,post-release lead space,1.5,0,3
+4.5,pcb_screws,post-release lead space,1.5,0,3.0
+4.5,thermal_anchor,post-release lead space,1.5,0,3.0
+4.5,thermal_screws,post-release lead space,1.5,0,3.0
+4.5,thermal_springs,post-release lead space,1.5,0,3.0
+4.5,interconnects,post-release lead space,1.5,0,3.0
+4.5,ssd,post-release lead space,1.5,0,3
+4.5,ssd_anchor,post-release lead space,1.5,0,3
+4.5,finstack,post-release lead space,1.5,0,3
+4.5,battery,post-release lead space,1.5,0,3
+4.5,fan,post-release lead space,1.5,0,3
+4.5,speakers,post-release lead space,1.5,0,3
+4.5,PCB_soc,post-release lead space,1.5,0,3.0
+4.5,PCB_memory,post-release lead space,1.5,0,3.0
+4.5,PCB_socket,post-release lead space,1.5,0,3
+4.5,PCB_resistors,post-release lead space,1.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,1.5,0,3.0
+4.5,PCB_logic,post-release lead space,1.5,0,3
+4.5,PCB substrate,post-release lead space,1.5,0,1.54
+4.5,deck,post-release lead space,1.75,0,0.3
+4.5,spreader,post-release lead space,1.75,0,3.0
+4.5,heatpipe,post-release lead space,1.75,0,3.0
+4.5,pipe_bond,post-release lead space,1.75,0,3.0
+4.5,wifi,post-release lead space,1.75,0,3
+4.5,pcb_screws,post-release lead space,1.75,0,3.0
+4.5,thermal_anchor,post-release lead space,1.75,0,3.0
+4.5,thermal_screws,post-release lead space,1.75,0,3.0
+4.5,thermal_springs,post-release lead space,1.75,0,3.0
+4.5,interconnects,post-release lead space,1.75,0,3.0
+4.5,ssd,post-release lead space,1.75,0,3
+4.5,ssd_anchor,post-release lead space,1.75,0,3
+4.5,finstack,post-release lead space,1.75,0,3
+4.5,battery,post-release lead space,1.75,0,3
+4.5,fan,post-release lead space,1.75,0,3
+4.5,speakers,post-release lead space,1.75,0,3
+4.5,PCB_soc,post-release lead space,1.75,0,3.0
+4.5,PCB_memory,post-release lead space,1.75,0,3.0
+4.5,PCB_socket,post-release lead space,1.75,0,3
+4.5,PCB_resistors,post-release lead space,1.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,1.75,0,3.0
+4.5,PCB_logic,post-release lead space,1.75,0,3
+4.5,PCB substrate,post-release lead space,1.75,0,1.79
+4.5,deck,post-release lead space,2.0,0,0.3
+4.5,spreader,post-release lead space,2.0,0,3.0
+4.5,heatpipe,post-release lead space,2.0,0,3.0
+4.5,pipe_bond,post-release lead space,2.0,0,3.0
+4.5,wifi,post-release lead space,2.0,0,3
+4.5,pcb_screws,post-release lead space,2.0,0,3.0
+4.5,thermal_anchor,post-release lead space,2.0,0,3.0
+4.5,thermal_screws,post-release lead space,2.0,0,3.0
+4.5,thermal_springs,post-release lead space,2.0,0,3.0
+4.5,interconnects,post-release lead space,2.0,0,3.0
+4.5,ssd,post-release lead space,2.0,0,3
+4.5,ssd_anchor,post-release lead space,2.0,0,3
+4.5,finstack,post-release lead space,2.0,0,3
+4.5,battery,post-release lead space,2.0,0,3
+4.5,fan,post-release lead space,2.0,0,3
+4.5,speakers,post-release lead space,2.0,0,3
+4.5,PCB_soc,post-release lead space,2.0,0,3.0
+4.5,PCB_memory,post-release lead space,2.0,0,3.0
+4.5,PCB_socket,post-release lead space,2.0,0,3
+4.5,PCB_resistors,post-release lead space,2.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,2.0,0,3.0
+4.5,PCB_logic,post-release lead space,2.0,0,3
+4.5,PCB substrate,post-release lead space,2.0,0,2.04
+4.5,deck,post-release lead space,2.25,0,0.3
+4.5,spreader,post-release lead space,2.25,0,3.0
+4.5,heatpipe,post-release lead space,2.25,0,3.0
+4.5,pipe_bond,post-release lead space,2.25,0,3.0
+4.5,wifi,post-release lead space,2.25,0,3
+4.5,pcb_screws,post-release lead space,2.25,0,3.0
+4.5,thermal_anchor,post-release lead space,2.25,0,3.0
+4.5,thermal_screws,post-release lead space,2.25,0,3.0
+4.5,thermal_springs,post-release lead space,2.25,0,3.0
+4.5,interconnects,post-release lead space,2.25,0,3.0
+4.5,ssd,post-release lead space,2.25,0,3
+4.5,ssd_anchor,post-release lead space,2.25,0,3
+4.5,finstack,post-release lead space,2.25,0,3
+4.5,battery,post-release lead space,2.25,0,3
+4.5,fan,post-release lead space,2.25,0,3
+4.5,speakers,post-release lead space,2.25,0,3
+4.5,PCB_soc,post-release lead space,2.25,0,3.0
+4.5,PCB_memory,post-release lead space,2.25,0,3.0
+4.5,PCB_socket,post-release lead space,2.25,0,3
+4.5,PCB_resistors,post-release lead space,2.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,2.25,0,3.0
+4.5,PCB_logic,post-release lead space,2.25,0,3
+4.5,PCB substrate,post-release lead space,2.25,0,2.29
+4.5,deck,post-release lead space,2.5,0,0.3
+4.5,spreader,post-release lead space,2.5,0,3.0
+4.5,heatpipe,post-release lead space,2.5,0,3.0
+4.5,pipe_bond,post-release lead space,2.5,0,3.0
+4.5,wifi,post-release lead space,2.5,0,3
+4.5,pcb_screws,post-release lead space,2.5,0,3.0
+4.5,thermal_anchor,post-release lead space,2.5,0,3.0
+4.5,thermal_screws,post-release lead space,2.5,0,3.0
+4.5,thermal_springs,post-release lead space,2.5,0,3.0
+4.5,interconnects,post-release lead space,2.5,0,3.0
+4.5,ssd,post-release lead space,2.5,0,3
+4.5,ssd_anchor,post-release lead space,2.5,0,3
+4.5,finstack,post-release lead space,2.5,0,3
+4.5,battery,post-release lead space,2.5,0,3
+4.5,fan,post-release lead space,2.5,0,3
+4.5,speakers,post-release lead space,2.5,0,3
+4.5,PCB_soc,post-release lead space,2.5,0,3.0
+4.5,PCB_memory,post-release lead space,2.5,0,3.0
+4.5,PCB_socket,post-release lead space,2.5,0,3
+4.5,PCB_resistors,post-release lead space,2.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,2.5,0,3.0
+4.5,PCB_logic,post-release lead space,2.5,0,3
+4.5,PCB substrate,post-release lead space,2.5,0,2.54
+4.5,deck,post-release lead space,2.75,0,0.3
+4.5,spreader,post-release lead space,2.75,0,3.0
+4.5,heatpipe,post-release lead space,2.75,0,3.0
+4.5,pipe_bond,post-release lead space,2.75,0,3.0
+4.5,wifi,post-release lead space,2.75,0,3
+4.5,pcb_screws,post-release lead space,2.75,0,3.0
+4.5,thermal_anchor,post-release lead space,2.75,0,3.0
+4.5,thermal_screws,post-release lead space,2.75,0,3.0
+4.5,thermal_springs,post-release lead space,2.75,0,3.0
+4.5,interconnects,post-release lead space,2.75,0,3.0
+4.5,ssd,post-release lead space,2.75,0,3
+4.5,ssd_anchor,post-release lead space,2.75,0,3
+4.5,finstack,post-release lead space,2.75,0,3
+4.5,battery,post-release lead space,2.75,0,3
+4.5,fan,post-release lead space,2.75,0,3
+4.5,speakers,post-release lead space,2.75,0,3
+4.5,PCB_soc,post-release lead space,2.75,0,3.0
+4.5,PCB_memory,post-release lead space,2.75,0,3.0
+4.5,PCB_socket,post-release lead space,2.75,0,3
+4.5,PCB_resistors,post-release lead space,2.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,2.75,0,3.0
+4.5,PCB_logic,post-release lead space,2.75,0,3
+4.5,PCB substrate,post-release lead space,2.75,0,2.79
+4.5,deck,post-release lead space,3.0,0,0.31321
+4.5,spreader,post-release lead space,3.0,0,3.0
+4.5,heatpipe,post-release lead space,3.0,0,3.0
+4.5,pipe_bond,post-release lead space,3.0,0,3.0
+4.5,wifi,post-release lead space,3.0,0,3
+4.5,pcb_screws,post-release lead space,3.0,0,3.0
+4.5,thermal_anchor,post-release lead space,3.0,0,3.0
+4.5,thermal_screws,post-release lead space,3.0,0,3.0
+4.5,thermal_springs,post-release lead space,3.0,0,3.0
+4.5,interconnects,post-release lead space,3.0,0,3.0
+4.5,ssd,post-release lead space,3.0,0,3
+4.5,ssd_anchor,post-release lead space,3.0,0,3
+4.5,finstack,post-release lead space,3.0,0,3
+4.5,battery,post-release lead space,3.0,0,3
+4.5,fan,post-release lead space,3.0,0,3
+4.5,speakers,post-release lead space,3.0,0,3
+4.5,PCB_soc,post-release lead space,3.0,0,3.0
+4.5,PCB_memory,post-release lead space,3.0,0,3.0
+4.5,PCB_socket,post-release lead space,3.0,0,3
+4.5,PCB_resistors,post-release lead space,3.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,3.0,0,3.0
+4.5,PCB_logic,post-release lead space,3.0,0,3
+4.5,PCB substrate,post-release lead space,3.0,0,3.0
+4.5,deck,post-release lead space,3.25,0,0.45344
+4.5,spreader,post-release lead space,3.25,0,3.0
+4.5,heatpipe,post-release lead space,3.25,0,3.0
+4.5,pipe_bond,post-release lead space,3.25,0,3.0
+4.5,wifi,post-release lead space,3.25,0,3
+4.5,pcb_screws,post-release lead space,3.25,0,3.0
+4.5,thermal_anchor,post-release lead space,3.25,0,3.0
+4.5,thermal_screws,post-release lead space,3.25,0,3.0
+4.5,thermal_springs,post-release lead space,3.25,0,3.0
+4.5,interconnects,post-release lead space,3.25,0,3.0
+4.5,ssd,post-release lead space,3.25,0,3
+4.5,ssd_anchor,post-release lead space,3.25,0,3
+4.5,finstack,post-release lead space,3.25,0,3
+4.5,battery,post-release lead space,3.25,0,3
+4.5,fan,post-release lead space,3.25,0,3
+4.5,speakers,post-release lead space,3.25,0,3
+4.5,PCB_soc,post-release lead space,3.25,0,3.0
+4.5,PCB_memory,post-release lead space,3.25,0,3.0
+4.5,PCB_socket,post-release lead space,3.25,0,3
+4.5,PCB_resistors,post-release lead space,3.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,3.25,0,3.0
+4.5,PCB_logic,post-release lead space,3.25,0,3
+4.5,PCB substrate,post-release lead space,3.25,0,3.0
+4.5,deck,post-release lead space,3.5,0,0.64788
+4.5,spreader,post-release lead space,3.5,0,3.0
+4.5,heatpipe,post-release lead space,3.5,0,3.0
+4.5,pipe_bond,post-release lead space,3.5,0,3.0
+4.5,wifi,post-release lead space,3.5,0,3
+4.5,pcb_screws,post-release lead space,3.5,0,3.0
+4.5,thermal_anchor,post-release lead space,3.5,0,3.0
+4.5,thermal_screws,post-release lead space,3.5,0,3.0
+4.5,thermal_springs,post-release lead space,3.5,0,3.0
+4.5,interconnects,post-release lead space,3.5,0,3.0
+4.5,ssd,post-release lead space,3.5,0,3
+4.5,ssd_anchor,post-release lead space,3.5,0,3
+4.5,finstack,post-release lead space,3.5,0,3
+4.5,battery,post-release lead space,3.5,0,3
+4.5,fan,post-release lead space,3.5,0,3
+4.5,speakers,post-release lead space,3.5,0,3
+4.5,PCB_soc,post-release lead space,3.5,0,3.0
+4.5,PCB_memory,post-release lead space,3.5,0,3.0
+4.5,PCB_socket,post-release lead space,3.5,0,3
+4.5,PCB_resistors,post-release lead space,3.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,3.5,0,3.0
+4.5,PCB_logic,post-release lead space,3.5,0,3
+4.5,PCB substrate,post-release lead space,3.5,0,3.0
+4.5,deck,post-release lead space,3.75,0,0.84281
+4.5,spreader,post-release lead space,3.75,0,3.0
+4.5,heatpipe,post-release lead space,3.75,0,3.0
+4.5,pipe_bond,post-release lead space,3.75,0,3.0
+4.5,wifi,post-release lead space,3.75,0,3
+4.5,pcb_screws,post-release lead space,3.75,0,3.0
+4.5,thermal_anchor,post-release lead space,3.75,0,3.0
+4.5,thermal_screws,post-release lead space,3.75,0,3.0
+4.5,thermal_springs,post-release lead space,3.75,0,3.0
+4.5,interconnects,post-release lead space,3.75,0,3.0
+4.5,ssd,post-release lead space,3.75,0,3
+4.5,ssd_anchor,post-release lead space,3.75,0,3
+4.5,finstack,post-release lead space,3.75,0,3
+4.5,battery,post-release lead space,3.75,0,3
+4.5,fan,post-release lead space,3.75,0,3
+4.5,speakers,post-release lead space,3.75,0,3
+4.5,PCB_soc,post-release lead space,3.75,0,3.0
+4.5,PCB_memory,post-release lead space,3.75,0,3.0
+4.5,PCB_socket,post-release lead space,3.75,0,3
+4.5,PCB_resistors,post-release lead space,3.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,3.75,0,3.0
+4.5,PCB_logic,post-release lead space,3.75,0,3
+4.5,PCB substrate,post-release lead space,3.75,0,3.0
+4.5,deck,post-release lead space,4.0,0,0.82153
+4.5,spreader,post-release lead space,4.0,0,3.0
+4.5,heatpipe,post-release lead space,4.0,0,3.0
+4.5,pipe_bond,post-release lead space,4.0,0,3.0
+4.5,wifi,post-release lead space,4.0,0,3
+4.5,pcb_screws,post-release lead space,4.0,0,3.0
+4.5,thermal_anchor,post-release lead space,4.0,0,3.0
+4.5,thermal_screws,post-release lead space,4.0,0,3.0
+4.5,thermal_springs,post-release lead space,4.0,0,3.0
+4.5,interconnects,post-release lead space,4.0,0,3.0
+4.5,ssd,post-release lead space,4.0,0,3
+4.5,ssd_anchor,post-release lead space,4.0,0,3
+4.5,finstack,post-release lead space,4.0,0,3
+4.5,battery,post-release lead space,4.0,0,3
+4.5,fan,post-release lead space,4.0,0,3
+4.5,speakers,post-release lead space,4.0,0,3
+4.5,PCB_soc,post-release lead space,4.0,0,3.0
+4.5,PCB_memory,post-release lead space,4.0,0,3.0
+4.5,PCB_socket,post-release lead space,4.0,0,3
+4.5,PCB_resistors,post-release lead space,4.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,4.0,0,3.0
+4.5,PCB_logic,post-release lead space,4.0,0,3
+4.5,PCB substrate,post-release lead space,4.0,0,3.0
+4.5,deck,post-release lead space,4.25,0,0.80334
+4.5,spreader,post-release lead space,4.25,0,3.0
+4.5,heatpipe,post-release lead space,4.25,0,3.0
+4.5,pipe_bond,post-release lead space,4.25,0,3.0
+4.5,wifi,post-release lead space,4.25,0,3
+4.5,pcb_screws,post-release lead space,4.25,0,3.0
+4.5,thermal_anchor,post-release lead space,4.25,0,3.0
+4.5,thermal_screws,post-release lead space,4.25,0,3.0
+4.5,thermal_springs,post-release lead space,4.25,0,3.0
+4.5,interconnects,post-release lead space,4.25,0,3.0
+4.5,ssd,post-release lead space,4.25,0,3
+4.5,ssd_anchor,post-release lead space,4.25,0,3
+4.5,finstack,post-release lead space,4.25,0,3
+4.5,battery,post-release lead space,4.25,0,3
+4.5,fan,post-release lead space,4.25,0,3
+4.5,speakers,post-release lead space,4.25,0,3
+4.5,PCB_soc,post-release lead space,4.25,0,3.0
+4.5,PCB_memory,post-release lead space,4.25,0,3.0
+4.5,PCB_socket,post-release lead space,4.25,0,3
+4.5,PCB_resistors,post-release lead space,4.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,4.25,0,3.0
+4.5,PCB_logic,post-release lead space,4.25,0,3
+4.5,PCB substrate,post-release lead space,4.25,0,3.0
+4.5,deck,post-release lead space,4.5,0,0.76423
+4.5,spreader,post-release lead space,4.5,0,3.0
+4.5,heatpipe,post-release lead space,4.5,0,3.0
+4.5,pipe_bond,post-release lead space,4.5,0,3.0
+4.5,wifi,post-release lead space,4.5,0,3
+4.5,pcb_screws,post-release lead space,4.5,0,3.0
+4.5,thermal_anchor,post-release lead space,4.5,0,3.0
+4.5,thermal_screws,post-release lead space,4.5,0,3.0
+4.5,thermal_springs,post-release lead space,4.5,0,3.0
+4.5,interconnects,post-release lead space,4.5,0,3.0
+4.5,ssd,post-release lead space,4.5,0,3
+4.5,ssd_anchor,post-release lead space,4.5,0,3
+4.5,finstack,post-release lead space,4.5,0,3
+4.5,battery,post-release lead space,4.5,0,3
+4.5,fan,post-release lead space,4.5,0,3
+4.5,speakers,post-release lead space,4.5,0,3
+4.5,PCB_soc,post-release lead space,4.5,0,3.0
+4.5,PCB_memory,post-release lead space,4.5,0,3.0
+4.5,PCB_socket,post-release lead space,4.5,0,3
+4.5,PCB_resistors,post-release lead space,4.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,4.5,0,3.0
+4.5,PCB_logic,post-release lead space,4.5,0,3
+4.5,PCB substrate,post-release lead space,4.5,0,3.0
+4.5,deck,post-release lead space,4.75,0,0.75
+4.5,spreader,post-release lead space,4.75,0,3.0
+4.5,heatpipe,post-release lead space,4.75,0,3.0
+4.5,pipe_bond,post-release lead space,4.75,0,3.0
+4.5,wifi,post-release lead space,4.75,0,3
+4.5,pcb_screws,post-release lead space,4.75,0,3.0
+4.5,thermal_anchor,post-release lead space,4.75,0,3.0
+4.5,thermal_screws,post-release lead space,4.75,0,3.0
+4.5,thermal_springs,post-release lead space,4.75,0,3.0
+4.5,interconnects,post-release lead space,4.75,0,3.0
+4.5,ssd,post-release lead space,4.75,0,3
+4.5,ssd_anchor,post-release lead space,4.75,0,3
+4.5,finstack,post-release lead space,4.75,0,3
+4.5,battery,post-release lead space,4.75,0,3
+4.5,fan,post-release lead space,4.75,0,3
+4.5,speakers,post-release lead space,4.75,0,3
+4.5,PCB_soc,post-release lead space,4.75,0,3.0
+4.5,PCB_memory,post-release lead space,4.75,0,3.0
+4.5,PCB_socket,post-release lead space,4.75,0,3
+4.5,PCB_resistors,post-release lead space,4.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,4.75,0,3.0
+4.5,PCB_logic,post-release lead space,4.75,0,3
+4.5,PCB substrate,post-release lead space,4.75,0,3.0
+4.5,deck,post-release lead space,5.0,0,0.75
+4.5,spreader,post-release lead space,5.0,0,3.0
+4.5,heatpipe,post-release lead space,5.0,0,3.0
+4.5,pipe_bond,post-release lead space,5.0,0,3.0
+4.5,wifi,post-release lead space,5.0,0,3
+4.5,pcb_screws,post-release lead space,5.0,0,3.0
+4.5,thermal_anchor,post-release lead space,5.0,0,3.0
+4.5,thermal_screws,post-release lead space,5.0,0,3.0
+4.5,thermal_springs,post-release lead space,5.0,0,3.0
+4.5,interconnects,post-release lead space,5.0,0,3.0
+4.5,ssd,post-release lead space,5.0,0,3
+4.5,ssd_anchor,post-release lead space,5.0,0,3
+4.5,finstack,post-release lead space,5.0,0,3
+4.5,battery,post-release lead space,5.0,0,3
+4.5,fan,post-release lead space,5.0,0,3
+4.5,speakers,post-release lead space,5.0,0,3
+4.5,PCB_soc,post-release lead space,5.0,0,3.0
+4.5,PCB_memory,post-release lead space,5.0,0,3.0
+4.5,PCB_socket,post-release lead space,5.0,0,3
+4.5,PCB_resistors,post-release lead space,5.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,5.0,0,3.0
+4.5,PCB_logic,post-release lead space,5.0,0,3
+4.5,PCB substrate,post-release lead space,5.0,0,3.0
+4.5,deck,post-release lead space,5.25,0,0.75
+4.5,spreader,post-release lead space,5.25,0,3.0
+4.5,heatpipe,post-release lead space,5.25,0,3.0
+4.5,pipe_bond,post-release lead space,5.25,0,3.0
+4.5,wifi,post-release lead space,5.25,0,3
+4.5,pcb_screws,post-release lead space,5.25,0,3.0
+4.5,thermal_anchor,post-release lead space,5.25,0,3.0
+4.5,thermal_screws,post-release lead space,5.25,0,3.0
+4.5,thermal_springs,post-release lead space,5.25,0,3.0
+4.5,interconnects,post-release lead space,5.25,0,3.0
+4.5,ssd,post-release lead space,5.25,0,3
+4.5,ssd_anchor,post-release lead space,5.25,0,3
+4.5,finstack,post-release lead space,5.25,0,3
+4.5,battery,post-release lead space,5.25,0,3
+4.5,fan,post-release lead space,5.25,0,3
+4.5,speakers,post-release lead space,5.25,0,3
+4.5,PCB_soc,post-release lead space,5.25,0,3.0
+4.5,PCB_memory,post-release lead space,5.25,0,3.0
+4.5,PCB_socket,post-release lead space,5.25,0,3
+4.5,PCB_resistors,post-release lead space,5.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,5.25,0,3.0
+4.5,PCB_logic,post-release lead space,5.25,0,3
+4.5,PCB substrate,post-release lead space,5.25,0,3.0
+4.5,deck,post-release lead space,5.5,0,0.75
+4.5,spreader,post-release lead space,5.5,0,3.0
+4.5,heatpipe,post-release lead space,5.5,0,3.0
+4.5,pipe_bond,post-release lead space,5.5,0,3.0
+4.5,wifi,post-release lead space,5.5,0,3
+4.5,pcb_screws,post-release lead space,5.5,0,3.0
+4.5,thermal_anchor,post-release lead space,5.5,0,3.0
+4.5,thermal_screws,post-release lead space,5.5,0,3.0
+4.5,thermal_springs,post-release lead space,5.5,0,3.0
+4.5,interconnects,post-release lead space,5.5,0,3.0
+4.5,ssd,post-release lead space,5.5,0,3
+4.5,ssd_anchor,post-release lead space,5.5,0,3
+4.5,finstack,post-release lead space,5.5,0,3
+4.5,battery,post-release lead space,5.5,0,3
+4.5,fan,post-release lead space,5.5,0,3
+4.5,speakers,post-release lead space,5.5,0,3
+4.5,PCB_soc,post-release lead space,5.5,0,3.0
+4.5,PCB_memory,post-release lead space,5.5,0,3.0
+4.5,PCB_socket,post-release lead space,5.5,0,3
+4.5,PCB_resistors,post-release lead space,5.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,5.5,0,3.0
+4.5,PCB_logic,post-release lead space,5.5,0,3
+4.5,PCB substrate,post-release lead space,5.5,0,3.0
+4.5,deck,post-release lead space,5.75,0,0.75
+4.5,spreader,post-release lead space,5.75,0,3.0
+4.5,heatpipe,post-release lead space,5.75,0,3.0
+4.5,pipe_bond,post-release lead space,5.75,0,3.0
+4.5,wifi,post-release lead space,5.75,0,3
+4.5,pcb_screws,post-release lead space,5.75,0,3.0
+4.5,thermal_anchor,post-release lead space,5.75,0,3.0
+4.5,thermal_screws,post-release lead space,5.75,0,3.0
+4.5,thermal_springs,post-release lead space,5.75,0,3.0
+4.5,interconnects,post-release lead space,5.75,0,3.0
+4.5,ssd,post-release lead space,5.75,0,3
+4.5,ssd_anchor,post-release lead space,5.75,0,3
+4.5,finstack,post-release lead space,5.75,0,3
+4.5,battery,post-release lead space,5.75,0,3
+4.5,fan,post-release lead space,5.75,0,3
+4.5,speakers,post-release lead space,5.75,0,3
+4.5,PCB_soc,post-release lead space,5.75,0,3.0
+4.5,PCB_memory,post-release lead space,5.75,0,3.0
+4.5,PCB_socket,post-release lead space,5.75,0,3
+4.5,PCB_resistors,post-release lead space,5.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,5.75,0,3.0
+4.5,PCB_logic,post-release lead space,5.75,0,3
+4.5,PCB substrate,post-release lead space,5.75,0,3.0
+4.5,deck,post-release lead space,6.0,0,0.75
+4.5,spreader,post-release lead space,6.0,0,3.0
+4.5,heatpipe,post-release lead space,6.0,0,3.0
+4.5,pipe_bond,post-release lead space,6.0,0,3.0
+4.5,wifi,post-release lead space,6.0,0,3
+4.5,pcb_screws,post-release lead space,6.0,0,3.0
+4.5,thermal_anchor,post-release lead space,6.0,0,3.0
+4.5,thermal_screws,post-release lead space,6.0,0,3.0
+4.5,thermal_springs,post-release lead space,6.0,0,3.0
+4.5,interconnects,post-release lead space,6.0,0,3.0
+4.5,ssd,post-release lead space,6.0,0,3
+4.5,ssd_anchor,post-release lead space,6.0,0,3
+4.5,finstack,post-release lead space,6.0,0,3
+4.5,battery,post-release lead space,6.0,0,3
+4.5,fan,post-release lead space,6.0,0,3
+4.5,speakers,post-release lead space,6.0,0,3
+4.5,PCB_soc,post-release lead space,6.0,0,3.0
+4.5,PCB_memory,post-release lead space,6.0,0,3.0
+4.5,PCB_socket,post-release lead space,6.0,0,3
+4.5,PCB_resistors,post-release lead space,6.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,6.0,0,3.0
+4.5,PCB_logic,post-release lead space,6.0,0,3
+4.5,PCB substrate,post-release lead space,6.0,0,3.0
+4.5,deck,post-release lead space,6.25,0,0.75
+4.5,spreader,post-release lead space,6.25,0,3.0
+4.5,heatpipe,post-release lead space,6.25,0,3.0
+4.5,pipe_bond,post-release lead space,6.25,0,3.0
+4.5,wifi,post-release lead space,6.25,0,3
+4.5,pcb_screws,post-release lead space,6.25,0,3.0
+4.5,thermal_anchor,post-release lead space,6.25,0,3.0
+4.5,thermal_screws,post-release lead space,6.25,0,3.0
+4.5,thermal_springs,post-release lead space,6.25,0,3.0
+4.5,interconnects,post-release lead space,6.25,0,3.0
+4.5,ssd,post-release lead space,6.25,0,3
+4.5,ssd_anchor,post-release lead space,6.25,0,3
+4.5,finstack,post-release lead space,6.25,0,3
+4.5,battery,post-release lead space,6.25,0,3
+4.5,fan,post-release lead space,6.25,0,3
+4.5,speakers,post-release lead space,6.25,0,3
+4.5,PCB_soc,post-release lead space,6.25,0,3.0
+4.5,PCB_memory,post-release lead space,6.25,0,3.0
+4.5,PCB_socket,post-release lead space,6.25,0,3
+4.5,PCB_resistors,post-release lead space,6.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,6.25,0,3.0
+4.5,PCB_logic,post-release lead space,6.25,0,3
+4.5,PCB substrate,post-release lead space,6.25,0,3.0
+4.5,deck,post-release lead space,6.5,0,0.75
+4.5,spreader,post-release lead space,6.5,0,3.0
+4.5,heatpipe,post-release lead space,6.5,0,3.0
+4.5,pipe_bond,post-release lead space,6.5,0,3.0
+4.5,wifi,post-release lead space,6.5,0,3
+4.5,pcb_screws,post-release lead space,6.5,0,3.0
+4.5,thermal_anchor,post-release lead space,6.5,0,3.0
+4.5,thermal_screws,post-release lead space,6.5,0,3.0
+4.5,thermal_springs,post-release lead space,6.5,0,3.0
+4.5,interconnects,post-release lead space,6.5,0,3.0
+4.5,ssd,post-release lead space,6.5,0,3
+4.5,ssd_anchor,post-release lead space,6.5,0,3
+4.5,finstack,post-release lead space,6.5,0,3
+4.5,battery,post-release lead space,6.5,0,3
+4.5,fan,post-release lead space,6.5,0,3
+4.5,speakers,post-release lead space,6.5,0,3
+4.5,PCB_soc,post-release lead space,6.5,0,3.0
+4.5,PCB_memory,post-release lead space,6.5,0,3.0
+4.5,PCB_socket,post-release lead space,6.5,0,3
+4.5,PCB_resistors,post-release lead space,6.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,6.5,0,3.0
+4.5,PCB_logic,post-release lead space,6.5,0,3
+4.5,PCB substrate,post-release lead space,6.5,0,3.0
+4.5,deck,post-release lead space,6.75,0,0.75
+4.5,spreader,post-release lead space,6.75,0,3.0
+4.5,heatpipe,post-release lead space,6.75,0,3.0
+4.5,pipe_bond,post-release lead space,6.75,0,3.0
+4.5,wifi,post-release lead space,6.75,0,3
+4.5,pcb_screws,post-release lead space,6.75,0,3.0
+4.5,thermal_anchor,post-release lead space,6.75,0,3.0
+4.5,thermal_screws,post-release lead space,6.75,0,3.0
+4.5,thermal_springs,post-release lead space,6.75,0,3.0
+4.5,interconnects,post-release lead space,6.75,0,3.0
+4.5,ssd,post-release lead space,6.75,0,3
+4.5,ssd_anchor,post-release lead space,6.75,0,3
+4.5,finstack,post-release lead space,6.75,0,3
+4.5,battery,post-release lead space,6.75,0,3
+4.5,fan,post-release lead space,6.75,0,3
+4.5,speakers,post-release lead space,6.75,0,3
+4.5,PCB_soc,post-release lead space,6.75,0,3.0
+4.5,PCB_memory,post-release lead space,6.75,0,3.0
+4.5,PCB_socket,post-release lead space,6.75,0,3
+4.5,PCB_resistors,post-release lead space,6.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,6.75,0,3.0
+4.5,PCB_logic,post-release lead space,6.75,0,3
+4.5,PCB substrate,post-release lead space,6.75,0,3.0
+4.5,deck,post-release lead space,7.0,0,0.75
+4.5,spreader,post-release lead space,7.0,0,3.0
+4.5,heatpipe,post-release lead space,7.0,0,3.0
+4.5,pipe_bond,post-release lead space,7.0,0,3.0
+4.5,wifi,post-release lead space,7.0,0,3
+4.5,pcb_screws,post-release lead space,7.0,0,3.0
+4.5,thermal_anchor,post-release lead space,7.0,0,3.0
+4.5,thermal_screws,post-release lead space,7.0,0,3.0
+4.5,thermal_springs,post-release lead space,7.0,0,3.0
+4.5,interconnects,post-release lead space,7.0,0,3.0
+4.5,ssd,post-release lead space,7.0,0,3
+4.5,ssd_anchor,post-release lead space,7.0,0,3
+4.5,finstack,post-release lead space,7.0,0,3
+4.5,battery,post-release lead space,7.0,0,3
+4.5,fan,post-release lead space,7.0,0,3
+4.5,speakers,post-release lead space,7.0,0,3
+4.5,PCB_soc,post-release lead space,7.0,0,3.0
+4.5,PCB_memory,post-release lead space,7.0,0,3.0
+4.5,PCB_socket,post-release lead space,7.0,0,3
+4.5,PCB_resistors,post-release lead space,7.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,7.0,0,3.0
+4.5,PCB_logic,post-release lead space,7.0,0,3
+4.5,PCB substrate,post-release lead space,7.0,0,3.0
+4.5,deck,post-release lead space,7.25,0,0.75
+4.5,spreader,post-release lead space,7.25,0,3.0
+4.5,heatpipe,post-release lead space,7.25,0,3.0
+4.5,pipe_bond,post-release lead space,7.25,0,3.0
+4.5,wifi,post-release lead space,7.25,0,3
+4.5,pcb_screws,post-release lead space,7.25,0,3.0
+4.5,thermal_anchor,post-release lead space,7.25,0,3.0
+4.5,thermal_screws,post-release lead space,7.25,0,3.0
+4.5,thermal_springs,post-release lead space,7.25,0,3.0
+4.5,interconnects,post-release lead space,7.25,0,3.0
+4.5,ssd,post-release lead space,7.25,0,3
+4.5,ssd_anchor,post-release lead space,7.25,0,3
+4.5,finstack,post-release lead space,7.25,0,3
+4.5,battery,post-release lead space,7.25,0,3
+4.5,fan,post-release lead space,7.25,0,3
+4.5,speakers,post-release lead space,7.25,0,3
+4.5,PCB_soc,post-release lead space,7.25,0,3.0
+4.5,PCB_memory,post-release lead space,7.25,0,3.0
+4.5,PCB_socket,post-release lead space,7.25,0,3
+4.5,PCB_resistors,post-release lead space,7.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,7.25,0,3.0
+4.5,PCB_logic,post-release lead space,7.25,0,3
+4.5,PCB substrate,post-release lead space,7.25,0,3.0
+4.5,deck,post-release lead space,7.5,0,0.75
+4.5,spreader,post-release lead space,7.5,0,3.0
+4.5,heatpipe,post-release lead space,7.5,0,3.0
+4.5,pipe_bond,post-release lead space,7.5,0,3.0
+4.5,wifi,post-release lead space,7.5,0,3
+4.5,pcb_screws,post-release lead space,7.5,0,3.0
+4.5,thermal_anchor,post-release lead space,7.5,0,3.0
+4.5,thermal_screws,post-release lead space,7.5,0,3.0
+4.5,thermal_springs,post-release lead space,7.5,0,3.0
+4.5,interconnects,post-release lead space,7.5,0,3.0
+4.5,ssd,post-release lead space,7.5,0,3
+4.5,ssd_anchor,post-release lead space,7.5,0,3
+4.5,finstack,post-release lead space,7.5,0,3
+4.5,battery,post-release lead space,7.5,0,3
+4.5,fan,post-release lead space,7.5,0,3
+4.5,speakers,post-release lead space,7.5,0,3
+4.5,PCB_soc,post-release lead space,7.5,0,3.0
+4.5,PCB_memory,post-release lead space,7.5,0,3.0
+4.5,PCB_socket,post-release lead space,7.5,0,3
+4.5,PCB_resistors,post-release lead space,7.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,7.5,0,3.0
+4.5,PCB_logic,post-release lead space,7.5,0,3
+4.5,PCB substrate,post-release lead space,7.5,0,3.0
+4.5,deck,post-release lead space,7.75,0,0.75
+4.5,spreader,post-release lead space,7.75,0,3.0
+4.5,heatpipe,post-release lead space,7.75,0,3.0
+4.5,pipe_bond,post-release lead space,7.75,0,3.0
+4.5,wifi,post-release lead space,7.75,0,3
+4.5,pcb_screws,post-release lead space,7.75,0,3.0
+4.5,thermal_anchor,post-release lead space,7.75,0,3.0
+4.5,thermal_screws,post-release lead space,7.75,0,3.0
+4.5,thermal_springs,post-release lead space,7.75,0,3.0
+4.5,interconnects,post-release lead space,7.75,0,3.0
+4.5,ssd,post-release lead space,7.75,0,3
+4.5,ssd_anchor,post-release lead space,7.75,0,3
+4.5,finstack,post-release lead space,7.75,0,3
+4.5,battery,post-release lead space,7.75,0,3
+4.5,fan,post-release lead space,7.75,0,3
+4.5,speakers,post-release lead space,7.75,0,3
+4.5,PCB_soc,post-release lead space,7.75,0,3.0
+4.5,PCB_memory,post-release lead space,7.75,0,3.0
+4.5,PCB_socket,post-release lead space,7.75,0,3
+4.5,PCB_resistors,post-release lead space,7.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,7.75,0,3.0
+4.5,PCB_logic,post-release lead space,7.75,0,3
+4.5,PCB substrate,post-release lead space,7.75,0,3.0
+4.5,deck,post-release lead space,8.0,0,0.75
+4.5,spreader,post-release lead space,8.0,0,3.0
+4.5,heatpipe,post-release lead space,8.0,0,3.0
+4.5,pipe_bond,post-release lead space,8.0,0,3.0
+4.5,wifi,post-release lead space,8.0,0,3
+4.5,pcb_screws,post-release lead space,8.0,0,3.0
+4.5,thermal_anchor,post-release lead space,8.0,0,3.0
+4.5,thermal_screws,post-release lead space,8.0,0,3.0
+4.5,thermal_springs,post-release lead space,8.0,0,3.0
+4.5,interconnects,post-release lead space,8.0,0,3.0
+4.5,ssd,post-release lead space,8.0,0,3
+4.5,ssd_anchor,post-release lead space,8.0,0,3
+4.5,finstack,post-release lead space,8.0,0,3
+4.5,battery,post-release lead space,8.0,0,3
+4.5,fan,post-release lead space,8.0,0,3
+4.5,speakers,post-release lead space,8.0,0,3
+4.5,PCB_soc,post-release lead space,8.0,0,3.0
+4.5,PCB_memory,post-release lead space,8.0,0,3.0
+4.5,PCB_socket,post-release lead space,8.0,0,3
+4.5,PCB_resistors,post-release lead space,8.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,8.0,0,3.0
+4.5,PCB_logic,post-release lead space,8.0,0,3
+4.5,PCB substrate,post-release lead space,8.0,0,3.0
+4.5,deck,post-release lead space,8.25,0,0.75
+4.5,spreader,post-release lead space,8.25,0,3.0
+4.5,heatpipe,post-release lead space,8.25,0,3.0
+4.5,pipe_bond,post-release lead space,8.25,0,3.0
+4.5,wifi,post-release lead space,8.25,0,3
+4.5,pcb_screws,post-release lead space,8.25,0,3.0
+4.5,thermal_anchor,post-release lead space,8.25,0,3.0
+4.5,thermal_screws,post-release lead space,8.25,0,3.0
+4.5,thermal_springs,post-release lead space,8.25,0,3.0
+4.5,interconnects,post-release lead space,8.25,0,3.0
+4.5,ssd,post-release lead space,8.25,0,3
+4.5,ssd_anchor,post-release lead space,8.25,0,3
+4.5,finstack,post-release lead space,8.25,0,3
+4.5,battery,post-release lead space,8.25,0,3
+4.5,fan,post-release lead space,8.25,0,3
+4.5,speakers,post-release lead space,8.25,0,3
+4.5,PCB_soc,post-release lead space,8.25,0,3.0
+4.5,PCB_memory,post-release lead space,8.25,0,3.0
+4.5,PCB_socket,post-release lead space,8.25,0,3
+4.5,PCB_resistors,post-release lead space,8.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,8.25,0,3.0
+4.5,PCB_logic,post-release lead space,8.25,0,3
+4.5,PCB substrate,post-release lead space,8.25,0,3.0
+4.5,deck,post-release lead space,8.5,0,0.75
+4.5,spreader,post-release lead space,8.5,0,3.0
+4.5,heatpipe,post-release lead space,8.5,0,3.0
+4.5,pipe_bond,post-release lead space,8.5,0,3.0
+4.5,wifi,post-release lead space,8.5,0,3
+4.5,pcb_screws,post-release lead space,8.5,0,3.0
+4.5,thermal_anchor,post-release lead space,8.5,0,3.0
+4.5,thermal_screws,post-release lead space,8.5,0,3.0
+4.5,thermal_springs,post-release lead space,8.5,0,3.0
+4.5,interconnects,post-release lead space,8.5,0,3.0
+4.5,ssd,post-release lead space,8.5,0,3
+4.5,ssd_anchor,post-release lead space,8.5,0,3
+4.5,finstack,post-release lead space,8.5,0,3
+4.5,battery,post-release lead space,8.5,0,3
+4.5,fan,post-release lead space,8.5,0,3
+4.5,speakers,post-release lead space,8.5,0,3
+4.5,PCB_soc,post-release lead space,8.5,0,3.0
+4.5,PCB_memory,post-release lead space,8.5,0,3.0
+4.5,PCB_socket,post-release lead space,8.5,0,3
+4.5,PCB_resistors,post-release lead space,8.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,8.5,0,3.0
+4.5,PCB_logic,post-release lead space,8.5,0,3
+4.5,PCB substrate,post-release lead space,8.5,0,3.0
+4.5,deck,post-release lead space,8.75,0,0.75
+4.5,spreader,post-release lead space,8.75,0,3.0
+4.5,heatpipe,post-release lead space,8.75,0,3.0
+4.5,pipe_bond,post-release lead space,8.75,0,3.0
+4.5,wifi,post-release lead space,8.75,0,3
+4.5,pcb_screws,post-release lead space,8.75,0,3.0
+4.5,thermal_anchor,post-release lead space,8.75,0,3.0
+4.5,thermal_screws,post-release lead space,8.75,0,3.0
+4.5,thermal_springs,post-release lead space,8.75,0,3.0
+4.5,interconnects,post-release lead space,8.75,0,3.0
+4.5,ssd,post-release lead space,8.75,0,3
+4.5,ssd_anchor,post-release lead space,8.75,0,3
+4.5,finstack,post-release lead space,8.75,0,3
+4.5,battery,post-release lead space,8.75,0,3
+4.5,fan,post-release lead space,8.75,0,3
+4.5,speakers,post-release lead space,8.75,0,3
+4.5,PCB_soc,post-release lead space,8.75,0,3.0
+4.5,PCB_memory,post-release lead space,8.75,0,3.0
+4.5,PCB_socket,post-release lead space,8.75,0,3
+4.5,PCB_resistors,post-release lead space,8.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,8.75,0,3.0
+4.5,PCB_logic,post-release lead space,8.75,0,3
+4.5,PCB substrate,post-release lead space,8.75,0,3.0
+4.5,deck,post-release lead space,9.0,0,0.77205
+4.5,spreader,post-release lead space,9.0,0,3.0
+4.5,heatpipe,post-release lead space,9.0,0,3.0
+4.5,pipe_bond,post-release lead space,9.0,0,3.0
+4.5,wifi,post-release lead space,9.0,0,3
+4.5,pcb_screws,post-release lead space,9.0,0,3.0
+4.5,thermal_anchor,post-release lead space,9.0,0,3.0
+4.5,thermal_screws,post-release lead space,9.0,0,3.0
+4.5,thermal_springs,post-release lead space,9.0,0,3.0
+4.5,interconnects,post-release lead space,9.0,0,3.0
+4.5,ssd,post-release lead space,9.0,0,3
+4.5,ssd_anchor,post-release lead space,9.0,0,3
+4.5,finstack,post-release lead space,9.0,0,3
+4.5,battery,post-release lead space,9.0,0,3
+4.5,fan,post-release lead space,9.0,0,3
+4.5,speakers,post-release lead space,9.0,0,3
+4.5,PCB_soc,post-release lead space,9.0,0,3.0
+4.5,PCB_memory,post-release lead space,9.0,0,3.0
+4.5,PCB_socket,post-release lead space,9.0,0,3
+4.5,PCB_resistors,post-release lead space,9.0,0,3.0
+4.5,PCB_capacitors,post-release lead space,9.0,0,3.0
+4.5,PCB_logic,post-release lead space,9.0,0,3
+4.5,PCB substrate,post-release lead space,9.0,0,3.0
+4.5,deck,post-release lead space,9.25,0,0.81116
+4.5,spreader,post-release lead space,9.25,0,3.0
+4.5,heatpipe,post-release lead space,9.25,0,3.0
+4.5,pipe_bond,post-release lead space,9.25,0,3.0
+4.5,wifi,post-release lead space,9.25,0,3
+4.5,pcb_screws,post-release lead space,9.25,0,3.0
+4.5,thermal_anchor,post-release lead space,9.25,0,3.0
+4.5,thermal_screws,post-release lead space,9.25,0,3.0
+4.5,thermal_springs,post-release lead space,9.25,0,3.0
+4.5,interconnects,post-release lead space,9.25,0,3.0
+4.5,ssd,post-release lead space,9.25,0,3
+4.5,ssd_anchor,post-release lead space,9.25,0,3
+4.5,finstack,post-release lead space,9.25,0,3
+4.5,battery,post-release lead space,9.25,0,3
+4.5,fan,post-release lead space,9.25,0,3
+4.5,speakers,post-release lead space,9.25,0,3
+4.5,PCB_soc,post-release lead space,9.25,0,3.0
+4.5,PCB_memory,post-release lead space,9.25,0,3.0
+4.5,PCB_socket,post-release lead space,9.25,0,3
+4.5,PCB_resistors,post-release lead space,9.25,0,3.0
+4.5,PCB_capacitors,post-release lead space,9.25,0,3.0
+4.5,PCB_logic,post-release lead space,9.25,0,3
+4.5,PCB substrate,post-release lead space,9.25,0,3.0
+4.5,deck,post-release lead space,9.5,0,0.82608
+4.5,spreader,post-release lead space,9.5,0,3.0
+4.5,heatpipe,post-release lead space,9.5,0,3.0
+4.5,pipe_bond,post-release lead space,9.5,0,3.0
+4.5,wifi,post-release lead space,9.5,0,3
+4.5,pcb_screws,post-release lead space,9.5,0,3.0
+4.5,thermal_anchor,post-release lead space,9.5,0,3.0
+4.5,thermal_screws,post-release lead space,9.5,0,3.0
+4.5,thermal_springs,post-release lead space,9.5,0,3.0
+4.5,interconnects,post-release lead space,9.5,0,3.0
+4.5,ssd,post-release lead space,9.5,0,3
+4.5,ssd_anchor,post-release lead space,9.5,0,3
+4.5,finstack,post-release lead space,9.5,0,3
+4.5,battery,post-release lead space,9.5,0,3
+4.5,fan,post-release lead space,9.5,0,3
+4.5,speakers,post-release lead space,9.5,0,3
+4.5,PCB_soc,post-release lead space,9.5,0,3.0
+4.5,PCB_memory,post-release lead space,9.5,0,3.0
+4.5,PCB_socket,post-release lead space,9.5,0,3
+4.5,PCB_resistors,post-release lead space,9.5,0,3.0
+4.5,PCB_capacitors,post-release lead space,9.5,0,3.0
+4.5,PCB_logic,post-release lead space,9.5,0,3
+4.5,PCB substrate,post-release lead space,9.5,0,3
+4.5,deck,post-release lead space,9.75,0,0.89158
+4.5,spreader,post-release lead space,9.75,0,3.0
+4.5,heatpipe,post-release lead space,9.75,0,3.0
+4.5,pipe_bond,post-release lead space,9.75,0,3.0
+4.5,wifi,post-release lead space,9.75,0,3
+4.5,pcb_screws,post-release lead space,9.75,0,3.0
+4.5,thermal_anchor,post-release lead space,9.75,0,3.0
+4.5,thermal_screws,post-release lead space,9.75,0,3.0
+4.5,thermal_springs,post-release lead space,9.75,0,3.0
+4.5,interconnects,post-release lead space,9.75,0,3.0
+4.5,ssd,post-release lead space,9.75,0,3
+4.5,ssd_anchor,post-release lead space,9.75,0,3
+4.5,finstack,post-release lead space,9.75,0,3
+4.5,battery,post-release lead space,9.75,0,3
+4.5,fan,post-release lead space,9.75,0,3
+4.5,speakers,post-release lead space,9.75,0,3
+4.5,PCB_soc,post-release lead space,9.75,0,3.0
+4.5,PCB_memory,post-release lead space,9.75,0,3.0
+4.5,PCB_socket,post-release lead space,9.75,0,3
+4.5,PCB_resistors,post-release lead space,9.75,0,3.0
+4.5,PCB_capacitors,post-release lead space,9.75,0,3.0
+4.5,PCB_logic,post-release lead space,9.75,0,3
+4.5,PCB substrate,post-release lead space,9.75,0,3
+4.5,deck,post-release lead space,10.0,0,1.01608
+4.5,spreader,post-release lead space,10.0,0,3.0
+4.5,heatpipe,post-release lead space,10.0,0,3.0
+4.5,pipe_bond,post-release lead space,10.0,0,3.0
+4.5,wifi,post-release lead space,10.0,0,3
+4.5,pcb_screws,post-release lead space,10.0,0,3.0
+4.5,thermal_anchor,post-release lead space,10.0,0,3.0
+4.5,thermal_screws,post-release lead space,10.0,0,3.0
+4.5,thermal_springs,post-release lead space,10.0,0,3.0
+4.5,interconnects,post-release lead space,10.0,0,3.0
+4.5,ssd,post-release lead space,10.0,0,3
+4.5,ssd_anchor,post-release lead space,10.0,0,3
+4.5,finstack,post-release lead space,10.0,0,3
+4.5,battery,post-release lead space,10.0,0,3
+4.5,fan,post-release lead space,10.0,0,3
+4.5,speakers,post-release lead space,10.0,0,3
+4.5,PCB_soc,post-release lead space,10.0,0,3.0
+4.5,PCB_memory,post-release lead space,10.0,0,3.0
+4.5,PCB_socket,post-release lead space,10.0,0,3
+4.5,PCB_resistors,post-release lead space,10.0,0,3
+4.5,PCB_capacitors,post-release lead space,10.0,0,3.0
+4.5,PCB_logic,post-release lead space,10.0,0,3
+4.5,PCB substrate,post-release lead space,10.0,0,3
+4.5,deck,post-release lead space,10.25,0,1.1792
+4.5,spreader,post-release lead space,10.25,0,3.0
+4.5,heatpipe,post-release lead space,10.25,0,3.0
+4.5,pipe_bond,post-release lead space,10.25,0,3.0
+4.5,wifi,post-release lead space,10.25,0,3
+4.5,pcb_screws,post-release lead space,10.25,0,3.0
+4.5,thermal_anchor,post-release lead space,10.25,0,3.0
+4.5,thermal_screws,post-release lead space,10.25,0,3.0
+4.5,thermal_springs,post-release lead space,10.25,0,3.0
+4.5,interconnects,post-release lead space,10.25,0,3.0
+4.5,ssd,post-release lead space,10.25,0,3
+4.5,ssd_anchor,post-release lead space,10.25,0,3
+4.5,finstack,post-release lead space,10.25,0,3
+4.5,battery,post-release lead space,10.25,0,3
+4.5,fan,post-release lead space,10.25,0,3
+4.5,speakers,post-release lead space,10.25,0,3
+4.5,PCB_soc,post-release lead space,10.25,0,3.0
+4.5,PCB_memory,post-release lead space,10.25,0,3.0
+4.5,PCB_socket,post-release lead space,10.25,0,3
+4.5,PCB_resistors,post-release lead space,10.25,0,3
+4.5,PCB_capacitors,post-release lead space,10.25,0,3.0
+4.5,PCB_logic,post-release lead space,10.25,0,3
+4.5,PCB substrate,post-release lead space,10.25,0,3
+4.5,deck,post-release lead space,10.5,0,1.34909
+4.5,spreader,post-release lead space,10.5,0,3.0
+4.5,heatpipe,post-release lead space,10.5,0,3.0
+4.5,pipe_bond,post-release lead space,10.5,0,3.0
+4.5,wifi,post-release lead space,10.5,0,3
+4.5,pcb_screws,post-release lead space,10.5,0,3.0
+4.5,thermal_anchor,post-release lead space,10.5,0,3.0
+4.5,thermal_screws,post-release lead space,10.5,0,3.0
+4.5,thermal_springs,post-release lead space,10.5,0,3.0
+4.5,interconnects,post-release lead space,10.5,0,3.0
+4.5,ssd,post-release lead space,10.5,0,3
+4.5,ssd_anchor,post-release lead space,10.5,0,3
+4.5,finstack,post-release lead space,10.5,0,3
+4.5,battery,post-release lead space,10.5,0,3
+4.5,fan,post-release lead space,10.5,0,3
+4.5,speakers,post-release lead space,10.5,0,3
+4.5,PCB_soc,post-release lead space,10.5,0,3.0
+4.5,PCB_memory,post-release lead space,10.5,0,3.0
+4.5,PCB_socket,post-release lead space,10.5,0,3
+4.5,PCB_resistors,post-release lead space,10.5,0,3
+4.5,PCB_capacitors,post-release lead space,10.5,0,3.0
+4.5,PCB_logic,post-release lead space,10.5,0,3
+4.5,PCB substrate,post-release lead space,10.5,0,3
+4.5,deck,post-release lead space,10.75,0,1.49132
+4.5,spreader,post-release lead space,10.75,0,3.0
+4.5,heatpipe,post-release lead space,10.75,0,3.0
+4.5,pipe_bond,post-release lead space,10.75,0,3.0
+4.5,wifi,post-release lead space,10.75,0,3
+4.5,pcb_screws,post-release lead space,10.75,0,3.0
+4.5,thermal_anchor,post-release lead space,10.75,0,3.0
+4.5,thermal_screws,post-release lead space,10.75,0,3.0
+4.5,thermal_springs,post-release lead space,10.75,0,3.0
+4.5,interconnects,post-release lead space,10.75,0,3.0
+4.5,ssd,post-release lead space,10.75,0,3
+4.5,ssd_anchor,post-release lead space,10.75,0,3
+4.5,finstack,post-release lead space,10.75,0,3
+4.5,battery,post-release lead space,10.75,0,3
+4.5,fan,post-release lead space,10.75,0,3
+4.5,speakers,post-release lead space,10.75,0,3
+4.5,PCB_soc,post-release lead space,10.75,0,3.0
+4.5,PCB_memory,post-release lead space,10.75,0,3.0
+4.5,PCB_socket,post-release lead space,10.75,0,3
+4.5,PCB_resistors,post-release lead space,10.75,0,3
+4.5,PCB_capacitors,post-release lead space,10.75,0,3.0
+4.5,PCB_logic,post-release lead space,10.75,0,3
+4.5,PCB substrate,post-release lead space,10.75,0,3
+4.5,deck,post-release lead space,11.0,0,1.55804
+4.5,spreader,post-release lead space,11.0,0,3.0
+4.5,heatpipe,post-release lead space,11.0,0,3.0
+4.5,pipe_bond,post-release lead space,11.0,0,3.0
+4.5,wifi,post-release lead space,11.0,0,3
+4.5,pcb_screws,post-release lead space,11.0,0,3.0
+4.5,thermal_anchor,post-release lead space,11.0,0,3.0
+4.5,thermal_screws,post-release lead space,11.0,0,3.0
+4.5,thermal_springs,post-release lead space,11.0,0,3.0
+4.5,interconnects,post-release lead space,11.0,0,3.0
+4.5,ssd,post-release lead space,11.0,0,3
+4.5,ssd_anchor,post-release lead space,11.0,0,3
+4.5,finstack,post-release lead space,11.0,0,3
+4.5,battery,post-release lead space,11.0,0,3
+4.5,fan,post-release lead space,11.0,0,3
+4.5,speakers,post-release lead space,11.0,0,3
+4.5,PCB_soc,post-release lead space,11.0,0,3.0
+4.5,PCB_memory,post-release lead space,11.0,0,3.0
+4.5,PCB_socket,post-release lead space,11.0,0,3
+4.5,PCB_resistors,post-release lead space,11.0,0,3
+4.5,PCB_capacitors,post-release lead space,11.0,0,3.0
+4.5,PCB_logic,post-release lead space,11.0,0,3
+4.5,PCB substrate,post-release lead space,11.0,0,3
+4.5,deck,post-release lead space,11.25,0,1.64113
+4.5,spreader,post-release lead space,11.25,0,3.0
+4.5,heatpipe,post-release lead space,11.25,0,3.0
+4.5,pipe_bond,post-release lead space,11.25,0,3.0
+4.5,wifi,post-release lead space,11.25,0,3
+4.5,pcb_screws,post-release lead space,11.25,0,3.0
+4.5,thermal_anchor,post-release lead space,11.25,0,3.0
+4.5,thermal_screws,post-release lead space,11.25,0,3.0
+4.5,thermal_springs,post-release lead space,11.25,0,3.0
+4.5,interconnects,post-release lead space,11.25,0,3.0
+4.5,ssd,post-release lead space,11.25,0,3
+4.5,ssd_anchor,post-release lead space,11.25,0,3
+4.5,finstack,post-release lead space,11.25,0,3
+4.5,battery,post-release lead space,11.25,0,3
+4.5,fan,post-release lead space,11.25,0,3
+4.5,speakers,post-release lead space,11.25,0,3
+4.5,PCB_soc,post-release lead space,11.25,0,3.0
+4.5,PCB_memory,post-release lead space,11.25,0,3
+4.5,PCB_socket,post-release lead space,11.25,0,3
+4.5,PCB_resistors,post-release lead space,11.25,0,3
+4.5,PCB_capacitors,post-release lead space,11.25,0,3
+4.5,PCB_logic,post-release lead space,11.25,0,3
+4.5,PCB substrate,post-release lead space,11.25,0,3
+4.5,deck,post-release lead space,11.5,0,1.75237
+4.5,spreader,post-release lead space,11.5,0,3.0
+4.5,heatpipe,post-release lead space,11.5,0,3.0
+4.5,pipe_bond,post-release lead space,11.5,0,3.0
+4.5,wifi,post-release lead space,11.5,0,3
+4.5,pcb_screws,post-release lead space,11.5,0,3.0
+4.5,thermal_anchor,post-release lead space,11.5,0,3.0
+4.5,thermal_screws,post-release lead space,11.5,0,3.0
+4.5,thermal_springs,post-release lead space,11.5,0,3.0
+4.5,interconnects,post-release lead space,11.5,0,3.0
+4.5,ssd,post-release lead space,11.5,0,3
+4.5,ssd_anchor,post-release lead space,11.5,0,3
+4.5,finstack,post-release lead space,11.5,0,3
+4.5,battery,post-release lead space,11.5,0,3
+4.5,fan,post-release lead space,11.5,0,3
+4.5,speakers,post-release lead space,11.5,0,3
+4.5,PCB_soc,post-release lead space,11.5,0,3
+4.5,PCB_memory,post-release lead space,11.5,0,3
+4.5,PCB_socket,post-release lead space,11.5,0,3
+4.5,PCB_resistors,post-release lead space,11.5,0,3
+4.5,PCB_capacitors,post-release lead space,11.5,0,3
+4.5,PCB_logic,post-release lead space,11.5,0,3
+4.5,PCB substrate,post-release lead space,11.5,0,3
+4.5,deck,post-release lead space,11.75,0,1.89032
+4.5,spreader,post-release lead space,11.75,0,3.0
+4.5,heatpipe,post-release lead space,11.75,0,3.0
+4.5,pipe_bond,post-release lead space,11.75,0,3.0
+4.5,wifi,post-release lead space,11.75,0,3
+4.5,pcb_screws,post-release lead space,11.75,0,3.0
+4.5,thermal_anchor,post-release lead space,11.75,0,3.0
+4.5,thermal_screws,post-release lead space,11.75,0,3.0
+4.5,thermal_springs,post-release lead space,11.75,0,3.0
+4.5,interconnects,post-release lead space,11.75,0,3
+4.5,ssd,post-release lead space,11.75,0,3
+4.5,ssd_anchor,post-release lead space,11.75,0,3
+4.5,finstack,post-release lead space,11.75,0,3
+4.5,battery,post-release lead space,11.75,0,3
+4.5,fan,post-release lead space,11.75,0,3
+4.5,speakers,post-release lead space,11.75,0,3
+4.5,PCB_soc,post-release lead space,11.75,0,3
+4.5,PCB_memory,post-release lead space,11.75,0,3
+4.5,PCB_socket,post-release lead space,11.75,0,3
+4.5,PCB_resistors,post-release lead space,11.75,0,3
+4.5,PCB_capacitors,post-release lead space,11.75,0,3
+4.5,PCB_logic,post-release lead space,11.75,0,3
+4.5,PCB substrate,post-release lead space,11.75,0,3
+4.5,deck,post-release lead space,12.0,0,2.04959
+4.5,spreader,post-release lead space,12.0,0,3.0
+4.5,heatpipe,post-release lead space,12.0,0,3.0
+4.5,pipe_bond,post-release lead space,12.0,0,3.0
+4.5,wifi,post-release lead space,12.0,0,3
+4.5,pcb_screws,post-release lead space,12.0,0,3.0
+4.5,thermal_anchor,post-release lead space,12.0,0,3.0
+4.5,thermal_screws,post-release lead space,12.0,0,3.0
+4.5,thermal_springs,post-release lead space,12.0,0,3.0
+4.5,interconnects,post-release lead space,12.0,0,3
+4.5,ssd,post-release lead space,12.0,0,3
+4.5,ssd_anchor,post-release lead space,12.0,0,3
+4.5,finstack,post-release lead space,12.0,0,3
+4.5,battery,post-release lead space,12.0,0,3
+4.5,fan,post-release lead space,12.0,0,3
+4.5,speakers,post-release lead space,12.0,0,3
+4.5,PCB_soc,post-release lead space,12.0,0,3
+4.5,PCB_memory,post-release lead space,12.0,0,3
+4.5,PCB_socket,post-release lead space,12.0,0,3
+4.5,PCB_resistors,post-release lead space,12.0,0,3
+4.5,PCB_capacitors,post-release lead space,12.0,0,3
+4.5,PCB_logic,post-release lead space,12.0,0,3
+4.5,PCB substrate,post-release lead space,12.0,0,3

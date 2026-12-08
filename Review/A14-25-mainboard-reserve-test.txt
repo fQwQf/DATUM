@@ -1,0 +1,3 @@
+rev24 board byte-for-byte after removing B.Fab and rule-area additions.
+reserved area detected inserted trace 1
+tested 1189 clear solids 850 clear solids plus copper + room 673 chosen True

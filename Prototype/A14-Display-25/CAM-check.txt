@@ -1,0 +1,1 @@
+PASS: paste 40 terminals + 4 shell feet, matching front copper and mask. 40 separate plated copper paths with 2 IPC-D-356 records each. 6 SHIELD lands, 1 backside bridge, 2 plated 0.80 mm holes.

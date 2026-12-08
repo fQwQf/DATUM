@@ -1,0 +1,396 @@
+part,downward_travel_mm,stationary_part,intersection_mm3,gap_capped_at_4mm
+twin-coax,0,deck,0,3.36507
+twin-coax,0,case,0,0.83
+twin-coax,0,heatpipe,0,4.0
+twin-coax,0,wifi,0,0.21674
+twin-coax,0,pcb_screws,0,4.0
+twin-coax,0,interconnects,0,4.0
+twin-coax,0,PCB_capacitors,0,4.0
+twin-coax,0,PCB substrate,0,2.535
+MHF4-pair,0,deck,0,3.558
+MHF4-pair,0,case,0,0.708
+MHF4-pair,0,heatpipe,0,4.0
+MHF4-pair,0,wifi,0,0.228
+MHF4-pair,0,pcb_screws,0,4.0
+MHF4-pair,0,interconnects,0,4.0
+MHF4-pair,0,PCB_resistors,0,4.0
+MHF4-pair,0,PCB_capacitors,0,4.0
+MHF4-pair,0,PCB substrate,0,2.533
+RF-trunk,0,deck,0,0.49179
+RF-trunk,0,case,0,0.28047
+RF-trunk,0,wifi,0,1.96262
+RF-trunk,0,pcb_screws,0,4.0
+RF-trunk,0,interconnects,0,4.0
+RF-trunk,0,PCB substrate,0,3.26692
+removed lead envelope,0.25,deck,0,0.37202
+removed lead envelope,0.25,heatpipe,0,4.0
+removed lead envelope,0.25,wifi,0,0.46598
+removed lead envelope,0.25,pcb_screws,0,4.0
+removed lead envelope,0.25,interconnects,0,4.0
+removed lead envelope,0.25,PCB_resistors,0,4.0
+removed lead envelope,0.25,PCB_capacitors,0,4.0
+removed lead envelope,0.25,PCB substrate,0,2.783
+removed lead envelope,0.5,deck,0,0.3
+removed lead envelope,0.5,heatpipe,0,4.0
+removed lead envelope,0.5,wifi,0,0.71522
+removed lead envelope,0.5,pcb_screws,0,4.0
+removed lead envelope,0.5,interconnects,0,4.0
+removed lead envelope,0.5,PCB_resistors,0,4.0
+removed lead envelope,0.5,PCB_capacitors,0,4.0
+removed lead envelope,0.5,PCB substrate,0,3.033
+removed lead envelope,0.75,deck,0,0.3
+removed lead envelope,0.75,heatpipe,0,4.0
+removed lead envelope,0.75,wifi,0,0.96446
+removed lead envelope,0.75,pcb_screws,0,4.0
+removed lead envelope,0.75,interconnects,0,4.0
+removed lead envelope,0.75,PCB_resistors,0,4.0
+removed lead envelope,0.75,PCB_capacitors,0,4.0
+removed lead envelope,0.75,PCB substrate,0,3.283
+removed lead envelope,1.0,deck,0,0.3
+removed lead envelope,1.0,heatpipe,0,4.0
+removed lead envelope,1.0,wifi,0,1.2137
+removed lead envelope,1.0,pcb_screws,0,4.0
+removed lead envelope,1.0,interconnects,0,4.0
+removed lead envelope,1.0,PCB_resistors,0,4.0
+removed lead envelope,1.0,PCB_capacitors,0,4.0
+removed lead envelope,1.0,PCB substrate,0,3.533
+removed lead envelope,1.25,deck,0,0.3
+removed lead envelope,1.25,heatpipe,0,4.0
+removed lead envelope,1.25,wifi,0,1.46293
+removed lead envelope,1.25,pcb_screws,0,4.0
+removed lead envelope,1.25,interconnects,0,4.0
+removed lead envelope,1.25,PCB_resistors,0,4.0
+removed lead envelope,1.25,PCB_capacitors,0,4.0
+removed lead envelope,1.25,PCB substrate,0,3.783
+removed lead envelope,1.5,deck,0,0.3
+removed lead envelope,1.5,heatpipe,0,4.0
+removed lead envelope,1.5,wifi,0,1.71217
+removed lead envelope,1.5,pcb_screws,0,4.0
+removed lead envelope,1.5,interconnects,0,4.0
+removed lead envelope,1.5,PCB_resistors,0,4.0
+removed lead envelope,1.5,PCB_capacitors,0,4.0
+removed lead envelope,1.5,PCB substrate,0,4.0
+removed lead envelope,1.75,deck,0,0.3
+removed lead envelope,1.75,heatpipe,0,4.0
+removed lead envelope,1.75,wifi,0,1.96126
+removed lead envelope,1.75,pcb_screws,0,4.0
+removed lead envelope,1.75,interconnects,0,4.0
+removed lead envelope,1.75,PCB_resistors,0,4.0
+removed lead envelope,1.75,PCB_capacitors,0,4.0
+removed lead envelope,1.75,PCB substrate,0,4.0
+removed lead envelope,2.0,deck,0,0.3
+removed lead envelope,2.0,heatpipe,0,4.0
+removed lead envelope,2.0,wifi,0,2.21005
+removed lead envelope,2.0,pcb_screws,0,4.0
+removed lead envelope,2.0,interconnects,0,4.0
+removed lead envelope,2.0,PCB_resistors,0,4.0
+removed lead envelope,2.0,PCB_capacitors,0,4.0
+removed lead envelope,2.0,PCB substrate,0,4.0
+removed lead envelope,2.25,deck,0,0.3
+removed lead envelope,2.25,heatpipe,0,4.0
+removed lead envelope,2.25,wifi,0,2.45885
+removed lead envelope,2.25,pcb_screws,0,4.0
+removed lead envelope,2.25,interconnects,0,4.0
+removed lead envelope,2.25,PCB_resistors,0,4.0
+removed lead envelope,2.25,PCB_capacitors,0,4.0
+removed lead envelope,2.25,PCB substrate,0,4.0
+removed lead envelope,2.5,deck,0,0.3
+removed lead envelope,2.5,heatpipe,0,4.0
+removed lead envelope,2.5,wifi,0,2.66006
+removed lead envelope,2.5,pcb_screws,0,4.0
+removed lead envelope,2.5,interconnects,0,4.0
+removed lead envelope,2.5,PCB_resistors,0,4.0
+removed lead envelope,2.5,PCB_capacitors,0,4.0
+removed lead envelope,2.5,PCB substrate,0,4.0
+removed lead envelope,2.75,deck,0,0.3
+removed lead envelope,2.75,heatpipe,0,4.0
+removed lead envelope,2.75,wifi,0,2.83437
+removed lead envelope,2.75,pcb_screws,0,4.0
+removed lead envelope,2.75,interconnects,0,4.0
+removed lead envelope,2.75,PCB_resistors,0,4.0
+removed lead envelope,2.75,PCB_capacitors,0,4.0
+removed lead envelope,2.75,PCB substrate,0,4.0
+removed lead envelope,3.0,deck,0,0.31321
+removed lead envelope,3.0,heatpipe,0,4.0
+removed lead envelope,3.0,wifi,0,3.01934
+removed lead envelope,3.0,pcb_screws,0,4.0
+removed lead envelope,3.0,interconnects,0,4.0
+removed lead envelope,3.0,PCB_resistors,0,4.0
+removed lead envelope,3.0,PCB_capacitors,0,4.0
+removed lead envelope,3.0,PCB substrate,0,4.0
+removed lead envelope,3.25,deck,0,0.45344
+removed lead envelope,3.25,heatpipe,0,4.0
+removed lead envelope,3.25,wifi,0,3.21312
+removed lead envelope,3.25,pcb_screws,0,4.0
+removed lead envelope,3.25,interconnects,0,4.0
+removed lead envelope,3.25,PCB_resistors,0,4.0
+removed lead envelope,3.25,PCB_capacitors,0,4.0
+removed lead envelope,3.25,PCB substrate,0,4.0
+removed lead envelope,3.5,deck,0,0.64788
+removed lead envelope,3.5,heatpipe,0,4.0
+removed lead envelope,3.5,wifi,0,3.41421
+removed lead envelope,3.5,pcb_screws,0,4.0
+removed lead envelope,3.5,interconnects,0,4.0
+removed lead envelope,3.5,PCB_resistors,0,4.0
+removed lead envelope,3.5,PCB_capacitors,0,4.0
+removed lead envelope,3.5,PCB substrate,0,4.0
+removed lead envelope,3.75,deck,0,0.84281
+removed lead envelope,3.75,heatpipe,0,4.0
+removed lead envelope,3.75,wifi,0,3.62141
+removed lead envelope,3.75,pcb_screws,0,4.0
+removed lead envelope,3.75,interconnects,0,4.0
+removed lead envelope,3.75,PCB_resistors,0,4.0
+removed lead envelope,3.75,PCB_capacitors,0,4.0
+removed lead envelope,3.75,PCB substrate,0,4.0
+removed lead envelope,4.0,deck,0,0.82153
+removed lead envelope,4.0,heatpipe,0,4.0
+removed lead envelope,4.0,wifi,0,3.83371
+removed lead envelope,4.0,pcb_screws,0,4.0
+removed lead envelope,4.0,interconnects,0,4.0
+removed lead envelope,4.0,PCB_resistors,0,4.0
+removed lead envelope,4.0,PCB_capacitors,0,4.0
+removed lead envelope,4.0,PCB substrate,0,4.0
+removed lead envelope,4.25,deck,0,0.82001
+removed lead envelope,4.25,heatpipe,0,4.0
+removed lead envelope,4.25,wifi,0,4.0
+removed lead envelope,4.25,pcb_screws,0,4.0
+removed lead envelope,4.25,interconnects,0,4.0
+removed lead envelope,4.25,PCB_resistors,0,4.0
+removed lead envelope,4.25,PCB_capacitors,0,4.0
+removed lead envelope,4.25,PCB substrate,0,4.0
+removed lead envelope,4.5,deck,0,0.82001
+removed lead envelope,4.5,heatpipe,0,4.0
+removed lead envelope,4.5,wifi,0,4.0
+removed lead envelope,4.5,pcb_screws,0,4.0
+removed lead envelope,4.5,interconnects,0,4.0
+removed lead envelope,4.5,PCB_resistors,0,4.0
+removed lead envelope,4.5,PCB_capacitors,0,4.0
+removed lead envelope,4.5,PCB substrate,0,4.0
+removed lead envelope,4.75,deck,0,0.82001
+removed lead envelope,4.75,heatpipe,0,4.0
+removed lead envelope,4.75,wifi,0,4.0
+removed lead envelope,4.75,pcb_screws,0,4.0
+removed lead envelope,4.75,interconnects,0,4.0
+removed lead envelope,4.75,PCB_resistors,0,4.0
+removed lead envelope,4.75,PCB_capacitors,0,4.0
+removed lead envelope,4.75,PCB substrate,0,4.0
+removed lead envelope,5.0,deck,0,0.82001
+removed lead envelope,5.0,heatpipe,0,4.0
+removed lead envelope,5.0,wifi,0,4.0
+removed lead envelope,5.0,pcb_screws,0,4.0
+removed lead envelope,5.0,interconnects,0,4.0
+removed lead envelope,5.0,PCB_resistors,0,4.0
+removed lead envelope,5.0,PCB_capacitors,0,4.0
+removed lead envelope,5.0,PCB substrate,0,4.0
+removed lead envelope,5.25,deck,0,0.82001
+removed lead envelope,5.25,heatpipe,0,4.0
+removed lead envelope,5.25,wifi,0,4.0
+removed lead envelope,5.25,pcb_screws,0,4.0
+removed lead envelope,5.25,interconnects,0,4.0
+removed lead envelope,5.25,PCB_resistors,0,4.0
+removed lead envelope,5.25,PCB_capacitors,0,4.0
+removed lead envelope,5.25,PCB substrate,0,4.0
+removed lead envelope,5.5,deck,0,0.82001
+removed lead envelope,5.5,heatpipe,0,4.0
+removed lead envelope,5.5,wifi,0,4.0
+removed lead envelope,5.5,pcb_screws,0,4.0
+removed lead envelope,5.5,interconnects,0,4.0
+removed lead envelope,5.5,PCB_resistors,0,4.0
+removed lead envelope,5.5,PCB_capacitors,0,4.0
+removed lead envelope,5.5,PCB substrate,0,4.0
+removed lead envelope,5.75,deck,0,0.82001
+removed lead envelope,5.75,heatpipe,0,4.0
+removed lead envelope,5.75,wifi,0,4.0
+removed lead envelope,5.75,pcb_screws,0,4.0
+removed lead envelope,5.75,interconnects,0,4.0
+removed lead envelope,5.75,PCB_resistors,0,4.0
+removed lead envelope,5.75,PCB_capacitors,0,4.0
+removed lead envelope,5.75,PCB substrate,0,4.0
+removed lead envelope,6.0,deck,0,0.82001
+removed lead envelope,6.0,heatpipe,0,4.0
+removed lead envelope,6.0,wifi,0,4.0
+removed lead envelope,6.0,pcb_screws,0,4.0
+removed lead envelope,6.0,interconnects,0,4.0
+removed lead envelope,6.0,PCB_resistors,0,4.0
+removed lead envelope,6.0,PCB_capacitors,0,4.0
+removed lead envelope,6.0,PCB substrate,0,4.0
+removed lead envelope,6.25,deck,0,0.82001
+removed lead envelope,6.25,heatpipe,0,4.0
+removed lead envelope,6.25,wifi,0,4.0
+removed lead envelope,6.25,pcb_screws,0,4.0
+removed lead envelope,6.25,interconnects,0,4.0
+removed lead envelope,6.25,PCB_resistors,0,4.0
+removed lead envelope,6.25,PCB_capacitors,0,4.0
+removed lead envelope,6.25,PCB substrate,0,4.0
+removed lead envelope,6.5,deck,0,0.82001
+removed lead envelope,6.5,heatpipe,0,4.0
+removed lead envelope,6.5,wifi,0,4.0
+removed lead envelope,6.5,pcb_screws,0,4.0
+removed lead envelope,6.5,interconnects,0,4.0
+removed lead envelope,6.5,PCB_resistors,0,4.0
+removed lead envelope,6.5,PCB_capacitors,0,4.0
+removed lead envelope,6.5,PCB substrate,0,4.0
+removed lead envelope,6.75,deck,0,0.82001
+removed lead envelope,6.75,heatpipe,0,4.0
+removed lead envelope,6.75,wifi,0,4.0
+removed lead envelope,6.75,pcb_screws,0,4.0
+removed lead envelope,6.75,interconnects,0,4.0
+removed lead envelope,6.75,PCB_resistors,0,4.0
+removed lead envelope,6.75,PCB_capacitors,0,4.0
+removed lead envelope,6.75,PCB substrate,0,4.0
+removed lead envelope,7.0,deck,0,0.82001
+removed lead envelope,7.0,heatpipe,0,4.0
+removed lead envelope,7.0,wifi,0,4.0
+removed lead envelope,7.0,pcb_screws,0,4.0
+removed lead envelope,7.0,interconnects,0,4.0
+removed lead envelope,7.0,PCB_resistors,0,4.0
+removed lead envelope,7.0,PCB_capacitors,0,4.0
+removed lead envelope,7.0,PCB substrate,0,4.0
+removed lead envelope,7.25,deck,0,0.82001
+removed lead envelope,7.25,heatpipe,0,4.0
+removed lead envelope,7.25,wifi,0,4.0
+removed lead envelope,7.25,pcb_screws,0,4.0
+removed lead envelope,7.25,interconnects,0,4.0
+removed lead envelope,7.25,PCB_resistors,0,4.0
+removed lead envelope,7.25,PCB_capacitors,0,4.0
+removed lead envelope,7.25,PCB substrate,0,4.0
+removed lead envelope,7.5,deck,0,0.82001
+removed lead envelope,7.5,heatpipe,0,4.0
+removed lead envelope,7.5,wifi,0,4.0
+removed lead envelope,7.5,pcb_screws,0,4.0
+removed lead envelope,7.5,interconnects,0,4.0
+removed lead envelope,7.5,PCB_resistors,0,4.0
+removed lead envelope,7.5,PCB_capacitors,0,4.0
+removed lead envelope,7.5,PCB substrate,0,4.0
+removed lead envelope,7.75,deck,0,0.82001
+removed lead envelope,7.75,heatpipe,0,4.0
+removed lead envelope,7.75,wifi,0,4.0
+removed lead envelope,7.75,pcb_screws,0,4.0
+removed lead envelope,7.75,interconnects,0,4.0
+removed lead envelope,7.75,PCB_resistors,0,4.0
+removed lead envelope,7.75,PCB_capacitors,0,4.0
+removed lead envelope,7.75,PCB substrate,0,4.0
+removed lead envelope,8.0,deck,0,0.82001
+removed lead envelope,8.0,heatpipe,0,4.0
+removed lead envelope,8.0,wifi,0,4.0
+removed lead envelope,8.0,pcb_screws,0,4.0
+removed lead envelope,8.0,interconnects,0,4.0
+removed lead envelope,8.0,PCB_resistors,0,4.0
+removed lead envelope,8.0,PCB_capacitors,0,4.0
+removed lead envelope,8.0,PCB substrate,0,4.0
+removed lead envelope,8.25,deck,0,0.82001
+removed lead envelope,8.25,heatpipe,0,4.0
+removed lead envelope,8.25,wifi,0,4.0
+removed lead envelope,8.25,pcb_screws,0,4.0
+removed lead envelope,8.25,interconnects,0,4.0
+removed lead envelope,8.25,PCB_resistors,0,4.0
+removed lead envelope,8.25,PCB_capacitors,0,4.0
+removed lead envelope,8.25,PCB substrate,0,4.0
+removed lead envelope,8.5,deck,0,0.82001
+removed lead envelope,8.5,heatpipe,0,4.0
+removed lead envelope,8.5,wifi,0,4.0
+removed lead envelope,8.5,pcb_screws,0,4.0
+removed lead envelope,8.5,interconnects,0,4.0
+removed lead envelope,8.5,PCB_resistors,0,4.0
+removed lead envelope,8.5,PCB_capacitors,0,4.0
+removed lead envelope,8.5,PCB substrate,0,4.0
+removed lead envelope,8.75,deck,0,0.82001
+removed lead envelope,8.75,heatpipe,0,4.0
+removed lead envelope,8.75,wifi,0,4.0
+removed lead envelope,8.75,pcb_screws,0,4.0
+removed lead envelope,8.75,interconnects,0,4.0
+removed lead envelope,8.75,PCB_resistors,0,4.0
+removed lead envelope,8.75,PCB_capacitors,0,4.0
+removed lead envelope,8.75,PCB substrate,0,4.0
+removed lead envelope,9.0,deck,0,0.82001
+removed lead envelope,9.0,heatpipe,0,4.0
+removed lead envelope,9.0,wifi,0,4.0
+removed lead envelope,9.0,pcb_screws,0,4.0
+removed lead envelope,9.0,interconnects,0,4.0
+removed lead envelope,9.0,PCB_resistors,0,4.0
+removed lead envelope,9.0,PCB_capacitors,0,4.0
+removed lead envelope,9.0,PCB substrate,0,4.0
+removed lead envelope,9.25,deck,0,0.82001
+removed lead envelope,9.25,heatpipe,0,4.0
+removed lead envelope,9.25,wifi,0,4.0
+removed lead envelope,9.25,pcb_screws,0,4.0
+removed lead envelope,9.25,interconnects,0,4.0
+removed lead envelope,9.25,PCB_resistors,0,4.0
+removed lead envelope,9.25,PCB_capacitors,0,4.0
+removed lead envelope,9.25,PCB substrate,0,4.0
+removed lead envelope,9.5,deck,0,0.82608
+removed lead envelope,9.5,heatpipe,0,4.0
+removed lead envelope,9.5,wifi,0,4.0
+removed lead envelope,9.5,pcb_screws,0,4.0
+removed lead envelope,9.5,interconnects,0,4.0
+removed lead envelope,9.5,PCB_resistors,0,4.0
+removed lead envelope,9.5,PCB_capacitors,0,4.0
+removed lead envelope,9.5,PCB substrate,0,4.0
+removed lead envelope,9.75,deck,0,0.89158
+removed lead envelope,9.75,heatpipe,0,4.0
+removed lead envelope,9.75,wifi,0,4.0
+removed lead envelope,9.75,pcb_screws,0,4.0
+removed lead envelope,9.75,interconnects,0,4.0
+removed lead envelope,9.75,PCB_resistors,0,4.0
+removed lead envelope,9.75,PCB_capacitors,0,4.0
+removed lead envelope,9.75,PCB substrate,0,4.0
+removed lead envelope,10.0,deck,0,1.01608
+removed lead envelope,10.0,heatpipe,0,4.0
+removed lead envelope,10.0,wifi,0,4.0
+removed lead envelope,10.0,pcb_screws,0,4.0
+removed lead envelope,10.0,interconnects,0,4.0
+removed lead envelope,10.0,PCB_resistors,0,4.0
+removed lead envelope,10.0,PCB_capacitors,0,4.0
+removed lead envelope,10.0,PCB substrate,0,4.0
+removed lead envelope,10.25,deck,0,1.1792
+removed lead envelope,10.25,heatpipe,0,4.0
+removed lead envelope,10.25,wifi,0,4.0
+removed lead envelope,10.25,pcb_screws,0,4.0
+removed lead envelope,10.25,interconnects,0,4.0
+removed lead envelope,10.25,PCB_resistors,0,4.0
+removed lead envelope,10.25,PCB_capacitors,0,4.0
+removed lead envelope,10.25,PCB substrate,0,4.0
+removed lead envelope,10.5,deck,0,1.34909
+removed lead envelope,10.5,heatpipe,0,4.0
+removed lead envelope,10.5,wifi,0,4.0
+removed lead envelope,10.5,pcb_screws,0,4.0
+removed lead envelope,10.5,interconnects,0,4.0
+removed lead envelope,10.5,PCB_resistors,0,4.0
+removed lead envelope,10.5,PCB_capacitors,0,4.0
+removed lead envelope,10.75,deck,0,1.49132
+removed lead envelope,10.75,heatpipe,0,4.0
+removed lead envelope,10.75,wifi,0,4.0
+removed lead envelope,10.75,pcb_screws,0,4.0
+removed lead envelope,10.75,interconnects,0,4.0
+removed lead envelope,10.75,PCB_resistors,0,4.0
+removed lead envelope,10.75,PCB_capacitors,0,4.0
+removed lead envelope,11.0,deck,0,1.55804
+removed lead envelope,11.0,heatpipe,0,4.0
+removed lead envelope,11.0,wifi,0,4.0
+removed lead envelope,11.0,pcb_screws,0,4.0
+removed lead envelope,11.0,interconnects,0,4.0
+removed lead envelope,11.0,PCB_capacitors,0,4.0
+removed lead envelope,11.25,deck,0,1.64113
+removed lead envelope,11.25,heatpipe,0,4.0
+removed lead envelope,11.25,wifi,0,4.0
+removed lead envelope,11.25,pcb_screws,0,4.0
+removed lead envelope,11.25,interconnects,0,4.0
+removed lead envelope,11.25,PCB_capacitors,0,4.0
+removed lead envelope,11.5,deck,0,1.75237
+removed lead envelope,11.5,heatpipe,0,4.0
+removed lead envelope,11.5,wifi,0,4.0
+removed lead envelope,11.5,pcb_screws,0,4.0
+removed lead envelope,11.5,interconnects,0,4.0
+removed lead envelope,11.5,PCB_capacitors,0,4.0
+removed lead envelope,11.75,deck,0,1.89032
+removed lead envelope,11.75,heatpipe,0,4.0
+removed lead envelope,11.75,wifi,0,4.0
+removed lead envelope,11.75,pcb_screws,0,4.0
+removed lead envelope,11.75,interconnects,0,4.0
+removed lead envelope,11.75,PCB_capacitors,0,4.0
+removed lead envelope,12.0,deck,0,2.04959
+removed lead envelope,12.0,heatpipe,0,4.0
+removed lead envelope,12.0,wifi,0,4.0
+removed lead envelope,12.0,pcb_screws,0,4.0
+removed lead envelope,12.0,interconnects,0,4.0
+removed lead envelope,12.0,PCB_capacitors,0,4.0

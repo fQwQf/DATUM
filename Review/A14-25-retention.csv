@@ -1,0 +1,15 @@
+lane,forced_motion,displacement_mm_or_degrees,positive_stop_overlap_mm3
+0,fixed axial displacement,-0.65,4.0638845
+0,fixed axial displacement,0.65,4.0640038
+0,fixed twist,-20,2.9576802
+0,fixed twist,20,2.8152008
+0,screen ferrule Y displacement,-0.55,0.836217
+0,screen ferrule Y displacement,0.55,0.0541957
+0,"screen ferrule with screws retained, down",-0.5,0.7410864
+1,fixed axial displacement,-0.65,5.0882303
+1,fixed axial displacement,0.65,5.0882303
+1,fixed twist,-20,2.9576802
+1,fixed twist,20,2.8152008
+1,screen ferrule Y displacement,-0.55,0.8974872
+1,screen ferrule Y displacement,0.55,0.0562372
+1,"screen ferrule with screws retained, down",-0.5,0.7410903

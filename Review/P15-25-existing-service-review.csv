@@ -1,0 +1,487 @@
+lane,rigid_straight_withdrawal,distance_mm,intersection_with_metal_mm3
+0,base lead upward,0.0,0
+0,base lead downward,0.0,0
+0,lid lead toward inner face,0.0,0
+0,base lead upward,0.15,0
+0,base lead downward,0.15,0.2821127
+0,lid lead toward inner face,0.15,0.0002958
+0,base lead upward,0.3,0
+0,base lead downward,0.3,3.714992
+0,lid lead toward inner face,0.3,0.0563444
+0,base lead upward,0.44999999999999996,0
+0,base lead downward,0.44999999999999996,7.907358
+0,lid lead toward inner face,0.44999999999999996,0.1148193
+0,base lead upward,0.6,0
+0,base lead downward,0.6,12.3445282
+0,lid lead toward inner face,0.6,0.1749204
+0,base lead upward,0.75,0
+0,base lead downward,0.75,16.9984881
+0,lid lead toward inner face,0.75,0.2133117
+0,base lead upward,0.8999999999999999,0
+0,base lead downward,0.8999999999999999,29.1554285
+0,lid lead toward inner face,0.8999999999999999,0.2269888
+0,base lead upward,1.05,0
+0,base lead downward,1.05,46.9955252
+0,lid lead toward inner face,1.05,0.2268118
+0,base lead upward,1.2,0
+0,base lead downward,1.2,66.8758473
+0,lid lead toward inner face,1.2,0.2242351
+0,base lead upward,1.3499999999999999,0.0002687
+0,base lead downward,1.3499999999999999,87.2619429
+0,lid lead toward inner face,1.3499999999999999,0.2239656
+0,base lead upward,1.5,0.0226163
+0,base lead downward,1.5,106.4007127
+0,lid lead toward inner face,1.5,0.2194004
+0,base lead upward,1.65,0.1022829
+0,base lead downward,1.65,124.7638936
+0,lid lead toward inner face,1.65,0.2144177
+0,base lead upward,1.7999999999999998,0.2589653
+0,base lead downward,1.7999999999999998,143.179059
+0,lid lead toward inner face,1.7999999999999998,0.2150999
+0,base lead upward,1.95,0.5068828
+0,base lead downward,1.95,155.026734
+0,lid lead toward inner face,1.95,0.2160633
+0,base lead upward,2.1,0.8591825
+0,base lead downward,2.1,160.7720009
+0,lid lead toward inner face,2.1,0.2101659
+0,base lead upward,2.25,1.3259359
+0,base lead downward,2.25,163.2793775
+0,lid lead toward inner face,2.25,0.1942178
+0,base lead upward,2.4,1.9145575
+0,base lead downward,2.4,163.5396832
+0,lid lead toward inner face,2.4,0.1726092
+0,base lead upward,2.55,2.6315108
+0,base lead downward,2.55,161.7204166
+0,lid lead toward inner face,2.55,0.1495492
+0,base lead upward,2.6999999999999997,3.4560757
+0,base lead downward,2.6999999999999997,158.5312593
+0,lid lead toward inner face,2.6999999999999997,0.1254374
+0,base lead upward,2.85,4.3618343
+0,base lead downward,2.85,154.1869262
+0,lid lead toward inner face,2.85,0.1006835
+0,base lead upward,3.0,5.3349577
+0,base lead downward,3.0,148.3466414
+0,lid lead toward inner face,3.0,0.0774623
+0,base lead upward,3.15,6.3688112
+0,base lead downward,3.15,141.3818984
+0,lid lead toward inner face,3.15,0.056256
+0,base lead upward,3.3,7.4551035
+0,base lead downward,3.3,133.2534916
+0,lid lead toward inner face,3.3,0.0369043
+0,base lead upward,3.4499999999999997,8.5869625
+0,base lead downward,3.4499999999999997,123.4131634
+0,lid lead toward inner face,3.4499999999999997,0.0196236
+0,base lead upward,3.5999999999999996,9.7644992
+0,base lead downward,3.5999999999999996,112.2692784
+0,lid lead toward inner face,3.5999999999999996,0.0079037
+0,base lead upward,3.75,10.9831163
+0,base lead downward,3.75,98.5310236
+0,lid lead toward inner face,3.75,0.0016791
+0,base lead upward,3.9,12.2410543
+0,base lead downward,3.9,80.530862
+0,lid lead toward inner face,3.9,5e-07
+0,base lead upward,4.05,13.5428629
+0,base lead downward,4.05,63.5176892
+0,lid lead toward inner face,4.05,0
+0,base lead upward,4.2,14.896066
+0,base lead downward,4.2,48.0499735
+0,lid lead toward inner face,4.2,0
+0,base lead upward,4.35,16.3602538
+0,base lead downward,4.35,34.0894733
+0,lid lead toward inner face,4.35,0
+0,base lead upward,4.5,18.0179801
+0,base lead downward,4.5,21.9841646
+0,lid lead toward inner face,4.5,0
+0,base lead upward,4.6499999999999995,20.6018267
+0,base lead downward,4.6499999999999995,12.5094673
+0,lid lead toward inner face,4.6499999999999995,0
+0,base lead upward,4.8,23.8732697
+0,base lead downward,4.8,7.1994642
+0,lid lead toward inner face,4.8,0
+0,base lead upward,4.95,27.4188135
+0,base lead downward,4.95,6.0258814
+0,lid lead toward inner face,4.95,0
+0,base lead upward,5.1,31.0807409
+0,base lead downward,5.1,5.5225925
+0,lid lead toward inner face,5.1,0
+0,base lead upward,5.25,34.7551885
+0,base lead downward,5.25,6.0606235
+0,lid lead toward inner face,5.25,0
+0,base lead upward,5.3999999999999995,38.3350534
+0,base lead downward,5.3999999999999995,6.5866214
+0,lid lead toward inner face,5.3999999999999995,0
+0,base lead upward,5.55,41.786648
+0,base lead downward,5.55,7.0125679
+0,lid lead toward inner face,5.55,0
+0,base lead upward,5.7,45.0249067
+0,base lead downward,5.7,7.3384811
+0,lid lead toward inner face,5.7,0
+0,base lead upward,5.85,47.9871194
+0,base lead downward,5.85,7.5643612
+0,lid lead toward inner face,5.85,0
+0,base lead upward,6.0,50.6559508
+0,base lead downward,6.0,7.6902081
+0,lid lead toward inner face,6.0,0
+0,base lead upward,6.1499999999999995,52.8104382
+0,base lead downward,6.1499999999999995,7.7189497
+0,lid lead toward inner face,6.1499999999999995,0
+0,base lead upward,6.3,53.6328279
+0,base lead downward,6.3,7.7189497
+0,lid lead toward inner face,6.3,0
+0,base lead upward,6.45,53.6135642
+0,base lead downward,6.45,7.7189497
+0,lid lead toward inner face,6.45,0
+0,base lead upward,6.6,52.9576793
+0,base lead downward,6.6,7.7189497
+0,lid lead toward inner face,6.6,0
+0,base lead upward,6.75,51.6773556
+0,base lead downward,6.75,7.7189497
+0,lid lead toward inner face,6.75,0
+0,base lead upward,6.8999999999999995,49.88513
+0,base lead downward,6.8999999999999995,7.7189497
+0,lid lead toward inner face,6.8999999999999995,0
+0,base lead upward,7.05,47.5424331
+0,base lead downward,7.05,7.7189497
+0,lid lead toward inner face,7.05,0
+0,base lead upward,7.199999999999999,44.6212515
+0,base lead downward,7.199999999999999,7.7189497
+0,lid lead toward inner face,7.199999999999999,0
+0,base lead upward,7.35,41.0775845
+0,base lead downward,7.35,7.7189497
+0,lid lead toward inner face,7.35,0
+0,base lead upward,7.5,36.6451431
+0,base lead downward,7.5,7.7189497
+0,lid lead toward inner face,7.5,0
+0,base lead upward,7.6499999999999995,31.5285395
+0,base lead downward,7.6499999999999995,7.7189497
+0,lid lead toward inner face,7.6499999999999995,0
+0,base lead upward,7.8,26.5880599
+0,base lead downward,7.8,7.7189497
+0,lid lead toward inner face,7.8,0
+0,base lead upward,7.949999999999999,21.9044855
+0,base lead downward,7.949999999999999,7.7189497
+0,lid lead toward inner face,7.949999999999999,0
+0,base lead upward,8.1,17.5019504
+0,base lead downward,8.1,7.7189497
+0,lid lead toward inner face,8.1,0
+0,base lead upward,8.25,13.4619815
+0,base lead downward,8.25,7.7189497
+0,lid lead toward inner face,8.25,0
+0,base lead upward,8.4,9.8188967
+0,base lead downward,8.4,7.7189497
+0,lid lead toward inner face,8.4,0
+0,base lead upward,8.549999999999999,6.596203
+0,base lead downward,8.549999999999999,7.6901238
+0,lid lead toward inner face,8.549999999999999,0
+0,base lead upward,8.7,3.9039616
+0,base lead downward,8.7,7.5518852
+0,lid lead toward inner face,8.7,0
+0,base lead upward,8.85,1.7669372
+0,base lead downward,8.85,7.2994491
+0,lid lead toward inner face,8.85,0
+0,base lead upward,9.0,0.3655623
+0,base lead downward,9.0,6.9328157
+0,lid lead toward inner face,9.0,0
+0,base lead upward,9.15,0
+0,base lead downward,9.15,6.4519847
+0,lid lead toward inner face,9.15,0
+0,base lead upward,9.299999999999999,0
+0,base lead downward,9.299999999999999,5.8823289
+0,lid lead toward inner face,9.299999999999999,0
+0,base lead upward,9.45,0
+0,base lead downward,9.45,5.3063263
+0,lid lead toward inner face,9.45,0
+0,base lead upward,9.6,0
+0,base lead downward,9.6,4.7303237
+0,lid lead toward inner face,9.6,0
+0,base lead upward,9.75,0
+0,base lead downward,9.75,4.1543212
+0,lid lead toward inner face,9.75,0
+0,base lead upward,9.9,0
+0,base lead downward,9.9,3.5783186
+0,lid lead toward inner face,9.9,0
+0,base lead upward,10.049999999999999,0
+0,base lead downward,10.049999999999999,3.002316
+0,lid lead toward inner face,10.049999999999999,0
+0,base lead upward,10.2,0
+0,base lead downward,10.2,2.4263135
+0,lid lead toward inner face,10.2,0
+0,base lead upward,10.35,0
+0,base lead downward,10.35,1.8503109
+0,lid lead toward inner face,10.35,0
+0,base lead upward,10.5,0
+0,base lead downward,10.5,1.2965419
+0,lid lead toward inner face,10.5,0
+0,base lead upward,10.65,0
+0,base lead downward,10.65,0.8372507
+0,lid lead toward inner face,10.65,0
+0,base lead upward,10.799999999999999,0
+0,base lead downward,10.799999999999999,0.4779927
+0,lid lead toward inner face,10.799999999999999,0
+0,base lead upward,10.95,0
+0,base lead downward,10.95,0.2187679
+0,lid lead toward inner face,10.95,0
+0,base lead upward,11.1,0
+0,base lead downward,11.1,0.0595762
+0,lid lead toward inner face,11.1,0
+0,base lead upward,11.25,0
+0,base lead downward,11.25,0.0004177
+0,lid lead toward inner face,11.25,0
+0,base lead upward,11.4,0
+0,base lead downward,11.4,0
+0,lid lead toward inner face,11.4,0
+0,base lead upward,11.549999999999999,0
+0,base lead downward,11.549999999999999,0
+0,lid lead toward inner face,11.549999999999999,0
+0,base lead upward,11.7,0
+0,base lead downward,11.7,0
+0,lid lead toward inner face,11.7,0
+0,base lead upward,11.85,0
+0,base lead downward,11.85,0
+0,lid lead toward inner face,11.85,0
+0,base lead upward,12.0,0
+0,base lead downward,12.0,0
+0,lid lead toward inner face,12.0,0
+1,base lead upward,0.0,0
+1,base lead downward,0.0,0
+1,lid lead toward inner face,0.0,0
+1,base lead upward,0.15,0
+1,base lead downward,0.15,0.2821127
+1,lid lead toward inner face,0.15,0.0002069
+1,base lead upward,0.3,0
+1,base lead downward,0.3,3.714992
+1,lid lead toward inner face,0.3,0.055371
+1,base lead upward,0.44999999999999996,0
+1,base lead downward,0.44999999999999996,7.917876
+1,lid lead toward inner face,0.44999999999999996,0.109936
+1,base lead upward,0.6,0
+1,base lead downward,0.6,12.4127191
+1,lid lead toward inner face,0.6,0.1589089
+1,base lead upward,0.75,0
+1,base lead downward,0.75,16.8773844
+1,lid lead toward inner face,0.75,0.1807292
+1,base lead upward,0.8999999999999999,0
+1,base lead downward,0.8999999999999999,21.48444
+1,lid lead toward inner face,0.8999999999999999,0.1788615
+1,base lead upward,1.05,0
+1,base lead downward,1.05,32.7303348
+1,lid lead toward inner face,1.05,0.1646967
+1,base lead upward,1.2,0
+1,base lead downward,1.2,48.8970773
+1,lid lead toward inner face,1.2,0.1497837
+1,base lead upward,1.3499999999999999,0
+1,base lead downward,1.3499999999999999,66.3047478
+1,lid lead toward inner face,1.3499999999999999,0.1330932
+1,base lead upward,1.5,0
+1,base lead downward,1.5,83.1911847
+1,lid lead toward inner face,1.5,0.1116448
+1,base lead upward,1.65,0
+1,base lead downward,1.65,99.4490792
+1,lid lead toward inner face,1.65,0.0945998
+1,base lead upward,1.7999999999999998,0
+1,base lead downward,1.7999999999999998,115.8724108
+1,lid lead toward inner face,1.7999999999999998,0.086953
+1,base lead upward,1.95,0
+1,base lead downward,1.95,132.2484653
+1,lid lead toward inner face,1.95,0.0851716
+1,base lead upward,2.1,0
+1,base lead downward,2.1,142.4425609
+1,lid lead toward inner face,2.1,0.0844829
+1,base lead upward,2.25,0
+1,base lead downward,2.25,147.0089853
+1,lid lead toward inner face,2.25,0.08113
+1,base lead upward,2.4,0
+1,base lead downward,2.4,148.4167493
+1,lid lead toward inner face,2.4,0.0736949
+1,base lead upward,2.55,0
+1,base lead downward,2.55,147.6163617
+1,lid lead toward inner face,2.55,0.0638015
+1,base lead upward,2.6999999999999997,0
+1,base lead downward,2.6999999999999997,144.8846471
+1,lid lead toward inner face,2.6999999999999997,0.0517708
+1,base lead upward,2.85,0
+1,base lead downward,2.85,140.816034
+1,lid lead toward inner face,2.85,0.0379854
+1,base lead upward,3.0,0
+1,base lead downward,3.0,135.0515198
+1,lid lead toward inner face,3.0,0.025291
+1,base lead upward,3.15,0.0038341
+1,base lead downward,3.15,127.7575722
+1,lid lead toward inner face,3.15,0.0148268
+1,base lead upward,3.3,0.0474182
+1,base lead downward,3.3,119.1180327
+1,lid lead toward inner face,3.3,0.0064065
+1,base lead upward,3.4499999999999997,0.1606706
+1,base lead downward,3.4499999999999997,108.7720354
+1,lid lead toward inner face,3.4499999999999997,0.0010595
+1,base lead upward,3.5999999999999996,0.3625925
+1,base lead downward,3.5999999999999996,95.7757991
+1,lid lead toward inner face,3.5999999999999996,1.9e-06
+1,base lead upward,3.75,0.6732327
+1,base lead downward,3.75,80.2490613
+1,lid lead toward inner face,3.75,0
+1,base lead upward,3.9,1.108446
+1,base lead downward,3.9,63.9781884
+1,lid lead toward inner face,3.9,0
+1,base lead upward,4.05,1.6848487
+1,base lead downward,4.05,48.8482541
+1,lid lead toward inner face,4.05,0
+1,base lead upward,4.2,2.4228601
+1,base lead downward,4.2,35.3241399
+1,lid lead toward inner face,4.2,0
+1,base lead upward,4.35,3.3354099
+1,base lead downward,4.35,23.4793139
+1,lid lead toward inner face,4.35,0
+1,base lead upward,4.5,4.417226
+1,base lead downward,4.5,14.1464189
+1,lid lead toward inner face,4.5,0
+1,base lead upward,4.6499999999999995,5.7057165
+1,base lead downward,4.6499999999999995,8.762344
+1,lid lead toward inner face,4.6499999999999995,0
+1,base lead upward,4.8,8.4020725
+1,base lead downward,4.8,7.2273863
+1,lid lead toward inner face,4.8,0
+1,base lead upward,4.95,12.2853036
+1,base lead downward,4.95,6.0258814
+1,lid lead toward inner face,4.95,0
+1,base lead upward,5.1,16.7560749
+1,base lead downward,5.1,5.5225925
+1,lid lead toward inner face,5.1,0
+1,base lead upward,5.25,21.6300093
+1,base lead downward,5.25,6.0606235
+1,lid lead toward inner face,5.25,0
+1,base lead upward,5.3999999999999995,26.6840348
+1,base lead downward,5.3999999999999995,6.5866214
+1,lid lead toward inner face,5.3999999999999995,0
+1,base lead upward,5.55,31.8154199
+1,base lead downward,5.55,7.0125679
+1,lid lead toward inner face,5.55,0
+1,base lead upward,5.7,36.9846597
+1,base lead downward,5.7,7.3384811
+1,lid lead toward inner face,5.7,0
+1,base lead upward,5.85,42.0965864
+1,base lead downward,5.85,7.5643612
+1,lid lead toward inner face,5.85,0
+1,base lead upward,6.0,47.1219385
+1,base lead downward,6.0,7.6902081
+1,lid lead toward inner face,6.0,0
+1,base lead upward,6.1499999999999995,51.8542153
+1,base lead downward,6.1499999999999995,7.7189497
+1,lid lead toward inner face,6.1499999999999995,0
+1,base lead upward,6.3,55.900491
+1,base lead downward,6.3,7.7189497
+1,lid lead toward inner face,6.3,0
+1,base lead upward,6.45,57.9361112
+1,base lead downward,6.45,7.7189497
+1,lid lead toward inner face,6.45,0
+1,base lead upward,6.6,58.5853225
+1,base lead downward,6.6,7.7189497
+1,lid lead toward inner face,6.6,0
+1,base lead upward,6.75,58.1928251
+1,base lead downward,6.75,7.7189497
+1,lid lead toward inner face,6.75,0
+1,base lead upward,6.8999999999999995,56.8027852
+1,base lead downward,6.8999999999999995,7.7189497
+1,lid lead toward inner face,6.8999999999999995,0
+1,base lead upward,7.05,54.4550446
+1,base lead downward,7.05,7.7189497
+1,lid lead toward inner face,7.05,0
+1,base lead upward,7.199999999999999,51.0704466
+1,base lead downward,7.199999999999999,7.7189497
+1,lid lead toward inner face,7.199999999999999,0
+1,base lead upward,7.35,46.3193447
+1,base lead downward,7.35,7.7189497
+1,lid lead toward inner face,7.35,0
+1,base lead upward,7.5,40.424906
+1,base lead downward,7.5,7.7189497
+1,lid lead toward inner face,7.5,0
+1,base lead upward,7.6499999999999995,34.6332462
+1,base lead downward,7.6499999999999995,7.7189497
+1,lid lead toward inner face,7.6499999999999995,0
+1,base lead upward,7.8,29.0696034
+1,base lead downward,7.8,7.7189497
+1,lid lead toward inner face,7.8,0
+1,base lead upward,7.949999999999999,23.763023
+1,base lead downward,7.949999999999999,7.7189497
+1,lid lead toward inner face,7.949999999999999,0
+1,base lead upward,8.1,18.746186
+1,base lead downward,8.1,7.7189497
+1,lid lead toward inner face,8.1,0
+1,base lead upward,8.25,14.1123009
+1,base lead downward,8.25,7.7189497
+1,lid lead toward inner face,8.25,0
+1,base lead upward,8.4,9.8134811
+1,base lead downward,8.4,7.7189497
+1,lid lead toward inner face,8.4,0
+1,base lead upward,8.549999999999999,5.9951852
+1,base lead downward,8.549999999999999,7.6901238
+1,lid lead toward inner face,8.549999999999999,0
+1,base lead upward,8.7,2.8172183
+1,base lead downward,8.7,7.5518852
+1,lid lead toward inner face,8.7,0
+1,base lead upward,8.85,0.6198267
+1,base lead downward,8.85,7.2994491
+1,lid lead toward inner face,8.85,0
+1,base lead upward,9.0,0
+1,base lead downward,9.0,6.9328157
+1,lid lead toward inner face,9.0,0
+1,base lead upward,9.15,0
+1,base lead downward,9.15,6.4519847
+1,lid lead toward inner face,9.15,0
+1,base lead upward,9.299999999999999,0
+1,base lead downward,9.299999999999999,5.8823289
+1,lid lead toward inner face,9.299999999999999,0
+1,base lead upward,9.45,0
+1,base lead downward,9.45,5.3063263
+1,lid lead toward inner face,9.45,0
+1,base lead upward,9.6,0
+1,base lead downward,9.6,4.7303237
+1,lid lead toward inner face,9.6,0
+1,base lead upward,9.75,0
+1,base lead downward,9.75,4.1543212
+1,lid lead toward inner face,9.75,0
+1,base lead upward,9.9,0
+1,base lead downward,9.9,3.5783186
+1,lid lead toward inner face,9.9,0
+1,base lead upward,10.049999999999999,0
+1,base lead downward,10.049999999999999,3.002316
+1,lid lead toward inner face,10.049999999999999,0
+1,base lead upward,10.2,0
+1,base lead downward,10.2,2.4263135
+1,lid lead toward inner face,10.2,0
+1,base lead upward,10.35,0
+1,base lead downward,10.35,1.8503109
+1,lid lead toward inner face,10.35,0
+1,base lead upward,10.5,0
+1,base lead downward,10.5,1.2965419
+1,lid lead toward inner face,10.5,0
+1,base lead upward,10.65,0
+1,base lead downward,10.65,0.8372507
+1,lid lead toward inner face,10.65,0
+1,base lead upward,10.799999999999999,0
+1,base lead downward,10.799999999999999,0.4779927
+1,lid lead toward inner face,10.799999999999999,0
+1,base lead upward,10.95,0
+1,base lead downward,10.95,0.2187679
+1,lid lead toward inner face,10.95,0
+1,base lead upward,11.1,0
+1,base lead downward,11.1,0.0595762
+1,lid lead toward inner face,11.1,0
+1,base lead upward,11.25,0
+1,base lead downward,11.25,0.0004177
+1,lid lead toward inner face,11.25,0
+1,base lead upward,11.4,0
+1,base lead downward,11.4,0
+1,lid lead toward inner face,11.4,0
+1,base lead upward,11.549999999999999,0
+1,base lead downward,11.549999999999999,0
+1,lid lead toward inner face,11.549999999999999,0
+1,base lead upward,11.7,0
+1,base lead downward,11.7,0
+1,lid lead toward inner face,11.7,0
+1,base lead upward,11.85,0
+1,base lead downward,11.85,0
+1,lid lead toward inner face,11.85,0
+1,base lead upward,12.0,0
+1,base lead downward,12.0,0
+1,lid lead toward inner face,12.0,0

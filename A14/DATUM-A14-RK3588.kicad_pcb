@@ -110461,5 +110461,103 @@
 			)
 		)
 	)
+	(gr_line
+		(start 156.75 49.37)
+		(end 156.75 48.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.Fab")
+		(uuid "1a2903d6-53dd-4216-9fe1-36a6e002b53c")
+	)
+	(gr_line
+		(start 137.25 49.37)
+		(end 137.25 48.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.Fab")
+		(uuid "7e5194b1-d96e-47db-aa78-610a4202446b")
+	)
+	(gr_rect
+		(start 133.875 49.5)
+		(end 160.125 45.55)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "be2715f1-58f3-4d53-8d04-fa73649b8622")
+	)
+	(gr_rect
+		(start 132.97 50.91)
+		(end 161.03 41.39)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "d87fbe9e-c1b0-4b11-838d-861e44fadcec")
+	)
+	(gr_rect
+		(start 141.53 64.47)
+		(end 152.47 55.51)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "f8ac763c-9c13-4fce-8377-d824fd8cf6f3")
+	)
+	(gr_text "JDISP1  FIT / CABLINE-VS 40"
+		(at 147 66 0)
+		(layer "B.Fab")
+		(uuid "f2823845-1d21-4cae-8765-8f2d12b1b534")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify mirror)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "b66a27fb-a497-4d51-b943-a4c593b397bf")
+		(name "JDISP1 / 20455-040E / placement reserve")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 132.9 50.8) (xy 161.1 50.8) (xy 161.1 44.1) (xy 132.9 44.1)
+			)
+		)
+	)
 	(embedded_fonts no)
 )
