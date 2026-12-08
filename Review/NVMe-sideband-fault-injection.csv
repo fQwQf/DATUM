@@ -1,7 +1,7 @@
 part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
-U1,AL26,/HOST_CLKREQ_N,via,137,138,1
-U1,AJ26,/HOST_WAKE_N,via,137,138,1
-U1,AC25,/HOST_1V8_S0,via,137,138,1
-U1,AC26,/HOST_3V3_S0,surface trace+via,137,138,1
-J1,52,/SSD_CLKREQ_N,surface trace,137,138,1
-J1,54,/SSD_WAKE_N,surface trace,137,138,1
+U1,AL26,/HOST_CLKREQ_N,via,127,128,1
+U1,AJ26,/HOST_WAKE_N,via,127,128,1
+U1,AC25,/HOST_1V8_S0,via,127,128,1
+U1,AC26,/HOST_3V3_S0,surface trace+via,127,128,1
+J1,52,/SSD_CLKREQ_N,surface trace,127,128,1
+J1,54,/SSD_WAKE_N,surface trace,127,128,1

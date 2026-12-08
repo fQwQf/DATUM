@@ -1,9 +1,9 @@
 ** Drc report for DATUM-A14-RK3588.kicad_pcb **
-** Created on 2026-12-08T07:25:36+0800 **
+** Created on 2026-12-08T07:37:58+0800 **
 
 ** Found 0 DRC violations **
 
-** Found 137 unconnected pads **
+** Found 127 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114.7078 mm, 34.5404 mm): Pad A2 [/DDR_C_DQ10] of U1 on B.Cu
@@ -350,48 +350,8 @@
     @(106.4347 mm, 35.4596 mm): Pad L10 [/PHY_VDDQ_CK] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(105.9751 mm, 35.0000 mm): Pad L11 [/PHY_DIGITAL] of U1 on B.Cu
-    @(105.5154 mm, 34.5404 mm): Pad L12 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(105.0558 mm, 34.0808 mm): Pad L13 [/PHY_DIGITAL] of U1 on B.Cu
-    @(104.5962 mm, 33.6211 mm): Pad L14 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(104.1366 mm, 35.9192 mm): Pad P12 [/PHY_DIGITAL] of U1 on B.Cu
-    @(103.6770 mm, 36.3789 mm): Pad R12 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.2173 mm, 36.8385 mm): Pad T12 [/PHY_DIGITAL] of U1 on B.Cu
-    @(103.6770 mm, 36.3789 mm): Pad R12 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(105.5154 mm, 34.5404 mm): Pad L12 [/PHY_DIGITAL] of U1 on B.Cu
-    @(105.0558 mm, 34.0808 mm): Pad L13 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.2173 mm, 36.8385 mm): Pad T12 [/PHY_DIGITAL] of U1 on B.Cu
-    @(103.2173 mm, 37.7577 mm): Pad U11 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(104.1366 mm, 35.9192 mm): Pad P12 [/PHY_DIGITAL] of U1 on B.Cu
-    @(105.5154 mm, 34.5404 mm): Pad L12 [/PHY_DIGITAL] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(104.1366 mm, 33.1615 mm): Pad L15 [/PHY_PLL_DVDD] of U1 on B.Cu
     @(104.5962 mm, 35.4596 mm): Pad N12 [/PHY_PLL_DVDD] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.6770 mm, 35.4596 mm): Pad P13 [/PHY_MIF] of U1 on B.Cu
-    @(104.1366 mm, 35.0000 mm): Pad N13 [/PHY_MIF] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.2173 mm, 32.2423 mm): Pad L17 [/PHY_MIF] of U1 on B.Cu
-    @(102.7577 mm, 31.7827 mm): Pad L18 [/PHY_MIF] of U1 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(104.1366 mm, 35.0000 mm): Pad N13 [/PHY_MIF] of U1 on B.Cu
-    @(103.2173 mm, 32.2423 mm): Pad L17 [/PHY_MIF] of U1 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(108.2731 mm, 38.2173 mm): Pad M5 [/DDR_B_A1] of U1 on B.Cu

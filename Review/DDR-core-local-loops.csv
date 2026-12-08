@@ -1,0 +1,11 @@
+ref,channel,side,closest_supply_via_to_pad1_mm,closest_ground_via_to_pad2_mm,pad1_to_nearest_same_channel_ball_mm,nearest_ball,ground_connected
+C100,0,B.Cu,0.64,0.64,10.0256,U11,yes
+C101,0,B.Cu,0.64,0.64,9.08702,U11,yes
+C102,0,B.Cu,0.64,0.64,9.13076,U11,yes
+C103,0,F.Cu,0.0,0.0,0.0,N13,yes
+C104,0,F.Cu,0.0,0.0,0.0,U11,yes
+C105,1,B.Cu,0.64,0.64,12.8595,L18,yes
+C106,1,B.Cu,0.64,0.64,10.24212,L11,yes
+C107,1,B.Cu,0.64,0.64,9.69851,L11,yes
+C108,1,F.Cu,0.0,0.0,0.0,L14,yes
+C109,1,F.Cu,0.0,0.0,0.85,L17,yes
