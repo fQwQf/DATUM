@@ -1,8 +1,12 @@
-// DATUM P15 enclosure / hinge and harness packaging study 03. Units in mm.
+module service_mark(){translate([W/2,30,1.662])rotate([180,0,0])linear_extrude(height=.018)text("DATUM  P15   /   SERVICE  T5   /   6 SCREWS",size=2.1,font="DejaVu Sans",halign="center");}
+include <DATUM_family.scad>
+TOUCH_MOUNT_TOP = 10.64; // upper face of the pressure-pad support
+PART = "assembly"; // assembly, bottom_cover, fascia, midframe, lid, slider
+// DATUM P15 enclosure / mechanical integration revision 04. Units in mm.
 // SHOW_CONTEXT adds visual stand-ins for purchased assemblies.
 // Set PRIVACY_ON = false to inspect the other stop.
-SHOW_CONTEXT = false;
-VIEW = "assembly"; // assembly, service, or section (local hinge cutaway)
+SHOW_CONTEXT = true;
+VIEW = "assembly"; // assembly, service, section, internal, bottom, exploded
 SHOW_HARNESSES = true;
 SHOW_LID = true;
 PRIVACY_ON = true;
@@ -10,7 +14,7 @@ LID_OPEN_ANGLE = 105;
 W = 348; D = 238; H_BASE = 12.2; H_LID = 5.6;
 WALL = 1.8; R_CORNER = 4;
 KB_W = 292; KB_D = 106; KB_Y = 106;
-TP_W = 130; TP_D = 82; TP_Y = 14;
+TP_W = 130.9; TP_D = 82.9; TP_Y = 14;
 SW_W = 26; SW_D = 7.2;
 SW_X = W-46; SW_Y = D-19-SW_D/2;
 SW_GAP = 0.25; SW_TRAVEL = 3.2;
@@ -29,53 +33,38 @@ module rounded_rect(w, d, h, r) {
     }
 }
 
-module port_cutouts() {
-    z_mid = H_BASE * 0.52;
-    // Left Side: 2x USB4, 1x Full HDMI 2.1, 1x USB-A
-    for (y_pos = [196, 178]) {
-        translate([-2, y_pos - 4.5, z_mid - 1.6]) cube([8, 9.0, 3.2]);
-    }
-    translate([-2, 154 - 7.5, z_mid - 2.5]) cube([8, 15.0, 5.0]); // HDMI 2.1
-    translate([-2, 128 - 7.0, z_mid - 3.0]) cube([8, 14.0, 6.0]); // USB-A
-
-    // Right Side: 1x USB4, 1x USB-A, 1x Full SD UHS-II, 1x 3.5mm Audio
-    translate([W - 6, 196 - 4.5, z_mid - 1.6]) cube([8, 9.0, 3.2]);   // USB4
-    translate([W - 6, 172 - 7.0, z_mid - 3.0]) cube([8, 14.0, 6.0]);  // USB-A
-    translate([W - 6, 142 - 12.5, z_mid - 1.4]) cube([8, 25.0, 2.8]); // SD
-    translate([W - 6, 114, z_mid]) rotate([0, 90, 0]) cylinder(d=4.2, h=8); // Audio
+module side_port(y,z,w,h,r,run=6){
+    translate([-1,y-w/2,z-h/2])multmatrix([[0,0,1,0],[1,0,0,0],[0,1,0,0],[0,0,0,1]])
+        rounded_rect(w,h,run,r);
 }
-
-module d_shell_screw_holes() {
-    // 6x Captive Torx T5 standard service screws
-    xs = [22.0, W/2.0, W - 22.0];
-    ys = [16.0, D - 14.0];
-    for (x = xs) for (y = ys) {
-        translate([x, y, -0.5]) cylinder(d=3.6, h=2.5);
+module hdmi_open(y,z,run=7){
+    translate([-1,y,z])yz_extrude(0,run,[[-7.5,-0.75],[-5.75,-2.45],[5.75,-2.45],[7.5,-0.75],[7.5,2.45],[-7.5,2.45]]);
+}
+module port_cutouts(){
+    side_port(196,7.1,9.2,3.5,1.65);side_port(178,7.1,9.2,3.5,1.65);
+    hdmi_open(154,7.05);side_port(130,7.05,14.4,5.8,.62);
+    side_transform(1){
+        side_port(196,7.1,9.2,3.5,1.65);side_port(174,7.05,14.4,5.8,.62);
+        side_port(146,6.5,25.3,2.8,.65);side_port(124,6.95,4.3,4.3,2.12);
     }
 }
 
-module bottom_intake_vents() {
-    // Rear thermal intake louver array
-    for (x = [56 : 5.5 : W - 56]) {
-        translate([x, D - 62, -0.5]) cube([2.6, 36.0, 3.0]);
-    }
-}
 
 module base_chassis() {
     difference() {
-        rounded_rect(W, D, H_BASE, R_CORNER);
+        translate([0,0,2.85])rounded_rect(W, D, H_BASE-2.85, R_CORNER);
 
         // Internal cavity for Mainboard (rear) + 88Wh Battery (front)
-        translate([WALL, WALL, WALL])
-            rounded_rect(W - 2*WALL, D - 2*WALL, H_BASE - WALL - 1.6, R_CORNER - 1.0);
+        translate([WALL, WALL, 2.82])
+            rounded_rect(W - 2*WALL, D - 2*WALL, H_BASE - 2.82 - 1.6, R_CORNER - 1.0);
 
         // C-Deck Keyboard Well (1.5mm+ travel scissor mechanism recess)
         translate([(W - KB_W)/2, KB_Y, H_BASE - 2.2])
             rounded_rect(KB_W, KB_D, 3.0, 2.0);
 
         // C-Deck Large Haptic Glass Trackpad Recess
-        translate([(W - TP_W)/2, TP_Y, H_BASE - 1.2])
-            rounded_rect(TP_W, TP_D, 2.0, 2.0);
+        translate([(W - TP_W)/2, TP_Y, H_BASE - 2.05])
+            rounded_rect(TP_W, TP_D, 2.6, 2.0);
 
 
         translate([SW_X,SW_Y,H_BASE-1.45])
@@ -83,8 +72,7 @@ module base_chassis() {
         for (x = HINGE_X)
             axial_barrel(x-0.30, HINGE_LEN+0.6, HINGE_R+1.0);
         port_cutouts();
-        d_shell_screw_holes();
-        bottom_intake_vents();
+        rear_outlets();
     }
 }
 
@@ -122,7 +110,7 @@ module lid_pose() {
 }
 module display_lid() {
     difference() {
-        rounded_rect(W,LID_D,H_LID,R_CORNER);
+        datum_lid_blank();
         translate([5.5,8.5,-0.5]) cube([W-11,D-22.5,2.2]);
         for (x=HINGE_X)
             translate([x-0.35,PIVOT_Y-3.4,-0.1])
@@ -131,17 +119,12 @@ module display_lid() {
 }
 
 // Context inserts illustrate scale and appearance; these are not vendor parts.
-module glass() {
-    translate([5.8,8.8,0.45]) rounded_rect(W-11.6,D-23.1,1.2,1.15);
-}
+module glass(){ aw=15.6*25.4*16/sqrt(356); ad=aw*10/16; rect((W-aw)/2,8.8,0.45,aw,ad,1.2,1.15);}
 module touch_surface() {
     translate([(W-TP_W)/2+0.45,TP_Y+0.45,H_BASE-1.18])
         rounded_rect(TP_W-0.9,TP_D-0.9,1.05,1.6);
 }
-module key_tray() {
-    translate([(W-KB_W)/2+0.2,KB_Y+0.2,H_BASE-2.1])
-        rounded_rect(KB_W-0.4,KB_D-0.4,0.85,1.8);
-}
+module key_tray(){difference(){rect((W-KB_W)/2+0.2,KB_Y+0.2,H_BASE-2.1,KB_W-.4,KB_D-.4,.85,1.8);for(k=KEYS)rect(k[0]-.22,k[1]-.22,H_BASE-2.2,k[2]+.44,k[3]+.44,1.2,1.45);}}
 // x, y, cap width, cap depth, legend
 KEYS = [
     [31, 199.5, 21.733, 10.1, "Esc"],
@@ -199,19 +182,19 @@ KEYS = [
     [235.967, 146, 16.967, 15.3, ";"],
     [255.033, 146, 16.967, 15.3, "'"],
     [274.1, 146, 40.8, 15.3, "Enter"],
-    [31, 128, 40.8, 15.3, "Shift"],
-    [73.9, 128, 16.967, 15.3, "Z"],
-    [92.967, 128, 16.967, 15.3, "X"],
-    [112.033, 128, 16.967, 15.3, "C"],
-    [131.1, 128, 16.967, 15.3, "V"],
-    [150.167, 128, 16.967, 15.3, "B"],
-    [169.233, 128, 16.967, 15.3, "N"],
-    [188.3, 128, 16.967, 15.3, "M"],
-    [207.367, 128, 16.967, 15.3, ","],
-    [226.433, 128, 16.967, 15.3, "."],
-    [245.5, 128, 16.967, 15.3, "/"],
-    [264.567, 128, 26.5, 15.3, "↑"],
-    [293.167, 128, 21.733, 15.3, "End"],
+    [31, 128, 28.7, 15.3, "Shift"],
+    [61.8, 128, 16.967, 15.3, "Z"],
+    [80.867, 128, 16.967, 15.3, "X"],
+    [99.933, 128, 16.967, 15.3, "C"],
+    [119.0, 128, 16.967, 15.3, "V"],
+    [138.067, 128, 16.967, 15.3, "B"],
+    [157.133, 128, 16.967, 15.3, "N"],
+    [176.2, 128, 16.967, 15.3, "M"],
+    [195.267, 128, 16.967, 15.3, ","],
+    [214.333, 128, 16.967, 15.3, "."],
+    [233.4, 128, 16.967, 15.3, "/"],
+    [278.867, 128, 16.967, 15.3, "↑"],
+    [297.933, 128, 16.967, 15.3, "End"],
     [31, 110, 20.78, 15.3, "Ctrl"],
     [53.88, 110, 16.967, 15.3, "Fn"],
     [72.947, 110, 21.733, 15.3, "Super"],
@@ -221,7 +204,8 @@ KEYS = [
     [235.967, 110, 21.733, 15.3, "Ctrl"],
     [259.8, 110, 16.967, 15.3, "←"],
     [278.867, 110, 16.967, 15.3, "↓"],
-    [297.933, 110, 16.967, 15.3, "→"]
+    [297.933, 110, 16.967, 15.3, "→"],
+    [252.367, 128, 24.5, 15.3, "Shift"]
 ];
 
 module keycaps() {
@@ -271,7 +255,11 @@ module spindle(){axial_barrel(23,42,1.85);}
 module rotor_local() {
     difference() {
         union() {
-            translate([28.45,PIVOT_Y,0]) rotate([0,90,0]) cylinder(h=31.1,r=HINGE_R);
+            translate([28.45,PIVOT_Y,0]) rotate([0,90,0]) union(){
+                cylinder(h=.48,r1=HINGE_R-.48,r2=HINGE_R);
+                translate([0,0,.48])cylinder(h=30.14,r=HINGE_R);
+                translate([0,0,30.62])cylinder(h=.48,r1=HINGE_R,r2=HINGE_R-.48);
+            }
             // A full-width web is continuous from the sleeve to the steel lid rail.
             hull(){rect(29.1,225.6,2.45,29.8,3.5,1.3);
                    rect(29.1,PIVOT_Y-1.3,0.4,29.8,1.7,1.3);}
@@ -304,14 +292,14 @@ lanes=[[218,204,154,1.50],[146,132,82,1.35]];
 function bezier(p,t)=pow(1-t,3)*p[0]+3*pow(1-t,2)*t*p[1]+3*(1-t)*t*t*p[2]+t*t*t*p[3];
 function curve(p,n=20)=[for(i=[0:n])bezier(p,i/n)];
 function fixed_elbow(l) = l[0]==146 ?
-    concat(curve([[132,193,7.2],[132,209.5,7.2],[146,208.5,7.2],[146,221,7.2]]),
-           [for(t=[1:20])bezier([[146,221,7.2],[146,230,7.2],[140,PIVOT_Y,PIVOT_Z],[132,PIVOT_Y,PIVOT_Z]],t/20)])
-    : curve([[l[0],PIVOT_Y-26,7.2],[l[0],PIVOT_Y-13,7.2],
-                                 [l[1]+10,PIVOT_Y,PIVOT_Z],[l[1],PIVOT_Y,PIVOT_Z]]);
+    concat(curve([[132,193,4.60],[132,209.5,4.60],[146,208.5,4.60],[146,221,4.60]]),
+           [for(t=[1:20])bezier([[146,221,4.60],[146,230,4.60],[140,PIVOT_Y,PIVOT_Z],[132,PIVOT_Y,PIVOT_Z]],t/20)])
+    : curve([[l[0],PIVOT_Y-17,4.60],[l[0],PIVOT_Y-8.5,4.60],
+             [l[1]+10,PIVOT_Y,PIVOT_Z],[l[1],PIVOT_Y,PIVOT_Z]]);
 function moving_elbow(l)=curve([[l[2],PIVOT_Y,0],[l[2]-8,PIVOT_Y,0],
                                 [l[2]-13,PIVOT_Y-4,3.65],[l[2]-13,PIVOT_Y-14,3.65]]);
 function base_route(i)=let(l=lanes[i])concat(
-    i==0 ? [[218,206,7.2]] : [[132,135,7.2]],
+    i==0 ? [[218,206,4.60]] : [[132,146.7,4.60]],
     fixed_elbow(l),[[l[2],PIVOT_Y,PIVOT_Z]]);
 function lid_route(i)=let(l=lanes[i])concat(moving_elbow(l),[[l[2]-13,214,3.65]]);
 function unit(v)=v/norm(v);
@@ -346,7 +334,7 @@ module guard(l,upper=false){
         hole_at([x,PIVOT_Y-4.9],PIVOT_Z-3.1,5,upper?1.72:1.3);
     }
 }
-module shell_base(){
+module stock_shell_base(){
     difference(){
         base_chassis();
         for(l=lanes){
@@ -367,7 +355,8 @@ module shell_base(){
         for(x=[l[2]+6,l[1]-6]) translate([x-2.7,PIVOT_Y-7.5,9.78])cube([5.4,4.2,1.25]);
     }
 }
-module shell_lid(){
+module shell_base(){difference(){stock_shell_base();front_thumb_cut();fascia_deck_seat();light_pipe(true);}}
+module stock_shell_lid(){
     difference(){
         display_lid();
         for(side=[0,1])side_transform(side) {
@@ -387,6 +376,8 @@ module shell_lid(){
         }
     }
 }
+module shell_lid(){difference(){stock_shell_lid();camera_holes();fascia_lid_relief();
+    rect(1.26,BEZEL_START-.04,-.03,W-2.52,PIVOT_Y-7.13-BEZEL_START+.04,.26,.72);}}
 module upper_guard_screws(l){
     for(x=[l[2]+6,l[1]-6])
         translate([x,PIVOT_Y-4.9,PIVOT_Z+1.2])rotate([180,0,0]){
@@ -395,7 +386,7 @@ module upper_guard_screws(l){
         }
 }
 module clamp_reserve(i,lid_side=false) {
-    l=lanes[i]; x=lid_side?l[2]-13:(i==0?218:132); y=lid_side?217:(i==0?207.2:191); z=lid_side?3.65:7.2;
+    l=lanes[i]; x=lid_side?l[2]-13:(i==0?218:132); y=lid_side?217:(i==0?207.2:191); z=lid_side?3.65:4.60;
     // Soft-liner/retainer envelope; lid retainer and panel stack require joint sourcing.
     difference(){translate([x-2.3,y-(lid_side?1.6:1.0),z-1.65])cube([4.6,lid_side?3.2:2.0,3.30]);
         translate([x,y-2,z])rotate([-90,0,0])cylinder(r=l[3]+0.08,h=4);}
@@ -403,24 +394,9 @@ module clamp_reserve(i,lid_side=false) {
 C_FRAME=[0.27,0.31,0.34]; STEEL=[0.55,0.59,0.62]; DARK=[0.16,0.18,0.20];
 function cable_color(i)=i==0?[0.92,0.48,0.13]:[0.10,0.64,0.66];
 
-// Each graphite service cover fastens to the two existing forward tabs.
+// One graphite fascia attaches at four points across the two cable channels.
 // The two moving elbows emerge at the inboard ends through individual soft boots.
-module service_caps(){
-    for(i=[0:1]){
-        l=lanes[i]; x0=l[2]+0.5;
-        x1=i==1 ? lanes[0][2]-13.8 : l[0]+9.5;
-        difference(){
-            union(){
-                guard(l,true);
-                intersection(){
-                    difference(){axial_barrel(x0,x1-x0,3.55);axial_barrel(x0-0.1,x1-x0+0.2,2.88);}
-                    translate([x0-1,PIVOT_Y-4,PIVOT_Z+0.05])cube([x1-x0+2,8,4]);
-                }
-            }
-            tube(fixed_elbow(l),l[3]+0.62);
-        }
-    }
-}
+module service_caps(){family_fascia();}
 module moving_boot(i){
     l=lanes[i]; route=moving_elbow(l);
     // Split sleeve around the moving lead-in; grips the moving termination only.
@@ -433,9 +409,181 @@ module moving_boot(i){
     }
 }
 
+// Internal Z datum is inherited from Rev 03. Output is lowered by 0.45 mm
+// so the four elastomer foot faces define height zero in the assembly.
+D_HOLES=[[10,12],[W-10,12],[10,104],[W-10,104],[11,224],[W-11,224]];
+module intake_pattern(){
+    // Overall field 236 x 34; a central 3 mm bridge keeps the slats connected.
+    for(i=[0:58])for(y=[175,193.5])rect(56+i*(233.6/58),y,1.4,2.4,15.5,1.8,1.15);
+}
+module rear_outlets(){
+    for(s=[0,1])side_transform(s)for(i=[0:6])
+        translate([72+i*3.6,D-3.2,4.05])cube([2.55,4.4,3.5]);
+}
+module pad_housings(depth=0){
+    for(x=[24,W-65])for(y=[10,222])
+        rect(x-depth,y-depth,1.60,41+2*depth,5.2+2*depth,.42,2.55);
+}
+MB_H=[[95,206],[174,208],[253,206],[48,110],[200,108],[300,110]];
+IO_H=[[19,122],[19,206],[W-19,122],[W-19,206]];
+module board_supports(){
+    rect(29.8,108,9.04,288.4,102.9,.28,1.4);
+    for(x=[45,171,302])for(y=[105.7,210.6]){
+        rect(x,y,9.04,4.6,3.1,.28,.55);
+        rect(x,y<110?105.55:212.12,9.04,4.6,.78,1.81,.25);
+    }
+    for(p=concat(MB_H,IO_H))difference(){
+        io=p[0]<28 || p[0]>320; top=io?4.35:7.55;
+        hole_at(p,top, (io?10.78:9.22)-top,4.55);hole_at(p,top-.01,3.25,1.65);
+    }
+}
+module pcb_screws(){
+    for(p=concat(MB_H,IO_H)){ z=p[0]<28||p[0]>320?3.35:6.35; screw(p,z-.58,3.65,2.0,.58,z<4?3.2:2.45); }
+}
+module cover(){
+    difference(){
+        hull(){translate([1.10,1.10,1.65])rounded_rect(W-2.20,D-2.20,.13,2.9);
+               translate([.1,.1,2.66])rounded_rect(W-.2,D-.2,.19,3.9);}
+        intake_pattern();pad_housings(.10);for(p=concat(MB_H,IO_H))hole_at(p,2.4,.60,4.35);
+        for(p=D_HOLES){hole_at(p,1.52,1.6,2.7);hole_at(p,1.50,.87,4.9);}
+    }
+    for(p=D_HOLES)difference(){
+        hole_at(p,2.84,.47,4.75);hole_at(p,2.82,.53,3.62);hole_at(p,2.87,.34,4.1);
+    }
+}
+module feet(){
+    for(x=[24,W-65])for(y=[10,222])
+        hull(){rect(x+.26,y+.26,.45,40.48,4.68,.20,2.32);
+               rect(x,y,1.67,41,5.2,.33,2.55);}
+}
+module retainers(){for(p=D_HOLES)difference(){hole_at(p,2.95,.20,4.0);hole_at(p,2.93,.25,1.96);}}
+module star_drive(p){
+    translate([p[0],p[1],1.67])linear_extrude(height=.37)
+        polygon([for(i=[0:59])let(a=i*6,r=0.62+0.14*cos(6*a))[r*cos(a),r*sin(a)]]);
+}
+module cover_screws(release=0){
+    for(p=D_HOLES)translate([0,0,-release])difference(){
+        union(){hole_at(p,1.75,.60,4.56);hole_at(p,2.34,4.07,1.56);hole_at(p,6.4,2.60,2.46);}
+        star_drive(p);
+    }
+}
+module cover_bosses(){
+    for(p=D_HOLES)difference(){
+        hull(){hole_at(p,3.52,7.25,5.7);
+            hole_at([p[0]<W/2?1.65:W-1.65,p[1]],9.85,.94,2.2);}
+        hole_at(p,3.48,3.38,3.00);hole_at(p,6.84,2.7,2.05);
+    }
+}
+module lower_bezel(){
+    rect(1.32,BEZEL_START,.035,W-2.64,PIVOT_Y-7.15-BEZEL_START,.18,.7);
+}
+BEZEL_START=218.815;
+module inner_trim(){lower_bezel();for(s=[0,1])side_transform(s){
+    rect(.64,185.53,-.22,5.21,43.55,.28,.8);
+    rect(1.34,224.70,-.22,59.1,4.98,.28,.8);
+}}
+MODULE_H=[[102,108.8],[246,108.8],[132,117.8],[149,140],[219,140]];
+module main_pcb(){
+    difference(){
+        rect(40,102,6.35,268,112,1.2,.05);
+        for(s=[0,1])side_transform(s)translate([39,161.5,6.15])cube([50.5,54,1.8]);
+        for(p=MODULE_H)hole_at(p,6.20,1.65,3.15);
+        for(p=[[95,206],[174,208],[253,206],[48,110],[200,108],[300,110]])hole_at(p,6.22,1.57,2.2);
+    }
+}
+module io_pcbs(){
+    for(s=[0,1])side_transform(s)difference(){rect(2,116,3.35,34,96,1,.05);
+        for(y=[122,206])hole_at([19,y],3.25,1.4,2.2);}
+}
+module fan_pair(){
+    for(s=[0,1])side_transform(s)translate([64,188,3.15])cylinder(r=23.7,h=5.69,$fn=72);
+}
+BATTERY_UNLOCK = false;
+module battery_pack(){difference(){
+    rect(29,9,3.16,290,86,6.5,2.5);
+    for(side=[0,1])side_transform(side)for(y=[28,71])
+        rect(27.9,y-.28,3.0,4.3,7.56,1.42,.6);
+}}
+// Modules face the removable D-panel. The PCB, packages and retention heads
+// are separate solids so orientation and screwdriver access can be inspected.
+module field_parts(){
+    for(x=[91,235])difference(){rect(x,106,5.33,22,80,.80,.65);hole_at([x+11,108.8],5.2,1.2,2.45);}
+    difference(){rect(145,125.2,5.13,78,29.6,1.0,.9);for(x=[149,219])hole_at([x,140],5,1.35,2.4);}
+    difference(){rect(121,115,5.32,22,30,.78,.65);hole_at([132,117.8],5.18,1.20,2.45);}
+}
+module service_packages(){
+    for(x=[91,235])for(y=[116,141,165])rect(x+3.1,y,4.00,15.8,15.4,1.33,.58);
+    rect(123,122,4.39,18,19,.94,.6);
+    rect(152,127,3.65,64,26,1.48,.96);
+}
+// Swaged M2 insert envelope with flange on the keyboard side of the PCB.
+module module_inserts(){
+    for(p=MODULE_H)difference(){
+        union(){hole_at(p,6.14,1.42,2.95);hole_at(p,7.55,.37,4.0);}
+        hole_at(p,6.10,1.9,1.65);
+    }
+}
+module module_screws(){
+    for(p=[[102,108.8],[246,108.8],[132,117.8]])screw(p,4.77,3.7,2.0,.55,1.8);
+    for(x=[149,219])screw([x,140],4.57,3.7,2,.56,1.98);
+}
+module sinks(){for(s=[0,1])side_transform(s){
+    for(i=[0:14])rect(72.55+i*1.60,220,3.30,.48,15.85,4.65,.20);
+}}
+module io_metals(){
+    for(s=[0,1])side_transform(s){
+        for(y=(s==0?[196,178]:[196]))difference(){translate([2.95,0,0])side_port(y,7.1,8.67,3.02,1.46,6.3);
+            translate([2.74,0,0])side_port(y,7.1,8.05,2.48,1.15,7.1);}
+        yy=s==0?130:174;
+        difference(){translate([2.95,0,0])side_port(yy,7.05,13.73,5.25,.49,8.6);translate([2.74,0,0])side_port(yy,7.05,13.05,4.62,.32,9.2);}
+    }
+    difference(){translate([3.1,0,0])hdmi_open(154,7.05,7.4);
+        translate([2.85,154,7.05])scale([1,.934,.86])translate([0,-154,-7.05])hdmi_open(154,7.05,8.1);}
+    // Full-size SD socket shell. The card enters from the side above the right PCB.
+    side_transform(1)difference(){
+        rect(1.93,132.78,4.35,31.40,26.44,3.75,.42);
+        rect(1.70,133.77,5.27,30.48,24.46,2.46,.21);
+    }
+    side_transform(1)difference(){translate([2.95,0,0])side_port(124,6.95,4.23,4.23,2.10,6.1);
+        translate([2.75,0,0])side_port(124,6.95,3.54,3.54,1.76,6.7);}
+}
+module fan_ducts(){
+    for(s=[0,1])side_transform(s) difference(){
+        translate([0,0,3.30])linear_extrude(4.6)
+            polygon([[65,202],[82,196],[88,210],[88,214.6],[96.5,219.3],[96.5,237.0],[71.5,237.0],[71.5,220],[65,211]]);
+        translate([0,0,3.12])linear_extrude(5.0)
+            polygon([[66,201],[81.5,196],[87.2,210.2],[87.2,214.95],[95.7,219.8],[95.7,238],[72.3,238],[72.3,219.7],[65.8,210.8]]);
+        translate([64,188,3])cylinder(r=23.84,h=6.2);
+        translate([22,213.4,3])cube([43.4,20,6]);
+        translate([65,236.13,3])cube([36,4,6]);
+    }
+}
+module speakers(){for(x=[4.2,W-20.2])rect(x,23,3.12,16,53,6.35,2);}
+module battery_stops(unlock=BATTERY_UNLOCK){
+    for(side=[0,1])side_transform(side)translate([unlock?-2.6:0,0,0])difference(){
+        union(){rect(23.05,26,3.52,5.7,54,1.14,.85);
+            for(y=[28,71])rect(27.7,y,3.54,3.45,7,.65,.65);}
+        for(y=[39,67])hull(){hole_at([24.25,y],3.35,1.55,2.12);hole_at([26.85,y],3.35,1.55,2.12);}
+    }
+}
+module battery_guides(){
+    for(side=[0,1])side_transform(side)for(y=[39,67]){
+        hole_at([24.25,y],3.04,.43,3.15);
+        hole_at([24.25,y],3.46,1.32,1.80);
+        hole_at([24.25,y],4.76,6.08,3.6);
+    }
+}
+module bottom_service(offset=0,release=0){translate([0,0,-offset]){cover();feet();retainers();cover_screws(release);service_mark();}}
+module layout(){color([.22,.23,.24])touch_carrier();
+    color([.13,.15,.17])service_packages();color([.52,.54,.55]){module_inserts();module_screws();}color([.18,.21,.22]){speakers();fan_ducts();battery_stops();battery_guides();}
+    color([.19,.30,.30])battery_pack();color([.18,.33,.25]){main_pcb();io_pcbs();}
+    color([.16,.18,.19])fan_pair();color([.33,.43,.35])field_parts();
+    color([.60,.40,.25])sinks();color([.48,.51,.52])io_metals();
+}
+
 module system_view(service=false) {
     if(!service)color(DARK)service_caps();
-    if(!service){color(C_FRAME)shell_base(); if(SHOW_LID)color(C_FRAME)lid_pose()shell_lid();}
+    if(!service){color(C_FRAME){shell_base();cover();} color(DARK){cover_screws();retainers();feet();} color([.43,.45,.46])service_mark();color([.76,.8,.69])light_pipe();if(SHOW_LID)color(DARK)lid_pose(){inner_trim();camera_window();} color(C_FRAME){cover_bosses();board_supports();}color(DARK)pcb_screws();layout(); if(SHOW_LID)color(C_FRAME)lid_pose()shell_lid();}
     for(side=[0,1])side_transform(side){
         color(STEEL)base_leaf();color(DARK)spindle();color(DARK)base_screws();
         if(service)color(C_FRAME)frame_lands();
@@ -454,5 +602,10 @@ module system_view(service=false) {
             if(SHOW_LID)color(DARK)lid_pose()glass();}
     }
 }
-if(VIEW=="section")intersection(){system_view();translate([38,184,-1])cube([14,86,85]);}
+if(PART=="bottom_cover") translate([0,0,-0.45]) cover();
+else if(PART=="fascia") translate([0,0,-0.45]) service_caps();
+else if(PART=="midframe") translate([0,0,-0.45]) {shell_base();cover_bosses();board_supports();}
+else if(PART=="lid") translate([0,0,-0.45]) shell_lid();
+else if(PART=="slider") translate([0,0,-0.45]) privacy_cap();
+else translate([0,0,-0.45]) if(VIEW=="bottom") bottom_service();else if(VIEW=="exploded"){color(C_FRAME){shell_base();cover_bosses();board_supports();}color(DARK)pcb_screws();layout();color(DARK)bottom_service(24,2.9);} else if(VIEW=="internal"){layout();system_view(true);} else if(VIEW=="section")intersection(){system_view();translate([38,184,-1])cube([14,86,85]);}
 else system_view(VIEW=="service");
