@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-20/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T08:04:23+0800</date>
+    <source>/workspace/DATUM-21/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T08:25:14+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -4078,7 +4078,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-20/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-21/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
