@@ -15,7 +15,7 @@
 - **Combo Lane #2（PCIe 2.1 x1）**：背面 `M.2 2230 Wi-Fi 6E/7`（走 PCIe 避免 SDIO 吞吐瓶颈）
 - **Combo Lane #3（USB 3.0 OTG）**：前置全功能 `USB-C`（支持 USB Gadget 模拟网卡/HID 键鼠给无头服务器救砖）
 - **2× 原生 GMAC（RGMII）**：后置双原生千兆 RJ45（RTL8211F PHY，低发热，适合软路由/旁路由与工控双网隔离）
-- **现场隔离目标 2.5 kV**。目前完成 RS-485 独立台架原理图；整机耐压口径、保护电路和绝缘结构待验证。UART、CAN-FD 与 RS-485 同时工作若共用现场地需七线，六位端子分配待定。[逐针分配与限制](../docs/engineering/box-field-terminal.md)
+- **现场隔离目标 2.5 kV**。目前完成 RS-485 独立台架原理图与双层样板布局；整机耐压口径、保护电路和绝缘结构待验证。UART、CAN-FD 与 RS-485 同时工作若共用现场地需七线，六位端子分配待定。[逐针分配与限制](../docs/engineering/box-field-terminal.md)
 
 ## 3. 核心物料成本估算（1k MOQ，8 GB + 32 GB eMMC 标配版，不含 NVMe）
 

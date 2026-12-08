@@ -1,17 +1,24 @@
-"""Export the passive Box carrier and the separate RS-485 bench schematic with KiCad 9."""
+"""Export the passive Box carrier and the separate RS-485 bench board with KiCad 9."""
 import argparse
+import csv
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
 from zipfile import ZIP_DEFLATED, ZipFile
+
+import pcbnew as k
 
 from export_box_lan import ROOT, export_placement
 
 FIELD = ROOT / "Box/pcb/field-io"
 CARD = FIELD / "Box-field-terminal-fit.kicad_pcb"
 BENCH = FIELD / "rs485/Box-RS485-bench.kicad_sch"
+
+
+PLOT_LAYERS = "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
 
 
 def run(*args):
@@ -70,6 +77,68 @@ def check_plots(plots):
     assert not re.search("^X", next(plots.glob("*-PTH.drl")).read_text(), re.M)
 
 
+def check_bench_board(board, netlist):
+    expected = {(node.get("ref"), node.get("pin")): net.get("name")
+                for net in ET.parse(netlist).findall(".//nets/net") for node in net.findall("node")}
+    actual = {(fp.GetReference(), pad.GetNumber()): pad.GetNetname()
+              for fp in board.GetFootprints() for pad in fp.Pads()}
+    assert actual == expected
+    assert board.GetCopperLayerCount() == 2
+    rules = [z for z in board.Zones() if z.GetIsRuleArea()]
+    assert len(rules) == 1
+    rule = rules[0]
+    layers = {k.F_Cu, k.B_Cu}
+    assert set(rule.GetLayerSet().Seq()) == layers and rule.GetDoNotAllowTracks()
+    assert rule.GetDoNotAllowPads() and rule.GetDoNotAllowVias() and rule.GetDoNotAllowCopperPour()
+    strip = rule.Outline().BBox()
+    assert (strip.GetLeft(), strip.GetRight()) == (k.FromMM(24.5), k.FromMM(31.5))
+    assert (strip.GetTop(), strip.GetBottom()) == (0, k.FromMM(29))
+
+    def check_side(name, box):
+        if name.startswith("HOST_") or name == "TX_ENABLE" or name.endswith("-Pad7)"):
+            assert box.GetRight() <= strip.GetLeft(), (name, box)
+        else:
+            assert box.GetLeft() >= strip.GetRight(), (name, box)
+
+    for fp in board.GetFootprints():
+        for pad in fp.Pads():
+            check_side(pad.GetNetname(), pad.GetBoundingBox())
+    for track in board.GetTracks():
+        check_side(track.GetNetname(), track.GetBoundingBox())
+    for zone in board.Zones():
+        if zone.GetIsRuleArea():
+            continue
+        assert zone.IsFilled() and set(zone.GetLayerSet().Seq()) == layers
+        assert zone.GetNetname() in ("HOST_GND", "FIELD_COM")
+        for layer in layers:
+            polygon = zone.GetFilledPolysList(layer)
+            assert polygon.OutlineCount() == 1
+            check_side(zone.GetNetname(), polygon.BBox())
+    with BENCH.with_name("sourcing.csv").open() as handle:
+        sourced = {ref for row in csv.DictReader(handle) for ref in row["位号"].split()}
+    assert {ref for ref, _ in expected} | {"JP1跳帽"} == sourced
+
+
+def export_bench(dest):
+    board = BENCH.with_suffix(".kicad_pcb")
+    run("pcb", "drc", "--schematic-parity", "--exit-code-violations", "-o", dest / "bench-drc.rpt", board)
+    check_bench_board(k.LoadBoard(str(board)), dest / "bench.xml")
+    shutil.copyfile(BENCH.with_name("sourcing.csv"), dest / "bench-sourcing.csv")
+    run("pcb", "export", "pos", "--format", "csv", "--units", "mm", "--smd-only",
+        "-o", dest / "bench-SMT.csv", board)
+    run("pcb", "export", "svg", "--layers", "F.Fab,F.Silkscreen,Edge.Cuts", "--page-size-mode", "2",
+        "--exclude-drawing-sheet", "-o", dest / "bench-assembly.svg", board)
+    with tempfile.TemporaryDirectory() as folder:
+        plots = Path(folder)
+        run("pcb", "export", "gerbers", "-l", PLOT_LAYERS, "-o", plots, board)
+        run("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm",
+            "-o", plots, board)
+        with ZipFile(dest / "Box-RS485-bench-Gerber.zip", "w", ZIP_DEFLATED) as archive:
+            for path in sorted(plots.iterdir()):
+                archive.write(path, path.name)
+            assert archive.testzip() is None
+
+
 def export(dest):
     dest.mkdir(parents=True, exist_ok=True)
     run("pcb", "drc", "--exit-code-violations", "-o", dest / "carrier-drc.rpt", CARD)
@@ -80,8 +149,7 @@ def export(dest):
     export_placement(dest / "Box-main-placement-only.kicad_pcb", front_terminal=True)
     with tempfile.TemporaryDirectory() as folder:
         plots = Path(folder)
-        layers = "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
-        run("pcb", "export", "gerbers", "-l", layers, "-o", plots, CARD)
+        run("pcb", "export", "gerbers", "-l", PLOT_LAYERS, "-o", plots, CARD)
         run("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm",
             "-o", plots, CARD)
         check_plots(plots)
@@ -92,6 +160,7 @@ def export(dest):
             for path in files:
                 archive.write(path, path.name)
             assert archive.testzip() is None
+    export_bench(dest)
     print("Verified isolated bench pin map, six terminal contacts, two solder tabs and four NPTH.")
 
 
