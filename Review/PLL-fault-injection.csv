@@ -1,5 +1,5 @@
 part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
-U1,M12,/VCCA_1V8_S0,via+surface trace,106,109,3
-U1,K16,/VCCA_1V8_S0,via+surface trace,106,108,2
-U1,N12,/VDDA_DDR_PLL_S0,via+surface trace,106,109,3
-U1,L15,/VDDA_DDR_PLL_S0,via,106,108,2
+U1,M12,/VCCA_1V8_S0,via+surface trace,104,107,3
+U1,K16,/VCCA_1V8_S0,via+surface trace,104,106,2
+U1,N12,/VDDA_DDR_PLL_S0,via+surface trace,104,107,3
+U1,L15,/VDDA_DDR_PLL_S0,via,104,106,2

@@ -40,3 +40,13 @@
  (layer "B.Cu")
  (condition "(A.Type == 'Via' && A.NetName == '/DDR_A_A1' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'T7') || (B.Type == 'Via' && B.NetName == '/DDR_A_A1' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'T7')")
  (constraint clearance (min 0.15mm)))
+
+(rule "CS D_CS0 U1.E17 Track"
+ (layer "B.Cu")
+ (condition "(A.Type == 'Track' && A.NetName == '/DDR_D_CS0' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'E17') || (B.Type == 'Track' && B.NetName == '/DDR_D_CS0' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'E17')")
+ (constraint clearance (min 0.12mm)))
+
+(rule "CS D_CS0 U1.D17 Track"
+ (layer "B.Cu")
+ (condition "(A.Type == 'Track' && A.NetName == '/DDR_D_CS0' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'D17') || (B.Type == 'Track' && B.NetName == '/DDR_D_CS0' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'D17')")
+ (constraint clearance (min 0.11mm)))

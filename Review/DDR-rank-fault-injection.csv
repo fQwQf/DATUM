@@ -1,0 +1,3 @@
+part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
+U1,D16,/DDR_D_CS0,surface trace,104,105,1
+U1,E16,/DDR_D_CS1,surface trace,104,105,1
