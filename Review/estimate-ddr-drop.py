@@ -52,7 +52,7 @@ def solve(net,h):
      if 0<=i<size[1] and 0<=j<size[0] and ids[i,j]>=0 and math.hypot(x0+j*step-p[0],y0+i*step-p[1])<=.20e6:sites.append(ids[i,j])
    assert sites,(p,h);contacts[p]=num;edges(np.array(sites),np.full(len(sites),num),1.e5);num+=1
  # Split trace resistors at every physical tee and through-via centre.
- for route_layer in [k.In5_Cu,k.In7_Cu]:
+ for route_layer in [k.In2_Cu,k.In5_Cu,k.In7_Cu]:
   tracks=[t for t in b.GetTracks() if not isinstance(t,k.PCB_VIA) and t.GetNetname()==net and t.GetLayer()==route_layer]
   points=set(contacts)|{point(v) for t in tracks for v in (t.GetStart(),t.GetEnd())}
   traceids={}

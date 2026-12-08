@@ -7,3 +7,5 @@ Vishay CRCW,https://www.vishay.com/docs/20035/dcrcwe3.pdf,9d50a73ef2c090b259dc8b
 C0402C105K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C105K9PACTU,78ac666af3e773c8ddad8ca9c8eec1341c64c1d3085dc04a454dcbe664da2240,启动域阻容器件
 rk3588-base-pinctrl.dtsi,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi,c238ed6397dc67cf5b9a995c8ee6fd0506982bd6b5995d5b16664060d1991bc0,本地 Linux 编译基准
 rk3588-base.dtsi,https://raw.githubusercontent.com/torvalds/linux/13781efe819fdb9a5f5b786f7711214566dde6f0/arch/arm64/boot/dts/rockchip/rk3588-base.dtsi,b1c68971b1568730922d7640e9f0dc153e2c17febd5db6140fbe815405abbf11,本地 Linux 编译基准
+FriendlyElec Plus 2404 DXF,https://wiki.friendlyelec.com/wiki/images/1/1e/CM3588_Plus_2404_DXF.zip,01d0674cd248c19c588e731e0d55e187e9e156f4154969b5f03a799a9db80952,独立焊盘、阵列姿态、相对位置
+FriendlyElec Plus 2404 SCH,https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000,页18，双片 LPDDR5 拓扑

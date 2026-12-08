@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/DATUM-14/A14/DATUM-A14-RK3588.kicad_sch</source>
-    <date>2026-12-08T05:59:58+0800</date>
+    <source>/workspace/DATUM-15/A14/DATUM-A14-RK3588.kicad_sch</source>
+    <date>2026-12-08T06:24:27+0800</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>DATUM A14 / RK3588 memory and boot</title>
         <company/>
-        <rev>14 - boot flash and host I/O supply</rev>
+        <rev>15 - LPDDR5 channel B upper byte</rev>
         <date/>
         <source>DATUM-A14-RK3588.kicad_sch</source>
         <comment number="1" value=""/>
@@ -3671,7 +3671,7 @@
   </libparts>
   <libraries>
     <library logical="DATUM07">
-      <uri>/workspace/DATUM-14/A14/DATUM07.kicad_sym</uri>
+      <uri>/workspace/DATUM-15/A14/DATUM07.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
