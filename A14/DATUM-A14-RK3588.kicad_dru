@@ -50,3 +50,33 @@
  (layer "B.Cu")
  (condition "(A.Type == 'Track' && A.NetName == '/DDR_D_CS0' && B.Type == 'Pad' && B.memberOfFootprint('U1') && B.Pad_Number == 'D17') || (B.Type == 'Track' && B.NetName == '/DDR_D_CS0' && A.Type == 'Pad' && A.memberOfFootprint('U1') && A.Pad_Number == 'D17')")
  (constraint clearance (min 0.11mm)))
+
+(rule "A14 LPDDR5 routed data on B.Cu"
+ (layer "B.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_C_DQ8')")
+ (constraint track_width (min 0.137mm) (opt 0.137mm) (max 0.137mm)))
+
+(rule "A14 LPDDR5 routed data on F.Cu"
+ (layer "F.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10')")
+ (constraint track_width (min 0.137mm) (opt 0.137mm) (max 0.137mm)))
+
+(rule "A14 LPDDR5 routed data on In1.Cu"
+ (layer "In1.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10')")
+ (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))
+
+(rule "A14 LPDDR5 routed data on In5.Cu"
+ (layer "In5.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_DQ5')")
+ (constraint track_width (min 0.12mm) (opt 0.12mm) (max 0.12mm)))
+
+(rule "A14 LPDDR5 routed data on In7.Cu"
+ (layer "In7.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5')")
+ (constraint track_width (min 0.124mm) (opt 0.124mm) (max 0.124mm)))
+
+(rule "A14 LPDDR5 routed data on In8.Cu"
+ (layer "In8.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5')")
+ (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))

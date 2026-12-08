@@ -1,0 +1,5 @@
+net,CPU_ball,DRAM,DRAM_ball,segments,vias,planar_mm,used_vertical_mm,estimated_board_ps,L2_L9_launch_trace_mm,trunk_layers
+/DDR_A_DQ6,V1,U2,E6,17,3,26.502265,0.345,170.5455,0.39453,B.Cu+In7.Cu
+/DDR_A_DQ10,AC1,U2,E14,13,6,25.289481,1.694,162.8544,2.34315,B.Cu+F.Cu
+/DDR_C_DQ5,B7,U3,C6,14,5,22.406553,0.739,150.216,1.56977,B.Cu+In5.Cu+In7.Cu
+/DDR_C_DQ8,A3,U3,D15,6,0,24.003867,0.0,142.8991,0,B.Cu

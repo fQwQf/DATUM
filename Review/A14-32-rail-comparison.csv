@@ -1,0 +1,22 @@
+layout,power_rail_and_load_case,modeled_worst_mV_per_A_at_85C,mean_mV_per_A
+before,/DDR_VDD1,22.879,16.163
+before,/DDR_VDD2L,6.102,5.02
+before,/DDR_VDDQ,3.715,2.66
+before,/DDR_VDD2H,2.965,2.726
+before,/VDD_DDR_S0 both,11.0353,9.7682
+before,/VDD_DDR_S0 CH0,9.3164,9.0409
+before,/VDD_DDR_S0 CH1,13.2571,12.2818
+long,/DDR_VDD1,22.879,16.163
+long,/DDR_VDD2L,6.102,5.027
+long,/DDR_VDDQ,3.718,2.662
+long,/DDR_VDD2H,2.97,2.729
+long,/VDD_DDR_S0 both,11.0353,9.7682
+long,/VDD_DDR_S0 CH0,9.3164,9.0409
+long,/VDD_DDR_S0 CH1,13.2571,12.2818
+retained,/DDR_VDD1,22.879,16.163
+retained,/DDR_VDD2L,6.102,5.027
+retained,/DDR_VDDQ,3.719,2.663
+retained,/DDR_VDD2H,2.976,2.732
+retained,/VDD_DDR_S0 both,11.0353,9.7682
+retained,/VDD_DDR_S0 CH0,9.3164,9.0409
+retained,/VDD_DDR_S0 CH1,13.2571,12.2818
