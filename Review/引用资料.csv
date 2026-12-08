@@ -1,0 +1,12 @@
+资料及版本,来源,SHA-256,用途
+Rockchip RK3588 v1.7,https://wiki.friendlyelec.com/wiki/images/9/95/Rockchip_RK3588_Datasheet_V1.7-20231117.pdf,00c2a1357ae705be2865b5adfd20174e2410746ba4694c7d2e1ba6c1762395cc,球位、封装宽度及高度
+FriendlyElec Plus 2404 DXF,https://wiki.friendlyelec.com/wiki/images/1/1e/CM3588_Plus_2404_DXF.zip,01d0674cd248c19c588e731e0d55e187e9e156f4154969b5f03a799a9db80952,独立焊盘、阵列姿态、相对位置
+FriendlyElec Plus 2404 SCH,https://wiki.friendlyelec.com/wiki/images/2/2b/CM3588_Plus_2404_SCH.pdf,cbb44827c462bae9acf7df44e88a2c1e65b97dcef8fa9f7011934b5831634000,页18，双片 LPDDR5 拓扑
+Radxa ROCK 5B+ v1.21,https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock_5b%2B_schematic_v1.21.pdf,b864ce613a2f782efeed3840ae59e57d0f65e7119e321b1656fdc5cdf958028f,页5、13、14，DDR 与 NOR
+Radxa ROCK 5B rev1.1,https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_v13_sch.pdf,6d60e5d1fcf4bc8da905c7edc24ffecbbd976b6c0921842f307e9d1b95ebc8cf,页7、18，PCIe x4 与公共参考时钟
+DATUM A14/P15 spec,用户上传,e5d7c13f4bafdfb2eab5f44c36e0b1d0b63eb88d14bebe658fc40abbd7f4eb43,产品目标
+RKBOOT/RK3588MINIALL.ini,https://raw.githubusercontent.com/rockchip-linux/rkbin/3e288fe814e059dd06833495f845cab04ac20a5c/RKBOOT/RK3588MINIALL.ini,797169dea78b06c3989f7c3ddb9ac69e3e74aa1ea2f6de822045a61eae79b969,已按发布树校验文件身份。未在样机执行
+bin/rk35/rk3588_ddr_lp4_2112MHz_lp5_2400MHz_v1.24.bin,https://raw.githubusercontent.com/rockchip-linux/rkbin/3e288fe814e059dd06833495f845cab04ac20a5c/bin/rk35/rk3588_ddr_lp4_2112MHz_lp5_2400MHz_v1.24.bin,2853a0da7ab895af43d50615af73eccf0694115dd0202483ee1c93c9071a42c3,已按发布树校验文件身份。未在样机执行
+bin/rk35/rk3588_usbplug_v1.11.bin,https://raw.githubusercontent.com/rockchip-linux/rkbin/3e288fe814e059dd06833495f845cab04ac20a5c/bin/rk35/rk3588_usbplug_v1.11.bin,fa38c130f3dd9160895543f0ef83833612963cc428c11f38ec9ecd66ae64d753,已按发布树校验文件身份。未在样机执行
+bin/rk35/rk3588_spl_v1.14.bin,https://raw.githubusercontent.com/rockchip-linux/rkbin/3e288fe814e059dd06833495f845cab04ac20a5c/bin/rk35/rk3588_spl_v1.14.bin,b811b90b6847dc251838e82036c328f00eaacefe94659432265a0ccb0fc8f4e5,已按发布树校验文件身份。未在样机执行
+doc/release/RK3588_EN.md,https://raw.githubusercontent.com/rockchip-linux/rkbin/3e288fe814e059dd06833495f845cab04ac20a5c/doc/release/RK3588_EN.md,4de5dec20053b3963c69749bc70305bb3de9ef67d08c1e52f18991d74a546975,已按发布树校验文件身份。未在样机执行

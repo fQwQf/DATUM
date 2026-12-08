@@ -1,0 +1,34 @@
+OVER passives mainboard 1861
+OVER pipe_bond spreader 55
+OVER pipe_bond heatpipe 28
+OVER ram mainboard 183
+OVER nor mainboard 88
+OVER thermal_anchor thermal_springs 1235
+OVER thermal_anchor thermal_screws 723
+OVER thermal_anchor mainboard 523
+OVER thermal_springs thermal_screws 437
+OVER thermal_springs spreader 432
+OVER duct finstack 1285
+OVER ssd ssd_anchor 95
+OVER ssd_socket mainboard 227
+OVER ssd_anchor ssd_screw 182
+OVER ssd_anchor mainboard 116
+OVER soc thermal_pad 88
+OVER soc mainboard 112
+OVER heatpipe finstack 200
+OVER mainboard deck 500
+OVER mainboard pcbscrews 520
+OVER deck pcbscrews 1454
+OVER deck battery_latches 699
+OVER deck cover 798
+OVER deck cover_screws 1098
+OVER deck key_tray 266
+OVER deck io_left 252
+OVER deck io_right 237
+OVER deck touch_carrier 352
+OVER pcbscrews io_left 244
+OVER pcbscrews io_right 239
+SERVICE 0 0 ssd_anchor
+Blender 4.3.2
+
+Blender quit
