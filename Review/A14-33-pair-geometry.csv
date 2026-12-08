@@ -1,0 +1,3 @@
+net,L3_trunk_mm,parallel_within_5deg_and_gap_0p215_plusminus_0p010_mm,L2_GND_under_mm,L4_VDDQ_under_mm,L3_coplanar_VDD2H_min_gap_mm,L3_coplanar_VDD2H_median_gap_mm
+/DDR_C_WCK1P,21.5019,15.46834,20.68809,20.70793,0.2005,0.2005
+/DDR_C_WCK1N,21.12127,15.46528,20.31496,20.31496,0.2005,0.2005

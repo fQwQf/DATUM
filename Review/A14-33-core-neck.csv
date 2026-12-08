@@ -1,0 +1,13 @@
+design,grid_mm,R_L8_between_local_vias_mohm_85C
+baseline,0.035,43.4638
+baseline,0.025,42.9755
+baseline,0.0175,42.2046
+unbridged,0.035,open
+unbridged,0.025,open
+unbridged,0.0175,open
+single_bridge,0.035,54.5267
+single_bridge,0.025,53.9865
+single_bridge,0.0175,52.9784
+final,0.035,45.3743
+final,0.025,44.8594
+final,0.0175,43.9812

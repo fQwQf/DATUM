@@ -1,0 +1,13 @@
+reference_assumption,lateral_copper,case,width_mm,pitch_mm,primary_dielectric_mm,secondary_dielectric_mm,Dk,grid_mm,differential_ohm
+L4 VDDQ assumed AC reference,absent,nominal,0.12,0.335,0.087,0.093,3.8,0.00125,80.114
+L4 VDDQ assumed AC reference,AC reference at 0.2005 mm,nominal,0.12,0.335,0.087,0.093,3.8,0.00125,80.09
+L4 absent; return at L5 GND,absent,nominal,0.12,0.335,0.087,0.185,3.8,0.00125,91.123
+L4 absent; return at L5 GND,AC reference at 0.2005 mm,nominal,0.12,0.335,0.087,0.185,3.8,0.00125,90.962
+L4 VDDQ assumed AC reference,absent,low_Z,0.125,0.335,0.084,0.09,3.95,0.002,74.9
+L4 VDDQ assumed AC reference,AC reference at 0.2005 mm,low_Z,0.125,0.335,0.084,0.09,3.95,0.002,74.883
+L4 absent; return at L5 GND,absent,low_Z,0.125,0.335,0.084,0.182,3.95,0.002,85.924
+L4 absent; return at L5 GND,AC reference at 0.2005 mm,low_Z,0.125,0.335,0.084,0.182,3.95,0.002,85.792
+L4 VDDQ assumed AC reference,absent,high_Z,0.11499999999999999,0.335,0.09,0.096,3.65,0.002,84.944
+L4 VDDQ assumed AC reference,AC reference at 0.2005 mm,high_Z,0.11499999999999999,0.335,0.09,0.096,3.65,0.002,84.913
+L4 absent; return at L5 GND,absent,high_Z,0.11499999999999999,0.335,0.09,0.188,3.65,0.002,96.138
+L4 absent; return at L5 GND,AC reference at 0.2005 mm,high_Z,0.11499999999999999,0.335,0.09,0.188,3.65,0.002,95.945

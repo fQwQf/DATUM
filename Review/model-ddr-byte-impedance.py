@@ -2,13 +2,15 @@ import numpy as np,math,time
 from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import spsolve
 EPS=8.8541878128e-12;C0=299792458
-def cap(w,s,t,low,high,er,outer=False,h=.003,mask=.014):
+def cap(w,s,t,low,high,er,outer=False,h=.003,mask=.014,coplanar_gap=None):
  # Half plane: x=0 is odd-mode symmetry (0 V). Positive conductor is at +0.5 V.
  # Dimensions in mm; both transverse dimensions divide out of the capacitance per metre.
  x=np.arange(0,.85+h/2,h);y=np.arange(-low-t/2,high+t/2+h/2,h);X,Y=np.meshgrid(x,y)
  V=np.zeros_like(X);cond=(abs(X-s/2)<=w/2+1e-10)&(abs(Y)<=t/2+1e-10)
  if not cond.any():raise ValueError('mesh')
  fixed=cond.copy();fixed[0,:]=fixed[-1,:]=True;fixed[:,0]=fixed[:,-1]=True;V[cond]=.5
+ if coplanar_gap is not None:
+  fixed |= (X >= s/2+w/2+coplanar_gap) & (abs(Y)<=t/2+1e-10)
  free=~fixed;idx=np.full(X.shape,-1);idx[free]=np.arange(free.sum());e=np.full_like(V,er)
  if outer:e[Y>t/2+mask]=1;e[(Y>-t/2)&(Y<=t/2+mask)]=3.4 if er!=1 else 1.
  aidx=[];bidx=[];vals=[];diag=np.zeros(free.sum());rhs=np.zeros(free.sum())

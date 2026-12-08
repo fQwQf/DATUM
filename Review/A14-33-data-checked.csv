@@ -1,0 +1,3 @@
+net,CPU_ball,DRAM,DRAM_ball,segments,vias,planar_mm,used_vertical_mm,estimated_board_ps,L2_L9_launch_trace_mm,trunk_layers
+/DDR_C_WCK1P,D7,U3,E12,17,4,23.023901,1.349,158.188,1.042,In2.Cu+B.Cu
+/DDR_C_WCK1N,E7,U3,D11,17,4,23.46827,1.349,161.0774,1.867,In2.Cu+B.Cu

@@ -80,3 +80,18 @@
  (layer "In8.Cu")
  (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5')")
  (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))
+
+(rule "C upper-byte WCK B.Cu"
+ (layer "B.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_WCK1P' || A.NetName == '/DDR_C_WCK1N')")
+ (constraint track_width (min 0.130mm) (opt 0.130mm) (max 0.130mm)))
+
+(rule "C upper-byte WCK In8.Cu"
+ (layer "In8.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_WCK1P' || A.NetName == '/DDR_C_WCK1N')")
+ (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))
+
+(rule "C upper-byte WCK In2.Cu"
+ (layer "In2.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_WCK1P' || A.NetName == '/DDR_C_WCK1N')")
+ (constraint track_width (min 0.120mm) (opt 0.120mm) (max 0.120mm)))

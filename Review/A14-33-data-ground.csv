@@ -1,0 +1,5 @@
+net,trunk_layer,reference_layer,mm,missing_mm,missing_beyond_own_vias_0p85mm
+/DDR_C_WCK1P,In2.Cu,In1.Cu,21.5019,0.81339,0
+/DDR_C_WCK1P,B.Cu,In8.Cu,0.48,0.48,0
+/DDR_C_WCK1N,In2.Cu,In1.Cu,21.12127,0.80898,0
+/DDR_C_WCK1N,B.Cu,In8.Cu,0.48,0.48,0
