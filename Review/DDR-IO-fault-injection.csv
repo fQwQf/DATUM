@@ -1,0 +1,5 @@
+part,ball,net,removed_copper,baseline_unconnected,fault_unconnected,markers_on_target_net
+U1,L10,/DDR_VDDQ,surface trace,125,126,1
+U1,M13,/DDR_VDDQ,via,125,127,2
+U1,N8,/DDR_VDD2H,via,125,126,1
+U1,H13,/DDR_VDD2H,surface trace+via,125,126,1

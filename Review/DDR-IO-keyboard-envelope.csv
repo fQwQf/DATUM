@@ -1,0 +1,5 @@
+ball,chassis_x_mm,chassis_y_mm,nominal_body_to_window_edge_mm,max_LW_body_to_window_edge_mm,nominal_height_gap_mm,height_gap_using_max_part_only_mm
+L10,183.63,155.0,0.396965,0.376468,0.173,0.143
+M13,181.498616,155.50472,1.995044,1.976684,0.173,0.143
+N8,182.123726,152.073726,0.375055,0.354409,0.173,0.143
+H13,182.173726,157.473726,0.424377,0.406018,0.173,0.143

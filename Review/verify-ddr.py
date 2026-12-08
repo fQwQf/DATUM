@@ -59,11 +59,11 @@ with (out/'DDR-physical-check.csv').open('w') as fd:
   expected=nodes[n];r,i=next(iter(expected));got=physical(pad(r,i));assert got==expected,(n,expected-got,got-expected)
   ref=[a for a,_ in got]
   w.writerow([n,*[ref.count(a) for a in ['U1','U2','U3']],sum(a.startswith('R') for a in ref),sum(a.startswith('C') for a in ref),next(a for a in ref if a.startswith('TP')),len(got)])
-caps={r for n in rails for r,_ in nodes[n] if r.startswith('C')};assert len(caps)==30
+caps={r for n in rails for r,_ in nodes[n] if r.startswith('C')};assert len(caps)==34
 known_ground=physical(pad('J1',1))
 for r in caps:
  p=pad(r,2);assert key(p) in known_ground
  assert fs[r].GetFieldByName('MPN').GetText()==xc.find("components/comp[@ref='"+r+"']").findtext("fields/field[@name='MPN']")
 for n in rails:
  i=int(next(r[2:] for r,_ in nodes[n] if r.startswith('TP')));assert ('TP'+str(i+1),'1') in known_ground
-print('All four rails and all 30 capacitor grounds and four probe grounds are continuous.')
+print('All four rails and all 34 capacitor grounds and four probe grounds are continuous.')

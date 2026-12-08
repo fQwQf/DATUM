@@ -15,3 +15,5 @@ KiCad 9.0.0 TSSOP-14 STEP,https://gitlab.com/kicad/libraries/kicad-packages3D/-/
 C0201C104K9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0201C104K9PACTU,dfcf75aaa5aa11b5720051d836c4adcdcccd1af7e9bf1a53b08a3d4bac85b075,第 2 页典型偏压曲线，0.85 V 去耦估算
 C0402C475M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C475M9PACTU,fdb1c2e9909bda0bd2f93b120b8275cf38ad2a2d52d2eca90be9482ea6d39011,第 2 页典型偏压曲线，0.85 V 去耦估算
 C0402C106M9PACTU,https://search.kemet.com/component-documentation/download/specsheet/C0402C106M9PACTU,5401d65419bf2147a443d35b2235d2ee465acf04d332237e0375497846b05cd8,第 2 页典型偏压曲线，0.85 V 去耦估算
+Samsung MLCC product catalogue 2512,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC_2512.pdf,99f87a705209ab4e097df75e0bdaf61cb7abd162b60e88fdb376d121f952e0b7,料号编码、0201 轮廓尺寸、温度分类、容差与额定电压
+DigiKey Samsung substitution listing,https://www.digikey.com/en/products/detail/tdk/C0603X5R0J105M030BC/2792227,42f067817162402bc1c07ad9fa0acb409df18a8895f380bba0133d074c6547a0,Substitutes 栏列出 CL03A105MQ3CSNH；本版未采用页面顶端停产的 TDK 型号

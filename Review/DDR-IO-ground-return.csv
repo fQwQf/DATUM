@@ -1,0 +1,5 @@
+cap,ground_x_mm,ground_y_mm,nearest_L2_L9_GND_via_x_mm,nearest_L2_L9_GND_via_y_mm,cap_gnd_to_spanning_via_in_plane_mm,nearest_U1_GND_ball_to_via,via_to_nearest_U1_gnd_ball_in_plane_mm
+C110,107.31,35.0,108.273148,37.298096,2.491766,L6,1e-06
+C111,105.72489,34.269006,108.273148,32.701903,2.99156,F11,1e-06
+C112,105.897452,38.152548,108.273148,37.298096,2.524682,L6,1e-06
+C113,105.947452,32.752548,108.273148,32.701903,2.326247,F11,1e-06

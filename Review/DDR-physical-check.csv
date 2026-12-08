@@ -1,5 +1,5 @@
 net,U1_balls,U2_balls,U3_balls,calibration_resistor_terminals,capacitors,probe,connected_total
 /DDR_VDD1,0,4,4,0,2,TP11,11
-/DDR_VDD2H,0,61,61,0,10,TP17,133
+/DDR_VDD2H,2,61,61,0,12,TP17,137
 /DDR_VDD2L,0,16,16,0,8,TP13,41
-/DDR_VDDQ,10,40,40,6,10,TP15,107
+/DDR_VDDQ,12,40,40,6,12,TP15,111
