@@ -2,6 +2,8 @@
 
 两款现代工具型、可维修、开源架构笔记本的 CAD、PCB、文档与试制资料。当前架构已由 `v33` 升级至 **`v44`（外观与平台定型基线）**。接手开发前请先阅读 [项目交接与待办](项目交接.md) 及 [v44 架构与外观定型决定](docs/v44-架构与外观定型决定.md)。
 
+**A14 高容量开发**　[分区电池、容量与成本比较](docs/engineering/a14-zoned.md) · [楔形 / 平底 CAD](A14/cad/A14-zoned.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb)
+
 **内部开发进度**　[两款内部布局、空间核算与采购依据](docs/engineering/internal-development.md) · [可调成本工作簿](docs/engineering/cost-model.xlsx)
 
 | | A14 · 14 英寸超薄无风扇版 | P15 · 15.6 英寸全能工作站版 |
