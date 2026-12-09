@@ -14,7 +14,7 @@ from scipy.sparse.linalg import spsolve
 from cube_spinup_budget import ROOT, copper_resistivity
 
 HOST = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
-LAYERS = (k.F_Cu,k.In1_Cu,k.B_Cu)
+
 POWER = "2 4 12 14 16 18 70 72 74".split()
 GROUND = "1 3 9 15 21 27 33 39 45 51 57 71 73 75".split()
 
@@ -44,7 +44,9 @@ def mesh(board, net, pitch):
     count = 0
     edge_a,edge_b,conductance = [],[],[]
     rho = copper_resistivity(70)/1000  # ohm mm
-    for layer,thickness in zip(LAYERS,(.030,.015,.030)):
+    inner_feed = k.In2_Cu if board.GetCopperLayerCount() == 4 else k.In8_Cu
+    layers = (k.F_Cu, k.In1_Cu, inner_feed, k.B_Cu)
+    for layer,thickness in zip(layers,(.030,.015,.015,.030)):
         mask = np.zeros((len(ys),len(xs)),dtype=bool)
         shapes = [z.GetFilledPolysList(layer) for z in board.Zones()
                   if z.GetNetname()==net and z.GetLayer()==layer and not z.GetIsRuleArea()]
@@ -75,7 +77,7 @@ def mesh(board, net, pitch):
             continue
         # Barrel area based on 20 um plating and the finished hole diameter.
         area = math.pi*(k.ToMM(via.GetDrillValue())+.020)*.020
-        nodes = [(z,index(layer,via.GetPosition())) for layer,z in zip(LAYERS,(0,.12,1.2))]
+        nodes = [(z,index(layer,via.GetPosition())) for layer,z in zip(layers,(0,.12,1.08,1.2))]
         nodes = [(z,n) for z,n in nodes if n >= 0]
         for (lo,a),(hi,b) in zip(nodes,nodes[1:]):
             edge_a.append([a]);edge_b.append([b]);conductance.append([area/(rho*(hi-lo))])
@@ -124,14 +126,25 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("csv",type=Path)
     parser.add_argument("--board",type=Path,default=HOST)
-    parser.add_argument("--grids",nargs="+",type=float,default=[.125,.100])
+    parser.add_argument("--require-3a",action="store_true",help="fail when the documented dual 3 A voltage budget is missed")
+    parser.add_argument("--grids",nargs="+",type=float,default=[.125,.100,.080])
     args = parser.parse_args()
     board = k.LoadBoard(str(args.board.resolve()))
+    lowest_margin = math.inf
     with args.csv.open("w",newline="") as f:
         w = csv.writer(f,lineterminator="\n")
-        w.writerow(["grid_mm","slot","input_copper_mOhm","switched_copper_mOhm","ground_copper_mOhm","copper_loop_mOhm"])
+        w.writerow(["grid_mm","slot","input_copper_mOhm","switched_copper_mOhm","ground_copper_mOhm","copper_loop_mOhm",
+                    "screened_at_3A_V","margin_over_3p135_mV"])
         for grid in args.grids:
             for bay,feed,out,gnd in screen(board,grid):
-                row = [grid,bay,*[round(r,3) for r in (feed,out,gnd,feed+out+gnd)]]
+                copper = feed+out+gnd
+                # Same source, contacts, switch and transient allowances as the previous layout.
+                drive = 3.34 - .030 - 3*(copper+30+10)/1000
+                margin = (drive-3.135)*1000
+                lowest_margin = min(lowest_margin,margin)
+                row = [grid,bay,*[round(float(r),3) for r in (feed,out,gnd,copper)],
+                       round(float(drive),5), round(float(margin),2)]
                 print(row,flush=True)
                 w.writerow(row)
+    if args.require_3a and lowest_margin < 0:
+        parser.exit(1, f"Dual-slot voltage budget missed by {-lowest_margin:.2f} mV\n")

@@ -3,6 +3,8 @@
 import argparse
 import csv
 import json
+import math
+import re
 from pathlib import Path
 from shutil import copy2
 from tempfile import TemporaryDirectory
@@ -89,14 +91,18 @@ def extract(host, unit):
         t.SetParent(board)
         t.SetNet(net_items[name])
         board.Add(t)
-    selected = {"SSD pair return","SSD source return"}
+    selected = {"SSD pair return", "SSD source return", "SSD pair feed", "SSD source feed"}
+    selected.update(f"SSD{bay} {part}" for bay in (1, 2)
+                    for part in ("switch input", "switch output", "socket feed"))
     selected.update(f"SSD{bay}_GND_{layer}" for bay in (1,2) for layer in ("F.Cu","B.Cu"))
     for area in host.Zones():
         if area.GetZoneName() not in selected:
             continue
         z = area.Duplicate()
         z.SetParent(board)
-        z.SetNet(net_items["GND"])
+        z.SetNet(net_items[area.GetNetname()])
+        if area.GetLayer() == k.In8_Cu:
+            z.SetLayer(k.In2_Cu)
         board.Add(z)
     assert {z.GetZoneName() for z in board.Zones()} == selected
     for start,end in zip(OUTLINE, OUTLINE[1:]+OUTLINE[:1]):
@@ -119,6 +125,38 @@ def extract(host, unit):
         if isinstance(item,k.PCB_TEXT) and item.GetText() in ("SSD VIN 3V3","GND","SSD1 EN","SSD2 EN"):
             board.Add(item.Duplicate())
     return board
+
+
+def verify_inner_plane(gerber, net, area):
+    # The RFQ has one positive copper region per inner layer. Compare its
+    # outer bounds with the real filled zone, including edge clearance.
+    regions = re.findall(r"%TO\.N,([^*]+)\*%\s*G36\*(.*?)G37\*", gerber, re.S)
+    assert len(regions) == 1 and regions[0][0] == net
+    vertices = [(int(x), -int(y)) for x, y in re.findall(
+        r"^X(-?\d+)Y(-?\d+)D0[12]\*", regions[0][1], re.M)]
+    assert vertices
+    xs, ys = zip(*vertices)
+    bounds = area.GetFilledPolysList(area.GetLayer()).BBox()
+    expected = (bounds.GetLeft(), bounds.GetTop(), bounds.GetRight(), bounds.GetBottom())
+    assert all(abs(a-b) < 10000 for a,b in zip((min(xs),min(ys),max(xs),max(ys)),expected))
+
+
+def drill_to_lands(board):
+    # Bounding boxes enclose the SMD lands and separate paste apertures.
+    # Using the full boxes is conservative for chamfered and round lands.
+    lands = [p.GetBoundingBox() for fp in board.GetFootprints() for p in fp.Pads()
+             if p.GetAttribute() != k.PAD_ATTRIB_NPTH and
+             (p.IsOnLayer(k.F_Paste) or p.IsOnLayer(k.B_Paste))]
+    gaps = []
+    for via in board.GetTracks():
+        if not isinstance(via, k.PCB_VIA):
+            continue
+        x, y = via.GetPosition()
+        for land in lands:
+            dx = max(land.GetLeft()-x, x-land.GetRight(), 0)
+            dy = max(land.GetTop()-y, y-land.GetBottom(), 0)
+            gaps.append((math.hypot(dx,dy) - via.GetDrillValue()/2)/1e6)
+    return min(gaps)
 
 
 def export(output):
@@ -160,6 +198,11 @@ def export(output):
             return file.read_text()
         specs = json.loads(data("gbrjob"))["GeneralSpecs"]
         assert specs["LayerNumber"] == 4 and abs(specs["BoardThickness"]-1.2) < .001
+        for extension,name,net in [("g1","SSD pair return","GND"),("g2","SSD pair feed",INPUT)]:
+            area, = [z for z in board.Zones() if z.GetZoneName() == name]
+            verify_inner_plane(data(extension),net,area)
+        min_gap = drill_to_lands(board)
+        assert min_gap >= .45, f"Via drill to assembly land: {min_gap:.3f} mm"
         for layer,extension,count in [(k.F_Paste,"gtp",138),(k.B_Paste,"gbp",36)]:
             pads = {(p.GetPosition().x,p.GetPosition().y) for fp in board.GetFootprints()
                     for p in fp.Pads() if p.IsOnLayer(layer) and p.GetAttribute()!=k.PAD_ATTRIB_NPTH}
@@ -173,7 +216,7 @@ def export(output):
             for item in sorted(fab.iterdir()):
                 z.write(item,item.name)
         copy2(path,output/path.name)
-        print(f"4 layers / 1.2 mm; 138 front and 36 back paste flashes, {len(vias)} plated vias, 6 peg/clip holes, 12 placements.")
+        print(f"4 layers / 1.2 mm; 138 front and 36 back paste flashes, {len(vias)} plated vias, 6 peg/clip holes, 12 placements. Minimum via drill to land {min_gap:.3f} mm.")
 
 
 if __name__ == "__main__":
