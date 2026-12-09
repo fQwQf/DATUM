@@ -11,6 +11,9 @@
 | `ISO_3V3`（RS-485 台架） | 川土微 CA-IS3092W 内置隔离转换器，SEL 接 GNDB | 仅供本收发器，外载预算待核 | 3.3 V 主机侧预算见[隔离端口记录](../docs/engineering/box-field-terminal.md)。原候选 B0503S-1WR3 的厂家耐压为 1500 VDC。 |
 
 ## 2. 高速通道与工业隔离总线分配（RK3572）
+
+以下为载板要求的并发组合。原厂公开规格确认接口系列，具体 PHY 复用、双 RGMII 引脚分组和 PMIC 时序仍待受控资料或同版参考板核验。[RK3572 原厂规格](https://www.rock-chips.com/a/en/products/RK35_Series/2026/1116/2188.html) · [首板路线](../docs/engineering/compute-platforms.md)
+
 - **Combo Lane #1（PCIe 2.1 x1）**：背面 `M.2 2280 NVMe`（告别树莓派 TF 卡断电损坏）
 - **Combo Lane #2（PCIe 2.1 x1）**：背面 `M.2 2230 Wi-Fi 6E/7`（走 PCIe 避免 SDIO 吞吐瓶颈）
 - **Combo Lane #3（USB 3.0 OTG）**：前置全功能 `USB-C`（支持 USB Gadget 模拟网卡/HID 键鼠给无头服务器救砖）
