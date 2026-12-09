@@ -1,6 +1,6 @@
 // Core-3588L, alternative CPU zone only, mm. The two PCB faces are parallel.
 use <internal-assembly.scad>
-PART="layout"; // [layout,host,carrier,module,loader,loader_open]
+PART="layout"; // [layout,host,carrier,module,loader,loader_open,support]
 module host_trial() {
     difference() {
         power_bay_board();
@@ -12,17 +12,17 @@ module routed_rectangle(w,d) {
     translate([.5,.5]) offset(r=.5, $fn=64) square([w-1,d-1]);
 }
 module cpu_carrier() {
-    // Component aperture is provisional until the manufacturer's land pattern is received.
+    // The provisional opening clears visible components and retains the photographed metal perimeter.
     difference() {
         translate([105,149,4.35]) linear_extrude(.80) routed_rectangle(62,45);
-        translate([124.7,159.4,4.2]) linear_extrude(1.2) routed_rectangle(22.6,26.6);
+        translate([126.65,161.00,4.2]) linear_extrude(1.2) routed_rectangle(19.05,22.85);
     }
 }
 module core_module() {
-    // Conservative full-face top-component gauge. The central underside gauge
-    // represents the drawing's 22 x 26 zone. Z4.25 is the LGA mounting face.
+    // Rear component estimate from both figures on pp. 5–6, in the orientation
+    // with the clipped corner at front-right. Official tolerances remain open.
     translate([111,149,1.05]) cube([50,45,3.2]);
-    translate([125,159.7,4.25]) cube([22,26,.60]);
+    translate([126.95,161.30,4.25]) cube([18.45,22.25,.60]);
 }
 if(PART=="host" || PART=="layout") color("#54755d") host_trial();
 if(PART=="carrier" || PART=="layout") color("#987448") cpu_carrier();
@@ -36,3 +36,11 @@ module loader_socket(open=false) {
 }
 if(PART=="loader" || PART=="layout") color("#ddd6c5") loader_socket();
 if(PART=="loader_open") loader_socket(true);
+
+// Conservative support area surrounding the segmented metal on the module.
+// Local image coordinates start at the back-left and increase towards the front.
+// This inspection overlay has no copper or assigned net.
+if (PART=="support") color("#c49d59") translate([0,0,4.35]) linear_extrude(.05) difference() {
+    translate([111+14.2,194-34.4]) square([21.9,25.6]);
+    translate([111+15.4,194-33.25]) square([19.60,23.35]);
+}

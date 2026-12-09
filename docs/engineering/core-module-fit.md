@@ -8,7 +8,7 @@
 
 Firefly Core-3588L 厂图给出 50 × 45 mm、PCB 厚 1.20 mm、正面最高元件 2.00 mm、背面元件高 0.60 mm，总厚 3.80 mm。直接叠在原主板上会用尽键盘下方 3.00 mm。飞凌 FET3588-C 插接方案的标称安装高度为 4.92 ±0.20 mm，也超过这处空间。[Firefly 原厂图第 6、7 页](https://download.t-firefly.com/Spec/CoreBorads/Core-3588L_Core-3588JL_Core-3588ML_Specification_EN.pdf) · [飞凌原厂图第 4 页](https://www.forlinx.net/download/FET3588-C-and-OK3588-C-product-brief.pdf)
 
-试排把处理器朝向可拆底盖，在短主板上开 51 × 46 mm 窗口。核心板焊在一片 62 × 45 × 0.80 mm 的独立载板上，背面元件进入载板中央的通窗。两侧形成安装边，维修时可连载板更换整个计算模块。相邻 SSD、Wi-Fi、电池和键盘沿用原位。旧铜散热片针对裸 SoC，此试排由下盖承担热扩散，尚待确定接触面积和底盖温升。[A14 试排 CAD](../../A14/cad/core-module-fit.scad)
+试排把处理器朝向可拆底盖，在短主板上开 51 × 46 mm 窗口。核心板焊在一片 62 × 45 × 0.80 mm 的独立载板上，背面元件进入载板中央 19.05 × 22.85 mm 的试排通窗，周围预留原厂照片可见的分段金属区。[开窗核对与余量](a14-core-carrier.md#板面与电池空间) 两侧形成安装边，维修时可连载板更换整个计算模块。相邻 SSD、Wi-Fi、电池和键盘沿用原位。旧铜散热片针对裸 SoC，此试排由下盖承担热扩散，尚待确定接触面积和底盖温升。[A14 试排 CAD](../../A14/cad/core-module-fit.scad)
 
 | 平底 A14 的检查位置 | 名义结果 |
 |---|---:|

@@ -19,7 +19,43 @@ PROJECT = ROOT / "A14/pcb/core-3588l/A14-Core-3588L"
 CAD = ROOT / "A14/cad/core-module-fit.scad"
 
 
-def check(output):
+def draw_aperture(path, support, components, new_cut):
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import Patch, PathPatch
+    from matplotlib.path import Path as PlotPath
+
+    # Previous rounded opening, in A14 CAD coordinates, at revision 94520e8.
+    old_cut = mf.CrossSection.square((21.6, 25.6)).offset(.5, circular_segments=64).translate((125.2, 159.9))
+    outlines = []
+    for shape in [support, components, old_cut, new_cut]:
+        rings = []
+        for contour in shape.to_polygons():
+            points = list(contour) + [contour[0]]
+            rings.append(PlotPath(points, closed=True))
+        outlines.append(PlotPath.make_compound_path(*rings))
+    panel_titles = ["原开窗   22.60 × 26.60 mm", "修订开窗   19.05 × 22.85 mm"]
+    with plt.rc_context({"font.family": ["Noto Sans CJK JP", "DejaVu Sans"]}):
+        fig, axes = plt.subplots(1, 2, figsize=(8, 4.8))
+        for ax, title, opening, edge in zip(axes, panel_titles, outlines[2:], ["#b13e37", "#12694d"]):
+            ax.set_facecolor("#f6f4ee")
+            ax.add_patch(PathPatch(outlines[0], facecolor="#dfbf77", edgecolor="#896d31", lw=.8))
+            ax.add_patch(PathPatch(outlines[1], facecolor="#9cabbc", edgecolor="#526578", lw=.8))
+            ax.add_patch(PathPatch(opening, fill=False, edgecolor=edge, linewidth=2, linestyle="--"))
+            ax.set(xlim=(122.75, 148.85), ylim=(157.7, 188.1), aspect="equal")
+            ax.set(xticks=[], yticks=[])
+            ax.set_title(title, fontsize=12, pad=9, color=edge)
+            for spine in ax.spines.values():
+                spine.set_visible(False)
+        handles = [Patch(facecolor="#dfbf77", label="金属区保留范围（估算）"),
+                   Patch(facecolor="#9cabbc", label="背面器件包络（估算）"),
+                   Patch(facecolor="none", edgecolor="#333", linestyle="--", label="载板铣边")]
+        fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=9)
+        fig.subplots_adjust(left=.03, right=.97, bottom=.12, top=.91, wspace=.08)
+        fig.savefig(path, dpi=170, facecolor="white")
+        plt.close(fig)
+
+
+def check(output, drawing=None):
     output.mkdir(exist_ok=True, parents=True)
     sch = PROJECT.with_suffix(".kicad_sch")
     pcb = PROJECT.with_suffix(".kicad_pcb")
@@ -124,6 +160,13 @@ def check(output):
         assert (carrier ^ module).is_empty() and (carrier ^ host).is_empty()
         ribs = module.slice(4.55)
         assert (ribs.offset(0.20) ^ face).is_empty()
+        support = render(work, CAD, 'PART="support"').slice(4.375)
+        # The router must leave the entire metal support envelope on substrate.
+        # 0.24 mm proof distance allows for polygon tessellation of the nominal 0.25 mm.
+        assert (support.offset(.24) - board_face).is_empty()
+        if drawing:
+            aperture = mf.CrossSection([contours[1]], mf.FillRule.EvenOdd)
+            draw_aperture(drawing, support, ribs, aperture)
         # Bounding boxes include assembly allowance and follow each native footprint orientation.
         for ref, (w, d, h) in {
             "R1": (1.25, 2.20, .65), "R2": (1.25, 2.20, .65),
@@ -150,4 +193,6 @@ def check(output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    check(parser.parse_args().output)
+    parser.add_argument("--drawing", type=Path)
+    args = parser.parse_args()
+    check(args.output, args.drawing)
