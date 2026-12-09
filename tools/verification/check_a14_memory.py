@@ -121,6 +121,14 @@ def main():
     names = {row["native_net"] for row in baseline}
     if len(names) != len(baseline) or len(names) != 148 or opens - names:
         raise ValueError("Unexpected open net or changed baseline inventory")
+    accepted = ROOT / "A14/verification/memory-routing/connections.csv"
+    with accepted.open() as source:
+        previous = {row["net"]: row["state"] for row in csv.DictReader(source)}
+    if set(previous) != names or set(previous.values()) - {"routed", "open"}:
+        raise ValueError("Invalid accepted routing inventory")
+    reopened = sorted(net for net in opens if previous[net] == "routed")
+    if reopened:
+        raise ValueError("Accepted memory routes reopened: " + ", ".join(reopened))
     ground_vias = [t for t in board.GetTracks()
                    if isinstance(t, pcbnew.PCB_VIA) and t.GetNetname() == "/GND"]
     depths = stack_depths(board_path)

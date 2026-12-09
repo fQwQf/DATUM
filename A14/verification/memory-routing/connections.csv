@@ -18,15 +18,15 @@ net,cpu_ball,dram_ball,state
 /DDR_A_DQ11,U1.AC2,U2.D13,open
 /DDR_A_DQ12,U1.Y1,U2.B11,routed
 /DDR_A_DQ13,U1.Y2,U2.C10,open
-/DDR_A_DQ14,U1.AA1,U2.E10,open
+/DDR_A_DQ14,U1.AA1,U2.E10,routed
 /DDR_A_DQ15,U1.AA2,U2.F11,open
-/DDR_A_DQ2,U1.T1,U2.E2,open
+/DDR_A_DQ2,U1.T1,U2.E2,routed
 /DDR_A_DQ3,U1.R2,U2.D3,open
 /DDR_A_DQ4,U1.W1,U2.B5,open
 /DDR_A_DQ5,U1.V2,U2.C6,open
 /DDR_A_DQ6,U1.V1,U2.E6,routed
 /DDR_A_DQ7,U1.U2,U2.F5,open
-/DDR_A_DQ8,U1.AB2,U2.D15,open
+/DDR_A_DQ8,U1.AB2,U2.D15,routed
 /DDR_A_DQ9,U1.AB1,U2.C14,routed
 /DDR_A_DQS0N,U1.U4,U2.C4,open
 /DDR_A_DQS0P,U1.U5,U2.B3,open
@@ -136,7 +136,7 @@ net,cpu_ball,dram_ball,state
 /DDR_D_DQ4,U1.A19,U3.AA11,open
 /DDR_D_DQ5,U1.B18,U3.Y10,open
 /DDR_D_DQ6,U1.A18,U3.V10,routed
-/DDR_D_DQ7,U1.B17,U3.T11,open
+/DDR_D_DQ7,U1.B17,U3.T11,routed
 /DDR_D_DQ8,U1.A22,U3.W1,routed
 /DDR_D_DQ9,U1.B22,U3.Y2,open
 /DDR_D_DQS0N,U1.G16,U3.Y12,open
