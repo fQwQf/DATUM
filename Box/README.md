@@ -23,3 +23,5 @@
 七位三协议载板从[七位 KiCad 工程](pcb/field-io/Box-field-seven.kicad_pro)进入。外部凤凰座、内部可拆线束、两面装配和人民币预算见[七位端子开发记录](../docs/engineering/box-seven-field.md)。
 
 七位首件可用现货线束直连隔离台架，先测七芯通断，再测 RS-485 双向通信。CAN 和 UART 当前引出到现场侧测点。[针序、合购费用与实测程序](../docs/engineering/box-seven-field.md#七芯线束的远端与首件验证)
+
+现货计算模块的机内试排、外设限制和首启条件见[计算板验证记录](../docs/engineering/core-module-fit.md)。

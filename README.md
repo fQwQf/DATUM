@@ -5,6 +5,8 @@
 
 **当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [大陆采购与定制](docs/engineering/china-pilot.md) · [人民币 BOM](docs/engineering/pilot-bom.csv) · [1／5 台比价表](docs/engineering/小批比价.xlsx)
 
+**整机首启进度**　目前可做结构和指定子板样件。四款整机均待计算载板和带载首验。详见[A14、Box 现货计算板机内试排](docs/engineering/core-module-fit.md)及[四款首启路线](docs/engineering/compute-platforms.md)。
+
 **四机型首批 PCB**　[四块全尺寸试装板、两种子板、装配资料及一台／五台人民币询价入口](docs/engineering/pcb-pilot-set.md)
 
 **笔记本显示**　[P15 现货 120 Hz 屏试排、A14 时序上限与人民币成本](docs/engineering/laptop-panel-fit.md) · [P15 屏线板座、机身走线及来料检具](docs/engineering/p15-display-lead.md)
