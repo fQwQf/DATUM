@@ -25,3 +25,5 @@
 七位首件可用现货线束直连隔离台架，先测七芯通断，再测 RS-485 双向通信。CAN 和 UART 当前引出到现场侧测点。[针序、合购费用与实测程序](../docs/engineering/box-seven-field.md#七芯线束的远端与首件验证)
 
 现货计算模块的机内试排、外设限制和首启条件见[计算板验证记录](../docs/engineering/core-module-fit.md)。
+
+[完整后排接口与 2242／2260 工程样机试排](../docs/engineering/box-rear-io.md)包括三只后排连接器的厂图、人民币成本及短盘取舍。
