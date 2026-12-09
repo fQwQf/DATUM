@@ -30,7 +30,7 @@ Firefly 商规 Core-3588L 有两份标为 V1.0 的原厂规格书。按每行第
 
 ## 首启与测量资料
 
-先以同款核心板的 AIO-3588L 原配板录下从冷启动至 Linux 的串口日志、设备树标识和电源波形。Firefly SDK 列有 `firefly_rk3588_aio-3588l_debian_defconfig`。记录实际 SDK 版本、镜像哈希、模块版号和内存配置，用作自研载板首次启动的对照。当前尚无经本机型验证的可交付镜像。随后在自研板核对实际 LGA 供电、PMIC 偏置先后、开机触发与串口输出，验证内存、eMMC 和实际外设。装壳后从冷启动持续带载至温度稳定，记录底面温度、核心温度、频率和复位情况。[原厂编译说明](https://community.t-firefly.com/en/docs/products/system-on-modules/Core-3588L/software-development/linux/linux-compile) · [原厂调试串口](https://community.t-firefly.com/en/docs/products/system-on-modules/Core-3588L/hardware-usage/usb-to-ttl) · [项目首启记录工具](../../tools/verification/capture_first_boot.py)
+先以同款核心板的 AIO-3588L 原配板录下从冷启动至 Linux 的串口日志、设备树标识和电源波形。Firefly SDK 列有 `firefly_rk3588_aio-3588l_debian_defconfig`。记录实际 SDK 版本、镜像哈希、模块版号和内存配置，用作自研载板首次启动的对照。已取得 AIO-3588L 的原厂 Debian 12.15 完整镜像，离线核对了独立板型标识、UART2 M0 和 eMMC 配置。自研板适配及实机启动待验。[下载、校验和带载记录](a14-reference-boot.md)随后在自研板核对实际 LGA 供电、PMIC 偏置先后、开机触发与串口输出，验证内存、eMMC 和实际外设。装壳后从冷启动持续带载至温度稳定，记录底面温度、核心温度、频率和复位情况。[原厂编译说明](https://community.t-firefly.com/en/docs/products/system-on-modules/Core-3588L/software-development/linux/linux-compile) · [原厂调试串口](https://community.t-firefly.com/en/docs/products/system-on-modules/Core-3588L/hardware-usage/usb-to-ttl) · [项目首启记录工具](../../tools/verification/capture_first_boot.py)
 
 仓库根目录用 KiCad 9、OpenSCAD 和项目 CAD Python 环境运行。第一条命令导出单页原理图、网表、ERC/DRC 报告，并复核模块、板面、铣窗、元件高度和十个网络。第二条复核与外壳及邻件的装配。
 

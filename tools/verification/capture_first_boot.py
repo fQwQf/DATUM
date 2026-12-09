@@ -3,6 +3,7 @@
 import argparse
 import json
 import platform
+import re
 import time
 from pathlib import Path
 
@@ -40,6 +41,21 @@ def capture(sysroot, procroot, target, board_revision, kind):
                 "link_speed": read(path / "current_link_speed"),
             }
         )
+    mmc = []
+    for disk in sorted((sysroot / "class/block").glob("mmcblk*")):
+        if not re.fullmatch(r"mmcblk[0-9]+", disk.name):
+            continue
+        sectors = read(disk / "size")
+        mmc.append(
+            {
+                "block": disk.name,
+                "type": read(disk / "device/type"),
+                "product": read(disk / "device/name"),
+                "capacity_bytes": int(sectors) * 512
+                if sectors and sectors.isdecimal()
+                else None,
+            }
+        )
     mem = read(procroot / "meminfo") or ""
     ram = next(
         (
@@ -69,6 +85,8 @@ def capture(sysroot, procroot, target, board_revision, kind):
         "identity": identity,
         "efi_sysfs_present": (sysroot / "firmware/efi").is_dir(),
         "memtotal_kib": ram,
+        "mmc_storage": mmc,
+        "boot_id": read(procroot / "sys/kernel/random/boot_id"),
         "pci_storage_network_usb": pci,
         "drm_connectors": display,
     }
