@@ -44,7 +44,16 @@ module trial_hood(){
     }
 }
 module port_main(){
-    difference(){main();translate([16.2-added_width/2,-1,6.9]) cube([21.6+added_width,12.60,1.7]);}
+    difference(){
+        main();
+        if(POSITIONS==7){
+            // R1 internal router corners. Extra stock clearance for XY stack-up.
+            translate([0,0,6.9]) linear_extrude(1.7) hull(){
+                translate([14.65,-1]) square([24.70,1]);
+                for(x=[15.65,38.35]) translate([x,10.90]) circle(r=1,$fn=48);
+            }
+        } else translate([16.2,-1,6.9]) cube([21.6,12.60,1.7]);
+    }
 }
 module terminal_screws(){
     for(x=[13.5,40.5]) translate([x,16,12.6]){

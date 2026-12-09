@@ -1,5 +1,6 @@
 """Export the Box's passive LAN fit board and notched mainboard placement study."""
 import argparse
+import math
 from pathlib import Path
 import subprocess
 import tempfile
@@ -24,12 +25,20 @@ def export_placement(output, front_terminal=False, terminal_positions=6):
             board.Delete(item)
     outline=[(0,0),(7,0),(7,21.1),(57,21.1),(57,0),(110,0),(110,74),(0,74)]
     if front_terminal:
-        # Component-side-down terminal insert, 0.50 mm around its nominal envelope in plan.
+        # The six-way fixture has a rectangular opening. The current seven-way insert uses routed corners.
         if terminal_positions not in (6, 7):
             raise ValueError("Supported front carriers have six or seven positions")
-        half_growth = (terminal_positions-6)*1.25
-        left, right = 12.2-half_growth, 33.8+half_growth
-        outline[-1:-1]=[(right,74),(right,66.4),(left,66.4),(left,74)]
+        if terminal_positions == 7:
+            # Match the seven-way CAD's R1 corners to 0.003 mm chord deviation.
+            cut = [(35.35, 74)]
+            for cx, start in ((34.35, 0), (11.65, -90)):
+                for i in range(13):
+                    angle = math.radians(start - i * 7.5)
+                    cut.append((cx + math.cos(angle), 67.10 + math.sin(angle)))
+            cut.append((10.65, 74))
+        else:
+            cut = [(33.8,74),(33.8,66.4),(12.2,66.4),(12.2,74)]
+        outline[-1:-1] = cut
     for a,b in zip(outline,outline[1:]+outline[:1]):
         edge=k.PCB_SHAPE(board)
         edge.SetShape(k.SHAPE_T_SEGMENT)

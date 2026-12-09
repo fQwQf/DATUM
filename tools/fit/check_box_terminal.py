@@ -34,7 +34,8 @@ def check(work,positions=6):
     assert len(parts["hood"].decompose()) == 1
     stock = render(work,LAN,'PART="main"')
     assert (parts["header"] ^ stock).volume() > 1
-    assert np.isclose((stock-parts["main"]).volume(),(21.6+(positions-6)*2.5)*7.6*1.2,atol=.01)
+    removed_area = 21.6 * 7.6 if positions == 6 else 24.7 * 7.9 - 2 * (1 - np.pi / 4)
+    assert np.isclose((stock-parts["main"]).volume(), removed_area * 1.2, atol=.01)
     # Transform the actual PCB outline and NPTHs: X=44-Xpcb, Y=20.2-Ypcb.
     board_path = BOARD if positions == 6 else BOARD.with_name("Box-field-seven.kicad_pcb")
     card, pcb = pcb_solid(board_path,0,20.2,12.6,48)
@@ -66,7 +67,15 @@ def check(work,positions=6):
     panel_gap = parts["header"].min_gap(parts["hood"],2)
     print(f"Body to pack gauge {battery_gap:.3f} mm; to hood {panel_gap:.3f} mm; "
           f"to notched mainboard {parts['header'].min_gap(parts['main'],2):.3f} mm")
-    assert np.isclose(parts["header"].min_gap(parts["main"],2),.5,atol=.002)
+    gap = parts["header"].min_gap(parts["main"], 2)
+    if positions == 7:
+        assert .71 < gap < .72
+        for dx in (-.1, .1):
+            adverse = parts["header"].translate([dx, .1, 0]).min_gap(parts["main"], 2)
+            assert adverse >= .57, adverse
+            print(f"Header shifted by ({dx:+.1f}, +0.1) mm: {adverse:.3f} mm to routed board")
+    else:
+        assert np.isclose(gap, .5, atol=.002)
     assert .55 < battery_gap < .57 and .39 < panel_gap < .41
     return parts
 

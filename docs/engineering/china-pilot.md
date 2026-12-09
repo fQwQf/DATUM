@@ -44,16 +44,9 @@
 
 ## 可以独立定制的机械样板
 
-用四块无功能电路的 FR-4 等厚样板检查板框、装配入口与螺柱，可以先于主板电路冻结打样。导出器从当前 KiCad 获取板框和 Ø2.20 四个 NPTH。它另建两层无电路样板，丝印明确标记 `MECHANICAL FIT ONLY`，导出时检查独立钻孔坐标和 DRC。样板只模拟板厚与外形，未包含器件质量、焊点、电气性能和 HDI 成本。
+按当前 CAD 导出四张两层等厚装配板。其中 A14 使用右前延伸的 248 × 76 mm 板形，P15 带两个实际 SSD 插座的焊盘和定位孔，Box 采用七位端子及双网口让位。完整交付另含两种独立试验子板、询价清单、装配资料和四页 A3 检验图。[四机型首批 PCB 交付与一台／五台用量](pcb-pilot-set.md)
 
-| 样板 | 毛坯外接尺寸 mm | 样板厚度 mm | 正式定位板层数 |
-|---|---:|---:|---:|
-| A14 短板 | 248 × 64 | 0.8 | 10 |
-| P15 异形板 | 274 × 114 | 1.2 | 10 |
-| Cube | 142 × 142 | 1.6 | 10 |
-| Box | 110 × 74 | 1.2 | 6 |
-
-在仓库根目录用带 KiCad 9 pcbnew 的 Python 运行 `/usr/bin/python3 tools/fabrication/export_fit_boards.py`。四个独立 ZIP 默认在 `build/evt/fit-boards/`，每个可单独做制板询价。PCB、CNC 和打印均未向厂家发送私有模型或下单。[样板导出脚本](../../tools/fabrication/export_fit_boards.py)
+只导出四张全尺寸板时，仍可运行 `/usr/bin/python3 tools/fabrication/export_fit_boards.py`。各 Gerber 内的板框、孔位已与装配 CAD 比对，P15 额外回读两处插座的顶铜、阻焊和锡膏。[样板导出脚本](../../tools/fabrication/export_fit_boards.py)
 
 ## Box 网口试排结论
 

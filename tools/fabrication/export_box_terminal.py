@@ -170,7 +170,7 @@ def export_bench(dest):
             assert archive.testzip() is None
 
 
-def export(dest,positions=6):
+def export(dest,positions=6,include_bench=True):
     dest.mkdir(parents=True, exist_ok=True)
     card = SEVEN if positions == 7 else CARD
     parity = []
@@ -182,10 +182,6 @@ def export(dest,positions=6):
             "-o", dest / "carrier-SMT.csv", card)
         parity = ["--schematic-parity"]
     run("pcb", "drc", *parity, "--exit-code-violations", "-o", dest / "carrier-drc.rpt", card)
-    run("sch", "erc", "--exit-code-violations", "-o", dest / "bench-erc.rpt", BENCH)
-    run("sch", "export", "netlist", "--format", "kicadxml", "-o", dest / "bench.xml", BENCH)
-    check_circuit(dest / "bench.xml")
-    run("sch", "export", "pdf", "-o", dest / "Box-RS485-bench.pdf", BENCH)
     export_placement(dest / "Box-main-placement-only.kicad_pcb", front_terminal=True, terminal_positions=positions)
     with tempfile.TemporaryDirectory() as folder:
         plots = Path(folder)
@@ -212,8 +208,13 @@ def export(dest,positions=6):
             for path in files:
                 archive.write(path, path.name)
             assert archive.testzip() is None
-    export_bench(dest)
-    print(f"Verified isolated bench pin map and {positions}-contact carrier.")
+    if include_bench:
+        run("sch", "erc", "--exit-code-violations", "-o", dest / "bench-erc.rpt", BENCH)
+        run("sch", "export", "netlist", "--format", "kicadxml", "-o", dest / "bench.xml", BENCH)
+        check_circuit(dest / "bench.xml")
+        run("sch", "export", "pdf", "-o", dest / "Box-RS485-bench.pdf", BENCH)
+        export_bench(dest)
+    print(f"Verified {positions}-contact carrier.")
 
 
 if __name__ == "__main__":
