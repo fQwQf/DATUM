@@ -39,7 +39,7 @@ v45 原包提供了 Cube 和 Box 的外壳及定位板。架构文档的 BOM 采
 
 ## 两款笔记本的开发基线
 
-**A14 电池开发**　[未来随形整包、矩形电芯利用率与现货对比](docs/engineering/a14-custom-outline.md) ·　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [71.61 Wh 包前移试排与截面](docs/engineering/a14-lemur-fit.md) · [八区来料检验与分体假块](docs/engineering/a14-pack-inspection.md)
+**A14 电池开发**　[深圳目录电芯试排与小批采购判断](docs/engineering/a14-catalog-cells.md) · [未来随形整包、矩形电芯利用率与现货对比](docs/engineering/a14-custom-outline.md) ·　[单件价格、容量与装配余量](docs/engineering/a14-stock-retail.md) · [现货总装 CAD，原楔形 44.66 Wh / 可选平底 55.44 Wh](A14/cad/A14-stock-retail.scad) · [短主板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [71.61 Wh 包前移试排与截面](docs/engineering/a14-lemur-fit.md) · [八区来料检验与分体假块](docs/engineering/a14-pack-inspection.md)
 
 **v44 内部开发记录**　[两款内部布局与历史量产预算](docs/engineering/internal-development.md) · [5,000 台历史成本情景](docs/engineering/cost-model.xlsx)
 

@@ -1,0 +1,10 @@
+cell_count,model,qty,catalog_mAh,nominal_V,thickness_mm,width_mm,length_mm,planar_left_x_mm,planar_front_y_mm,tabs_toward,catalog_url
+4,LP4069110,2,4200,3.7,4,69,110,38.5,7,centre,https://www.lipolbattery.com/LiPo-Battery-4000mAh+.html
+4,LP2939113,2,1500,3.7,2.9,39,113,25.5,80.5,centre,https://www.lipolbattery.com/LiPo-Battery-1000mAh+.html
+6,LP434767,2,1700,3.7,4.3,47,67,33.75,7,rear,https://www.lipolbattery.com/LiPo-Battery-1000mAh+.html
+6,LP416067,2,2700,3.7,4.1,60,67,88.5,7,rear,https://www.lipolbattery.com/LiPo-Battery-2000mAh+.html
+6,LP2939113,2,1500,3.7,2.9,39,113,25.5,80.5,centre,https://www.lipolbattery.com/LiPo-Battery-1000mAh+.html
+8,LP434767,2,1700,3.7,4.3,47,67,33.75,7,rear,https://www.lipolbattery.com/LiPo-Battery-1000mAh+.html
+8,LP416067,2,2700,3.7,4.1,60,67,88.5,7,rear,https://www.lipolbattery.com/LiPo-Battery-2000mAh+.html
+8,LP2939113,2,1500,3.7,2.9,39,113,25.5,80.5,centre,https://www.lipolbattery.com/LiPo-Battery-1000mAh+.html
+8,LP261755,2,200,3.7,2.6,17,55,11.75,19,rear,https://www.lipolbattery.com/LiPo-Battery-200mAh+.html
