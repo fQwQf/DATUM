@@ -7,11 +7,15 @@ module host_trial() {
         translate([110.5,148.5,1.8]) cube([51,46,1.2]);
     }
 }
+module routed_rectangle(w,d) {
+    // A 1 mm router leaves R0.50 internal corners.
+    translate([.5,.5]) offset(r=.5, $fn=64) square([w-1,d-1]);
+}
 module cpu_carrier() {
     // Component aperture is provisional until the manufacturer's land pattern is received.
     difference() {
-        translate([105,149,4.35]) cube([62,45,.80]);
-        translate([124.8,159.5,4.2]) cube([22.4,26.4,1.2]);
+        translate([105,149,4.35]) linear_extrude(.80) routed_rectangle(62,45);
+        translate([124.7,159.4,4.2]) linear_extrude(1.2) routed_rectangle(22.6,26.6);
     }
 }
 module core_module() {

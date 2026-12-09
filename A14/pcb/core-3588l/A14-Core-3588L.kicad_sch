@@ -1,0 +1,323 @@
+(kicad_sch(version 20250114)(generator eeschema)(uuid 5df6f573-63f3-5bbb-a9cb-6fb2942a6f57)(paper "A4")(title_block(title "A14 | replaceable Core-3588L carrier")(rev "Bench development")(company "Para"))(lib_symbols (symbol "Para_A14_Core:Core-3588L-boot" (pin_names(offset 1.0))(in_bom yes)(on_board yes)(property "Reference" "U" (at 0.000 40.000 0) (effects (font(size 1.05 1.05))))(property "Value" "Core-3588L-boot" (at 0.000 37.000 0) (effects (font(size 1.05 1.05))))(property "Footprint" "" (at 0.000 0.000 0) (effects (font(size 1.05 1.05))(hide yes)))(symbol "Core-3588L-boot_0_1"(rectangle(start -15.24 35.56)(end 15.24 -35.56)(stroke(width .254)(type default))(fill(type background))))(symbol "Core-3588L-boot_1_1"(pin passive line(at -17.78 33.02 0)(length 2.54)(name "VCC4V0_SYS"(effects (font(size 1.0 1.0))))(number "DA31"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 27.94 0)(length 2.54)(name "VCC4V0_SYS"(effects (font(size 1.0 1.0))))(number "DA32"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 22.86 0)(length 2.54)(name "VCC4V0_SYS"(effects (font(size 1.0 1.0))))(number "DA33"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 17.78 0)(length 2.54)(name "VCC4V0_SYS"(effects (font(size 1.0 1.0))))(number "DB31"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 12.70 0)(length 2.54)(name "VCC4V0_SYS"(effects (font(size 1.0 1.0))))(number "DB32"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 7.62 0)(length 2.54)(name "GND"(effects (font(size 1.0 1.0))))(number "A1"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 2.54 0)(length 2.54)(name "GND"(effects (font(size 1.0 1.0))))(number "AA2"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -2.54 0)(length 2.54)(name "GND"(effects (font(size 1.0 1.0))))(number "AA7"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -7.62 0)(length 2.54)(name "VCCA_RK806"(effects (font(size 1.0 1.0))))(number "DD3"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -12.70 0)(length 2.54)(name "VDC_EXT"(effects (font(size 1.0 1.0))))(number "DD4"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -17.78 0)(length 2.54)(name "PWRON_L"(effects (font(size 1.0 1.0))))(number "DC29"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -22.86 0)(length 2.54)(name "RESET_L"(effects (font(size 1.0 1.0))))(number "BD15"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -27.94 0)(length 2.54)(name "UART2_TX_M0"(effects (font(size 1.0 1.0))))(number "AB10"(effects (font(size 0.95 0.95)))))(pin passive line(at -17.78 -33.02 0)(length 2.54)(name "UART2_RX_M0"(effects (font(size 1.0 1.0))))(number "AC8"(effects (font(size 0.95 0.95)))))))(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:R_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "R_Small"
+			(at 1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_Small_0_1"
+			(rectangle
+				(start -0.762 1.778)
+				(end 0.762 -1.778)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol(lib_id "Para_A14_Core:Core-3588L-boot")(at 60.96 87.63 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 198e86be-7772-5ef2-a30d-41868ee248fb)(property "Reference" "U1" (at 60.960 45.720 0) (effects (font(size 1.05 1.05))))(property "Value" "Core-3588L-boot" (at 60.960 47.870 0) (effects (font(size 1.05 1.05))))(property "Footprint" "" (at 60.960 87.630 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "U1")(unit 1)))))
+(wire(pts(xy 43.180 54.610)(xy 29.210 54.610))(stroke(width 0)(type default))(uuid ee6ac5de-e701-57fe-b6ba-26bf56fec905))
+(label "CORE_4V" (at 29.210 54.610 0) (effects (font(size 1 1))(justify left bottom)) (uuid 962c7d3d-41f5-559e-a019-d38f950a00d6))
+(wire(pts(xy 43.180 59.690)(xy 29.210 59.690))(stroke(width 0)(type default))(uuid 651612e4-79a2-5cf6-a8cd-1b5fadca3084))
+(label "CORE_4V" (at 29.210 59.690 0) (effects (font(size 1 1))(justify left bottom)) (uuid 7ae22f37-0d6f-5b1c-bcd3-68e70e4c79d6))
+(wire(pts(xy 43.180 64.770)(xy 29.210 64.770))(stroke(width 0)(type default))(uuid 6b64c27e-5c45-55c4-a045-be34b5a744b7))
+(label "CORE_4V" (at 29.210 64.770 0) (effects (font(size 1 1))(justify left bottom)) (uuid d078b295-e30b-5284-8f27-af920da3f4db))
+(wire(pts(xy 43.180 69.850)(xy 29.210 69.850))(stroke(width 0)(type default))(uuid 287f3e12-d4fc-5d0c-919b-47576f73151f))
+(label "CORE_4V" (at 29.210 69.850 0) (effects (font(size 1 1))(justify left bottom)) (uuid 9ea7b6f9-7e5e-5a1f-860b-890ac22e2e1b))
+(wire(pts(xy 43.180 74.930)(xy 29.210 74.930))(stroke(width 0)(type default))(uuid 6835ccea-5af2-5750-a546-3e94469efb2c))
+(label "CORE_4V" (at 29.210 74.930 0) (effects (font(size 1 1))(justify left bottom)) (uuid 26839b61-6293-51f7-81d7-b2cde4f8559f))
+(wire(pts(xy 43.180 80.010)(xy 29.210 80.010))(stroke(width 0)(type default))(uuid 74b3524b-820b-587f-afb9-2e16b1ea696c))
+(label "GND" (at 29.210 80.010 0) (effects (font(size 1 1))(justify left bottom)) (uuid 331d8337-c015-5ef6-874c-57fc3c9ed12e))
+(wire(pts(xy 43.180 85.090)(xy 29.210 85.090))(stroke(width 0)(type default))(uuid d7a0eded-42a8-55ba-ba6d-d09798d26d00))
+(label "GND" (at 29.210 85.090 0) (effects (font(size 1 1))(justify left bottom)) (uuid 72b4d5fe-eec3-5d11-a8cb-fc9059fac81b))
+(wire(pts(xy 43.180 90.170)(xy 29.210 90.170))(stroke(width 0)(type default))(uuid deaa53b4-e92d-5436-9e48-7849fc0e76d3))
+(label "GND" (at 29.210 90.170 0) (effects (font(size 1 1))(justify left bottom)) (uuid 75fe332f-ecbc-56aa-8e55-c22046be6f98))
+(wire(pts(xy 43.180 95.250)(xy 29.210 95.250))(stroke(width 0)(type default))(uuid 581129c0-8f9d-556f-9be7-506bd3d80f9e))
+(label "PMIC_BIAS" (at 29.210 95.250 0) (effects (font(size 1 1))(justify left bottom)) (uuid 6a864be3-069d-5013-ba77-fb9b21fc9c47))
+(wire(pts(xy 43.180 100.330)(xy 29.210 100.330))(stroke(width 0)(type default))(uuid 04507e9b-07c9-581c-9073-ddda6da51187))
+(label "VDC_EXT" (at 29.210 100.330 0) (effects (font(size 1 1))(justify left bottom)) (uuid 8ad6a67a-e700-54c1-b30f-bfd84177e772))
+(wire(pts(xy 43.180 105.410)(xy 29.210 105.410))(stroke(width 0)(type default))(uuid d92a21ed-88b5-5bc6-8b74-2214ad059626))
+(label "PWRON_L" (at 29.210 105.410 0) (effects (font(size 1 1))(justify left bottom)) (uuid 0fe11a2c-8802-5e1b-82dc-5b1f40256de6))
+(wire(pts(xy 43.180 110.490)(xy 29.210 110.490))(stroke(width 0)(type default))(uuid 854716e3-20c9-58b7-88ce-8e62f2b39a8d))
+(label "RESET_L" (at 29.210 110.490 0) (effects (font(size 1 1))(justify left bottom)) (uuid b0b40531-7756-5ea0-a09e-06d0637b64af))
+(wire(pts(xy 43.180 115.570)(xy 29.210 115.570))(stroke(width 0)(type default))(uuid d9053a0d-1900-55d6-b959-f64054960ca2))
+(label "MODULE_TX" (at 29.210 115.570 0) (effects (font(size 1 1))(justify left bottom)) (uuid 2b545b8f-471c-52c6-8353-79b0502944e2))
+(wire(pts(xy 43.180 120.650)(xy 29.210 120.650))(stroke(width 0)(type default))(uuid b9643aca-c892-5029-b506-ccf94d3729e6))
+(label "MODULE_RX" (at 29.210 120.650 0) (effects (font(size 1 1))(justify left bottom)) (uuid b33a86ef-c148-5649-baea-21364173a514))
+(symbol(lib_id "Connector:TestPoint")(at 121.92 55.88 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid dfa545f8-9102-5cbf-9ecf-e0ec6c4cf1b4)(property "Reference" "TP1" (at 127.000 49.530 0) (effects (font(size 1.05 1.05))))(property "Value" "CORE_4V" (at 127.000 51.680 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 121.920 55.880 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP1")(unit 1)))))
+(wire(pts(xy 121.920 55.880)(xy 109.220 55.880))(stroke(width 0)(type default))(uuid 3560b1ac-bfa8-5a46-a328-06c7ed92feca))
+(label "CORE_4V" (at 109.220 55.880 0) (effects (font(size 1 1))(justify left bottom)) (uuid cdf29679-1479-5d07-b08a-446d13364f11))
+(symbol(lib_id "Connector:TestPoint")(at 170.18 55.88 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 56163ab5-4f17-5a85-89b8-e0a2f4a5540e)(property "Reference" "TP2" (at 175.260 49.530 0) (effects (font(size 1.05 1.05))))(property "Value" "GND" (at 175.260 51.680 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 170.180 55.880 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP2")(unit 1)))))
+(wire(pts(xy 170.180 55.880)(xy 157.480 55.880))(stroke(width 0)(type default))(uuid 36c8213a-9ac9-515a-a796-af6840639b5a))
+(label "GND" (at 157.480 55.880 0) (effects (font(size 1 1))(justify left bottom)) (uuid 8b904b9d-7086-5f75-a5cc-ece7ac23ecfd))
+(symbol(lib_id "Connector:TestPoint")(at 218.44 55.88 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 0424410a-b12b-5515-a8b8-c03fe659ea28)(property "Reference" "TP3" (at 223.520 49.530 0) (effects (font(size 1.05 1.05))))(property "Value" "CORE_4V" (at 223.520 51.680 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 218.440 55.880 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP3")(unit 1)))))
+(wire(pts(xy 218.440 55.880)(xy 205.740 55.880))(stroke(width 0)(type default))(uuid dc6750d7-9586-577a-bbba-11cb6cafc981))
+(label "CORE_4V" (at 205.740 55.880 0) (effects (font(size 1 1))(justify left bottom)) (uuid 8e1fd7ef-f53c-594b-9626-8829803f4a45))
+(symbol(lib_id "Connector:TestPoint")(at 121.92 72.39 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 34ce4744-54d9-5476-9766-c5ae1131aaf8)(property "Reference" "TP4" (at 127.000 66.040 0) (effects (font(size 1.05 1.05))))(property "Value" "GND" (at 127.000 68.190 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 121.920 72.390 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP4")(unit 1)))))
+(wire(pts(xy 121.920 72.390)(xy 109.220 72.390))(stroke(width 0)(type default))(uuid dc008b27-bcb8-5a54-9759-d06706170daa))
+(label "GND" (at 109.220 72.390 0) (effects (font(size 1 1))(justify left bottom)) (uuid 5fddbfdc-b569-5561-884a-b594438f56bd))
+(symbol(lib_id "Connector:TestPoint")(at 170.18 72.39 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid e3b78d4a-d17f-551d-b617-842305097789)(property "Reference" "TP5" (at 175.260 66.040 0) (effects (font(size 1.05 1.05))))(property "Value" "CORE_4V" (at 175.260 68.190 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 170.180 72.390 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP5")(unit 1)))))
+(wire(pts(xy 170.180 72.390)(xy 157.480 72.390))(stroke(width 0)(type default))(uuid c732002f-7e0f-57e8-b758-4e1ac075e364))
+(label "CORE_4V" (at 157.480 72.390 0) (effects (font(size 1 1))(justify left bottom)) (uuid dce140ec-cfe7-5d12-933c-79b39edde0d0))
+(symbol(lib_id "Connector:TestPoint")(at 218.44 72.39 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 59818041-2df2-5b3e-a9de-919fd429b852)(property "Reference" "TP6" (at 223.520 66.040 0) (effects (font(size 1.05 1.05))))(property "Value" "GND" (at 223.520 68.190 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 218.440 72.390 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP6")(unit 1)))))
+(wire(pts(xy 218.440 72.390)(xy 205.740 72.390))(stroke(width 0)(type default))(uuid 0ac8ff80-39d9-5ad9-8709-7eca9b97a222))
+(label "GND" (at 205.740 72.390 0) (effects (font(size 1 1))(justify left bottom)) (uuid 3291f9c5-5670-56a5-aedd-c924d7907870))
+(symbol(lib_id "Connector:TestPoint")(at 121.92 88.90 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid cf8d9da7-b710-5dba-b4f8-d48e0a626b9f)(property "Reference" "TP7" (at 127.000 82.550 0) (effects (font(size 1.05 1.05))))(property "Value" "PMIC_BIAS" (at 127.000 84.700 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 121.920 88.900 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP7")(unit 1)))))
+(wire(pts(xy 121.920 88.900)(xy 109.220 88.900))(stroke(width 0)(type default))(uuid 54e11634-7881-5a56-bd6c-0af77c5dbf5f))
+(label "PMIC_BIAS" (at 109.220 88.900 0) (effects (font(size 1 1))(justify left bottom)) (uuid 9d594c61-228d-5d93-a0c5-c1d958890a03))
+(symbol(lib_id "Connector:TestPoint")(at 170.18 88.90 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 16f1ee12-ee41-5dbd-9d80-49fe32cb7813)(property "Reference" "TP8" (at 175.260 82.550 0) (effects (font(size 1.05 1.05))))(property "Value" "VDC_EXT" (at 175.260 84.700 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 170.180 88.900 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP8")(unit 1)))))
+(wire(pts(xy 170.180 88.900)(xy 157.480 88.900))(stroke(width 0)(type default))(uuid 1b7e59d6-6269-5c81-a062-ea9d0c64f99a))
+(label "VDC_EXT" (at 157.480 88.900 0) (effects (font(size 1 1))(justify left bottom)) (uuid ca2f072c-b549-5c50-a09c-38148a953d35))
+(symbol(lib_id "Connector:TestPoint")(at 218.44 88.90 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 2dd2a1fb-3059-5133-8027-e1fefd92ef04)(property "Reference" "TP9" (at 223.520 82.550 0) (effects (font(size 1.05 1.05))))(property "Value" "PWRON_L" (at 223.520 84.700 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 218.440 88.900 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP9")(unit 1)))))
+(wire(pts(xy 218.440 88.900)(xy 205.740 88.900))(stroke(width 0)(type default))(uuid 11380b1c-1344-53fc-9fa6-956b33fcee43))
+(label "PWRON_L" (at 205.740 88.900 0) (effects (font(size 1 1))(justify left bottom)) (uuid deca3991-db0b-56e9-a33c-144742c625e8))
+(symbol(lib_id "Connector:TestPoint")(at 121.92 105.41 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid b19f0143-e5a6-5248-86c9-90c7a65962d3)(property "Reference" "TP10" (at 127.000 99.060 0) (effects (font(size 1.05 1.05))))(property "Value" "RESET_L" (at 127.000 101.210 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 121.920 105.410 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP10")(unit 1)))))
+(wire(pts(xy 121.920 105.410)(xy 109.220 105.410))(stroke(width 0)(type default))(uuid 44774827-9068-527b-be6f-0f4e523e1e4b))
+(label "RESET_L" (at 109.220 105.410 0) (effects (font(size 1 1))(justify left bottom)) (uuid 233f2996-934c-5dbf-b669-80f50be70945))
+(symbol(lib_id "Connector:TestPoint")(at 170.18 105.41 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 8bf9072d-25ad-561c-829e-170eea503306)(property "Reference" "TP11" (at 175.260 99.060 0) (effects (font(size 1.05 1.05))))(property "Value" "MODULE_TX" (at 175.260 101.210 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm" (at 170.180 105.410 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP11")(unit 1)))))
+(wire(pts(xy 170.180 105.410)(xy 157.480 105.410))(stroke(width 0)(type default))(uuid 6cc98023-b05f-5d95-a1ec-fdddb92bb1a6))
+(label "MODULE_TX" (at 157.480 105.410 0) (effects (font(size 1 1))(justify left bottom)) (uuid 713a8f94-0f5e-5eb7-b1ac-1ed73b2082cc))
+(symbol(lib_id "Connector:TestPoint")(at 218.44 105.41 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid a00876b1-4e31-5b51-bd6d-654daae58f3b)(property "Reference" "TP12" (at 223.520 99.060 0) (effects (font(size 1.05 1.05))))(property "Value" "DEBUG_TX" (at 223.520 101.210 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm" (at 218.440 105.410 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP12")(unit 1)))))
+(wire(pts(xy 218.440 105.410)(xy 205.740 105.410))(stroke(width 0)(type default))(uuid d395e768-c23d-5758-92d2-1f11fe92c7bb))
+(label "DEBUG_TX" (at 205.740 105.410 0) (effects (font(size 1 1))(justify left bottom)) (uuid 23a0ee65-d0da-56f5-ac66-82a7f0e7d0c2))
+(symbol(lib_id "Connector:TestPoint")(at 121.92 121.92 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid 3ece64cd-39d9-5125-97f3-435391607fcd)(property "Reference" "TP13" (at 127.000 115.570 0) (effects (font(size 1.05 1.05))))(property "Value" "MODULE_RX" (at 127.000 117.720 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm" (at 121.920 121.920 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP13")(unit 1)))))
+(wire(pts(xy 121.920 121.920)(xy 109.220 121.920))(stroke(width 0)(type default))(uuid 9fce09e0-5846-57b1-972b-04d87c3caae8))
+(label "MODULE_RX" (at 109.220 121.920 0) (effects (font(size 1 1))(justify left bottom)) (uuid beaa87d8-14e1-5d61-9dfd-d8cdef5e102d))
+(symbol(lib_id "Connector:TestPoint")(at 170.18 121.92 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid e8b8da86-abb3-5b9d-8185-d1151ba33b4c)(property "Reference" "TP14" (at 175.260 115.570 0) (effects (font(size 1.05 1.05))))(property "Value" "DEBUG_RX" (at 175.260 117.720 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm" (at 170.180 121.920 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP14")(unit 1)))))
+(wire(pts(xy 170.180 121.920)(xy 157.480 121.920))(stroke(width 0)(type default))(uuid 61a288be-3fbc-5382-ade9-ec76dad4fd7b))
+(label "DEBUG_RX" (at 157.480 121.920 0) (effects (font(size 1 1))(justify left bottom)) (uuid 0e28242e-e85c-5274-9b10-0dcb64c8b8ab))
+(symbol(lib_id "Connector:TestPoint")(at 218.44 121.92 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid ec4c4a7e-5ff3-5285-a2a2-62f6df9a19c2)(property "Reference" "TP15" (at 223.520 115.570 0) (effects (font(size 1.05 1.05))))(property "Value" "GND" (at 223.520 117.720 0) (effects (font(size 1.05 1.05))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 218.440 121.920 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "TP15")(unit 1)))))
+(wire(pts(xy 218.440 121.920)(xy 205.740 121.920))(stroke(width 0)(type default))(uuid fc9d5fb1-034e-59fb-b94a-5febc9a87dd6))
+(label "GND" (at 205.740 121.920 0) (effects (font(size 1 1))(justify left bottom)) (uuid 7bc1b5c2-872c-576f-8d3b-78fe9453b2a7))
+(symbol(lib_id "Device:R_Small")(at 142.24 147.32 0)(unit 1)(in_bom yes)(on_board yes)(dnp yes)(uuid 74509bd7-7ce0-595c-8985-acb29834827a)(property "Reference" "R1" (at 148.590 144.780 0) (effects (font(size 1.05 1.05))))(property "Value" "100R" (at 148.590 146.930 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 142.240 147.320 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "RC0603FR-07100RL" (at 142.240 147.320 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "R1")(unit 1)))))
+(wire(pts(xy 142.240 144.780)(xy 129.540 144.780))(stroke(width 0)(type default))(uuid a1dd439c-087b-5898-a64a-cadacfee12d4))
+(label "MODULE_RX" (at 129.540 144.780 0) (effects (font(size 1 1))(justify left bottom)) (uuid b1acefaf-991d-5406-ad69-0e8e495c3479))
+(wire(pts(xy 142.240 149.860)(xy 129.540 149.860))(stroke(width 0)(type default))(uuid b4876c0f-d938-5ee3-adee-9e87d3337895))
+(label "DEBUG_RX" (at 129.540 149.860 0) (effects (font(size 1 1))(justify left bottom)) (uuid 60690e3b-70ac-5705-870d-5d1e319676a4))
+(symbol(lib_id "Device:R_Small")(at 198.12 147.32 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 704a66af-3508-576a-83c6-0681aa9d64e5)(property "Reference" "R2" (at 204.470 144.780 0) (effects (font(size 1.05 1.05))))(property "Value" "100R" (at 204.470 146.930 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 198.120 147.320 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "RC0603FR-07100RL" (at 198.120 147.320 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-Core-3588L"(path "/5df6f573-63f3-5bbb-a9cb-6fb2942a6f57"(reference "R2")(unit 1)))))
+(wire(pts(xy 198.120 144.780)(xy 185.420 144.780))(stroke(width 0)(type default))(uuid 0611d0a8-c529-561e-afbc-c33dd2405b62))
+(label "MODULE_TX" (at 185.420 144.780 0) (effects (font(size 1 1))(justify left bottom)) (uuid f6964d38-cc3b-51e7-8919-69730bf69749))
+(wire(pts(xy 198.120 149.860)(xy 185.420 149.860))(stroke(width 0)(type default))(uuid b6913d17-47f1-5d7d-90f7-247ec37bf25e))
+(label "DEBUG_TX" (at 185.420 149.860 0) (effects (font(size 1 1))(justify left bottom)) (uuid 57487a9e-bd1b-5f2c-8f72-7ee1a455d4b3))
+(text "A14   /   Core-3588L boot carrier"(at 22 20 0)(effects (font(size 3 3))(justify left))(uuid 08f172f2-2104-570f-b5d3-1e181a732c33))
+(text "4.00 V current-limited fixture. U1 is a logical subset only; no approved module footprint."(at 22 28 0)(effects (font(size 1.4 1.4))(justify left))(uuid a8b20a8f-6b0b-5494-bd70-5af639410f3d))
+(text "Selected module lands"(at 25 38 0)(effects (font(size 1.7 1.7))(justify left))(uuid 64799979-310f-54bc-9443-72848f82eda3))
+(text "Carrier access points"(at 110 38 0)(effects (font(size 1.7 1.7))(justify left))(uuid ad2d7b4d-5221-524f-aabd-d7064f6a714d))
+(text "TP1/2 input; TP3/4 dummy load; TP5/6 local voltage sense."(at 24 137 0)(effects (font(size 1.4 1.4))(justify left))(uuid e34e3804-6954-5a44-9e40-53d9c1ae6a57))
+(text "DD3 bias is independent; validate its source and ramp against the reference carrier."(at 24 159 0)(effects (font(size 1.4 1.4))(justify left))(uuid bdf9fbda-cca3-5f9b-955e-d4878780fbfa))
+(text "TTL 3.3 V, 1500000 8N1. R1 DNP isolates the adapter TX. No TTL adapter power."(at 24 165 0)(effects (font(size 1.4 1.4))(justify left))(uuid 9fdc46df-fb5d-5135-b5fc-8e61985d9bc1))
+(sheet_instances(path "/"(page "1"))))
