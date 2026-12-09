@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 
 import manifold3d as mf
 import numpy as np
+import pcbnew as k
 from check_internals import PARTS, ROOT, render
 
 CAD = ROOT / "P15/cad"
@@ -49,11 +50,11 @@ def check(work):
 
     plug, bundle, unlock = [module(SOURCE, f'p15_edp_fixed("{p}")') for p in ("plug","bundle","unlock")]
     # The top-side footprint rule must follow the cable across the PCB.
-    zone = BOARD.read_text().split('(name "J_EDP cable fanout")',1)[1].split("(polygon (pts",1)
-    assert "(footprints not_allowed)" in zone[0] and "(tracks allowed)" in zone[0]
-    outline = re.findall(r"\(xy ([-.\d]+) ([-.\d]+)\)", zone[1].split("))",1)[0])
-    keepout = mf.CrossSection([np.array([(37+float(x),222-float(y)) for x,y in outline])],
-                              mf.FillRule.EvenOdd)
+    pcb = k.LoadBoard(str(BOARD))
+    zone, = (z for z in pcb.Zones() if z.GetZoneName() == "J_EDP cable fanout")
+    assert zone.GetDoNotAllowFootprints() and not zone.GetDoNotAllowTracks()
+    outline = [(37+k.ToMM(p.x), 222-k.ToMM(p.y)) for p in zone.Outline().Outline(0).CPoints()]
+    keepout = mf.CrossSection([np.array(outline)], mf.FillRule.EvenOdd)
     on_board = mf.CrossSection.square((40,222-169.8)).translate((110,169.8))
     assert ((bundle.project() ^ on_board)-keepout).area() < .001
     track = plug + bundle
@@ -67,12 +68,12 @@ def check(work):
         case = render(work,ENTRY,'SHOW_INTERNALS=false',f'LID_OPEN_ANGLE={angle}')
         assert (track ^ case).volume() < .005, angle
     # VRM has an XY reservation on the placement PCB but no component height yet.
-    text = BOARD.read_text().split('(footprint "DATUM_v44:VRM1"',1)[1].split('(footprint ',1)[0]
-    pos = re.search(r'\(at ([-.\d]+) ([-.\d]+)\)',text)
-    box = re.search(r'\(fp_rect \(start ([-.\d]+) ([-.\d]+)\) \(end ([-.\d]+) ([-.\d]+)\)',text)
-    x,y = map(float,pos.groups())
-    x0,y0,x1,y1 = map(float,box.groups())
-    obstacles["VRM"] = mf.Manifold.cube((x1-x0,y1-y0,12)).translate((37+x+x0,222-y-y1,0))
+    vrm = pcb.FindFootprintByReference("VRM1")
+    box, = (g for g in vrm.GraphicalItems() if g.GetShape() == k.SHAPE_T_RECT)
+    start, end = box.GetStart(), box.GetEnd()
+    x0, x1 = sorted((k.ToMM(start.x), k.ToMM(end.x)))
+    y0, y1 = sorted((k.ToMM(start.y), k.ToMM(end.y)))
+    obstacles["VRM"] = mf.Manifold.cube((x1-x0,y1-y0,12)).translate((37+x0,222-y1,0))
     for name, part in obstacles.items():
         clash = (track ^ part).volume()
         assert clash < .005, (name,clash)

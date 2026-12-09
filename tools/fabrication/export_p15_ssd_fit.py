@@ -34,6 +34,8 @@ def export(dest):
         fp.SetPosition(fp.GetPosition() - point(54, 24))
         fp.SetParent(trial)
         trial.Add(fp)
+        for pad in fp.Pads():
+            pad.SetNetCode(0)
     corners = [point(0, 0), point(30, 0), point(30, 90), point(0, 90)]
     for a, b in zip(corners, corners[1:] + corners[:1], strict=True):
         edge = k.PCB_SHAPE(trial)

@@ -1,0 +1,5 @@
+grid_mm,slot,input_copper_mOhm,switched_copper_mOhm,ground_copper_mOhm,copper_loop_mOhm
+0.125,1,20.31,14.138,8.788,43.236
+0.125,2,20.303,14.138,11.539,45.981
+0.1,1,19.927,13.812,8.829,42.569
+0.1,2,19.954,13.812,11.596,45.361
