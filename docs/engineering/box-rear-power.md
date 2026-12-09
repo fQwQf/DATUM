@@ -1,6 +1,6 @@
 # Box 后置 USB-C 供电首件
 
-本版交付物是一块可单独试制的两层后接口板及其六芯引线。后板只装 GCT USB4105-GF-A，USB-A 焊盘留空，钢网不开 USB-A 窗口。系统载板已画入配对座、两个 CC 下拉和原始输入测点。整机电源转换、充电和 UPS 仍在开发，后板首件的验收范围到主板 TP11。两端工程的 J1 各指本板的插座。[后板 KiCad](../../Box/pcb/rear-power/Box-rear-power.kicad_pro) · [主板 KiCad](../../Box/pcb/q38/Box-Q38-carrier.kicad_pro) · [机械 CAD](../../Box/cad/rear-io-fit.scad)
+本版交付物是一块可单独试制的两层后接口板及其六芯引线。后板只装 GCT USB4105-GF-A，USB-A 焊盘留空，钢网不开 USB-A 窗口。系统载板已画入配对座、两个 CC 下拉和原始输入测点。下游另有[核心板 5 V 升压试板](box-core-supply.md)，原始输入至 1S 系统输出的充电与切换仍在开发，后板首件的验收范围到主板 TP11。两端工程的 J1 各指本板的插座。[后板 KiCad](../../Box/pcb/rear-power/Box-rear-power.kicad_pro) · [主板 KiCad](../../Box/pcb/q38/Box-Q38-carrier.kicad_pro) · [机械 CAD](../../Box/cad/rear-io-fit.scad)
 
 ## 代工装配
 

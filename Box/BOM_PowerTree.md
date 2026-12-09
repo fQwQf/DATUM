@@ -6,6 +6,7 @@
 | :--- | :--- | :--- | :--- |
 | `+VIN_USB` | USB-C 5 V / PD 5–20 V 宽压输入（ESD + 过压钳位） | 5 V 2 A ~ 20 V 1.5 A | 按上游声明或协商的电流限额取电；弱源需限制充电和负载 |
 | `+VSYS_UPS` | NVDC 升降压充放电管理（TI BQ25792 / 南芯 SC8886） | 1S SYS，4 A 为板级目标 | 外部断电时由 1S 成品包接管，负载端电压下限和持续运行须实测；SYS 随电池和设定变化 |
+| `SOM_5V`（Q38） | 1S 系统输出经 TPS61022 升至 4.992 V | 1.50 A 设计目标 | 已完成载板布线，先做[独立电源试板](../docs/engineering/box-core-supply.md)。 |
 | `+VCORE_RK` | 瑞芯微配套多路 PMIC（RK806 / RK809 级） | 多路 DCDC + LDO | RK3572 核心（1 W 典型 / 3.5 W 峰值）、LPDDR4X 与 32 GB eMMC |
 | `+3V3_M2` | 3.3 V 稳压，低电量仍需开盘时评估升降压 | 3.3 V / 3 A | M.2 2280 NVMe 和 2230 Wi-Fi 独立断电；若用纯降压，须验证负载压降并在失稳前有序关盘 |
 | `ISO_3V3`（RS-485 台架） | 川土微 CA-IS3092W 内置隔离转换器，SEL 接 GNDB | 仅供本收发器，外载预算待核 | 3.3 V 主机侧预算见[隔离端口记录](../docs/engineering/box-field-terminal.md)。原候选 B0503S-1WR3 的厂家耐压为 1500 VDC。 |

@@ -56,6 +56,18 @@ def check_electrical(out):
         "USB_CC1": {("J1","3"),("R3","1")},
         "USB_CC2": {("J1","4"),("R4","1")},
     })
+    supply = "Core supply/"
+    expect["GND"].update({(f"C{i}", "2") for i in range(1, 6)})
+    expect["GND"].update({("TP13","1"), ("TP15","1"), ("U2","1"), ("R6","2")})
+    expect["SOM_5V"].add(("R7","2"))
+    expect.update({
+        supply+"VSYS_1S": {("C1","1"),("C2","1"),("L1","1"),("TP12","1"),
+                            ("U2","5"),("U2","6"),("U2","7")},
+        supply+"BOOST_SW": {("L1","2"),("U2","2")},
+        supply+"BOOST_FB": {("C6","2"),("R5","2"),("R6","1"),("U2","4")},
+        supply+"BOOST_5V": {("C3","1"),("C4","1"),("C5","1"),("C6","1"),("R5","1"),
+                             ("R7","1"),("TP14","1"),("U2","3")},
+    })
     assert nets == expect
     all_pins = {f"J{j}_{n}" for j in (1,2) for n in range(1,101)}
     connected = {p for pins in nets.values() for ref,p in pins if ref=="U1"}
@@ -72,6 +84,8 @@ def check_electrical(out):
     pcb = pcbnew.LoadBoard(str(board))
     assert pcb.FindFootprintByReference("R1").IsDNP()
     assert not pcb.FindFootprintByReference("R2").IsDNP()
+    for ref in ("R7","C6"):
+        assert pcb.FindFootprintByReference(ref).IsDNP(), ref
     print(f"{len(connected)}/200 defined contacts; {len(open_pins)} open; {len(erc)} open-pin ERC findings")
     return pcb
 
@@ -83,7 +97,8 @@ def xy(point):
 def check_fit(pcb, work):
     pol = pcbnew.SHAPE_POLY_SET()
     assert pcb.GetBoardPolygonOutlines(pol) and pol.OutlineCount()==1
-    outline = mf.CrossSection([np.array([xy(p) for p in pol.Outline(0).CPoints()])],mf.FillRule.EvenOdd)
+    pcb_outline = np.array([xy(p) for p in pol.Outline(0).CPoints()])
+    outline = mf.CrossSection([pcb_outline], mf.FillRule.EvenOdd)
     host = render(work,SCAD,'PART="main"')
     ring = max(host.project().to_polygons(),key=lambda q: abs(np.dot(q[:,0],np.roll(q[:,1],1))
                                                              -np.dot(q[:,1],np.roll(q[:,0],1))))
@@ -113,10 +128,14 @@ def check_fit(pcb, work):
             probe=mf.Manifold.cylinder(16,.5,.5,36).translate((x,y,8.35))
             assert all((probe^p).volume()<.001 for p in parts), ref
         else:
-            w,d,h=(5.4,3.6,2.7) if ref=="SW1" else (2.4,1.3,.7)
+            bounds = {
+                "SW1": (5.4,3.6,2.7), "U2": (2.1,2.1,1.0), "L1": (6.0,5.5,3.0),
+                "R7": (3.3,1.7,.7), **{f"C{i}": (1.45,2.1,1.5) for i in range(1,6)},
+            }
+            w,d,h=bounds.get(ref, (2.4,1.3,.7))
             body=mf.Manifold.cube((w,d,h)).translate((x-w/2,y-d/2,8.3))
         assert all((body^p).volume()<.001 for p in parts+hood),ref
-    return ring
+    return pcb_outline
 
 
 def draw(pcb,ring,path):
@@ -138,7 +157,7 @@ def draw(pcb,ring,path):
                 ax.add_patch(Circle((a,b),rad,fc="white" if fp.GetReference().startswith("H") else "#a6894b",
                                     ec="#554e40",lw=.45))
             ref=fp.GetReference()
-            if ax==right and not ref.startswith("H"):
+            if ax == right and 39 < x < 78 and 43 < y < 68 and not ref.startswith("H"):
                 dy=-1.7 if ref in ("R1","R2","TP5","TP7","TP10") else 1.5
                 ax.text(x,y+dy,ref,ha="center",fontsize=7)
         ax.set_aspect("equal");ax.set_xlabel("X (mm)")

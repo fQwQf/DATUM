@@ -10,6 +10,8 @@
 
 后置 USB-C 的[可拆供电小板](pcb/rear-power/Box-rear-power.kicad_pro)已具备独立首件包。[线束针序、成本、导出与测试](../docs/engineering/box-rear-power.md)
 
+核心板 5 V 供电已在载板上布线，可从同一布局导出独立试板。[代工资料、人民币 BOM 与带载验收](../docs/engineering/box-core-supply.md)
+
 ## v45 目标规格
 - **整机尺寸**：`118 × 82 × 18 mm`，纯平无鳍曜石石墨（`#23262A`）CNC 一体金属壳，左上角双线基准标（Mark #1）
 - **核心平台**：**RK3572**（2×A73 + 6×A53，4 TOPS NPU 支持 INT4/FP8/W4A16，**典型功耗 1 W / 满载 3.5 W / 休眠 0.225 W**）
