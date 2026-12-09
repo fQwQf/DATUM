@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="297mm" viewBox="0 0 210 297">
+<title>Box Q38 核心板收料核对页，A4，孔位 1:1</title>
+<style>
+text{font-family:"Noto Sans CJK SC",sans-serif;fill:#18282e;font-size:3.1px}
+.title{font-weight:bold;font-size:6.4px}.head{font-weight:bold;font-size:4.05px}
+.small{font-size:2.7px}.muted{fill:#455c63}.line{stroke:#819298;stroke-width:.23;fill:none}
+.outline{stroke:#273d44;stroke-width:.26;fill:none}.marker{fill:#256a72}.soft{fill:#eef4f3}
+</style>
+<defs>
+  <g id="datum" fill="none" stroke="#273d44" stroke-width=".22">
+    <rect width="38" height="38" rx=".8"/>
+    <circle cx="2" cy="2" r="1"/><circle cx="36" cy="2" r="1"/>
+    <circle cx="2" cy="36" r="1"/><circle cx="36" cy="36" r="1"/>
+  </g>
+</defs>
+<rect width="210" height="297" fill="white"/>
+<text x="15" y="20" class="title">Box · Q38 核心板来料核对</text>
+<text x="15" y="29">ICORE-3572Q38 模块与 AIO-3572Q38 原配底板。同一套来料完成左右两图核对。</text>
+<text x="15" y="36" class="small muted">A4 纵向，打印比例 100%。先量页底校尺。模块外框、孔径和孔距为名义尺寸，连接器色标只表示方向。</text>
+<path class="line" d="M15 41H195"/>
+<text x="15" y="52" class="head">① 模块底视</text><text x="108" y="52" class="head">② Box 载板俯视</text>
+<text x="15" y="58" class="small">按厂图第 4 页对齐，连接器朝观察者。</text>
+<text x="108" y="58" class="small">原图左右镜像，图上方为后接口方向 +Y。</text>
+<g transform="translate(38 67)">
+  <use xlink:href="#datum"/><path class="marker" d="M2 26l1.3-2.1H.7z M36 12l1.3 2.1h-2.6z"/>
+  <text x="6" y="26" class="small">J3 · 1</text><text x="24" y="13" class="small">J1 · 1</text>
+</g>
+<g transform="translate(132 67)">
+  <use xlink:href="#datum"/><path class="marker" d="M36 26l1.3-2.1h-2.6z M2 12l1.3 2.1H.7z"/>
+  <text x="5" y="13" class="small">J1 · 1</text><text x="23" y="26" class="small">J3 · 1</text>
+</g>
+<text x="15" y="116">两图外框均为 38 × 38 mm。四角孔 Ø2.00 mm，中心距 34 × 34 mm。</text>
+<text x="15" y="123" class="small muted">保留标有芯片、连接器及针一的照片。模块照片标 J3，第二份针表标 J2，需由供方确认对应关系。</text>
+<path class="line" d="M15 129H195"/>
+<text x="15" y="140" class="head">来料与装配实测</text>
+<text x="15" y="151">模块丝印／版次</text><path class="line" d="M46 152H100"/>
+<text x="108" y="151">原配底板丝印／版次</text><path class="line" d="M144 152H195"/>
+<text x="15" y="162">模块 J1 料号</text><path class="line" d="M46 163H100"/>
+<text x="108" y="162">主板配对料号</text><path class="line" d="M144 163H195"/>
+<text x="15" y="173">模块 J3 料号</text><path class="line" d="M46 174H100"/>
+<text x="108" y="173">主板配对料号</text><path class="line" d="M144 174H195"/>
+<text x="15" y="185">完全插合后，从主板顶面量至模块 PCB 底面，四角分别记录（mm）</text>
+<text x="15" y="195">左前</text><path class="line" d="M26 196H56"/><text x="61" y="195">右前</text><path class="line" d="M72 196H102"/>
+<text x="108" y="195">左后</text><path class="line" d="M119 196H149"/><text x="154" y="195">右后</text><path class="line" d="M165 196H195"/>
+<text x="15" y="207">模块底面至最高器件</text><path class="line" d="M50 208H84"/><text x="86" y="207">mm</text>
+<text x="108" y="207">测量工具／精度</text><path class="line" d="M139 208H195"/>
+<rect x="15" y="215" width="180" height="25" rx="1" class="soft"/>
+<text x="19" y="223">Box 名义顶盖净空 = 7.70 − 插合后两板间距 − 模块底面至最高器件（mm）。</text>
+<text x="19" y="231" class="small">给结构试装留 0.50 mm 时，两项实测值之和须 ≤7.20 mm。计入测量误差，散热件和公差另算。</text>
+<text x="15" y="250">供方针序／焊盘版本</text><path class="line" d="M50 251H100"/>
+<text x="108" y="250">核对人／日期</text><path class="line" d="M135 251H195"/>
+<text x="15" y="261" class="small">资料依据　Firefly ICORE-3572Q38 V0.1，第 4–5 页。此页仅作对位和量测，焊盘须用核准的配对座厂图。</text>
+<path class="outline" d="M15 272v4m0-2H115m0-2v4"/>
+<text x="65" y="282" text-anchor="middle">100.00 mm 校尺</text>
+</svg>

@@ -17,6 +17,29 @@ Box 的短盘样机有了独立的 [KiCad 主板工程](../../Box/pcb/q38/Box-Q3
 
 两者是采购选项，台架套装已含一片模块。本次查得均可选购，采用项目汇率 1 元兑 US$0.14985，大陆含税交付、随附件及交期须按订单核价。本轮没有下单。**厂方的 12 V / 3 A 适配器接 AIO 原配底板；裸模块入口规格为 5.00 V ±5%。** [指定套装](https://www.t-firefly.com/products/icore-3572q38?variant=61723041595532) · [指定单模块](https://www.t-firefly.com/products/icore-3572q38?variant=63496520007820) · [原配底板首启](https://community.t-firefly.com/en/docs/products/motherboard/AIO-3572Q38/getting-started/quick-start)
 
+## 核心板配对与安装高度
+
+ICORE-3572Q38 中文 V0.1 第 4 页是模块底视照片。按该图姿态，左座标 J3、针一朝下，右座标 J1、针一朝上。本版 Box 以照片上方朝机身后方试排。翻到载板俯视后左右互换，J1 位于左侧、针一朝后，J3 位于右侧、针一朝前。两座在照片和机械线图中的接触面外形也不同，应分别取得模块端和载板端的完整料号。第二份电气针表标 J2，厂图未明确说明它和照片 J3 的对应关系。现有公开资料尚不足以确定焊盘间距、原点、镜像针序和插合高度；此次只把装配基准写入 KiCad 的绘图层，未给 U1 添加可生成铜层的封装。[原厂规格书，第 4–5 页](https://download.t-firefly.com/Spec/CoreBorads/ICORE-3572Q38_Specification_CN.pdf) · [原厂模块下载页](https://community.t-firefly.com/en/doc/download/424) · [原厂 AIO 文档源码](https://github.com/Firefly-docs/products-docs/tree/master/en/Motherboard/AIO-3572Q38)
+
+模块板身为 38 × 38 × 1.60 mm，四个 Ø2.00 mm 孔为 34 × 34 mm 孔阵。依图按居中安装，Box 坐标下的孔心 X 为 78、112 mm，Y 为 15、49 mm。OpenSCAD 已建模块基板与实孔，主板绘图层标出相同的四个圆。孔属于模块，当前主板保持原有钻孔。固定件需匹配实际间距与模块孔公差，尤其要避开板下电池。原厂侧视图标出整体高 5.50 mm，背面凸出基板底面 1.00 mm，因此模块底面到最高器件的名义高度为 **4.50 mm**。[参数化 CAD](../../Box/cad/q38-stack.scad) · [1:1 双视图收料页 PDF](box-q38-inspection.pdf) · [可编辑图](box-q38-inspection.svg)
+
+当前短盘 Box 的主板顶面为 Z8.30，模块上方最低的顶盖内表面为 Z16.00。实测时分别量**主板顶面到模块 PCB 底面**的插合间距和**模块 PCB 底面到最高器件**的高度。两项之和从 7.70 mm 中扣除即得名义顶盖净空。校核直接用 38 × 38 mm 整面包络与原上罩取交集。
+
+| 两板间距 | 最高器件至顶盖的名义净空 |
+|---:|---:|
+| 2.00 mm（当前试排） | 1.20 mm |
+| 2.50 mm | 0.70 mm |
+| 2.70 mm | 0.50 mm |
+| 3.00 mm | 0.20 mm |
+| 3.20 mm | 0，刚好相切 |
+| 3.30 mm | 侵入 0.10 mm |
+
+为首件暂按 **0.50 mm 结构预留**筛选。若模块上侧实际仍为 4.50 mm，配对安装高度的名义上限是 **2.70 mm**；若实际为 4.65 mm，同条件上限降到 2.55 mm。热垫、压紧件、板翘和加工公差需在实际散热堆叠中分配。这是本项目的筛选预算，供方尚未确认配对座的公差。使用 A4 收料页记录四角实际间距、两组连接器和板卡版号，再按配对座厂图核准针一、载板封装及 5 V／地对应关系。[几何与主板绘图层复核](../../tools/fit/check_box_q38_stack.py)
+
+## 同版原配板的固件
+
+原厂给出了 AIO-3572Q38 的 Kernel 6.12 流程，产品配置前缀为 `firefly_rk3572_aio-3572q38`，Debian 配置文档另列 `firefly_rk3572_aio-3572q38_debian_defconfig`。应以交付 SDK 的配置为准。目标设备树是 `rk3572-firefly-aio-3572q38.dts`，厂方示例 model 为 `AIO-3572Q38`，compatible 第一项为 `rockchip,rk3572-firefly-aio-3572q38`。原配板的 NVMe 使用 PCIe1，复位为 GPIO3_C0，3.3 V 使能来自 XL9555 的 IO1_3。这些信号必须与后续 Box 载板电源设计一一对照，否则即使内核启动，盘也可能未上电。厂方的 SDK 下载需向其取得链接；目前记录的是资料核对，尚未取得匹配镜像和板卡进行冷启动。[厂方编译说明](https://community.t-firefly.com/en/docs/products/motherboard/AIO-3572Q38/software-development/linux/linux-compile) · [设备树说明](https://community.t-firefly.com/en/docs/products/motherboard/AIO-3572Q38/software-development/linux/linux-dts-manual) · [原配板 PCIe 接法](https://github.com/Firefly-docs/products-docs/blob/master/en/Motherboard/AIO-3572Q38/hardware_usage/usage_pcie.md)
+
 ## 载板怎样接
 
 下表 J1、J2 均指模块规格书的针表。厂图把第二个连接器标为 J3，原配底板的三针调试口也叫 J3，三者需按实物丝印分别确认。KiCad 中 U1 的 200 个逻辑端子保留两个针表的编号，目前有 36 个端子分配了网络。
@@ -44,5 +67,6 @@ SW1 选 C&K PTS810SJM250SMTR LFS，机内顶按、高 2.5 mm、操作力 1.6 N�
 在仓库根目录使用含 KiCad 9、pcbnew、OpenSCAD、NumPy 和 manifold3d 的环境运行，生成图另需 Matplotlib。
 
 ~~~sh
+python tools/fit/check_box_q38_stack.py
 python tools/verification/check_box_q38_boot.py build/evt/box-q38 --drawing docs/engineering/box-q38-boot.png
 ~~~

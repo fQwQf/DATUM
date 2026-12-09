@@ -3061,6 +3061,90 @@
 		(embedded_fonts no)
 	)
 	(gr_line
+		(start 110 65)
+		(end 110 27)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "32ba3143-9b0f-4f23-b736-f148359cdf4e")
+	)
+	(gr_circle
+		(center 108 63)
+		(end 109 63)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "3a00d3ee-81ba-4384-9d31-afc98686e772")
+	)
+	(gr_circle
+		(center 74 29)
+		(end 75 29)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "4168c806-5964-464a-af6b-44364333a766")
+	)
+	(gr_line
+		(start 110 27)
+		(end 72 27)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "aa1b8f7b-06a4-4513-abcd-e22bcadfb19e")
+	)
+	(gr_line
+		(start 72 27)
+		(end 72 65)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "dc38ace6-c190-4641-8bf1-9893d44310b8")
+	)
+	(gr_line
+		(start 72 65)
+		(end 110 65)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e0a8af8a-3072-4621-9137-02dd16c7feca")
+	)
+	(gr_circle
+		(center 74 63)
+		(end 75 63)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ed53d628-12a1-432e-aea9-a598cab21280")
+	)
+	(gr_circle
+		(center 108 29)
+		(end 109 29)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ff3067e9-4f9b-4c83-8a50-83ac490524d8")
+	)
+	(gr_line
 		(start 34.60881 66.134078)
 		(end 34.732681 66.176132)
 		(stroke
@@ -3555,6 +3639,61 @@
 		(effects
 			(font
 				(size 0.82 0.82)
+				(thickness 0.13)
+			)
+		)
+	)
+	(gr_text "J3: PIN 1 TO FRONT"
+		(at 100 54.5 0)
+		(layer "Dwgs.User")
+		(uuid "8eabf444-aace-4bde-84f0-87c8104e4ffd")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.13)
+			)
+		)
+	)
+	(gr_text "J1: PIN 1 TO REAR"
+		(at 82 52 0)
+		(layer "Dwgs.User")
+		(uuid "8eb4c572-53c4-49f1-b9db-71bb534b93cd")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.13)
+			)
+		)
+	)
+	(gr_text "4 x D2 ON MODULE ONLY"
+		(at 91 43 0)
+		(layer "Dwgs.User")
+		(uuid "91e4a447-31fc-4629-ad4c-17b097e7725d")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(gr_text "Q38 - HOST TOP VIEW"
+		(at 91 40 0)
+		(layer "Dwgs.User")
+		(uuid "9adfba4b-ddde-48b8-bb5c-a57cb8080d3d")
+		(effects
+			(font
+				(size 1.05 1.05)
+				(thickness 0.13)
+			)
+		)
+	)
+	(gr_text "34 x 34 mm"
+		(at 91 45.5 0)
+		(layer "Dwgs.User")
+		(uuid "d5da6515-cb61-4f77-a67e-5f06217a7a98")
+		(effects
+			(font
+				(size 0.9 0.9)
 				(thickness 0.13)
 			)
 		)

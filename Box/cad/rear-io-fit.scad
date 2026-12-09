@@ -1,9 +1,11 @@
 // Box RK3572 small-batch packaging trial, dimensions in mm. All ports face +Y.
 use <field-terminal.scad>
+use <q38-stack.scad>
 use <../../P15/cad/ssd-service.scad>
 include <../../shared/cad/DATUM_storage.scad>
 use <dual-lan-fit.scad>
 PART="layout";
+Q38_GAP=2.00; // host top to module PCB underside; measured mate pending
 SSD_LENGTH=42; // [42,60,80]
 $fn=40;
 function port_data() = [
@@ -76,7 +78,7 @@ module screw_heads(){
     points(io_mounts())translate([0,0,7.65])cylinder(d=4,h=1.1);
     translate([110,55.4,8.3])cylinder(d=4,h=1.1);
 }
-module compute(){translate([76,13,8.3])cube([38,38,6.50]);}
+module compute(){q38_installed_envelope(Q38_GAP);}
 module radio(){translate([44.7,4,13])cube([30,22,2.4]);}
 // Seated finger tip at X9. The existing TE 1-2199119-6 socket and key use
 // the same mating datum as P15. The first/last 5.8 mm stay free of packages.
@@ -155,6 +157,7 @@ module assembly(){
 }
 if(PART=="layout")assembly();
 if(PART=="tray")tray(); if(PART=="main")main_trial(); if(PART=="io")io_board();
+if(PART=="q38_substrate")q38_substrate(Q38_GAP);
 if(PART=="module")compute(); if(PART=="radio")radio(); if(PART=="ssd")disk(SSD_LENGTH);
 MOVE_ANGLE=0; MOVE_DISTANCE=0;
 if(PART=="moving")disk_pose(SSD_LENGTH,MOVE_ANGLE,MOVE_DISTANCE);

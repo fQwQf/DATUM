@@ -6,6 +6,8 @@
 
 当前 Q38 核心板方案从[首启主板 KiCad 工程](pcb/q38/Box-Q38-carrier.kicad_pro)进入。[同版参考板、供电针、开机键和调试口](../docs/engineering/box-q38-boot.md)记录了已接网络和待核封装。
 
+原配板收料时可打印 [A4 核心板核对页](../docs/engineering/box-q38-inspection.pdf)。[配对方向与装配高度](../docs/engineering/box-q38-boot.md#核心板配对与安装高度)给出了机内可接受的间距。
+
 后置 USB-C 的[可拆供电小板](pcb/rear-power/Box-rear-power.kicad_pro)已具备独立首件包。[线束针序、成本、导出与测试](../docs/engineering/box-rear-power.md)
 
 ## v45 目标规格
