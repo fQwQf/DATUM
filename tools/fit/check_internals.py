@@ -129,7 +129,16 @@ def check_board(shape):
     edge = outline.Outline(0)
     points = [[37+pcbnew.ToMM(p.x), 222-pcbnew.ToMM(p.y)] for p in edge.CPoints()]
     profile = mf.CrossSection([np.array(points)], mf.FillRule.EvenOdd)
+    board_outline = profile
     profile=with_mount_holes(board,profile,lambda p:(37+pcbnew.ToMM(p.x),222-pcbnew.ToMM(p.y)))
+    for fp in board.GetFootprints():
+        if fp.GetFPID().GetLibNickname() == "MountingHole":
+            continue
+        for pad in fp.Pads():
+            if pad.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH:
+                p = pad.GetPosition()
+                radius = pcbnew.ToMM(pad.GetDrillSize().x)/2
+                profile -= mf.CrossSection.circle(radius,48).translate([37+pcbnew.ToMM(p.x),222-pcbnew.ToMM(p.y)])
     delta = (profile-shape.project()).area() + (shape.project()-profile).area()
     if delta > 0.02:
         raise ValueError(f"PCB/SCAD profile difference {delta} mm²")
@@ -137,11 +146,14 @@ def check_board(shape):
     for footprint in board.GetFootprints():
         if footprint.GetFPID().GetLibNickname()=="MountingHole":
             continue
-        rect, = list(footprint.GraphicalItems())
-        box = rect.GetBoundingBox()
+        # Current connectors have lands and alignment holes; early reservations are rectangles.
+        items = list(footprint.Pads()) or list(footprint.GraphicalItems())
+        box = items[0].GetBoundingBox()
+        for item in items[1:]:
+            box.Merge(item.GetBoundingBox())
         x,y = pcbnew.ToMM(box.GetLeft()),pcbnew.ToMM(box.GetBottom())
         bounds = mf.CrossSection.square([pcbnew.ToMM(box.GetWidth()),pcbnew.ToMM(box.GetHeight())]).translate([37+x,222-y])
-        if (bounds-profile).area() > 0.01:
+        if (bounds-board_outline).area() > 0.01:
             raise ValueError(footprint.GetReference()+" exceeds board outline")
         footprints.append((footprint.GetReference(),bounds))
     for (left,a),(right,b) in combinations(footprints,2):

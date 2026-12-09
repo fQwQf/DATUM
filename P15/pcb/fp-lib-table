@@ -1,4 +1,6 @@
 (fp_lib_table
   (version 7)
   (lib (name "DATUM26") (type "KiCad") (uri "${KIPRJMOD}/display/DATUM26.pretty") (options "") (descr "P15 display connector"))
+  (lib (name "DATUM-M2") (type "KiCad") (uri "${KIPRJMOD}/../../A14/pcb/DATUM-M2.pretty") (options "") (descr "Shared TE storage socket"))
+  (lib (name "SSD-Fit") (type "KiCad") (uri "${KIPRJMOD}/display/Fit.pretty") (options "") (descr "Retention clearance hole"))
 )

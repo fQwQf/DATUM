@@ -2,3 +2,7 @@
 (rule "Only non-plated mechanical holes at chassis seats"
   (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('H* metal seat keepout')")
   (constraint disallow pad))
+
+(rule "No copper pads under SSD edge clips"
+  (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('SSD* clip keepout')")
+  (constraint disallow pad))

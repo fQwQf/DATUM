@@ -5,10 +5,13 @@ use <../../shared/cad/laptop-mounts.scad>
 include <../../shared/cad/DATUM_v44_common.scad>
 use <internal-fit.scad>
 use <display-lead.scad>
+use <ssd-service.scad>
 W = 348.0; D = 238.0; H_BASE = 12.0; H_LID = 4.8;
 LID_OPEN_ANGLE = 105; SHOW_INTERNALS = true; $fn = 36;
 
-SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers,battery_interface,display_lead]
+SERVICE_PART="assembly"; // [assembly,upper,lower,board,screws,cover_screws,keepers,battery_interface,display_lead,storage,storage_clip]
+SSD_ANGLE=0; // [0:1:30]
+SSD_PULL=0; // [0:1:8]
 module p15_base(){
 color([0.18, 0.20, 0.22]) difference(){
     datum_v44_micro_wedge_base(W, D, H_BASE, H_BASE - 0.8, 4.2, 3.4, 3.5);
@@ -41,3 +44,10 @@ if(SERVICE_PART=="display_lead") {
 
 if(SERVICE_PART=="battery_interface")
     for(n=["board","ssds","pack","battery_interface"]) p15_internal_fit(n);
+
+if(SERVICE_PART=="storage"){
+    for(p=["board","ram","wifi","pack"]) p15_internal_fit(p);
+    for(p=["sockets","clips"]) p15_storage(p);
+    ssd_card(106,SSD_ANGLE,SSD_PULL); ssd_card(242);
+}
+if(SERVICE_PART=="storage_clip") translate([-106,-106.8,-1.58]) tail_clip(106);

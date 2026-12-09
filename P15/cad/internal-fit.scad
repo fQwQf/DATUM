@@ -1,4 +1,5 @@
 use <../../shared/cad/board-mounts.scad>
+use <ssd-service.scad>
 // Millimetres. KiCad (x,y) -> assembly (37+x,222-y).
 use <../../shared/cad/DATUM_v44_common.scad>
 
@@ -46,9 +47,10 @@ module p15_internal_fit(part="all") {
             translate([37,222,3]) mirror([0,1,0])
             linear_extrude(1.2) p15_board_profile();
             board_drills("P15");
+            ssd_drills();
         }
     if (part=="all" || part=="ssds")
-        color([0.18,0.24,0.18]) for (x=[95,231]) translate([x,114,5.65]) cube([22,80,2.3]);
+        p15_storage();
     if (part=="all" || part=="ram")
         color([0.17,0.31,0.20]) translate([135,127,4.2]) cube([78,34,4.6]);
     if (part=="all" || part=="wifi")
