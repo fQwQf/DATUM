@@ -53,3 +53,30 @@ build/step-env/bin/python tools/fit/check_a14_pack_forward.py build/evt/thinkboo
 build/step-env/bin/python tools/fit/check_a14_service_layout.py build/evt/a14-service-layout
 openscad --hardwarnings --export-format binstl -D 'PACK="asus"' -D 'VIEW="layout"' -o /tmp/A14-layout.stl A14/cad/internal-assembly.scad
 ```
+
+## 电源器件怎样避开电池与拔插通道
+
+**平底 A14 的下一张无电定位样板，建议试右前板边局部前伸 12 mm。** 主板中央留给电池线束和手指，右前沿有一段 44 mm 宽的空间。把低矮器件放到这里，可以随原来的四孔主板一起取下，维修时少一套板间接头和固定件。完整外壳、键盘、触控板、电池位置均沿用上述布局。短板的量产板边要等电池支耳、实物线束和器件最高点确认后再冻结。[同一装配源内的短板和试片](../../A14/cad/internal-assembly.scad) · [三包碰撞检查结果](../../A14/verification/power-bay.csv)
+
+![三款电池外框、原主板、线束维修区域和右前伸出的板边](a14-power-bay.png)
+
+| 可量化的结果 | 当前试排 |
+|---|---|
+| 增加的 PCB 投影面积 | **527.56 mm²**，约为原 248 × 64 mm 矩形的 3.32% |
+| 可放器件的区域 | **42 × 10 mm**，器件连焊料最高 2.00 mm。其余边带留给板边 |
+| 至键盘下挠预留面的垂直净隙 | 0.800 mm。若把板位置与板厚的上偏差分别预算为 0.10、0.08 mm，仍余 **0.620 mm**。须用实物确认这些公差 |
+| 前伸板边到电池的水平距离 | Lemur 71.61 Wh 为 **23.005 mm**，ThinkBook 73.32 Wh 为 **36.975 mm**，ASUS 55.44 Wh 为 **1.673 mm**，均已计入电池 ±0.10 mm 平面定位预算 |
+| 可维修性 | 去掉底盖后，新增板段连同器件向下直移 12 mm，与三款包的增长包络相交体积均为 0。原四孔位置、两只扬声器、拔电池插头与手指抬包所需的空间均已检查 |
+
+黄色为 Lemur 插头拔出 5 mm 时的保守线束包络，仅适用于该包。ASUS、ThinkBook 的真实固定耳和线束待样品确认。这个改动给电源电路腾出了布板面积；71.61 Wh 包在键盘和触控板下方的分区限高仍分别为 3.70 和 4.88 mm。新板段也需在带载样机上验证温升，随后才能指定可安装的开关器件或电感。
+
+**小批成本取舍。** 延长同一块主板，无需另购插座、线缆和紧固件。外接矩形从 248 × 64 变为 248 × 76 mm，如果板厂按矩形计价，报价面积将增加 **18.75%**，实际报价取决于拼板。先用 52 × 76 mm 的可打印检具替代主板，使用壳内原有右侧两孔定位。检具带 2 mm 高的模拟器件台阶，可用空壳和电池尺寸假块检验拆装，无需先订十层板。检具实体体积 3.918 cm³，按 PLA 密度 1.24 g/cm³、材料预算 ¥80/kg 计算，满实成形约 4.86 g、¥0.39，另计耗损及打印服务费。打印件表面应平整，核查两孔中心距 55 mm、基片厚 0.80 mm 和台阶总高 2.80 mm。
+
+在仓库根目录运行。导出的 KiCad 定位板继承原孔和占位封装，只用于无电试装。脚本重新打开该文件核对板框及四个安装孔与 CAD 的投影。DXF 数值以原板后左角为原点，向机身前方为正 Y，换 CAD 软件后需对正原点和孔位。
+
+~~~sh
+mkdir -p build/a14-bay
+build/step-env/bin/python tools/fit/check_a14_power_bay.py build/a14-bay/fit.csv --placement build/a14-bay/A14-short-board-trial.kicad_pcb
+openscad -o build/a14-bay/A14-power-bay-gauge.stl -D 'VIEW="power_bay_gauge"' A14/cad/internal-assembly.scad
+openscad -o build/a14-bay/A14-short-board-trial.dxf -D 'VIEW="trial_board_dxf"' A14/cad/internal-assembly.scad
+~~~

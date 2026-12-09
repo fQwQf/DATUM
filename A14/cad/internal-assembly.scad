@@ -7,7 +7,7 @@ use <../../shared/cad/laptop-mounts.scad>
 use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/DATUM_v44_common.scad>
 PACK="lemur"; // [lemur,thinkbook,asus]
-VIEW="layout"; // [layout,assembly,service,lower,upper,speaker_left,speaker_right,battery,wire_space,thinkbook_forward_trial]
+VIEW="layout"; // [layout,assembly,service,lower,upper,speaker_left,speaker_right,battery,wire_space,thinkbook_forward_trial,power_bay_trial,trial_board,trial_board_print,power_bay_gauge,trial_board_dxf]
 TRIAL_FRONT_Y=2.67; // ThinkBook front edge for the diagnostic view, mm from the front datum.
 LID_OPEN_ANGLE=105;
 $fn=36;
@@ -139,3 +139,45 @@ if(VIEW=="thinkbook_forward_trial"){
             service_part("thinkbook",part);
         }
 }
+
+// Short-board outline study in assembly coordinates. The 12 mm nose projects
+// into the rear-right battery gap; all four motherboard fasteners are retained.
+module power_bay_nose(){
+    // Front corners have a 1 mm radius. Square rear edge joins the original board.
+    linear_extrude(.8) hull(){
+        for(x=[229,271]) translate([x,127]) circle(r=1,$fn=36);
+        translate([228,137]) square([44,1.05]);
+    }
+}
+module power_bay_board(){
+    union(){
+        retail_part(true,"board");
+        translate([0,0,1.95]) power_bay_nose();
+    }
+}
+// 1 mm component setback and 2.0 mm installed height budget above the 0.8 mm board.
+module power_bay_components(){translate([229,127,2.75]) cube([42,10,2.0]);}
+if(VIEW=="trial_board") power_bay_board();
+if(VIEW=="trial_board_print") translate([-30,-126,-1.95]) power_bay_board();
+if(VIEW=="power_bay_trial"){
+    service_part(PACK,"gauge");
+    for(p=["speakers","speaker_wires","interface","finger","battery_lead"]) service_part(PACK,p);
+    color("#467761") power_bay_board();
+    color("#bc7d3f") power_bay_components();
+}
+
+// Small fit gauge uses the two existing right-hand board holes for registration.
+// Install on an unpopulated chassis in place of the board.
+module power_bay_gauge(){
+    union(){
+        intersection(){
+            power_bay_board();
+            translate([226,125,1.8]) cube([52,78,1.1]);
+        }
+        power_bay_components();
+    }
+}
+if(VIEW=="power_bay_gauge") translate([-226,-126,-1.95]) power_bay_gauge();
+// PCB-local datum matches the placement study: rear-left is (0,0), +Y to front.
+if(VIEW=="trial_board_dxf") projection() scale([1,-1,1])
+    translate([-30,-202,0]) power_bay_board();

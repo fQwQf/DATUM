@@ -1,5 +1,7 @@
 # A14 首启电源输入与就近去耦
 
+参考板现已画入可断开的稳压 4 V 台架入口。机内电池和适配器前级仍待设计。[台架供电和验收](a14-4v-feed.md)
+
 **RK806-1 的 VCCA、VCC1 和 VCC2 现已在参考板上接入本地 SYS_4V0。** 原厂规定，VCCA、VCC1、VCC2 均高于 VB_OK 才能响应按键起动。此前 VCC1 和 VCC2 的四个焊盘均无网络；本次已完成原理图、PCB 和制板图形的对应连接。4 V 前级、BUCK1/2 的输出功率级、反馈及复位仍待完成，当前处于参考板开发阶段。[KiCad 工程](../../A14/pcb/DATUM-A14-RK3588.kicad_pro) · [RK806 数据手册第 25 页](https://www.rockchip.fr/RK806%20datasheet%20V1.0.pdf)
 
 ![A14 原生 PCB 背面和内层 4 V 铜线](a14-pmic-inputs.png)

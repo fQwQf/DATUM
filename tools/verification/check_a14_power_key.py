@@ -15,7 +15,7 @@ def run(*args):
     subprocess.run(["kicad-cli", *map(str, args)], check=True)
 
 
-def flashes(path):
+def flashes(path, references=frozenset({"TP25", "TP26", "C217", "C218", "U20"})):
     # KiCad X2, precision 6. Keep component, pad and net attributes until %TD.
     result = {}
     component = pin = net = tool = None
@@ -34,7 +34,7 @@ def flashes(path):
         elif line == "%TD*%":
             component = pin = net = None
         elif match := re.fullmatch(r"X(-?\d+)Y(-?\d+)D03\*", line):
-            if component in {"TP25", "TP26", "C217", "C218", "U20"}:
+            if component in references:
                 xy = (int(match[1]), -int(match[2]))
                 result[component, xy] = (pin, net, apertures.get(tool))
     return result
