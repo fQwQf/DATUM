@@ -1,0 +1,426 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T12:50:11+0800",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/1ce80a4a-decc-5446-87a0-650e8237e79a",
+            "violations": [
+                {
+                    "description": "Symbol U1 has input power pins in units [ Unit J, Unit K, Unit L, ... ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [RK3588]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.016
+                            },
+                            "uuid": "2152a94a-53ce-5f11-99e0-ae3e232b4194"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "Symbol U1 has unplaced units [ Unit I, Unit J, Unit K, ... ]",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [RK3588]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.016
+                            },
+                            "uuid": "2152a94a-53ce-5f11-99e0-ae3e232b4194"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin AC25 [VCCIO6_1V8, Power input, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 4.5085
+                            },
+                            "uuid": "5d91142a-5ad1-4864-a1cd-4591b3c418ba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin AC26 [VCCIO6, Power input, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 4.5339
+                            },
+                            "uuid": "16c431e9-13c8-4cc9-bfe1-c23cccd38a22"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin C1 [VDD1, Power input, Line]",
+                            "pos": {
+                                "x": 5.207,
+                                "y": 2.2606
+                            },
+                            "uuid": "aa0550c0-c029-4a6f-8de9-4679e61105e9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin A6 [VDD2L, Power input, Line]",
+                            "pos": {
+                                "x": 5.207,
+                                "y": 2.3114
+                            },
+                            "uuid": "ee45b208-d675-44e9-8530-edeb1070bb0f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 4 [VBIAS, Power input, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 6.477
+                            },
+                            "uuid": "3281e86e-7d37-4169-8fa5-874328df61af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin A1 [VSS_BALLS_1, Power input, Line]",
+                            "pos": {
+                                "x": 6.1849,
+                                "y": 2.8448
+                            },
+                            "uuid": "20279cb3-2fd4-4b40-84ab-7b01fb2357d0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin L11 [CH1_VDD, Power input, Line]",
+                            "pos": {
+                                "x": 7.1501,
+                                "y": 3.7338
+                            },
+                            "uuid": "51650173-0101-47a1-aab5-608289e36c6d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin K11 [CH1_VDDQ, Power input, Line]",
+                            "pos": {
+                                "x": 7.1501,
+                                "y": 3.7592
+                            },
+                            "uuid": "11bcf88b-d21a-414b-90ec-376f134c1134"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin H13 [CH1_VDDQ_CKE, Power input, Line]",
+                            "pos": {
+                                "x": 7.1501,
+                                "y": 3.81
+                            },
+                            "uuid": "233b2f63-b41a-4c05-9db0-dd2dacbded3e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin G23 [P0_AVDD1V8, Power input, Line]",
+                            "pos": {
+                                "x": 8.4963,
+                                "y": 3.8862
+                            },
+                            "uuid": "c91b60f3-cffd-4f93-a75a-e980d6bc7ec9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin G24 [P0_AVDD0V75, Power input, Line]",
+                            "pos": {
+                                "x": 8.4963,
+                                "y": 3.9116
+                            },
+                            "uuid": "a1741444-4d5e-491f-ace3-a0c271a0f139"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/Memory power/",
+            "uuid_path": "/1ce80a4a-decc-5446-87a0-650e8237e79a/c02c4516-a04c-5746-82d3-df531e1ab09f",
+            "violations": [
+                {
+                    "description": "Symbol U20 has input pins in units [ Unit C ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "Symbol U20 has input power pins in units [ Unit C, Unit D ] that are not placed.",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "Symbol U20 has unplaced units [ Unit C, Unit D ]",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [Rockchip_RK806_1]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 0.762
+                            },
+                            "uuid": "2c1feed5-71b6-506f-833f-ca7574247567"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 15 [MOSI/SDA, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.8796
+                            },
+                            "uuid": "2588c3fb-426f-4cd3-b6b4-710dda055465"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 16 [MISO/PWRCRTL3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.905
+                            },
+                            "uuid": "a566ed44-c416-4e45-930f-b63f84a96d7f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 17 [CLK/SCL, Input, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.9304
+                            },
+                            "uuid": "2a6eb438-1f07-4fdf-9203-05421c9b0bd1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 17 [CLK/SCL, Input, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.9304
+                            },
+                            "uuid": "2a6eb438-1f07-4fdf-9203-05421c9b0bd1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 18 [CS, Input, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.9558
+                            },
+                            "uuid": "53deaa7c-bb30-4d3e-b53f-6d9e4f3709ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 18 [CS, Input, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 1.9558
+                            },
+                            "uuid": "53deaa7c-bb30-4d3e-b53f-6d9e4f3709ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 40 [RESETB, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 2.032
+                            },
+                            "uuid": "f03dfe4f-1549-4191-90d1-6111707fa4cf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 61 [PWRCRTL2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 2.0574
+                            },
+                            "uuid": "ea83f5c6-baa2-42c8-bffe-7f9cba26b556"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 62 [PWRCRTL1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.0226,
+                                "y": 2.0828
+                            },
+                            "uuid": "c4cffee4-1bfe-45d5-aeb7-7b31b5cbea42"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 19 [INT, Open collector, Line]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 1.8034
+                            },
+                            "uuid": "526b6753-0d54-4c97-b46b-deb3bd8fc7a2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 21 [VCCA, Power input, Line]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 1.905
+                            },
+                            "uuid": "5f8294ca-4910-4751-a987-3848afbf2677"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "DATUM-A14-RK3588.kicad_sch"
+}

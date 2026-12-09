@@ -1,6 +1,6 @@
 # A14 RK3588 参考主板的 LPDDR5 布线
 
-2026-12-09。148 根内存信号中，62 根在原生 PCB 上连通，86 根待布。按原理图重新导出网表，逐根核对 CPU 与 DRAM 两端焊球。KiCad 9.0.2 报告几何违规 0 项、原理图与 PCB 差异 0 项。原理图 ERC 仍有 30 个错误和 3 个警告。机内 248 × 64 mm 短板另有定位工程，须按最终板形重新核对内存扇出与供电。[电气工程](../../A14/pcb/DATUM-A14-RK3588.kicad_pro) · [148 根逐网状态](../../A14/verification/memory-routing/connections.csv) · [短板布局](a14-service-layout.md)
+2026-12-09。148 根内存信号中，62 根在原生 PCB 上连通，86 根待布。按原理图重新导出网表，逐根核对 CPU 与 DRAM 两端焊球。KiCad 9.0.2 报告几何违规 0 项、原理图与 PCB 差异 0 项。布线验收时原理图 ERC 有 30 个错误和 3 个警告；后续按键电路已将错误降至 24 个。[首启电路核验](a14-power-key.md) 机内 248 × 64 mm 短板另有定位工程，须按最终板形重新核对内存扇出与供电。[电气工程](../../A14/pcb/DATUM-A14-RK3588.kicad_pro) · [148 根逐网状态](../../A14/verification/memory-routing/connections.csv) · [短板布局](a14-service-layout.md)
 
 | 新线 | CPU → DRAM | 平面长度 | 过孔 | 名义板级传播时间 |
 |---|---|---:|---:|---:|
