@@ -40,6 +40,7 @@ def verify(board, netlist):
         "R5": ["ILIM", gnd],
         "R6": ["IMON", gnd],
         "R7": ["FAULT_N", vin],
+        "R8": [out, gnd],
         "TP1": ["EN"],
         "TP2": ["IMON"],
         "TP3": ["FAULT_N"],
@@ -51,6 +52,7 @@ def verify(board, netlist):
         for i, net in enumerate(nets, 1)
     }
     footprints = {fp.GetReference(): fp for fp in board.GetFootprints()}
+    assert footprints["R8"].GetValue() == "1k"
     actual = {
         (r, p.GetNumber()): p.GetNetname() for r, fp in footprints.items() for p in fp.Pads() if p.GetNumber()
     }
@@ -151,12 +153,18 @@ def budget(board, output):
             hi = divider_volts(0.609, 1 + e, 1 - e, 1 + j, 49.9 * (1 - j))
             rho = copper_resistivity(temp)
             # Each bay has its own pair from the regulator star point.
+            # Use maximum bleed current even at the low-voltage corner. Add 1 mA
+            # at the board input for the eFuse and dividers. The drive cable only
+            # carries disk current because R8 is on the protection PCB.
+            bleed_a = 5.25 / (1000 * (.99 - .0001 * abs(temp - 25)))
+            output_a = 1.2 + bleed_a
+            input_a = output_a + .001
             drops = [
-                1.2 * rho * sum(worst) / (um / 1000),
-                1.2 * rho * 160 / 0.75,
+                (input_a * worst[0] + output_a * worst[1]) * rho / (um / 1000),
+                input_a * rho * 160 / 0.75,
                 1.2 * rho * 200 / 0.50,
-                1.2 * 64,
-                1.2 * 20,
+                output_a * 64,
+                input_a * 20,
                 50,
             ]
             w.writerow(
@@ -168,6 +176,35 @@ def budget(board, output):
                     round(hi + 0.050, 5),
                 ]
             )
+
+
+def fault_budget(output):
+    # Engineering corners, not limits promised by a drive or by the PSU.
+    r_min = 1000 * (1 - .01 - 100e-6 * (70 - 25))
+    r_max = 1000 * (1 + .01 + 100e-6 * (70 - 25))
+    bleed = 5.25 / r_min
+    with (output / "off-decay.csv").open("w", newline="") as handle:
+        w = csv.writer(handle)
+        w.writerow(["total_uF", "injected_uA", "R8_max_ohm", "start_V", "endpoint_V",
+                    "time_s", "under_5s"])
+        for capacitance in (1000, 1500, 2000):
+            for leakage in (0, 100):
+                equilibrium = r_max * leakage / 1e6
+                seconds = r_max * capacitance / 1e6 * math.log(
+                    (5.25 - equilibrium) / (.5 - equilibrium))
+                w.writerow([capacitance, leakage, r_max, 5.25, .5, round(seconds, 4), seconds < 5])
+    with (output / "star-load.csv").open("w", newline="") as handle:
+        w = csv.writer(handle)
+        w.writerow(["scenario", "bay1_source_A", "bay2_source_A", "USB_total_A",
+                    "star_total_A", "difference_to_8A_rating_A"])
+        healthy = 1.2 + bleed + .001
+        for usb in (1.8, 3.0):
+            # During current limiting the total through the pass FET already includes R8.
+            for name, other in [("dual_start", healthy), ("one_current_limited", 2.25 + .001),
+                                ("one_fast_trip_estimate", 1.5 * 2.25 + .375 + .001)]:
+                total = healthy + other + usb
+                w.writerow([name, round(healthy, 4), round(other, 4), usb, round(total, 4),
+                            round(8 - total, 4)])
 
 
 def export(output):
@@ -214,6 +251,7 @@ def export(output):
         board = pcbnew.LoadBoard(str(pcb))
         verify(board, tmp / "pins.xml")
         budget(board, output)
+        fault_budget(output)
         # Draw assembly references on a temporary fabrication view; keep source silkscreen readable.
         locations = {
             "U1": (24.2, 15.4),
@@ -224,6 +262,7 @@ def export(output):
             "R5": (16, 8),
             "R6": (15.2, 15.5),
             "R7": (18.5, 18.55),
+            "R8": (28.1, 21.2),
             "C1": (33, 3),
             "C2": (32, 22.4),
             "C3": (16, 10.6),
@@ -278,6 +317,14 @@ def export(output):
             pcb,
         )
         cli("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm", "-o", plots, pcb)
+        copper = (plots / (pcb.stem + "-F_Cu.gtl")).read_text()
+        paste = (plots / (pcb.stem + "-F_Paste.gtp")).read_text()
+        mask = (plots / (pcb.stem + "-F_Mask.gts")).read_text()
+        for pad in board.FindFootprintByReference("R8").Pads():
+            pos = pad.GetPosition()
+            flash = f"X{pos.x}Y{-pos.y}D03*"
+            assert f"%TO.P,R8,{pad.GetNumber()}*%\n%TO.N,{pad.GetNetname()}*%\n{flash}" in copper
+            assert flash in mask and flash in paste
         npth = (plots / (pcb.stem + "-NPTH.drl")).read_text()
         assert (
             "C2.800" in npth and "C2.200" in npth and sum(s.startswith("X") for s in npth.splitlines()) == 7

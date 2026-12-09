@@ -10,6 +10,8 @@
 
 **20 V 转双盘与 USB 共轨**　降压原理图和两仓实际铜线核算已完成。上游选 TPS56837，两仓低阻保护各用一张相同的 52 × 24 mm 板，已经布线并装入 CAD。[机内保护板](pcb/sata-bay/Cube-SATA-bay.kicad_pro) · [安装剖面、工艺与成本](../docs/engineering/cube-bay-power.md)。[上游 KiCad 工程](pcb/5v-buck/Cube-5V-buck.kicad_pro) · [盘端余量、1／5 台成本与测试](../docs/engineering/cube-spinup.md)
 
+**单仓关断与故障验证**　每仓加入 1 kΩ 放电电阻。两仓同时起转的高温盘端低点估算为 4.7846 V，USB 合计 3 A 时的单仓快跳仍须台架测量。[放电边界、两档 USB 负载和验收程序](../docs/engineering/cube-bay-power.md#关断放电与单仓故障)
+
 ## v45 目标规格
 - **整机尺寸**：`156 × 156 × 68 mm`，曜石石墨（`#23262A`）CNC 一体铝壳，顶部左上角 0.2 mm 阴刻双线基准标（Mark #1）
 - **免工具快拆**：顶部悬浮盖采用**磁吸 + 尾部拨扣**零螺丝快开，直达 4 槽免工具弹片 M.2 2280 NVMe；前部下层配备 **2× 2.5" SATA3 免工具硅胶减震抽屉**（兼容 7 / 9.5 / 15 mm 厚度）
