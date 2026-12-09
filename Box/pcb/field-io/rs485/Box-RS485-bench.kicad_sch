@@ -1,4 +1,291 @@
-(kicad_sch(version 20250114)(generator eeschema)(uuid c2d0e615-683c-5d64-920b-d0c258efc76c)(paper "A4")(lib_symbols (symbol "Para_Field_IO:CA-IS3092W"(pin_names(offset .6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0.00 24.00 0)(effects(font(size 1 1))))(property "Value" "CA-IS3092W"(at 0.00 21.00 0)(effects(font(size 1 1))))(symbol "CA-IS3092W_1_1"(rectangle(start -12.7 19.05)(end 12.7 -19.05)(stroke(width .254)(type default))(fill(type background)))(pin power_in line(at -16.51 17.78 0)(length 3.81)(name "VCC" (effects(font(size 1 1))))(number "1" (effects(font(size 1 1)))))(pin power_in line(at -16.51 12.70 0)(length 3.81)(name "GNDA" (effects(font(size 1 1))))(number "2" (effects(font(size 1 1)))))(pin output line(at -16.51 7.62 0)(length 3.81)(name "RO" (effects(font(size 1 1))))(number "3" (effects(font(size 1 1)))))(pin input line(at -16.51 2.54 0)(length 3.81)(name "~{RE}" (effects(font(size 1 1))))(number "4" (effects(font(size 1 1)))))(pin input line(at -16.51 -2.54 0)(length 3.81)(name "DE" (effects(font(size 1 1))))(number "5" (effects(font(size 1 1)))))(pin input line(at -16.51 -7.62 0)(length 3.81)(name "DI" (effects(font(size 1 1))))(number "6" (effects(font(size 1 1)))))(pin no_connect line(at -16.51 -12.70 0)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "7" (effects(font(size 1 1)))))(pin power_in line(at -16.51 -17.78 0)(length 3.81)(name "GNDA" (effects(font(size 1 1))))(number "8" (effects(font(size 1 1)))))(pin power_in line(at 16.51 -17.78 180)(length 3.81)(name "GNDB" (effects(font(size 1 1))))(number "9" (effects(font(size 1 1)))))(pin input line(at 16.51 -12.70 180)(length 3.81)(name "SEL" (effects(font(size 1 1))))(number "10" (effects(font(size 1 1)))))(pin no_connect line(at 16.51 -7.62 180)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "11" (effects(font(size 1 1)))))(pin bidirectional line(at 16.51 -2.54 180)(length 3.81)(name "A" (effects(font(size 1 1))))(number "12" (effects(font(size 1 1)))))(pin bidirectional line(at 16.51 2.54 180)(length 3.81)(name "B" (effects(font(size 1 1))))(number "13" (effects(font(size 1 1)))))(pin no_connect line(at 16.51 7.62 180)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "14" (effects(font(size 1 1)))))(pin power_in line(at 16.51 12.70 180)(length 3.81)(name "GNDB" (effects(font(size 1 1))))(number "15" (effects(font(size 1 1)))))(pin power_out line(at 16.51 17.78 180)(length 3.81)(name "VISO" (effects(font(size 1 1))))(number "16" (effects(font(size 1 1)))))))(symbol "Device:R"
+(kicad_sch(version 20250114)(generator eeschema)(uuid c2d0e615-683c-5d64-920b-d0c258efc76c)(paper "A4")(lib_symbols (symbol "Connector_Generic:Conn_01x07"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x07"
+			(at 0 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x07_1_1"
+			(rectangle
+				(start -1.27 8.89)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Para_Field_IO:CA-IS3092W"(pin_names(offset .6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0.00 24.00 0)(effects(font(size 1 1))))(property "Value" "CA-IS3092W"(at 0.00 21.00 0)(effects(font(size 1 1))))(symbol "CA-IS3092W_1_1"(rectangle(start -12.7 19.05)(end 12.7 -19.05)(stroke(width .254)(type default))(fill(type background)))(pin power_in line(at -16.51 17.78 0)(length 3.81)(name "VCC" (effects(font(size 1 1))))(number "1" (effects(font(size 1 1)))))(pin power_in line(at -16.51 12.70 0)(length 3.81)(name "GNDA" (effects(font(size 1 1))))(number "2" (effects(font(size 1 1)))))(pin output line(at -16.51 7.62 0)(length 3.81)(name "RO" (effects(font(size 1 1))))(number "3" (effects(font(size 1 1)))))(pin input line(at -16.51 2.54 0)(length 3.81)(name "~{RE}" (effects(font(size 1 1))))(number "4" (effects(font(size 1 1)))))(pin input line(at -16.51 -2.54 0)(length 3.81)(name "DE" (effects(font(size 1 1))))(number "5" (effects(font(size 1 1)))))(pin input line(at -16.51 -7.62 0)(length 3.81)(name "DI" (effects(font(size 1 1))))(number "6" (effects(font(size 1 1)))))(pin no_connect line(at -16.51 -12.70 0)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "7" (effects(font(size 1 1)))))(pin power_in line(at -16.51 -17.78 0)(length 3.81)(name "GNDA" (effects(font(size 1 1))))(number "8" (effects(font(size 1 1)))))(pin power_in line(at 16.51 -17.78 180)(length 3.81)(name "GNDB" (effects(font(size 1 1))))(number "9" (effects(font(size 1 1)))))(pin input line(at 16.51 -12.70 180)(length 3.81)(name "SEL" (effects(font(size 1 1))))(number "10" (effects(font(size 1 1)))))(pin no_connect line(at 16.51 -7.62 180)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "11" (effects(font(size 1 1)))))(pin bidirectional line(at 16.51 -2.54 180)(length 3.81)(name "A" (effects(font(size 1 1))))(number "12" (effects(font(size 1 1)))))(pin bidirectional line(at 16.51 2.54 180)(length 3.81)(name "B" (effects(font(size 1 1))))(number "13" (effects(font(size 1 1)))))(pin no_connect line(at 16.51 7.62 180)(length 3.81)(name "NC" (effects(font(size 1 1))))(number "14" (effects(font(size 1 1)))))(pin power_in line(at 16.51 12.70 180)(length 3.81)(name "GNDB" (effects(font(size 1 1))))(number "15" (effects(font(size 1 1)))))(pin power_out line(at 16.51 17.78 180)(length 3.81)(name "VISO" (effects(font(size 1 1))))(number "16" (effects(font(size 1 1)))))))(symbol "Device:R"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1002,4 +1289,39 @@
 (symbol(lib_id "power:PWR_FLAG")(at 152.4 168.91 0)(unit 1)(in_bom yes)(on_board yes)(uuid 7a948503-fba9-52d5-83c6-02d6f92f512c)(property "Reference" "#FLG03"(at 152.40 164.91 0)(effects(font(size 1 1))(hide yes)))(property "Value" "PWR_FLAG"(at 152.40 167.45 0)(effects(font(size 1 1))(hide yes)))(property "Footprint" ""(at 152.40 168.91 0)(effects(font(size 1 1))(hide yes)))(instances(project "Box-RS485-bench"(path "/c2d0e615-683c-5d64-920b-d0c258efc76c"(reference "#FLG03")(unit 1)))))
 (wire(pts(xy 152.40 168.91)(xy 147.32 168.91))(stroke(width 0)(type default))(uuid 5596db4d-a0a1-5dc9-bffb-3112a6e6011a))
 (global_label "FIELD_COM"(shape passive)(at 147.32 168.91 180)(effects(font(size 1 1))(justify right))(uuid 5a58114a-3ffe-53e0-b143-55799cbaf4c7))
-(text "TX_ENABLE low = receive. Fit JP1 only at a bus end. Keep FIELD_COM isolated from HOST_GND and chassis."(at 15 185 0)(effects(font(size 1.35 1.35))(justify left))(uuid 73691b22-1edf-51f9-845b-fc261efcb070))(sheet_instances(path "/"(page "1"))))
+(text "TX_ENABLE low = receive. Fit JP1 only at a bus end. Keep FIELD_COM isolated from HOST_GND and chassis."(at 15 185 0)(effects(font(size 1.35 1.35))(justify left))(uuid 73691b22-1edf-51f9-845b-fc261efcb070))
+(symbol(lib_id "Connector_Generic:Conn_01x07")(at 203.2 139.7 0)(unit 1)(in_bom yes)(on_board yes)(uuid f1daddfe-2ef5-54e8-bfc3-ac181f36c4b3)
+(property "Reference" "J3"(at 203.2 125.73 0)(effects(font(size 1 1))))
+(property "Value" "SM07B-SRSS-TB(LF)(SN)"(at 203.2 128.27 0)(effects(font(size 1 1))))
+(property "Footprint" "Connector_JST:JST_SH_SM07B-SRSS-TB_1x07-1MP_P1.00mm_Horizontal"(at 203.2 139.70 0)(effects(font(size 1 1))(hide yes)))
+(instances(project "Box-RS485-bench"(path "/c2d0e615-683c-5d64-920b-d0c258efc76c"(reference "J3")(unit 1)))))
+(wire(pts(xy 198.12 132.08)(xy 193.04 132.08))(stroke(width 0)(type default))(uuid 5af8a6dc-434c-5b90-946a-04e4eaebfdde))
+(global_label "FIELD_COM"(shape passive)(at 193.04 132.08 180)(effects(font(size 1 1))(justify right))(uuid b9e8f7a7-922c-51ce-80bd-9adb30d8c651))
+(wire(pts(xy 198.12 134.62)(xy 193.04 134.62))(stroke(width 0)(type default))(uuid d2dbc2d6-1dc7-53a8-aa3d-8a0990f31696))
+(global_label "BUS_A"(shape passive)(at 193.04 134.62 180)(effects(font(size 1 1))(justify right))(uuid aef45499-29a7-566e-97d0-44adaa7abbe2))
+(wire(pts(xy 198.12 137.16)(xy 193.04 137.16))(stroke(width 0)(type default))(uuid bd59177c-4584-5ec9-a1d1-1f9aa3665c74))
+(global_label "BUS_B"(shape passive)(at 193.04 137.16 180)(effects(font(size 1 1))(justify right))(uuid c107370f-d6bc-5658-913a-fa6994a3a2e3))
+(wire(pts(xy 198.12 139.70)(xy 193.04 139.70))(stroke(width 0)(type default))(uuid 19e5b5f6-a955-5ce6-bee8-60e10b7c85db))
+(global_label "CAN_H"(shape passive)(at 193.04 139.70 180)(effects(font(size 1 1))(justify right))(uuid 5f0c1487-514e-574e-9fb7-b9b86317bed5))
+(wire(pts(xy 198.12 142.24)(xy 193.04 142.24))(stroke(width 0)(type default))(uuid 8ce7c7ff-68cf-51f7-ac24-8aa0015f9b1d))
+(global_label "CAN_L"(shape passive)(at 193.04 142.24 180)(effects(font(size 1 1))(justify right))(uuid 6cf07188-8af0-5181-b743-c891a3b0d248))
+(wire(pts(xy 198.12 144.78)(xy 193.04 144.78))(stroke(width 0)(type default))(uuid 6bf79a7e-41ce-5de8-ae3c-03dc24936909))
+(global_label "UART_TX"(shape passive)(at 193.04 144.78 180)(effects(font(size 1 1))(justify right))(uuid 35bb1485-b597-599e-94f0-a956d58e5306))
+(wire(pts(xy 198.12 147.32)(xy 193.04 147.32))(stroke(width 0)(type default))(uuid fc942472-527a-5fef-b293-0ebe5754534a))
+(global_label "UART_RX"(shape passive)(at 193.04 147.32 180)(effects(font(size 1 1))(justify right))(uuid 3be3906c-8a7f-54fb-b413-fdba8b9c7f26))
+(symbol(lib_id "Connector_Generic:Conn_01x05")(at 257.81 139.7 0)(unit 1)(in_bom yes)(on_board yes)(uuid bc4455e1-31b5-5dda-ac48-11afac05bd2f)
+(property "Reference" "J4"(at 257.81 125.73 0)(effects(font(size 1 1))))
+(property "Value" "Field test header"(at 257.81 128.27 0)(effects(font(size 1 1))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"(at 257.81 139.70 0)(effects(font(size 1 1))(hide yes)))
+(instances(project "Box-RS485-bench"(path "/c2d0e615-683c-5d64-920b-d0c258efc76c"(reference "J4")(unit 1)))))
+(wire(pts(xy 252.73 134.62)(xy 247.65 134.62))(stroke(width 0)(type default))(uuid df2ce449-8cc1-57ee-b484-303322454bd9))
+(global_label "FIELD_COM"(shape passive)(at 247.65 134.62 180)(effects(font(size 1 1))(justify right))(uuid 454512a7-1857-5baa-b8d1-458f33c1ef3b))
+(wire(pts(xy 252.73 137.16)(xy 247.65 137.16))(stroke(width 0)(type default))(uuid 3824d59f-89da-5998-96f9-df72b5ff8874))
+(global_label "CAN_H"(shape passive)(at 247.65 137.16 180)(effects(font(size 1 1))(justify right))(uuid 5d1d2f47-88ad-530c-926b-5ea6bc695873))
+(wire(pts(xy 252.73 139.70)(xy 247.65 139.70))(stroke(width 0)(type default))(uuid 42214b71-cd66-5f1b-8bb0-d406283230d9))
+(global_label "CAN_L"(shape passive)(at 247.65 139.70 180)(effects(font(size 1 1))(justify right))(uuid aa9fcf9b-1e12-54d7-b70b-0c295acdfbe0))
+(wire(pts(xy 252.73 142.24)(xy 247.65 142.24))(stroke(width 0)(type default))(uuid f5750ab3-67b9-5134-994b-6758e776da36))
+(global_label "UART_TX"(shape passive)(at 247.65 142.24 180)(effects(font(size 1 1))(justify right))(uuid 0a3920e6-1ee1-5d2b-8be4-1bfbd86bd6b2))
+(wire(pts(xy 252.73 144.78)(xy 247.65 144.78))(stroke(width 0)(type default))(uuid 5116126e-6da4-526f-82c5-3f2d8830169d))
+(global_label "UART_RX"(shape passive)(at 247.65 144.78 180)(effects(font(size 1 1))(justify right))(uuid 0c9cb447-60f8-53a5-8fc4-1446c408828e))
+(sheet_instances(path "/"(page "1"))))

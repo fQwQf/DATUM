@@ -4,5 +4,6 @@ C1 C3,CC0603KRX7R9BB104,立创 C14663,2,100,USD,100,0.0052,3.4701,100,0.0052,3.4
 C2 C4,C3225X7R1C226K250AC,贸泽中国,2,1,CNY,2,6.5314,13.0628,10,4.1019,41.0190,https://www.mouser.cn/zh/c/?q=C3225X7R1C226K250AC
 R1 R2,0603WAF1002T5E,立创 C25804,2,100,USD,100,0.0017,1.1345,100,0.0017,1.1345,https://www.lcsc.com/product-detail/C25804.html
 R3,RC1206FR-07120RL,贸泽中国,1,1,CNY,1,0.82716,0.8272,10,0.2486,2.4860,https://www.mouser.cn/zh/c/?q=RC1206FR-07120RL
-J1 J2 JP1,2.54-1*40P,立创 C2337,每板裁5+3+2位,5,USD,5,0.1633,5.4488,5,0.1633,5.4488,https://www.lcsc.com/product-detail/C2337.html
+J1 J2 JP1 J4,2.54-1*40P,立创 C2337,每板裁5+3+2+5位,5,USD,5,0.1633,5.4488,5,0.1633,5.4488,https://www.lcsc.com/product-detail/C2337.html
 JP1跳帽,2.54,立创 C5305,1,50,USD,50,0.0101,3.3700,50,0.0101,3.3700,https://www.lcsc.com/product-detail/C5305.html
+J3,SM07B-SRSS-TB(LF)(SN),立创 C160406,1,5,USD,5,0.4006,13.3667,5,0.4006,13.3667,https://www.lcsc.com/product-detail/C160406.html

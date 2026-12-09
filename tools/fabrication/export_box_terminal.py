@@ -31,6 +31,8 @@ def check_circuit(netlist):
         "U1": "HOST_3V3 HOST_GND HOST_RX TX_ENABLE TX_ENABLE HOST_TX NC HOST_GND "
               "FIELD_COM FIELD_COM NC BUS_A BUS_B NC FIELD_COM ISO_3V3",
         "J1": "HOST_3V3 HOST_GND HOST_TX HOST_RX TX_ENABLE", "J2": "FIELD_COM BUS_A BUS_B",
+        "J3": "FIELD_COM BUS_A BUS_B CAN_H CAN_L UART_TX UART_RX",
+        "J4": "FIELD_COM CAN_H CAN_L UART_TX UART_RX",
         "JP1": "BUS_A TERM_LINK", "R1": "TX_ENABLE HOST_GND", "R2": "HOST_TX HOST_3V3",
         "R3": "TERM_LINK BUS_B", "C1": "HOST_3V3 HOST_GND", "C2": "HOST_3V3 HOST_GND",
         "C3": "ISO_3V3 FIELD_COM", "C4": "ISO_3V3 FIELD_COM",
@@ -108,11 +110,30 @@ def check_seven_plots(plots):
     return nets
 
 
+def check_harness_plots(plots):
+    copper = next(plots.glob("*.gtl")).read_text()
+    paste = next(plots.glob("*.gtp")).read_text()
+    mask = next(plots.glob("*.gts")).read_text()
+    nets = ["FIELD_COM", "BUS_A", "BUS_B", "CAN_H", "CAN_L", "UART_TX", "UART_RX"]
+    for pin, net in enumerate(nets, 1):
+        flash = f"X50600000Y{-10000000 + pin * 1000000}D03*"
+        assert f"%TO.P,J3,{pin}*%\n%TO.N,{net}*%\n{flash}" in copper
+        assert flash in paste and flash in mask
+    anchors = ["X54475000Y-10300000D03*", "X54475000Y-1700000D03*"]
+    assert "%TO.P,J3,MP*%\n%TO.N,N/C*%\n" + "\n".join(anchors) in copper
+    assert all(flash in paste and flash in mask for flash in anchors)
+    for pin, net in enumerate([nets[0], *nets[3:]], 1):
+        flash = f"X{35000000 + (pin - 1) * 2540000}Y-2800000D03*"
+        assert f"%TO.P,J4,{pin}*%\n%TO.N,{net}*%\n{flash}" in copper
+        assert flash in mask and flash not in paste
+
+
 def check_bench_board(board, netlist):
     expected = {(node.get("ref"), node.get("pin")): net.get("name")
                 for net in ET.parse(netlist).findall(".//nets/net") for node in net.findall("node")}
     actual = {(fp.GetReference(), pad.GetNumber()): pad.GetNetname()
               for fp in board.GetFootprints() for pad in fp.Pads()}
+    assert actual.pop(("J3", "MP")) == ""
     assert actual == expected
     assert board.GetCopperLayerCount() == 2
     rules = [z for z in board.Zones() if z.GetIsRuleArea()]
@@ -164,6 +185,7 @@ def export_bench(dest):
         run("pcb", "export", "gerbers", "-l", PLOT_LAYERS, "-o", plots, board)
         run("pcb", "export", "drill", "--excellon-separate-th", "--excellon-units", "mm",
             "-o", plots, board)
+        check_harness_plots(plots)
         with ZipFile(dest / "Box-RS485-bench-Gerber.zip", "w", ZIP_DEFLATED) as archive:
             for path in sorted(plots.iterdir()):
                 archive.write(path, path.name)
@@ -214,6 +236,14 @@ def export(dest,positions=6,include_bench=True):
         check_circuit(dest / "bench.xml")
         run("sch", "export", "pdf", "-o", dest / "Box-RS485-bench.pdf", BENCH)
         export_bench(dest)
+        if positions == 7:
+            contacts = ["J2.1 / J4.1", "J2.2", "J2.3", "J4.2", "J4.3", "J4.4", "J4.5"]
+            with (dest / "seven-harness-continuity.csv").open("w", newline="") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(["载板凤凰 J1", "线束近端 J2", "线束远端 J3", "网络",
+                                 "台架测点", "实测 Ω", "记录"])
+                for pin, (net, probe) in enumerate(zip(nets, contacts, strict=True), 1):
+                    writer.writerow([pin, pin, pin, net, probe, "", ""])
     print(f"Verified {positions}-contact carrier.")
 
 
