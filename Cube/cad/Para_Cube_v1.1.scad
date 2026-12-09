@@ -2,7 +2,8 @@
 use <../../shared/cad/DATUM_v44_common.scad>
 use <../../shared/cad/board-mounts.scad>
 use <drawer-lock.scad>
-PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails,pads,drive_limit,drive_gauge,rotor,keeper,locks,keepers,axles,keeper_screws,drawer_jig]
+use <sata-bay-power.scad>
+PART="assembly"; // [assembly,shell,lid,sled,board,fan,headers,ssds,sata_space,latch,latch_released,drives,rails,pads,drive_limit,drive_gauge,rotor,keeper,locks,keepers,axles,keeper_screws,drawer_jig,bay_pcbs,bay_parts,bay_leads,bay_screws,bay_mounts,bay_power_jig]
 LOCK_ANGLE=0; // [0:5:90]
 DRIVE_H=15; // [7,9.5,15]
 $fn=36;
@@ -33,6 +34,9 @@ module lid_seats(){
         translate([0,0,61.9]) cylinder(d=5.15,h=2.2);
     }
 }
+module bay_locations(){
+    for(cx=centres) translate([cx-26,149,10]) children();
+}
 module shell(){
     union(){
         translate([4,4,0]) rounded_rect(148,148,6,2.5);
@@ -52,6 +56,7 @@ module shell(){
         }
         for(cx=centres) translate([cx,.20,14.95]) keeper_seat();
         rails(); pcb_ledges(); lid_seats();
+        bay_locations() bay_standoffs();
         // Hidden striker under the sill of the existing rear I/O aperture.
         translate([132.8,152.75,53.9]) cube([8.4,2.05,1.20]);
     }
@@ -144,6 +149,16 @@ module in_drawers(){
 }
 module drawers() { in_drawers() sled(); }
 module drives() { in_drawers() drive_body(); }
+if(PART=="bay_pcbs" || PART=="assembly") color("#255b4b") bay_locations() bay_pcb();
+if(PART=="bay_parts" || PART=="assembly") color("#47494c") bay_locations() bay_components();
+if(PART=="bay_screws" || PART=="assembly") color("#979a9d") bay_locations() bay_fasteners();
+if(PART=="bay_leads") bay_locations() bay_lead_keepouts();
+if(PART=="bay_mounts") bay_locations() bay_standoffs();
+// One bay, portable unpowered fixture. Tap the three pilot holes after printing.
+if(PART=="bay_power_jig") translate([0,24,6]) {
+    translate([0,-24,-6]) cube([52,24,2]);
+    bay_standoffs();
+}
 if(PART=="shell" || PART=="assembly") color("#34383c") shell();
 if(PART=="lid" || PART=="assembly") color("#3e4246") lid();
 if(PART=="sled") sled();

@@ -1,0 +1,971 @@
+(kicad_sch(version 20250114)(generator eeschema)(uuid 4a309c02-fcc6-5c78-800d-3e8243b19f43)(paper "A3")(title_block(title "Cube SATA bay protection")(rev "EVT"))(lib_symbols (symbol "Para_Bay:TPS25940L"(pin_names(offset .6))(in_bom yes)(on_board yes)(property "Reference" "U" (at 0.000 32.000 0)(effects(font(size 0.95 0.95))))(property "Value" "TPS25940L" (at 0.000 29.000 0)(effects(font(size 0.95 0.95))))(symbol "TPS25940L_1_1"(rectangle(start -10.16 27.94)(end 10.16 -27.94)(stroke(width .25)(type default))(fill(type background)))(pin power_in line(at -13.97 25.4 0)(length 3.81)(name "IN"(effects(font(size 0.95 0.95))))(number "9"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 20.32 0)(length 3.81)(name "IN"(effects(font(size 0.95 0.95))))(number "10"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 15.24 0)(length 3.81)(name "IN"(effects(font(size 0.95 0.95))))(number "11"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 10.16 0)(length 3.81)(name "IN"(effects(font(size 0.95 0.95))))(number "12"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 5.08 0)(length 3.81)(name "IN"(effects(font(size 0.95 0.95))))(number "13"(effects(font(size 0.95 0.95)))))(pin input line(at -13.97 0.0 0)(length 3.81)(name "EN/UVLO"(effects(font(size 0.95 0.95))))(number "14"(effects(font(size 0.95 0.95)))))(pin input line(at -13.97 -5.08 0)(length 3.81)(name "OVP"(effects(font(size 0.95 0.95))))(number "15"(effects(font(size 0.95 0.95)))))(pin input line(at -13.97 -10.16 0)(length 3.81)(name "DEVSLP"(effects(font(size 0.95 0.95))))(number "1"(effects(font(size 0.95 0.95)))))(pin input line(at -13.97 -15.24 0)(length 3.81)(name "PGTH"(effects(font(size 0.95 0.95))))(number "3"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 -20.32 0)(length 3.81)(name "GND"(effects(font(size 0.95 0.95))))(number "16"(effects(font(size 0.95 0.95)))))(pin power_in line(at -13.97 -25.4 0)(length 3.81)(name "EP/GND"(effects(font(size 0.95 0.95))))(number "21"(effects(font(size 0.95 0.95)))))(pin power_out line(at 13.97 25.4 180)(length 3.81)(name "OUT"(effects(font(size 0.95 0.95))))(number "4"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 20.32 180)(length 3.81)(name "OUT"(effects(font(size 0.95 0.95))))(number "5"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 15.24 180)(length 3.81)(name "OUT"(effects(font(size 0.95 0.95))))(number "6"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 10.16 180)(length 3.81)(name "OUT"(effects(font(size 0.95 0.95))))(number "7"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 5.08 180)(length 3.81)(name "OUT"(effects(font(size 0.95 0.95))))(number "8"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 0.0 180)(length 3.81)(name "ILIM"(effects(font(size 0.95 0.95))))(number "17"(effects(font(size 0.95 0.95)))))(pin passive line(at 13.97 -5.08 180)(length 3.81)(name "dVdT"(effects(font(size 0.95 0.95))))(number "18"(effects(font(size 0.95 0.95)))))(pin output line(at 13.97 -10.16 180)(length 3.81)(name "IMON"(effects(font(size 0.95 0.95))))(number "19"(effects(font(size 0.95 0.95)))))(pin open_collector line(at 13.97 -15.24 180)(length 3.81)(name "~{FLT}"(effects(font(size 0.95 0.95))))(number "20"(effects(font(size 0.95 0.95)))))(pin open_collector line(at 13.97 -20.32 180)(length 3.81)(name "PGOOD"(effects(font(size 0.95 0.95))))(number "2"(effects(font(size 0.95 0.95)))))))(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(text "Para Cube /  one protected SATA bay"(at 18 18 0)(effects(font(size 2.6 2.6))(justify left))(uuid 0865931f-276d-5543-b15f-8a4ce1675d83))
+(text "Build two identical boards. Regulated input only. Enable and fault probes use the local 5 V domain."(at 18 25 0)(effects(font(size 1.4 1.4))(justify left))(uuid 831b7739-7c82-5707-b730-9f01682250bd))
+(symbol(lib_id "Para_Bay:TPS25940L")(at 83.820 107.950 0)(unit 1)(in_bom yes)(on_board yes)(uuid 8785e094-0d7d-566b-bf76-778aab06758e)(property "Reference" "U1" (at 83.820 73.660 0)(effects(font(size 0.95 0.95))))(property "Value" "TPS25940LRVCR" (at 83.820 76.200 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Para_Bay:TI_RVC0020A" (at 83.820 107.950 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "TPS25940LRVCR" (at 83.820 107.950 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "U1")(unit 1)))))
+(wire(pts(xy 69.850 118.110)(xy 66.040 118.110))(stroke(width 0)(type default))(uuid 9fadd56c-a07d-538a-bccf-bb5f96066b55))
+(global_label "GND"(shape passive)(at 66.040 118.110 180)(effects(font(size 0.88 0.88))(justify right))(uuid 7ee127d7-4c92-52a3-803d-d7cba23738e7))
+(no_connect(at 97.790 128.270)(uuid a4946911-38b3-5b5d-a63e-11476d3865f8))
+(wire(pts(xy 69.850 123.190)(xy 66.040 123.190))(stroke(width 0)(type default))(uuid 43ae60e7-fbf7-5348-a683-c8dd4db71ab5))
+(global_label "GND"(shape passive)(at 66.040 123.190 180)(effects(font(size 0.88 0.88))(justify right))(uuid 396a1afa-b444-500e-a471-e4f661264929))
+(wire(pts(xy 97.790 82.550)(xy 101.600 82.550))(stroke(width 0)(type default))(uuid 45bf4123-5a4f-5cac-86b7-e783091bc3ef))
+(global_label "DRIVE_5V"(shape passive)(at 101.600 82.550 0)(effects(font(size 0.88 0.88))(justify left))(uuid 051ca451-bcba-5180-b725-e19d153b4091))
+(wire(pts(xy 97.790 87.630)(xy 101.600 87.630))(stroke(width 0)(type default))(uuid 4d163c77-b74a-5a59-aa8f-956ad1f2dee0))
+(global_label "DRIVE_5V"(shape passive)(at 101.600 87.630 0)(effects(font(size 0.88 0.88))(justify left))(uuid 2fb313ab-997a-5a36-beeb-9eb3a1112feb))
+(wire(pts(xy 97.790 92.710)(xy 101.600 92.710))(stroke(width 0)(type default))(uuid 18af2735-8fcf-5e58-a24c-2ce4f571a84a))
+(global_label "DRIVE_5V"(shape passive)(at 101.600 92.710 0)(effects(font(size 0.88 0.88))(justify left))(uuid b72ee3b4-bc59-5c24-8e84-649f9c60528d))
+(wire(pts(xy 97.790 97.790)(xy 101.600 97.790))(stroke(width 0)(type default))(uuid d42ba5df-39bf-5902-ac0c-8ba451d3740d))
+(global_label "DRIVE_5V"(shape passive)(at 101.600 97.790 0)(effects(font(size 0.88 0.88))(justify left))(uuid 1e18e5ca-c850-5315-a056-e3454098afa7))
+(wire(pts(xy 97.790 102.870)(xy 101.600 102.870))(stroke(width 0)(type default))(uuid 81a55ef2-215a-5368-af1c-f14267f3cd3c))
+(global_label "DRIVE_5V"(shape passive)(at 101.600 102.870 0)(effects(font(size 0.88 0.88))(justify left))(uuid 73c99e4d-bc4c-568a-8233-23165985e79a))
+(wire(pts(xy 69.850 82.550)(xy 66.040 82.550))(stroke(width 0)(type default))(uuid a2bc531e-02cc-5d79-8509-d9d2d7978ee2))
+(global_label "IN_5V"(shape passive)(at 66.040 82.550 180)(effects(font(size 0.88 0.88))(justify right))(uuid 2179b5f1-1188-5cfb-9ffe-cf86fe7112cd))
+(wire(pts(xy 69.850 87.630)(xy 66.040 87.630))(stroke(width 0)(type default))(uuid dd7d9218-7040-535f-a9dc-8c67b315b1b7))
+(global_label "IN_5V"(shape passive)(at 66.040 87.630 180)(effects(font(size 0.88 0.88))(justify right))(uuid e8aa7e55-5070-5d86-b5e3-b18e513830d0))
+(wire(pts(xy 69.850 92.710)(xy 66.040 92.710))(stroke(width 0)(type default))(uuid 61771e9b-11c9-5f8b-a507-8f649076f11e))
+(global_label "IN_5V"(shape passive)(at 66.040 92.710 180)(effects(font(size 0.88 0.88))(justify right))(uuid d6cf82db-c959-59d4-ac18-a989328842b2))
+(wire(pts(xy 69.850 97.790)(xy 66.040 97.790))(stroke(width 0)(type default))(uuid dd1fffe0-3502-5f5c-a314-734aa988073f))
+(global_label "IN_5V"(shape passive)(at 66.040 97.790 180)(effects(font(size 0.88 0.88))(justify right))(uuid 29ed42d1-65cc-556f-bfa9-d8789980f0b7))
+(wire(pts(xy 69.850 102.870)(xy 66.040 102.870))(stroke(width 0)(type default))(uuid 5326f980-5aca-597d-a87d-c9ab6a8ffdf0))
+(global_label "IN_5V"(shape passive)(at 66.040 102.870 180)(effects(font(size 0.88 0.88))(justify right))(uuid 2e795e51-84b3-5eef-8d45-195194825b13))
+(wire(pts(xy 69.850 107.950)(xy 66.040 107.950))(stroke(width 0)(type default))(uuid 939a08c9-44c6-5a89-a40a-8b5c5dfeed08))
+(global_label "EN"(shape passive)(at 66.040 107.950 180)(effects(font(size 0.88 0.88))(justify right))(uuid 63b09d21-2657-556f-80d5-feeb7b3103f1))
+(wire(pts(xy 69.850 113.030)(xy 66.040 113.030))(stroke(width 0)(type default))(uuid cd43d111-33a2-5434-b9b8-c355bf74ec33))
+(global_label "OVP"(shape passive)(at 66.040 113.030 180)(effects(font(size 0.88 0.88))(justify right))(uuid 19bbe10c-94bc-5af1-8c4d-f7f9ce86125d))
+(wire(pts(xy 69.850 128.270)(xy 66.040 128.270))(stroke(width 0)(type default))(uuid ec008ce7-d6d7-5cce-a6d1-5c805ce07e11))
+(global_label "GND"(shape passive)(at 66.040 128.270 180)(effects(font(size 0.88 0.88))(justify right))(uuid d5c9e1be-52ca-56e7-a039-712b20dc0d38))
+(wire(pts(xy 97.790 107.950)(xy 101.600 107.950))(stroke(width 0)(type default))(uuid 7bfc6096-79d3-5205-a70d-59c062c7f000))
+(global_label "ILIM"(shape passive)(at 101.600 107.950 0)(effects(font(size 0.88 0.88))(justify left))(uuid e66de736-1188-50ae-96e6-54111e43c71e))
+(wire(pts(xy 97.790 113.030)(xy 101.600 113.030))(stroke(width 0)(type default))(uuid c3e7a875-8696-5308-a33a-d0c4450b3666))
+(global_label "SLEW"(shape passive)(at 101.600 113.030 0)(effects(font(size 0.88 0.88))(justify left))(uuid d29f2ae0-5ab5-50f6-8aae-027cf91d94bd))
+(wire(pts(xy 97.790 118.110)(xy 101.600 118.110))(stroke(width 0)(type default))(uuid a16e183a-cc3b-5623-b4af-7cd507032bbe))
+(global_label "IMON"(shape passive)(at 101.600 118.110 0)(effects(font(size 0.88 0.88))(justify left))(uuid a9dd1b55-2abc-51c9-9f32-03becf21ce70))
+(wire(pts(xy 97.790 123.190)(xy 101.600 123.190))(stroke(width 0)(type default))(uuid 4e9e0f0d-6003-51c7-88e6-03043ce034ab))
+(global_label "FAULT_N"(shape passive)(at 101.600 123.190 0)(effects(font(size 0.88 0.88))(justify left))(uuid df4d21f1-43d8-512f-a89e-f826238aeafa))
+(wire(pts(xy 69.850 133.350)(xy 66.040 133.350))(stroke(width 0)(type default))(uuid bc51a680-b0e6-5ef3-b4e9-ce6b18600ab1))
+(global_label "GND"(shape passive)(at 66.040 133.350 180)(effects(font(size 0.88 0.88))(justify right))(uuid a57d7e64-8a0a-5703-8768-6450fd7195a3))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 44.450 49.530 0)(unit 1)(in_bom no)(on_board yes)(uuid 0e601019-2cc5-539d-ab20-523f02682b30)(property "Reference" "J1" (at 44.450 40.640 0)(effects(font(size 0.95 0.95))))(property "Value" "5.08V IN" (at 44.450 43.180 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm" (at 44.450 49.530 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "J1")(unit 1)))))
+(wire(pts(xy 39.370 49.530)(xy 35.560 49.530))(stroke(width 0)(type default))(uuid d36b2d5d-9385-552e-97ec-1c096b2ba0e3))
+(global_label "IN_5V"(shape passive)(at 35.560 49.530 180)(effects(font(size 0.88 0.88))(justify right))(uuid bb48a74a-2994-50e3-8201-1d3b1bd459da))
+(wire(pts(xy 39.370 52.070)(xy 35.560 52.070))(stroke(width 0)(type default))(uuid d6f87745-29d4-5d92-a6ed-70d9871952e0))
+(global_label "GND"(shape passive)(at 35.560 52.070 180)(effects(font(size 0.88 0.88))(justify right))(uuid 7ce922ff-fc67-5865-809e-058d9eb76805))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 149.860 49.530 0)(unit 1)(in_bom no)(on_board yes)(uuid aaaf6630-7ea2-5a7f-b467-ffedf1046574)(property "Reference" "J2" (at 149.860 40.640 0)(effects(font(size 0.95 0.95))))(property "Value" "TO DRIVE" (at 149.860 43.180 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm" (at 149.860 49.530 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "J2")(unit 1)))))
+(wire(pts(xy 144.780 49.530)(xy 140.970 49.530))(stroke(width 0)(type default))(uuid d6f6fe45-1eca-58de-bfac-b7990193002d))
+(global_label "DRIVE_5V"(shape passive)(at 140.970 49.530 180)(effects(font(size 0.88 0.88))(justify right))(uuid ff413e95-45a8-5cb5-82da-491e854226c2))
+(wire(pts(xy 144.780 52.070)(xy 140.970 52.070))(stroke(width 0)(type default))(uuid b17312ba-fc49-5b87-be95-4b86e40f301a))
+(global_label "GND"(shape passive)(at 140.970 52.070 180)(effects(font(size 0.88 0.88))(justify right))(uuid e6739838-48c0-55eb-b881-6ded57adb97e))
+(symbol(lib_id "power:PWR_FLAG")(at 204.470 46.990 0)(unit 1)(in_bom no)(on_board yes)(uuid 0b5d1abc-d487-54da-9cf6-57ff1509a11d)(property "Reference" "#FLG01" (at 204.470 38.100 0)(effects(font(size 0.95 0.95))(hide yes)))(property "Value" "PWR_FLAG" (at 204.470 40.640 0)(effects(font(size 0.95 0.95))(hide yes)))(property "Footprint" "" (at 204.470 46.990 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "#FLG01")(unit 1)))))
+(wire(pts(xy 204.470 46.990)(xy 200.660 46.990))(stroke(width 0)(type default))(uuid 9295c5c3-57d3-5c1e-9393-7925f3b5d2f4))
+(global_label "GND"(shape passive)(at 200.660 46.990 180)(effects(font(size 0.88 0.88))(justify right))(uuid 76740952-a15c-5dcc-8102-f2274b2ffba5))
+(symbol(lib_id "power:PWR_FLAG")(at 245.110 46.990 0)(unit 1)(in_bom no)(on_board yes)(uuid bf133f99-d4be-5eb5-a6d0-f4738a2463e8)(property "Reference" "#FLG02" (at 245.110 38.100 0)(effects(font(size 0.95 0.95))(hide yes)))(property "Value" "PWR_FLAG" (at 245.110 40.640 0)(effects(font(size 0.95 0.95))(hide yes)))(property "Footprint" "" (at 245.110 46.990 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "#FLG02")(unit 1)))))
+(wire(pts(xy 245.110 46.990)(xy 241.300 46.990))(stroke(width 0)(type default))(uuid af089e5e-3495-5dd2-a4f7-9ce579b2db21))
+(global_label "IN_5V"(shape passive)(at 241.300 46.990 180)(effects(font(size 0.88 0.88))(justify right))(uuid be6404eb-667c-5e1d-80ac-a56b5409aa30))
+(symbol(lib_id "Device:R")(at 162.560 91.440 0)(unit 1)(in_bom yes)(on_board yes)(uuid 8a08e4eb-d79c-5bc9-83ad-82674460b541)(property "Reference" "R1" (at 170.180 90.170 0)(effects(font(size 0.95 0.95))))(property "Value" "33k2" (at 170.180 92.710 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 162.560 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "RT0603FRE0733K2L" (at 162.560 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R1")(unit 1)))))
+(wire(pts(xy 162.560 87.630)(xy 158.750 87.630))(stroke(width 0)(type default))(uuid b568efdc-52c4-5a8a-be54-acf358eb89bf))
+(global_label "EN"(shape passive)(at 158.750 87.630 180)(effects(font(size 0.88 0.88))(justify right))(uuid 4448710b-5bf9-5f69-97a7-6f51a1c923a1))
+(wire(pts(xy 162.560 95.250)(xy 158.750 95.250))(stroke(width 0)(type default))(uuid 5c728b30-1f00-5bb9-891a-c6e595a6d42d))
+(global_label "IN_5V"(shape passive)(at 158.750 95.250 180)(effects(font(size 0.88 0.88))(justify right))(uuid 509b7e39-cb30-5391-ae53-91e63e27b900))
+(symbol(lib_id "Device:R")(at 217.170 91.440 0)(unit 1)(in_bom yes)(on_board yes)(uuid 18aff49e-fd7c-57d9-a4ff-a8ffb02ab260)(property "Reference" "R2" (at 224.790 90.170 0)(effects(font(size 0.95 0.95))))(property "Value" "10k" (at 224.790 92.710 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 217.170 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "0603WAF1002T5E" (at 217.170 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R2")(unit 1)))))
+(wire(pts(xy 217.170 87.630)(xy 213.360 87.630))(stroke(width 0)(type default))(uuid c7dde4a1-c734-5233-ad1b-cca4338c513b))
+(global_label "GND"(shape passive)(at 213.360 87.630 180)(effects(font(size 0.88 0.88))(justify right))(uuid 2a9748c5-88b3-5d3f-8157-9a8de455197d))
+(wire(pts(xy 217.170 95.250)(xy 213.360 95.250))(stroke(width 0)(type default))(uuid 0e425c3e-fa5a-531f-9e23-553a93730e50))
+(global_label "EN"(shape passive)(at 213.360 95.250 180)(effects(font(size 0.88 0.88))(justify right))(uuid 96180aee-a382-5db4-aa32-133830609e07))
+(symbol(lib_id "Device:R")(at 271.780 91.440 0)(unit 1)(in_bom yes)(on_board yes)(uuid 4bb8158e-8d85-5c71-91ef-f3d9c57c3618)(property "Reference" "R3" (at 279.400 90.170 0)(effects(font(size 0.95 0.95))))(property "Value" "45k3" (at 279.400 92.710 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 271.780 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "RT0603FRE0745K3L" (at 271.780 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R3")(unit 1)))))
+(wire(pts(xy 271.780 87.630)(xy 267.970 87.630))(stroke(width 0)(type default))(uuid 81b60086-cf0b-557f-9ece-5c705141d169))
+(global_label "OVP"(shape passive)(at 267.970 87.630 180)(effects(font(size 0.88 0.88))(justify right))(uuid 3c12515d-db09-522c-a5fb-30d67b0d4812))
+(wire(pts(xy 271.780 95.250)(xy 267.970 95.250))(stroke(width 0)(type default))(uuid 139e78de-c419-5d41-9578-7face37a526c))
+(global_label "IN_5V"(shape passive)(at 267.970 95.250 180)(effects(font(size 0.88 0.88))(justify right))(uuid 2626fa0d-3e40-561f-9d9f-d76c9982bbe9))
+(symbol(lib_id "Device:R")(at 326.390 91.440 0)(unit 1)(in_bom yes)(on_board yes)(uuid 56cc4c4d-3695-5702-a0aa-6349991b8953)(property "Reference" "R4" (at 334.010 90.170 0)(effects(font(size 0.95 0.95))))(property "Value" "10k" (at 334.010 92.710 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 326.390 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "0603WAF1002T5E" (at 326.390 91.440 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R4")(unit 1)))))
+(wire(pts(xy 326.390 87.630)(xy 322.580 87.630))(stroke(width 0)(type default))(uuid cad8cde2-e755-5846-9422-4ac0a34b10c6))
+(global_label "OVP"(shape passive)(at 322.580 87.630 180)(effects(font(size 0.88 0.88))(justify right))(uuid c5279034-a3c4-52d2-9dee-7c9cdb1e9740))
+(wire(pts(xy 326.390 95.250)(xy 322.580 95.250))(stroke(width 0)(type default))(uuid fdbec177-63bc-5e96-9fa1-13dfe8f60fdb))
+(global_label "GND"(shape passive)(at 322.580 95.250 180)(effects(font(size 0.88 0.88))(justify right))(uuid bccec25b-7f83-5a83-8fe6-6a5b47915716))
+(symbol(lib_id "Device:R")(at 162.560 125.730 0)(unit 1)(in_bom yes)(on_board yes)(uuid 4c0d242a-a62e-5aeb-bb23-a9d977fb43a0)(property "Reference" "R5" (at 170.180 124.460 0)(effects(font(size 0.95 0.95))))(property "Value" "42k2" (at 170.180 127.000 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 162.560 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "RT0603FRE0742K2L" (at 162.560 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R5")(unit 1)))))
+(wire(pts(xy 162.560 121.920)(xy 158.750 121.920))(stroke(width 0)(type default))(uuid 29efc6c0-935a-5faf-bc19-00fa478750a1))
+(global_label "ILIM"(shape passive)(at 158.750 121.920 180)(effects(font(size 0.88 0.88))(justify right))(uuid f2f0ac37-0a10-5308-84cf-20c55c321ff7))
+(wire(pts(xy 162.560 129.540)(xy 158.750 129.540))(stroke(width 0)(type default))(uuid fc1108f8-1401-5934-ae7b-10ec73728d14))
+(global_label "GND"(shape passive)(at 158.750 129.540 180)(effects(font(size 0.88 0.88))(justify right))(uuid 65e87f7f-617b-5ec4-a364-d010091b5796))
+(symbol(lib_id "Device:R")(at 217.170 125.730 0)(unit 1)(in_bom yes)(on_board yes)(uuid 5b014630-57ef-52b0-9bf7-a3a6c0e56b3c)(property "Reference" "R6" (at 224.790 124.460 0)(effects(font(size 0.95 0.95))))(property "Value" "10k" (at 224.790 127.000 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 217.170 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "0603WAF1002T5E" (at 217.170 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R6")(unit 1)))))
+(wire(pts(xy 217.170 121.920)(xy 213.360 121.920))(stroke(width 0)(type default))(uuid dc9b1d89-9927-5189-85c8-4f20ecb49532))
+(global_label "IMON"(shape passive)(at 213.360 121.920 180)(effects(font(size 0.88 0.88))(justify right))(uuid c226aeae-0702-531d-a36a-b88c9c9c4a24))
+(wire(pts(xy 217.170 129.540)(xy 213.360 129.540))(stroke(width 0)(type default))(uuid 7cb2565b-d023-525b-adde-e6df0c23a888))
+(global_label "GND"(shape passive)(at 213.360 129.540 180)(effects(font(size 0.88 0.88))(justify right))(uuid 7b3cb8cf-0f25-57dc-8e98-99d1ab1bb3c6))
+(symbol(lib_id "Device:R")(at 271.780 125.730 0)(unit 1)(in_bom yes)(on_board yes)(uuid 462e8d33-e5f2-53a9-a7ea-644dd30f534d)(property "Reference" "R7" (at 279.400 124.460 0)(effects(font(size 0.95 0.95))))(property "Value" "10k" (at 279.400 127.000 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 271.780 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "0603WAF1002T5E" (at 271.780 125.730 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "R7")(unit 1)))))
+(wire(pts(xy 271.780 121.920)(xy 267.970 121.920))(stroke(width 0)(type default))(uuid 619d6b30-84d1-5e7c-9531-ed9125b6a382))
+(global_label "FAULT_N"(shape passive)(at 267.970 121.920 180)(effects(font(size 0.88 0.88))(justify right))(uuid d8950bf5-4704-5a27-93ff-fa70ad04df62))
+(wire(pts(xy 271.780 129.540)(xy 267.970 129.540))(stroke(width 0)(type default))(uuid 72bfd100-2395-5ac7-a9ae-6e309501220b))
+(global_label "IN_5V"(shape passive)(at 267.970 129.540 180)(effects(font(size 0.88 0.88))(justify right))(uuid c87d06f7-1588-5835-ba89-04ec526fa1fa))
+(symbol(lib_id "Device:C")(at 53.340 172.720 0)(unit 1)(in_bom yes)(on_board yes)(uuid ebcd120e-095d-5af9-8a50-ddae5d7569ee)(property "Reference" "C1" (at 60.960 171.450 0)(effects(font(size 0.95 0.95))))(property "Value" "1uF" (at 60.960 173.990 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 53.340 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "CL10A105KB8NNNC" (at 53.340 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "C1")(unit 1)))))
+(wire(pts(xy 53.340 168.910)(xy 49.530 168.910))(stroke(width 0)(type default))(uuid 8115f3e1-3f60-5cbd-b4c6-a309f0ad9b6c))
+(global_label "IN_5V"(shape passive)(at 49.530 168.910 180)(effects(font(size 0.88 0.88))(justify right))(uuid 289ca828-6677-5094-8068-ad7be3911b9c))
+(wire(pts(xy 53.340 176.530)(xy 49.530 176.530))(stroke(width 0)(type default))(uuid d314f68c-56cb-5b86-8d20-b86500bc0adc))
+(global_label "GND"(shape passive)(at 49.530 176.530 180)(effects(font(size 0.88 0.88))(justify right))(uuid 4c457ba9-ea85-5816-b1f7-0300f7c00ca2))
+(symbol(lib_id "Device:C")(at 110.490 172.720 0)(unit 1)(in_bom yes)(on_board yes)(uuid b70a9c2c-4a68-58d5-9c86-7083b5ef6409)(property "Reference" "C2" (at 118.110 171.450 0)(effects(font(size 0.95 0.95))))(property "Value" "10uF" (at 118.110 173.990 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 110.490 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "CL31A106KBHNNNE" (at 110.490 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "C2")(unit 1)))))
+(wire(pts(xy 110.490 168.910)(xy 106.680 168.910))(stroke(width 0)(type default))(uuid 39f5bbcc-64c0-555b-ba7b-c524fd1a8f63))
+(global_label "DRIVE_5V"(shape passive)(at 106.680 168.910 180)(effects(font(size 0.88 0.88))(justify right))(uuid 355d5045-db70-58cd-8b4a-32d521c59d84))
+(wire(pts(xy 110.490 176.530)(xy 106.680 176.530))(stroke(width 0)(type default))(uuid a296501d-815e-55d9-90e7-b4bb071c4131))
+(global_label "GND"(shape passive)(at 106.680 176.530 180)(effects(font(size 0.88 0.88))(justify right))(uuid ab12f687-4ea6-5f94-b743-cad4ca3c00ce))
+(symbol(lib_id "Device:C")(at 171.450 172.720 0)(unit 1)(in_bom yes)(on_board yes)(uuid f81242da-43d0-5622-9a5d-da8d6f5a0088)(property "Reference" "C3" (at 179.070 171.450 0)(effects(font(size 0.95 0.95))))(property "Value" "47nF" (at 179.070 173.990 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 171.450 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "GCJ188R71H473KA12D" (at 171.450 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "C3")(unit 1)))))
+(wire(pts(xy 171.450 168.910)(xy 167.640 168.910))(stroke(width 0)(type default))(uuid 9cf7a793-be03-57a0-b073-067e8be7cfdd))
+(global_label "SLEW"(shape passive)(at 167.640 168.910 180)(effects(font(size 0.88 0.88))(justify right))(uuid eed733c5-a91f-5f57-8188-0bec4380a32d))
+(wire(pts(xy 171.450 176.530)(xy 167.640 176.530))(stroke(width 0)(type default))(uuid be832d20-a2d9-5bf9-9235-c41cfacf82ba))
+(global_label "GND"(shape passive)(at 167.640 176.530 180)(effects(font(size 0.88 0.88))(justify right))(uuid 5881adbf-e35e-591b-840b-d648d9f8ef16))
+(symbol(lib_id "Device:D_Schottky")(at 229.870 172.720 0)(unit 1)(in_bom yes)(on_board yes)(uuid 57e4fdf8-38fc-5426-9456-469ee022186e)(property "Reference" "D1" (at 229.870 163.830 0)(effects(font(size 0.95 0.95))))(property "Value" "SS34" (at 229.870 166.370 0)(effects(font(size 0.95 0.95))))(property "Footprint" "Diode_SMD:D_SMA" (at 229.870 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(property "MPN" "SS34" (at 229.870 172.720 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "D1")(unit 1)))))
+(wire(pts(xy 226.060 172.720)(xy 222.250 172.720))(stroke(width 0)(type default))(uuid db35428b-2877-5801-8adf-a0a91a8ac71f))
+(global_label "DRIVE_5V"(shape passive)(at 222.250 172.720 180)(effects(font(size 0.88 0.88))(justify right))(uuid 68e13baf-f14e-5342-a59b-5defb3c05141))
+(wire(pts(xy 233.680 172.720)(xy 237.490 172.720))(stroke(width 0)(type default))(uuid 65730282-abb6-5c52-a09d-c1bd77c72fe8))
+(global_label "GND"(shape passive)(at 237.490 172.720 0)(effects(font(size 0.88 0.88))(justify left))(uuid 326ad3a8-1226-58c8-94fe-7639da4dd7f4))
+(symbol(lib_id "Connector:TestPoint")(at 101.600 210.820 0)(unit 1)(in_bom no)(on_board yes)(uuid 7a87fec8-2b9a-5e83-9739-6722b710dc2e)(property "Reference" "TP1" (at 101.600 201.930 0)(effects(font(size 0.95 0.95))))(property "Value" "RESET" (at 101.600 204.470 0)(effects(font(size 0.95 0.95))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 101.600 210.820 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "TP1")(unit 1)))))
+(wire(pts(xy 101.600 210.820)(xy 97.790 210.820))(stroke(width 0)(type default))(uuid 755b9b2c-c51a-5061-a42b-ba0af07e8a36))
+(global_label "EN"(shape passive)(at 97.790 210.820 180)(effects(font(size 0.88 0.88))(justify right))(uuid 26d9a273-ce9b-5c22-8d42-e5bc794a22bf))
+(symbol(lib_id "Connector:TestPoint")(at 156.210 210.820 0)(unit 1)(in_bom no)(on_board yes)(uuid c0dd0d8b-67eb-5e51-8cde-042e9992f14d)(property "Reference" "TP2" (at 156.210 201.930 0)(effects(font(size 0.95 0.95))))(property "Value" "MON" (at 156.210 204.470 0)(effects(font(size 0.95 0.95))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 156.210 210.820 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "TP2")(unit 1)))))
+(wire(pts(xy 156.210 210.820)(xy 152.400 210.820))(stroke(width 0)(type default))(uuid a6ba5f3e-792f-59bd-a844-5db026fdd740))
+(global_label "IMON"(shape passive)(at 152.400 210.820 180)(effects(font(size 0.88 0.88))(justify right))(uuid 19483caf-8043-5556-9f30-088f8693fd46))
+(symbol(lib_id "Connector:TestPoint")(at 210.820 210.820 0)(unit 1)(in_bom no)(on_board yes)(uuid 10863572-7fe6-52ea-bdfb-f447a2ff08e5)(property "Reference" "TP3" (at 210.820 201.930 0)(effects(font(size 0.95 0.95))))(property "Value" "FLT" (at 210.820 204.470 0)(effects(font(size 0.95 0.95))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 210.820 210.820 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "TP3")(unit 1)))))
+(wire(pts(xy 210.820 210.820)(xy 207.010 210.820))(stroke(width 0)(type default))(uuid 0d896913-24ac-5aab-bf91-ec8a653eea27))
+(global_label "FAULT_N"(shape passive)(at 207.010 210.820 180)(effects(font(size 0.88 0.88))(justify right))(uuid 25d47a48-7340-5019-bb78-a9847fe62dcc))
+(symbol(lib_id "Connector:TestPoint")(at 265.430 210.820 0)(unit 1)(in_bom no)(on_board yes)(uuid 51ee1d04-9122-5728-b951-cdcdd348d18b)(property "Reference" "TP4" (at 265.430 201.930 0)(effects(font(size 0.95 0.95))))(property "Value" "GND" (at 265.430 204.470 0)(effects(font(size 0.95 0.95))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 265.430 210.820 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "TP4")(unit 1)))))
+(wire(pts(xy 265.430 210.820)(xy 261.620 210.820))(stroke(width 0)(type default))(uuid 38251303-a10a-5d92-a8c3-d6f5010ac9d9))
+(global_label "GND"(shape passive)(at 261.620 210.820 180)(effects(font(size 0.88 0.88))(justify right))(uuid feb1d351-6537-573e-b3f5-1f09c5ac04a7))
+(symbol(lib_id "Mechanical:MountingHole")(at 298.450 213.360 0)(unit 1)(in_bom no)(on_board yes)(uuid ee053bab-66ae-5838-af8f-ea0a386feb9e)(property "Reference" "H1" (at 298.450 204.470 0)(effects(font(size 0.95 0.95))))(property "Value" "M2" (at 298.450 207.010 0)(effects(font(size 0.95 0.95))))(property "Footprint" "MountingHole:MountingHole_2.2mm_M2" (at 298.450 213.360 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "H1")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 322.580 213.360 0)(unit 1)(in_bom no)(on_board yes)(uuid 6af463ed-9d55-5df9-bff6-2edbcd278b21)(property "Reference" "H2" (at 322.580 204.470 0)(effects(font(size 0.95 0.95))))(property "Value" "M2" (at 322.580 207.010 0)(effects(font(size 0.95 0.95))))(property "Footprint" "MountingHole:MountingHole_2.2mm_M2" (at 322.580 213.360 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "H2")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 346.710 213.360 0)(unit 1)(in_bom no)(on_board yes)(uuid 4dfc30ec-96f6-5f84-9056-11201f939f80)(property "Reference" "H3" (at 346.710 204.470 0)(effects(font(size 0.95 0.95))))(property "Value" "M2" (at 346.710 207.010 0)(effects(font(size 0.95 0.95))))(property "Footprint" "MountingHole:MountingHole_2.2mm_M2" (at 346.710 213.360 0)(effects(font(size 0.95 0.95))(hide yes)))(instances(project "Cube-SATA-bay"(path "/4a309c02-fcc6-5c78-800d-3e8243b19f43"(reference "H3")(unit 1)))))
+(text "FAULT_N is pulled up to VIN. RESET is active when grounded. IMON pin has a 10k load and no bypass capacitor."(at 22 244 0)(effects(font(size 1.4 1.4))(justify left))(uuid efbef9de-a160-5c91-8af6-dead18f1cffc))
+(text "PGOOD is open; PGTH and DEVSLP are grounded. Input and drive wires exit horizontally; hold-downs are mechanical parts."(at 22 252 0)(effects(font(size 1.4 1.4))(justify left))(uuid 9d829a7e-d96f-56e6-a69a-b6c4ebe43762))(sheet_instances(path "/"(page "1"))))

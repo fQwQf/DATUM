@@ -8,7 +8,7 @@
 
 **双盘供电台架**　两路 5 V 保护板可独立打样。每仓单独限流、使能和监测，盘端压降与上升时间待测。[KiCad 工程](pcb/sata-power/Cube-SATA-5V.kicad_pro) · [成本和验收](../docs/engineering/cube-sata-power.md)
 
-**20 V 转双盘与 USB 共轨**　降压原理图和两仓实际铜线核算已完成。上游选 TPS56837，正式背板选低阻开关后再打样。[上游 KiCad 工程](pcb/5v-buck/Cube-5V-buck.kicad_pro) · [盘端余量、1／5 台成本与测试](../docs/engineering/cube-spinup.md)
+**20 V 转双盘与 USB 共轨**　降压原理图和两仓实际铜线核算已完成。上游选 TPS56837，两仓低阻保护各用一张相同的 52 × 24 mm 板，已经布线并装入 CAD。[机内保护板](pcb/sata-bay/Cube-SATA-bay.kicad_pro) · [安装剖面、工艺与成本](../docs/engineering/cube-bay-power.md)。[上游 KiCad 工程](pcb/5v-buck/Cube-5V-buck.kicad_pro) · [盘端余量、1／5 台成本与测试](../docs/engineering/cube-spinup.md)
 
 ## v45 目标规格
 - **整机尺寸**：`156 × 156 × 68 mm`，曜石石墨（`#23262A`）CNC 一体铝壳，顶部左上角 0.2 mm 阴刻双线基准标（Mark #1）

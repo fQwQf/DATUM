@@ -98,9 +98,40 @@ def check_drawer_locks(work, entry, parts, drawers, limit):
           "120 mm withdrawal and 8 mm grip access pass in both bays")
 
 
+def check_bay_power(work, entry, parts):
+    """Compare native PCB to both CAD solids, then check local lead and service sweeps."""
+    pcb = ROOT / "Cube/pcb/sata-bay/Cube-SATA-bay.kicad_pcb"
+    board = pcbnew.LoadBoard(str(pcb))
+    outline = pcbnew.SHAPE_POLY_SET()
+    assert board.GetBoardPolygonOutlines(outline) and outline.OutlineCount() == 1
+    pads = [p for fp in board.GetFootprints() for p in fp.Pads() if p.GetDrillSize().x]
+    assert len(pads) == 11  # three screws, four lace holes, four solder leads
+    case = parts["shell"]
+    leads = render(work, entry, 'PART="bay_leads"')
+    for cx in (40.6, 115.4):
+        def xy(p):
+            return (cx - 26 + pcbnew.ToMM(p.x), 149 - pcbnew.ToMM(p.y))
+        face = mf.CrossSection([[xy(v) for v in outline.Outline(0).CPoints()]])
+        for pad in pads:
+            diameter = pcbnew.ToMM(pad.GetDrillSize().x)
+            face -= mf.CrossSection.circle(diameter / 2, 36).translate(xy(pad.GetPosition()))
+        pcb_solid = face.extrude(board.GetDesignSettings().GetBoardThickness()/1e6).translate([0, 0, 10])
+        region = mf.Manifold.cube([65, 40, 20]).translate([cx-32.5, 119, 0])
+        matches(pcb_solid, parts["bay_pcbs"] ^ region, "KiCad outline and eleven bay holes")
+        clear(face.extrude(58).translate([0,0,10]), case, "vertical board installation before mainboard")
+    for name in ("shell", "bay_pcbs", "bay_parts", "bay_screws", "sata_space", "board", "drives"):
+        clear(leads, parts[name], "bay lead and lacing / "+name)
+    obstacles = parts["bay_parts"] + parts["bay_pcbs"] + parts["bay_screws"] + leads
+    gap = parts["sata_space"].min_gap(obstacles, 5)
+    assert gap >= .695
+    assert len(render(work,entry,'PART="bay_power_jig"').decompose()) == 1
+    print(f"Cube: both 52 x 24 mm boards and eleven holes match native KiCad; "
+          f"plug corridor to populated/lashed boards {gap:.3f} mm; both install vertically.")
+
+
 def check(work, model):
     entry, = (ROOT/model/"cad").glob("Para*.scad")
-    names = ("shell lid sled board fan drives pads headers ssds locks keepers axles keeper_screws sata_space latch latch_released" if model=="Cube"
+    names = ("shell lid sled board fan drives pads headers ssds locks keepers axles keeper_screws sata_space latch latch_released bay_pcbs bay_parts bay_screws" if model=="Cube"
              else "base hood board pack gauge cables ssd wifi").split()
     parts = {name:render(work, entry, f'PART="{name}"') for name in names}
     structural = ["shell","lid","sled","latch"] if model=="Cube" else ["base","hood"]
@@ -121,6 +152,7 @@ def check(work, model):
     actual = parts["board"].project()
     assert (actual-profile).area() + (profile-actual).area() < .02
     if model=="Cube":
+        check_bay_power(work, entry, parts)
         released = parts.pop("latch_released")
         clear(released, parts["shell"], "pressed latch")
         # Convex hull of the entire bent latch would artificially fill the rear undercut.
@@ -234,7 +266,7 @@ def draw(models, dest):
     from matplotlib import pyplot as plt
     fig, axes = plt.subplots(2,1,figsize=(10,6.1),layout="constrained")
     for ax,(model,parts),x in zip(axes,models.items(),(113,70)):
-        colors = {"shell":"#444d54","base":"#444d54","hood":"#56646b","lid":"#56646b",
+        colors = {"bay_pcbs":"#23523e","bay_parts":"#49464b","bay_screws":"#aaa9a2","shell":"#444d54","base":"#444d54","hood":"#56646b","lid":"#56646b",
                   "board":"#245d48","pack":"#91bc83","pads":"#66695c","locks":"#a88464","keepers":"#647e82",
                   "axles":"#a7a7a7","keeper_screws":"#8c9193","drives":"#abbac7","drawers":"#a17750",
                   "fan":"#767c83","headers":"#be8052","ssds":"#5d7998","ssd":"#5d7998","wifi":"#947e9a","latch":"#9b917d"}

@@ -11,7 +11,7 @@
 | `+3V3_AON` | 独立低静态电流 LDO/Buck（常电轨） | 3.3 V / 2 A | **开源 BMC/KVM 子系统**、PHY 唤醒、电源键逻辑（主系统关机仍在线） |
 | `+12V_FAN` | 升/降压静音 PWM 调速驱动 | 12 V / 0.5 A | 顶盖 120×120×15 mm 4-pin PWM 静音风扇（轻载 0 RPM 停转） |
 
-双盘分配首件采用稳压 5.10 V 输入，各盘独立 TPS259620DDAR 电子保险丝。整机候选共轨已有 KiCad 原理图，较远仓高温盘端预算为 4.788 V，尚待制板与双盘并发验证。[共轨原理图、压降及小批成本](../docs/engineering/cube-spinup.md) [双盘供电预算与实测入口](../docs/engineering/cube-sata-power.md)
+双盘分配首件采用稳压 5.10 V 输入，各盘独立 TPS259620DDAR 电子保险丝。整机候选共轨已有 KiCad 原理图，两张机内低阻保护板已布线，按各自星形供电的高温盘端预算为 4.785 V，尚待双盘并发实测。[机内低阻保护板](../docs/engineering/cube-bay-power.md)。[共轨原理图、压降及小批成本](../docs/engineering/cube-spinup.md) [双盘供电预算与实测入口](../docs/engineering/cube-sata-power.md)
 
 ## 2. 高速总线分配校验（CD8180）
 - **PCIe Gen4 x8 上行 → PCIe Gen4 Switch（如 ASMedia ASM2812X / Broadcom PEX88024）**：扇出 **4× M.2 2280 NVMe（每槽 Gen4 x4 / x2 动态分配）**
