@@ -1,0 +1,7 @@
+位号,料号,用途,采购入口,起订,采购倍数,1台分档含税单价_元,10件用量分档含税单价_元,备注
+J1,1-2199119-6,M键2280插座,https://www.mouser.cn/c/?q=1-2199119-6,1,1,21.0067,17.8653,正面
+U1,TPS22965DSGR,负载开关,https://cn.element14.com/search?st=TPS22965DSGR,1,1,7.8987,4.9268,背面；剪切带；英国库存
+C1,GRM21BR61A226ME44L,22µF 10V X5R 0805,https://cn.element14.com/murata/grm21br61a226me44l/cap-22uf-10v-mlcc-0805/dp/3581407,5,5,2.6555,2.6555,背面；计入5只起订
+C2,GRM188R61A105KA61D,1µF 10V X5R 0603,https://www.mouser.cn/c/?q=GRM188R61A105KA61D,1,1,0.99214,0.53788,背面
+C3,C0402C102J5GACTU,1nF 50V C0G 0402,https://www.mouser.cn/c/?q=C0402C102J5GACTU,1,1,0.90965,0.52884,背面
+R1,RC0402FR-07100KL,100kΩ 1% 0402,https://www.mouser.cn/c/?q=RC0402FR-07100KL,1,1,0.82716,0.10735,背面

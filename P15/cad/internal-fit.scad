@@ -51,6 +51,8 @@ module p15_internal_fit(part="all") {
         }
     if (part=="all" || part=="ssds")
         p15_storage();
+    if (part=="all" || part=="ssd_power")
+        ssd_power_parts();
     if (part=="all" || part=="ram")
         color([0.17,0.31,0.20]) translate([135,127,4.2]) cube([78,34,4.6]);
     if (part=="all" || part=="wifi")

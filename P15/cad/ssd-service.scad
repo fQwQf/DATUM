@@ -6,6 +6,21 @@ module hole_at(p,z,h,d) { translate([p.x,p.y,z]) cylinder(h=h,d=d,$fn=48); }
 
 function ssd_tail_y() = 112.5;
 function ssd_centres() = [106,242];
+// Back-mounted socket power parts. Body envelopes include a 0.10 mm solder allowance.
+// Coordinates are relative to the switch centre, 12.75 mm forward of each socket.
+module ssd_power_parts() {
+    for (x=ssd_centres())
+        for (body=[
+            [0,0,2.1,2.1,0.90],              // TPS22965
+            [-4,-2.65,1.45,2.20,1.55],       // C1, Murata 22 uF, 1.45 mm max body height
+            [4,-2.65,1.0,1.8,1.10],          // C2, 0603
+            [2.8,1.8,1.15,0.65,0.75],        // C3, 0402
+            [-4.5,2.8,1.15,0.65,0.55]        // R1, 0402
+        ])
+            color("#ba9662")
+                translate([x+body[0]-body[2]/2,178+body[1]-body[3]/2,3-body[4]])
+                    cube([body[2],body[3],body[4]]);
+}
 module on_card(x) {
     // Card mid-plane is 1.94 above PCB; local Z points towards host.
     multmatrix([[0,1,0,x],[1,0,0,ssd_tail_y()],[0,0,-1,6.14],[0,0,0,1]]) children();

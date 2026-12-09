@@ -21,7 +21,7 @@ CONFIG = {
     "P15": (
         ["P15/cad/internal-fit.scad", "P15/cad/DATUM_P15_v44_CD8180.scad",
          "shared/cad/laptop-mounts.scad", "shared/cad/cover-fasteners.scad"],
-        'upper_case("P15") p15_base();for(n=["keyboard_allowance","guides","board","ssds",'
+        'upper_case("P15") p15_base();for(n=["keyboard_allowance","guides","board","ssds","ssd_power",'
         '"ram","wifi","blowers","fins","soc","cooler","speakers"]) p15_internal_fit(n);'
         'laptop_screws("P15");',
         'lower_pan("P15") p15_base();cover_screw_set("P15");cover_rings("P15");',

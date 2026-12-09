@@ -50,6 +50,27 @@ def check(work, figure=None):
     )
     keyboard = solid('p15_internal_fit("keyboard_allowance")')
     installed = cards + sockets + clips + fasteners
+    power = solid('p15_internal_fit("ssd_power")')
+    envelopes = power.decompose()
+    assert len(envelopes) == 10
+    for bay in (1, 2):
+        for key in ("U1", "C1", "C2", "C3", "R1"):
+            ref = f"{key[0]}{bay}0{key[1]}"
+            part = board.FindFootprintByReference(ref)
+            assert part and part.GetLayer() == k.B_Cu, ref
+            x = 37 + k.ToMM(part.GetPosition().x)
+            y = 222 - k.ToMM(part.GetPosition().y)
+            matches = [e for e in envelopes if all(
+                abs((e.bounding_box()[i] + e.bounding_box()[i+3])/2 - pos) < .002
+                for i, pos in enumerate((x, y))
+            )]
+            assert len(matches) == 1, ref
+    for name, fixed in (("case", case), ("bottom", lower), ("SSD", installed),
+                        ("board", pcb), ("components and cables", obstacles)):
+        clear(power, fixed, f"SSD power / {name}")
+    gap = power.min_gap(lower, 2)
+    assert gap >= .449, gap
+    print(f"Both socket power stages match ten back-side footprints; bottom gap {gap:.3f} mm.")
     for name, body in (
         ("pcb", pcb),
         ("components", obstacles),

@@ -29,7 +29,7 @@
 | 机型 | 机械 CAD | PCB | 参考图与设计记录 |
 |---|---|---|---|
 | Book Lite · A14 | [当前内部总装（平底）](A14/cad/internal-assembly.scad) · [原楔形参考](A14/cad/A14-stock-retail.scad) | [短板定位](A14/pcb/A14-zoned-placement.kicad_pcb) · [RK3588 详细工程](A14/pcb/DATUM-A14-RK3588.kicad_pro) | [电池舱布局图](docs/engineering/a14-service-layout.png) · [右前板边试排与电池拆装](docs/engineering/a14-service-layout.md) |
-| Book · P15 | [整机 CAD](P15/cad/DATUM_P15_v44_CD8180.scad) | [主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) | [双盘换装与试片](docs/engineering/p15-storage.md) · [笔记本定型外观](docs/images/DATUM_v43_Final_Exterior_CAD.png) |
+| Book · P15 | [整机 CAD](P15/cad/DATUM_P15_v44_CD8180.scad) | [主板定位](P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb) · [屏口工程](P15/pcb/display/P15-CD8180-Display.kicad_pro) | [双盘换装与试片](docs/engineering/p15-storage.md) · [3.3 V 供电与采购](docs/engineering/p15-ssd-power.md) · [笔记本定型外观](docs/images/DATUM_v43_Final_Exterior_CAD.png) |
 | Cube v1.1 | [机壳](Cube/cad/Para_Cube_v1.1.scad) · [SATA 抽屉与检具](docs/engineering/cube-sata.md) | [CD8180 主板定位](Cube/pcb/Para_Cube_v1.1_CD8180_Mainboard.kicad_pcb) · [每仓保护板](docs/engineering/cube-bay-power.md) · [上游共轨](docs/engineering/cube-spinup.md) | [CAD 图](docs/images/Para_Cube_Box_v1.2_CAD_Render.png) · [BOM 与电源树](Cube/BOM_PowerTree.md) |
 | Box v1.2 | [机壳](Box/cad/Para_Box_v1.2_RK3572.scad) · [双千兆试排](Box/cad/dual-lan-fit.scad) | [RK3572 主板定位](Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb) · [网口电气工程](Box/pcb/dual-lan/Box-LAN-interface.kicad_pro) · [无电试装板](Box/pcb/dual-lan/Box-dual-LAN-fit.kicad_pro) | [七位端子与线束](docs/engineering/box-seven-field.md) · [隔离串口台架](docs/engineering/box-field-terminal.md) · [网口截面与采购成本](docs/engineering/box-dual-lan.md) · [BOM 与电源树](Box/BOM_PowerTree.md) |
 

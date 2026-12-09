@@ -46,7 +46,7 @@ if(SERVICE_PART=="battery_interface")
     for(n=["board","ssds","pack","battery_interface"]) p15_internal_fit(n);
 
 if(SERVICE_PART=="storage"){
-    for(p=["board","ram","wifi","pack"]) p15_internal_fit(p);
+    for(p=["board","ram","wifi","pack","ssd_power"]) p15_internal_fit(p);
     for(p=["sockets","clips"]) p15_storage(p);
     ssd_card(106,SSD_ANGLE,SSD_PULL); ssd_card(242);
 }
