@@ -1,0 +1,10 @@
+net,layer,plane,sampled_trace_mm,missing_or_newly_missing_mm,remote_mm
+/DDR_A_DQ9,B.Cu,In8.Cu,8.12001,0.72512,0.0
+/DDR_A_DQ9,In5.Cu,In4.Cu,16.11367,0.79763,0.0
+/DDR_A_DQ9,In5.Cu,In6.Cu,16.11367,0.79763,0.0
+/DDR_B_DQ0,B.Cu,In8.Cu,1.32878,0.60813,0.0
+/DDR_B_DQ0,In2.Cu,In1.Cu,15.9987,0.79574,0.0
+/DDR_B_DQ0,In7.Cu,In6.Cu,6.67015,0.3997,0.0
+/DDR_B_DQ0,In7.Cu,In8.Cu,6.67015,0.79844,0.0
+/DDR_B_DQ6,B.Cu,In8.Cu,7.17278,0.41753,0.0
+/DDR_B_DQ6,In2.Cu,In1.Cu,9.85571,0.80301,0.0

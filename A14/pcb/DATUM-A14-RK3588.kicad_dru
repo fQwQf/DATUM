@@ -53,7 +53,7 @@
 
 (rule "A14 LPDDR5 routed data on B.Cu"
  (layer "B.Cu")
- (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_C_DQ8')")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_C_DQ8' || A.NetName == '/DDR_A_DQ9' || A.NetName == '/DDR_B_DQ0' || A.NetName == '/DDR_B_DQ6')")
  (constraint track_width (min 0.137mm) (opt 0.137mm) (max 0.137mm)))
 
 (rule "A14 LPDDR5 routed data on F.Cu"
@@ -68,17 +68,17 @@
 
 (rule "A14 LPDDR5 routed data on In5.Cu"
  (layer "In5.Cu")
- (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_DQ5')")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_A_DQ9')")
  (constraint track_width (min 0.12mm) (opt 0.12mm) (max 0.12mm)))
 
 (rule "A14 LPDDR5 routed data on In7.Cu"
  (layer "In7.Cu")
- (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5')")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_B_DQ0')")
  (constraint track_width (min 0.124mm) (opt 0.124mm) (max 0.124mm)))
 
 (rule "A14 LPDDR5 routed data on In8.Cu"
  (layer "In8.Cu")
- (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5')")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_A_DQ10' || A.NetName == '/DDR_A_DQ6' || A.NetName == '/DDR_C_DQ5' || A.NetName == '/DDR_A_DQ9' || A.NetName == '/DDR_B_DQ0')")
  (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))
 
 (rule "C upper-byte WCK B.Cu"
@@ -95,3 +95,8 @@
  (layer "In2.Cu")
  (condition "A.Type == 'Track' && (A.NetName == '/DDR_C_WCK1P' || A.NetName == '/DDR_C_WCK1N')")
  (constraint track_width (min 0.120mm) (opt 0.120mm) (max 0.120mm)))
+
+(rule "A14 LPDDR5 routed data on In2.Cu"
+ (layer "In2.Cu")
+ (condition "A.Type == 'Track' && (A.NetName == '/DDR_B_DQ0' || A.NetName == '/DDR_B_DQ6')")
+ (constraint track_width (min 0.128mm) (opt 0.128mm) (max 0.128mm)))
