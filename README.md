@@ -7,6 +7,8 @@
 
 **笔记本显示**　[P15 现货 120 Hz 屏试排、A14 时序上限与人民币成本](docs/engineering/laptop-panel-fit.md) · [P15 屏线板座、机身走线及来料检具](docs/engineering/p15-display-lead.md)
 
+**未来定制电池**　[A14、P15、Box 三款成品包预留、拆卸行程及 STEP 导出](docs/engineering/future-battery.md)
+
 **笔记本电池接口**　[A14、P15 线束试排、板端位置与采购核验](docs/engineering/laptop-battery-leads.md) · [A3 来料检验图](docs/engineering/laptop-battery-leads.pdf)
 
 **笔记本底盖与主板**　[六颗 T5 的孔位、截面与防脱试片](docs/engineering/laptop-cover-retention.md) ·　[支座剖面、工具空间、螺钉成本及 CNC 试片](docs/engineering/laptop-board-service.md)
