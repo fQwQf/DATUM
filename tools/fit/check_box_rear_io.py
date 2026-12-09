@@ -61,7 +61,7 @@ def verify(work, drawing):
     # The main and rear board outlines must retain material all the way around
     # their screw holes. Probe holes and their surrounding 0.70 mm annuli.
     for label, xy in [("main",[(8,74),(7,8),(111,8),(110,55.4)]),
-                      ("io",[(80.8,61.8),(106,61.8),(110,70.5)])]:
+                      ("io",[(80.8,61.0),(106,61.8),(110,70.5)])]:
         board = mobile[label].project()
         for x,y in xy:
             if (mf.CrossSection.circle(1.08,40).translate((x,y)) ^ board).area()>.01:

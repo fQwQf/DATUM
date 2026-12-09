@@ -1,0 +1,6 @@
+(version 1)
+(rule "General hole to copper clearance"
+ (constraint hole_clearance (min 0.25mm)))
+(rule "GCT USB4105 peg to adjacent ground land"
+ (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+ (constraint hole_clearance (min 0.19mm)))

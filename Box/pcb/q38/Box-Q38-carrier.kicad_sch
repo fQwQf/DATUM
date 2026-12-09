@@ -1,4 +1,262 @@
-(kicad_sch(version 20250114)(generator eeschema)(uuid 7a70c86f-488d-58f4-ae34-736d2b520a32)(paper "A3")(title_block(title "Box | RK3572 carrier first boot")(rev "Electrical development")(company "Para"))(lib_symbols (symbol "Para_Q38:ICORE-3572Q38" (in_bom yes)(on_board yes)(pin_names(offset 1))(property "Reference" "U" (at 0.000 69.000 0) (effects (font(size 1.05 1.05))))(property "Value" "ICORE-3572Q38" (at 0.000 66.000 0) (effects (font(size 1.05 1.05))))(property "Footprint" "" (at 0.000 0.000 0) (effects (font(size 1.05 1.05))(hide yes)))(symbol "ICORE-3572Q38_0_1" (rectangle(start -22.86 63.5)(end 22.86 -63.5)(stroke(width .254)(type default))(fill(type background))))(symbol "ICORE-3572Q38_1_1"
+(kicad_sch(version 20250114)(generator eeschema)(uuid 7a70c86f-488d-58f4-ae34-736d2b520a32)(paper "A3")(title_block(title "Box | RK3572 carrier first boot")(rev "Electrical development")(company "Para"))(lib_symbols (symbol "Connector_Generic:Conn_01x06"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x06"
+			(at 0 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x06_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Para_Q38:ICORE-3572Q38" (in_bom yes)(on_board yes)(pin_names(offset 1))(property "Reference" "U" (at 0.000 69.000 0) (effects (font(size 1.05 1.05))))(property "Value" "ICORE-3572Q38" (at 0.000 66.000 0) (effects (font(size 1.05 1.05))))(property "Footprint" "" (at 0.000 0.000 0) (effects (font(size 1.05 1.05))(hide yes)))(symbol "ICORE-3572Q38_0_1" (rectangle(start -22.86 63.5)(end 22.86 -63.5)(stroke(width .254)(type default))(fill(type background))))(symbol "ICORE-3572Q38_1_1"
 (pin passive line(at -25.4 60.96 0)(length 2.54)(name "Unassigned"(effects (font(size 0.88 0.88))))(number "J1_1"(effects (font(size 0.84 0.84)))))
 (pin passive line(at 25.4 60.96 180)(length 2.54)(name "GND"(effects (font(size 0.88 0.88))))(number "J1_2"(effects (font(size 0.84 0.84)))))
 (pin passive line(at -25.4 58.42 0)(length 2.54)(name "UART0_RX"(effects (font(size 0.88 0.88))))(number "J1_3"(effects (font(size 0.84 0.84)))))
@@ -709,4 +967,31 @@
 (text "For development. Physical mating pair, pin 1 orientation and carrier land pattern pending."(at 22 194 0)(effects (font(size 1.55 1.55))(justify left))(uuid 69eef1d4-6d8d-53af-955d-497be44dd685))
 (text "Open pins are future functions. J1.41/.44 have conflicting clock / ground descriptions."(at 22 202 0)(effects (font(size 1.4 1.4))(justify left))(uuid a5f04f6b-1b0b-5ed5-8c69-34e853459caa))
 (text "J1.5 is TX by SoC mux; the reference-function column repeats RX. Verify on the matched carrier."(at 22 210 0)(effects (font(size 1.25 1.25))(justify left))(uuid 2ed58f35-a4cc-5eb1-b39d-2683c394afab))
+(symbol(lib_id "Connector_Generic:Conn_01x06")(at 68.580 254.000 0)(unit 1)(in_bom yes)(on_board yes)(uuid 94640d65-cb24-561f-b87c-dffbb6ca811b)(property "Reference" "J1" (at 68.580 241.000 0)(effects(font(size 1.15 1.15))))(property "Value" "504050-0691" (at 68.580 243.000 0)(effects(font(size 1.15 1.15))))(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0691_1x06-1MP_P1.50mm_Horizontal" (at 68.580 254.000 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "Box-Q38-carrier"(path "/7a70c86f-488d-58f4-ae34-736d2b520a32"(reference "J1")(unit 1)))))
+(wire(pts(xy 63.5 248.92)(xy 50.8 248.92))(stroke(width 0)(type default))(uuid 62bfe03a-cd65-51f6-8fac-c58b5a344f38))
+(label "USB_VBUS_RAW"(at 50.8 248.92 0)(effects(font(size 1 1))(justify left bottom))(uuid dec9224c-5945-547b-a0ef-60b639d8398f))
+(wire(pts(xy 63.5 251.46)(xy 50.8 251.46))(stroke(width 0)(type default))(uuid 16c9d65c-fd42-5d3e-9080-a77c0a8e9381))
+(label "USB_VBUS_RAW"(at 50.8 251.46 0)(effects(font(size 1 1))(justify left bottom))(uuid ed3a0e82-84bb-5dd2-9e7c-3fdb8d599100))
+(wire(pts(xy 63.5 254.0)(xy 50.8 254.0))(stroke(width 0)(type default))(uuid f1bbb086-2b44-5e7b-b9e4-8a2ba1debb9a))
+(label "USB_CC1"(at 50.8 254.0 0)(effects(font(size 1 1))(justify left bottom))(uuid 2b73d7a0-5ef5-501f-a7e9-165ab3fe1305))
+(wire(pts(xy 63.5 256.54)(xy 50.8 256.54))(stroke(width 0)(type default))(uuid 07f4b7a9-d23f-502a-a572-50584f6d20eb))
+(label "USB_CC2"(at 50.8 256.54 0)(effects(font(size 1 1))(justify left bottom))(uuid 81da010d-3b7a-5784-bc91-ef51ec659c6b))
+(wire(pts(xy 63.5 259.08)(xy 50.8 259.08))(stroke(width 0)(type default))(uuid a4c08511-4547-584d-b912-62787f71196c))
+(label "GND"(at 50.8 259.08 0)(effects(font(size 1 1))(justify left bottom))(uuid b1ecf494-83fe-5cc3-815c-8156df79ad39))
+(wire(pts(xy 63.5 261.62)(xy 50.8 261.62))(stroke(width 0)(type default))(uuid dd225bbc-f49a-51f7-a682-ed7fcbd06416))
+(label "GND"(at 50.8 261.62 0)(effects(font(size 1 1))(justify left bottom))(uuid e1620d2e-d0a1-5b90-83c7-89b6651dde0b))
+(symbol(lib_id "Device:R_Small")(at 109.220 254.000 0)(unit 1)(in_bom yes)(on_board yes)(uuid 43de1052-42c2-53cd-9f9f-5dc0859f6ad1)(property "Reference" "R3" (at 109.220 246.000 0)(effects(font(size 1.15 1.15))))(property "Value" "5.1k 1%" (at 109.220 248.000 0)(effects(font(size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 109.220 254.000 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "Box-Q38-carrier"(path "/7a70c86f-488d-58f4-ae34-736d2b520a32"(reference "R3")(unit 1)))))
+(wire(pts(xy 109.22 251.46)(xy 96.52 251.46))(stroke(width 0)(type default))(uuid 4f658d0d-b461-56d8-b9b4-b9af6c903f75))
+(label "USB_CC1"(at 96.52 251.46 0)(effects(font(size 1 1))(justify left bottom))(uuid 9699dc07-b143-5a37-92e4-82db4008de5b))
+(wire(pts(xy 109.22 256.54)(xy 96.52 256.54))(stroke(width 0)(type default))(uuid 9d14b6b2-30d2-5cac-aabe-54327519f644))
+(label "GND"(at 96.52 256.54 0)(effects(font(size 1 1))(justify left bottom))(uuid 2d0177c8-6f9e-5907-94e9-7b779e49b2e9))
+(symbol(lib_id "Device:R_Small")(at 149.860 254.000 0)(unit 1)(in_bom yes)(on_board yes)(uuid c2bb2426-3d78-51b6-b228-629f6be0354f)(property "Reference" "R4" (at 149.860 246.000 0)(effects(font(size 1.15 1.15))))(property "Value" "5.1k 1%" (at 149.860 248.000 0)(effects(font(size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 149.860 254.000 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "Box-Q38-carrier"(path "/7a70c86f-488d-58f4-ae34-736d2b520a32"(reference "R4")(unit 1)))))
+(wire(pts(xy 149.86 251.46)(xy 137.16 251.46))(stroke(width 0)(type default))(uuid c11f304e-08e7-5613-8152-36ec2098aa5f))
+(label "USB_CC2"(at 137.16 251.46 0)(effects(font(size 1 1))(justify left bottom))(uuid 162c96d8-f6a9-5a22-9fe5-094d067f1327))
+(wire(pts(xy 149.86 256.54)(xy 137.16 256.54))(stroke(width 0)(type default))(uuid 887a3b9b-ab22-5e6a-a79a-09c3430aeb0f))
+(label "GND"(at 137.16 256.54 0)(effects(font(size 1 1))(justify left bottom))(uuid d5b6a893-a3ef-5dd9-b6d0-cabf34dc4f70))
+(symbol(lib_id "Connector:TestPoint")(at 193.040 254.000 0)(unit 1)(in_bom yes)(on_board yes)(uuid 7867b2ba-0fd7-53e8-9e74-b54183425c86)(property "Reference" "TP11" (at 193.040 246.000 0)(effects(font(size 1.15 1.15))))(property "Value" "VBUS RAW" (at 193.040 248.000 0)(effects(font(size 1.15 1.15))))(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 193.040 254.000 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "Box-Q38-carrier"(path "/7a70c86f-488d-58f4-ae34-736d2b520a32"(reference "TP11")(unit 1)))))
+(wire(pts(xy 193.04 254.0)(xy 180.34 254.0))(stroke(width 0)(type default))(uuid 6bea3f19-13f4-5dfb-b304-13bcdf500ca6))
+(label "USB_VBUS_RAW"(at 180.34 254.0 0)(effects(font(size 1 1))(justify left bottom))(uuid 9750605c-cf68-52c7-8076-70e6d87f52d7))
+(text "Rear USB-C sink input. TP11 is upstream of regulation. Never link to SOM_5V."(at 22 231 0)(effects(font(size 1.5 1.5))(justify left))(uuid dc881c55-d257-5570-aa5d-3d37f5203b8c))
 (sheet_instances(path "/"(page "1"))))

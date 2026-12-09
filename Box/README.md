@@ -6,6 +6,8 @@
 
 当前 Q38 核心板方案从[首启主板 KiCad 工程](pcb/q38/Box-Q38-carrier.kicad_pro)进入。[同版参考板、供电针、开机键和调试口](../docs/engineering/box-q38-boot.md)记录了已接网络和待核封装。
 
+后置 USB-C 的[可拆供电小板](pcb/rear-power/Box-rear-power.kicad_pro)已具备独立首件包。[线束针序、成本、导出与测试](../docs/engineering/box-rear-power.md)
+
 ## v45 目标规格
 - **整机尺寸**：`118 × 82 × 18 mm`，纯平无鳍曜石石墨（`#23262A`）CNC 一体金属壳，左上角双线基准标（Mark #1）
 - **核心平台**：**RK3572**（2×A73 + 6×A53，4 TOPS NPU 支持 INT4/FP8/W4A16，**典型功耗 1 W / 满载 3.5 W / 休眠 0.225 W**）

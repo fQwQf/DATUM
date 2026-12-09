@@ -50,6 +50,12 @@ def check_electrical(out):
         "PWRON_L":{("U1","J2_19"),("SW1","1"),("TP8","1")},
         "VDC_EXT":{("U1","J2_23"),("TP6","1")}, "RESET_L":{("U1","J2_29"),("TP7","1")},
     }
+    expect["GND"].update({("J1","5"),("J1","6"),("R3","2"),("R4","2")})
+    expect.update({
+        "USB_VBUS_RAW": {("J1","1"),("J1","2"),("TP11","1")},
+        "USB_CC1": {("J1","3"),("R3","1")},
+        "USB_CC2": {("J1","4"),("R4","1")},
+    })
     assert nets == expect
     all_pins = {f"J{j}_{n}" for j in (1,2) for n in range(1,101)}
     connected = {p for pins in nets.values() for ref,p in pins if ref=="U1"}
@@ -96,6 +102,11 @@ def check_fit(pcb, work):
         if ref.startswith("H"):
             drill=mf.Manifold.cylinder(1.2,1.08,1.08,48).translate((x,y,7.1))
             assert (drill^host).volume()<.001
+            continue
+        if ref == "J1":
+            assert np.allclose((x,y),(99.1,54.65))
+            assert abs(f.GetOrientationDegrees()) == 180
+            # The CAD bridge already includes the manufacturer's mated envelope.
             continue
         if ref.startswith("TP"):
             body=mf.Manifold.cylinder(.05,.6,.6,36).translate((x,y,8.3))

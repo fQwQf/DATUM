@@ -12,7 +12,7 @@ function port_data() = [
     [87.6,15.20,16.71,7.60,7.65,"#477994"],  // Würth 692122030100
     [103.1,9.24,7.65,3.61,7.65,"#a87449"]    // GCT USB4105-GF-A
 ];
-function io_mounts()=[[80.8,61.8],[106,61.8],[110,70.5]];
+function io_mounts()=[[80.8,61.0],[106,61.8],[110,70.5]];
 module points(xys){for(p=xys)translate([p.x,p.y,0]) children();}
 module bbox(p){translate([p[0]-p[1]/2,82-p[2],p[4]])cube([p[1],p[2],p[3]]);}
 module port_body(i){bbox(port_data()[i]);}
@@ -38,6 +38,8 @@ module board_holes(){
         slot(103.1+s*4.32,82-6.78,.6,1.7,5.9,2);
         slot(103.1+s*4.32,82-2.60,.6,1.4,5.9,2);
     }
+    for(i=[1:6])translate([109.7-2.1*i,68.0,5.8])cylinder(d=.7,h=2.3);
+    for(x=[96.1,108.9])translate([x,65.8,5.8])cylinder(d=1.2,h=2.3);
     points(io_mounts())translate([0,0,5.8])cylinder(d=2.2,h=2.3);
 }
 module io_board(){
@@ -104,16 +106,30 @@ module ssd_service(length){
     for(a=[0:24])hull(){pose(a,0);pose(a+1,0);}
     hull(){pose(25,0);pose(25,8);}
 }
-// Composite host-link gauge. End blocks reserve solder and an accessible latch;
-// Routing, FPC impedance, current capacity and connector choice remain open.
-module bridge(){
-    translate([91,52,8.30])cube([12,5,1.8]);
-    translate([91,60,7.65])cube([12,4.5,1.8]);
-    hull(){
-        translate([92,56.8,9.5])cube([10,.3,.3]);
-        translate([92,60,8.95])cube([10,.3,.3]);
+// Molex 504050-0691 and 5040510601. Sheet 2 gives 8.15 mm mated.
+module inlet_header(){
+    translate([99.1-12.75/2,54.65-2.785,8.30])cube([12.75,6.10,2.15]);
+    translate([99.1-9.2/2,54.65-2.785+6.10,8.30])cube([9.2,2.05,2.15]);
+}
+// Installed service-loop gauge, 1.20 mm jacket. Crimped lead and latch
+// release are to be checked on the first harness before cutting a batch.
+function bez(p,t)=p[0]*pow(1-t,3)+3*p[1]*t*pow(1-t,2)+
+                  3*p[2]*t*t*(1-t)+p[3]*pow(t,3);
+module lead_curve(p){
+    for(j=[0:11])hull()for(t=[j/12,(j+1)/12])
+        translate(bez(p,t))sphere(d=1.2,$fn=12);
+}
+module inlet_wires(){
+    for(i=[1:6]){
+        x=104.35-1.5*i; end_x=109.7-2.1*i;
+        delay=.25*(i-1);
+        mid=[end_x,63.8+delay,13.7];
+        lead_curve([[x,60.015,9.5],[x,62.2+delay,9.5],[end_x,62.3+delay,13.7],mid]);
+        lead_curve([mid,[end_x,65.1+delay/2,13.7],[end_x,65.2,8.4],[end_x,66.2,8.4]]);
+        lead_curve([[end_x,66.2,8.4],[end_x,67.0,8.4],[end_x,68.0,8.4],[end_x,68.0,7.65+.60]]);
     }
 }
+module bridge(){inlet_header();inlet_wires();}
 module plugged(i){
     // Test envelope of cable housings outside the mating plane; sizes are design
     // limits, not a promise of compatibility with all commercial cables.
@@ -134,7 +150,7 @@ module assembly(){
     color("#477e68")main_trial();color("#729996")io_board();
     color("#cbac80")package_body(true);color("#64707c")compute();
     color("#637e9a")disk(SSD_LENGTH);color("#313c37")socket();color("#9990a4")radio();
-    color("#788a76")terminal_carrier();
+    color("#788a76")terminal_carrier(); color("#b69555")bridge();
     for(i=[0:2])color(port_data()[i][5])port_body(i);
 }
 if(PART=="layout")assembly();
@@ -143,7 +159,8 @@ if(PART=="module")compute(); if(PART=="radio")radio(); if(PART=="ssd")disk(SSD_L
 MOVE_ANGLE=0; MOVE_DISTANCE=0;
 if(PART=="moving")disk_pose(SSD_LENGTH,MOVE_ANGLE,MOVE_DISTANCE);
 if(PART=="socket")socket(); if(PART=="anchor")anchor(SSD_LENGTH); if(PART=="service")ssd_service(SSD_LENGTH);
-if(PART=="bridge")bridge();
+if(PART=="bridge")bridge(); if(PART=="header_only")inlet_header();
+if(PART=="power_leads")inlet_wires();
 if(PART=="heads")screw_heads(); if(PART=="hdmi_tails")hdmi_tail_space();
 if(PART=="usb_tails")usb_tail_space();
 for(i=[0:2]){

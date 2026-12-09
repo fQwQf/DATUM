@@ -1,0 +1,5 @@
+(footprint "Pigtail_AWG24_28"(version 20241229)(generator pcbnew)(layer "F.Cu")
+ (descr "Plated wire termination, max jacket OD 1.5 mm, 2.1 mm row pitch")
+ (attr through_hole exclude_from_pos_files)
+ (fp_circle(center 0 0)(end 1 0)(stroke(width .05)(type solid))(fill none)(layer "F.CrtYd"))
+ (pad "1" thru_hole circle(at 0 0)(size 1.5 1.5)(drill .7)(layers "*.Cu" "*.Mask")))
