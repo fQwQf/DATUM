@@ -7,7 +7,8 @@ use <../../shared/cad/laptop-mounts.scad>
 use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/DATUM_v44_common.scad>
 PACK="lemur"; // [lemur,thinkbook,asus]
-VIEW="layout"; // [layout,assembly,service,lower,upper,speaker_left,speaker_right,battery,wire_space]
+VIEW="layout"; // [layout,assembly,service,lower,upper,speaker_left,speaker_right,battery,wire_space,thinkbook_forward_trial]
+TRIAL_FRONT_Y=2.67; // ThinkBook front edge for the diagnostic view, mm from the front datum.
 LID_OPEN_ANGLE=105;
 $fn=36;
 
@@ -119,3 +120,22 @@ if(VIEW=="upper") service_upper();
 if(VIEW=="speaker_left" || VIEW=="speaker_right") on_speaker_side(VIEW=="speaker_right"){speaker_body();speaker_flange();}
 if(VIEW=="battery") battery_body(PACK);
 if(VIEW=="wire_space") {speaker_wires(); plug_space(); service_part(PACK,"battery_lead");}
+
+// Highlight interference at the catalogued new-pack height with ±0.10 mm in-plane tolerance.
+// Nominal layout, screened gauge and manufacture views continue to use battery_origin().
+module thinkbook_trial_envelope(front_y, screened=false){
+    size=battery_size("thinkbook");
+    seat=battery_origin("thinkbook");
+    translate([seat.x-.10, front_y-.10, seat.z])
+        cube([size.x+.20, size.y+.20, screened ? (size.z+.127)*1.10+.20 : size.z]);
+}
+if(VIEW=="thinkbook_forward_trial"){
+    %service_lower();
+    %service_upper();
+    color("#43878b",.5) thinkbook_trial_envelope(TRIAL_FRONT_Y);
+    for(part=["lower","upper","keys","backer"])
+        color("#e45b37") intersection(){
+            thinkbook_trial_envelope(TRIAL_FRONT_Y);
+            service_part("thinkbook",part);
+        }
+}
