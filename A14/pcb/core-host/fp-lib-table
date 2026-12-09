@@ -1,0 +1,1 @@
+(fp_lib_table(version 7)(lib(name "Para_Host")(type "KiCad")(uri "${KIPRJMOD}/Para_Host.pretty")(options "")(descr "A14 core host power components")))

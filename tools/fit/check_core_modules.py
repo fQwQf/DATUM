@@ -3,11 +3,65 @@ import argparse
 from itertools import combinations
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import ast
+import re
+import pcbnew
 
 import manifold3d as mf
 
 from check_internals import ROOT, render
 from check_zoned import clear
+
+
+def check_host_board(host):
+    project = ROOT / "A14/pcb/core-host/A14-Core-host.kicad_pcb"
+    board = pcbnew.LoadBoard(str(project))
+    assert board.GetDesignSettings().GetBoardThickness() == pcbnew.FromMM(.80)
+    assert board.GetCopperLayerCount() == 4
+    outlines = pcbnew.SHAPE_POLY_SET()
+    assert board.GetBoardPolygonOutlines(outlines) and outlines.OutlineCount() == 1
+    assert outlines.HoleCount(0) == 1  # Routed module window; the drill file defines the M2 holes.
+    rings = [[(30 + pcbnew.ToMM(p.x), 202 - pcbnew.ToMM(p.y)) for p in chain.CPoints()]
+             for chain in (outlines.Outline(0), outlines.Hole(0, 0))]
+    shape = mf.CrossSection(rings, mf.FillRule.EvenOdd)
+    holes = [fp for fp in board.GetFootprints() if fp.GetReference().startswith("H")]
+    assert len(holes) == 4
+    for fp in holes:
+        [pad] = list(fp.Pads())
+        assert pad.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH and pad.GetDrillSize().x == pcbnew.FromMM(2.2)
+        pt = pad.GetPosition()
+        shape -= mf.CrossSection.circle(1.1, 96).translate((30+pcbnew.ToMM(pt.x), 202-pcbnew.ToMM(pt.y)))
+    target = host.slice(2.3)
+    delta = (target - shape).area() + (shape - target).area()
+    assert delta < .15, delta
+    cad = (ROOT/"A14/cad/core-host-power.scad").read_text()
+    components = ast.literal_eval(re.search(r"function host_power_parts\(\) = (\[.*?\]);", cad, re.S)[1])
+    electrical = {fp.GetReference(): fp for fp in board.GetFootprints()
+                  if not fp.GetReference().startswith(("NT", "TP", "H"))}
+    assert set(electrical) == {part[0] for part in components}
+    for ref, x, y, angle, *_ in components:
+        fp = electrical[ref]
+        assert fp.GetLayer() == pcbnew.F_Cu and fp.GetPosition() == pcbnew.VECTOR2I(pcbnew.FromMM(x), pcbnew.FromMM(y)), ref
+        assert abs((fp.GetOrientationDegrees()-angle+180) % 360 - 180) < .001, ref
+    # Only the parallel exit and trunk from the output via cluster to TP3;
+    # the local connections, plated holes and return plane require separate measurement.
+    by_layer = {}
+    for layer in [pcbnew.B_Cu, pcbnew.In2_Cu]:
+        by_layer[layer] = sorted(
+            (t.GetStart().x, t.GetStart().y, t.GetEnd().x, t.GetEnd().y, t.GetWidth())
+            for t in board.GetTracks() if not isinstance(t, pcbnew.PCB_VIA)
+            and t.GetNetname() == "/CORE_4V" and t.GetLayer() == layer
+            and t.GetWidth() in (pcbnew.FromMM(1.30), pcbnew.FromMM(4.50))
+        )
+    trunk = by_layer[pcbnew.B_Cu]
+    assert trunk and trunk == by_layer[pcbnew.In2_Cu]
+    end = board.FindFootprintByReference("TP3").GetPosition()
+    assert any((x2, y2) == (end.x, end.y) for _, _, x2, y2, _ in trunk)
+    squares = sum(((x2-x1)**2 + (y2-y1)**2)**.5 / w for x1, y1, x2, y2, w in trunk)
+    resistance = .01724 * .001 * squares / .053
+    assert 0 < resistance < .015, resistance
+    print(f"A14 positive trunk at 20 °C: {resistance*1000:.2f} mΩ, {3000*resistance:.1f} mV at 3 A.")
+    print(f"A14 power host: native board vs CAD {delta:.4f} mm²; {len(components)} installed envelopes.")
 
 
 def verify(work, drawing):
@@ -26,7 +80,8 @@ def verify(work, drawing):
             clear(a, b, f"{model}/{i}/{j}")
         return items
 
-    a14 = trial("A14", "module carrier host")
+    a14 = trial("A14", "module carrier host power")
+    check_host_board(a14["host"])
     neighbors = {n: a14_service(n) for n in (
         "lower upper keys gauge speakers speaker_wires cover board_screws interface battery_lead"
     ).split()}
@@ -37,9 +92,16 @@ def verify(work, drawing):
         entry = ROOT / "A14/cad/A14-stock-retail.scad"
         probe.write_text(f'use <{entry}>\n$fn=36; retail_part(true,"{n}");\n')
         neighbors[n] = render(work, probe)
-    for name in ("module", "carrier"):
+    for name in ("module", "carrier", "power"):
         for neighbor, solid in neighbors.items():
             clear(a14[name], solid, f"A14/{name}/{neighbor}")
+
+    power = a14["power"]
+    assert (power.project() - a14["host"].project()).area() < .01
+    assert not (neighbors["keys"].project() ^ power.project()).is_empty()
+    clearance = neighbors["keys"].bounding_box()[2] - power.bounding_box()[5]
+    assert clearance - .10 - .08 >= .50
+    print(f"A14 power parts to keyboard deflection envelope: {clearance:.3f} mm nominal, {clearance-.18:.3f} mm budgeted.")
 
     box = trial("Box", "module ssd wifi")
     fixed = {}
