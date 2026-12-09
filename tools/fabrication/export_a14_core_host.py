@@ -14,14 +14,14 @@ PROJECT = ROOT/"A14/pcb/core-host/A14-Core-host"
 LAYERS = "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
 NETS = {
     "VSYS": "C1.1 C2.1 C3.1 R4.1 TP1.1 U1.8",
-    "GND": "C1.2 C2.2 C3.2 C5.2 C6.2 C7.2 NT1.2 TP2.1 TP4.1 TP6.1 U1.9",
+    "GND": "C1.2 C2.2 C3.2 C5.2 C6.2 C7.2 J2.1 NT1.2 TP2.1 TP4.1 TP6.1 U1.9",
     "AGND": "NT1.1 R2.2 R3.2 R5.2 U1.3",
     "EN": "R4.2 R5.1 TP8.1 U1.1",
     "FB": "C8.2 R1.2 R2.1 U1.2",
     "MODE": "R3.1 U1.10",
     "BOOT": "C4.1 U1.7",
     "SW": "C4.2 L1.1 U1.6",
-    "CORE_4V": "C5.1 C6.1 C7.1 C8.1 L1.2 R1.1 R6.1 TP3.1 TP5.1",
+    "CORE_4V": "C5.1 C6.1 C7.1 C8.1 J1.1 L1.2 R1.1 R6.1 TP3.1 TP5.1",
     "POWER_GOOD": "R6.2 TP7.1 U1.4",
     "unconnected-(U1-SS-Pad5)": "U1.5",
 }
@@ -66,7 +66,7 @@ def export(output):
                 writer.writerow([ref, item.findtext("value"), mpn, item.findtext("footprint"), 1])
         with (work/"placement.csv").open() as stream:
             placed = list(csv.DictReader(stream))
-        assert {p["Ref"] for p in placed} == populated and len(placed) == 16
+        assert {p["Ref"] for p in placed} == populated and len(placed) == 18
         files = list((work/"gerber").iterdir())
         for ext in [".gtl", ".g1", ".g2", ".gbl", ".gtp", ".gm1", ".gbrjob"]:
             assert any(p.suffix == ext for p in files), ext

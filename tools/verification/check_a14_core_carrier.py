@@ -98,8 +98,8 @@ def check(output, drawing=None):
     [missing] = drc["schematic_parity"]
     assert missing["type"] == "missing_footprint" and "U1 " in missing["description"]
     expected = {
-        "CORE_4V": "U1.DA31 U1.DA32 U1.DA33 U1.DB31 U1.DB32 TP1.1 TP3.1 TP5.1",
-        "GND": "U1.A1 U1.AA2 U1.AA7 TP2.1 TP4.1 TP6.1 TP15.1 C1.2 J1.2 J1.5 U2.3",
+        "CORE_4V": "U1.DA31 U1.DA32 U1.DA33 U1.DB31 U1.DB32 TP1.1 TP3.1 TP5.1 TP20.1",
+        "GND": "TP21.1 U1.A1 U1.AA2 U1.AA7 TP2.1 TP4.1 TP6.1 TP15.1 C1.2 J1.2 J1.5 U2.3",
         "PMIC_BIAS": "U1.DD3 TP7.1",
         "VDC_EXT": "U1.DD4 TP8.1",
         "PWRON_L": "U1.DC29 TP9.1",

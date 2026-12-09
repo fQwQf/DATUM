@@ -58,6 +58,9 @@ def draw(output):
             if ref in ("L1","U1"):
                 w, h = (7.0,6.6) if ref == "L1" else (3,3)
                 detail.add_patch(Rectangle((x-w/2,y-h/2),w,h,fc="#4f5556",ec="white",lw=.7,zorder=4))
+            if ref in ("J1", "J2"):
+                overview.add_patch(Rectangle((x-1.75,y-2.90),3.5,5.8,
+                                             color=colors["/CORE_4V" if ref == "J1" else "/GND"]))
             if ref.startswith("TP"):
                 overview.add_patch(Circle((x,y),1.0,fc="white",ec="none"))
             if ref in ("TP3","TP4"):

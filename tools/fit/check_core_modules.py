@@ -25,7 +25,7 @@ def check_host_board(host):
              for chain in (outlines.Outline(0), outlines.Hole(0, 0))]
     shape = mf.CrossSection(rings, mf.FillRule.EvenOdd)
     holes = [fp for fp in board.GetFootprints() if fp.GetReference().startswith("H")]
-    assert len(holes) == 4
+    assert len(holes) == 8
     for fp in holes:
         [pad] = list(fp.Pads())
         assert pad.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH and pad.GetDrillSize().x == pcbnew.FromMM(2.2)
@@ -37,7 +37,7 @@ def check_host_board(host):
     cad = (ROOT/"A14/cad/core-host-power.scad").read_text()
     components = ast.literal_eval(re.search(r"function host_power_parts\(\) = (\[.*?\]);", cad, re.S)[1])
     electrical = {fp.GetReference(): fp for fp in board.GetFootprints()
-                  if not fp.GetReference().startswith(("NT", "TP", "H"))}
+                  if not fp.GetReference().startswith(("NT", "TP", "H", "J"))}
     assert set(electrical) == {part[0] for part in components}
     for ref, x, y, angle, *_ in components:
         fp = electrical[ref]
@@ -102,6 +102,33 @@ def verify(work, drawing):
     clearance = neighbors["keys"].bounding_box()[2] - power.bounding_box()[5]
     assert clearance - .10 - .08 >= .50
     print(f"A14 power parts to keyboard deflection envelope: {clearance:.3f} mm nominal, {clearance-.18:.3f} mm budgeted.")
+
+    dock = {n: part("A14/cad/core-module-fit.scad", n) for n in ("springs", "rails", "dock_heads", "loader")}
+    for name in ("module", "carrier", "loader"):
+        solid = dock["loader"] if name == "loader" else a14[name]
+        dock[name] = solid.translate((0, 0, .10))
+    for name in ("springs", "rails", "dock_heads"):
+        for other in ("carrier", "module", "loader"):
+            clear(dock[name], dock[other], f"A14 dock/{name}/{other}")
+        clear(dock[name], a14["host"], f"A14 dock/{name}/host")
+    for a, b in combinations(("springs", "rails", "dock_heads"), 2):
+        clear(dock[a], dock[b], f"A14 dock/{a}/{b}")
+    for name, solid in dock.items():
+        for neighbor, fixed in neighbors.items():
+            clear(solid, fixed, f"A14 dock/{name}/{neighbor}")
+    for part_name, folder, stem, refs, dx, dy, side in (
+        ("springs", "core-host", "A14-Core-host", ("J1","J2"), 30, 202, pcbnew.F_Cu),
+        ("lands", "core-3588l", "A14-Core-3588L", ("TP20","TP21"), 85, 214, pcbnew.B_Cu),
+    ):
+        board = pcbnew.LoadBoard(str(ROOT/"A14/pcb"/folder/(stem+".kicad_pcb")))
+        for ref, solid, net in zip(refs, sorted(dock["springs"].decompose(), key=lambda item: item.bounding_box()[1]), ("/CORE_4V","/GND")):
+            pad = board.FindFootprintByReference(ref).FindPadByNumber("1")
+            pos = pad.GetPosition()
+            assert pad.IsOnLayer(side) and pad.GetNetname() == net
+            x, y = dx + pcbnew.ToMM(pos.x), dy - pcbnew.ToMM(pos.y)
+            x1, y1, _, x2, y2, _ = solid.bounding_box()
+            assert abs(x - (x1+x2)/2) < .001 and abs(y - (y1+y2)/2) < .001, part_name
+    print("A14 dock: matching 4 V / ground contacts; nominal installed gap 1.70 mm. No nominal solid interference.")
 
     box = trial("Box", "module ssd wifi")
     fixed = {}
