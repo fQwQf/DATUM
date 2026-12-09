@@ -1,4 +1,4 @@
 model,max_new_finished_volume_cm3,protection_within_volume_cm3,target_Wh,required_finished_Wh_per_L,screened_upper_gap_mm,checked_exit_Z_mm
-A14,128.667,1.408,72,559.6,0.76,-20
+A14,145.527,1.408,72,494.8,0.76,-20
 P15,186.938,1.508,94,502.8,1.34,-20
 Box,21.753,0.576,15,689.6,0.742,20

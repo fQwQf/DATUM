@@ -1,0 +1,16 @@
+measure,value
+stock_footprint_mm2,24727.45
+custom_footprint_mm2,33964.203
+custom_outside_stock_XY_cm3,33.279
+previous_stepped_pack_cm3,128.667
+uniform_custom_outline_3p45_cm3,117.177
+contoured_stepped_pack_cm3,145.527
+additional_outboard_cm3,16.86
+6_pouch_windows_cm3,106.956
+6_pouch_fraction_pct,73.496
+6_pouch_outside_previous_cm3,3.069
+6_required_Wh_L_at_0p97_yield,693.992
+8_pouch_windows_cm3,114.79
+8_pouch_fraction_pct,78.879
+8_pouch_outside_previous_cm3,10.903
+8_required_Wh_L_at_0p97_yield,646.631
