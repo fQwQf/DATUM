@@ -1,0 +1,1687 @@
+(kicad_sch(version 20250114)(generator eeschema)(uuid 93486f06-d023-5a3e-b7ee-f5066dbd3ed8)(paper "A4")(title_block(title "A14 | self-powered target USB loader fixture")(company "Para"))(lib_symbols (symbol "Connector:USB_B_Micro"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.08 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB_B_Micro"
+			(at -5.08 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 3.81 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 3.81 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "USB Micro Type B connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector USB micro"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "USB*Micro*B*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "USB_B_Micro_0_1"
+			(rectangle
+				(start -5.08 -7.62)
+				(end 5.08 7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.699 5.842) (xy -4.699 5.588) (xy -4.445 4.826) (xy -4.445 4.572) (xy -1.651 4.572) (xy -1.651 4.826)
+					(xy -1.397 5.588) (xy -1.397 5.842) (xy -4.699 5.842)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.318 5.588) (xy -1.778 5.588) (xy -2.032 4.826) (xy -4.064 4.826) (xy -4.318 5.588)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center -3.81 2.159)
+				(radius 0.635)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 2.159) (xy 0.635 2.159)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.635 3.429)
+				(radius 0.381)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -0.127 -7.62)
+				(end 0.127 -6.858)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.254 1.27)
+				(end -0.508 0.508)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 5.08 4.953)
+				(end 4.318 5.207)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -0.127)
+				(end 4.318 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -2.667)
+				(end 4.318 -2.413)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -5.207)
+				(end 4.318 -4.953)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USB_B_Micro_1_1"
+			(pin passive line
+				(at -2.54 -10.16 90)
+				(length 2.54)
+				(name "Shield"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 2.54)
+				(name "ID"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Power_Protection:USBLC6-2P6"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0.635 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USBLC6-2P6"
+			(at 0.635 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
+			(at 1.016 -6.731 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+			(at 1.016 -8.636 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-666"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "usb ethernet video"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?666*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "USBLC6-2P6_0_0"
+			(circle
+				(center -1.524 0)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.508 2.032)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.508 -4.572)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0.508 2.032)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0.508 -4.572)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 -2.54)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USBLC6-2P6_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 0.508) (xy -1.016 0.508) (xy -1.524 1.524) (xy -2.032 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -3.048) (xy -1.016 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 1.524) (xy -2.032 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 -4.064) (xy -2.032 -4.064) (xy -1.524 -3.048) (xy -1.016 -4.064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 -1.143) (xy -0.508 -0.762) (xy 0.508 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy -0.508 2.032) (xy 0.508 2.032) (xy 0 1.524) (xy 0 -4.064) (xy -0.508 -4.572) (xy 0.508 -4.572)
+					(xy 0 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -1.778) (xy -0.508 -1.778) (xy 0 -0.762) (xy 0.508 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 1.524) (xy 2.032 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 -3.048) (xy 2.032 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.032 0.508) (xy 1.016 0.508) (xy 1.524 1.524) (xy 2.032 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.032 -4.064) (xy 1.016 -4.064) (xy 1.524 -3.048) (xy 2.032 -4.064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USBLC6-2P6_1_1"
+			(rectangle
+				(start -2.54 2.794)
+				(end 2.54 -5.334)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 2.032) (xy -1.524 2.032) (xy -1.524 -4.572) (xy -0.508 -4.572)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -4.572) (xy 1.524 -4.572) (xy 1.524 2.032) (xy 0.508 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "I/O1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 2.54)
+				(name "I/O2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "I/O1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "I/O2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Transistor_FET:BSS138"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 5.08 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "N-Channel MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "BSS138_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "BSS138_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector_Generic:Conn_01x06"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x06"
+			(at 0 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x06_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:R_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "R_Small"
+			(at 1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_Small_0_1"
+			(rectangle
+				(start -0.762 1.778)
+				(end 0.762 -1.778)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(text "A14   /   USB loader fixture"(at 20 20 0)(effects (font(size 2.8 2.8))(justify left))(uuid ea207ac6-5b1e-5525-bfed-1ddc76fe2ade))
+(text "J1 is host USB. The target has its own regulated supply. No VBUS on the six-way cable."(at 20 29 0)(effects (font(size 1.4 1.4))(justify left))(uuid 12e8667e-88f8-55e4-8d8b-131f1892230b))
+(symbol(lib_id "Connector:USB_B_Micro")(at 48.26 67.31 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 8d928764-35ca-5a6c-bad5-693603a481fb)(property "Reference" "J1" (at 46.260 54.310 0) (effects (font(size 1.05 1.05))))(property "Value" "Micro-B" (at 46.260 56.310 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Connector_USB:USB_Micro-B_Molex-105017-0001" (at 48.260 67.310 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "1050170001" (at 48.260 67.310 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "J1")(unit 1)))))
+(wire(pts(xy 55.880 62.230)(xy 68.580 62.230))(stroke(width 0)(type default))(uuid 954449dd-1d9a-5f89-8feb-d22012d8da92))
+(label "USB_5V" (at 68.580 62.230 180) (effects (font(size 1 1))(justify right bottom)) (uuid 9c42d3e0-1d8b-5d7e-a990-76d1265a7e8e))
+(wire(pts(xy 55.880 69.850)(xy 68.580 69.850))(stroke(width 0)(type default))(uuid 1541343b-2c5c-5496-aa72-24ca0c0d3467))
+(label "USB_DM" (at 68.580 69.850 180) (effects (font(size 1 1))(justify right bottom)) (uuid 949b2b9e-436d-57b9-8482-32e786e7e885))
+(wire(pts(xy 55.880 67.310)(xy 68.580 67.310))(stroke(width 0)(type default))(uuid 096039a4-1bb6-5ffa-acdb-c5c7adbf272b))
+(label "USB_DP" (at 68.580 67.310 180) (effects (font(size 1 1))(justify right bottom)) (uuid 33dafcb8-988b-57d7-b759-dfeef636fd1d))
+(no_connect(at 55.88 72.39)(uuid 7a042c53-cb04-59bd-94b1-df9a9fb83e2d))
+(wire(pts(xy 48.260 77.470)(xy 60.960 77.470))(stroke(width 0)(type default))(uuid 5d52c890-8d90-5750-86e6-ff065fd8d571))
+(label "GND" (at 60.960 77.470 180) (effects (font(size 1 1))(justify right bottom)) (uuid 828f3b10-ae25-5b5b-89f1-ab63a2785490))
+(wire(pts(xy 45.720 77.470)(xy 33.020 77.470))(stroke(width 0)(type default))(uuid 2253e918-1c8d-5461-af00-a8d268993c9a))
+(label "GND" (at 33.020 77.470 0) (effects (font(size 1 1))(justify left bottom)) (uuid fe132f09-317e-53b7-8f0f-34a1d8dbfbe7))
+(symbol(lib_id "Power_Protection:USBLC6-2P6")(at 119.38 71.12 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 195df801-e014-5114-9b0a-59851a4560c2)(property "Reference" "D1" (at 119.380 55.120 0) (effects (font(size 1.05 1.05))))(property "Value" "USBLC6-2SC6" (at 119.380 57.120 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 119.380 71.120 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "USBLC6-2SC6" (at 119.380 71.120 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "D1")(unit 1)))))
+(wire(pts(xy 114.300 71.120)(xy 101.600 71.120))(stroke(width 0)(type default))(uuid 67b9225e-d987-5e12-8f07-a1e47a750202))
+(label "USB_DM" (at 101.600 71.120 0) (effects (font(size 1 1))(justify left bottom)) (uuid 78a45098-9e37-5c33-b47b-8b5372926a97))
+(wire(pts(xy 119.380 78.740)(xy 106.680 78.740))(stroke(width 0)(type default))(uuid 403b12f0-019e-536e-b702-45a28995f806))
+(label "GND" (at 106.680 78.740 0) (effects (font(size 1 1))(justify left bottom)) (uuid 03ffa58a-c5df-58d2-9d41-20cef501b9bb))
+(wire(pts(xy 114.300 73.660)(xy 127.000 73.660))(stroke(width 0)(type default))(uuid b6c3d395-4751-5fb7-9818-14dcc72af217))
+(label "USB_DP" (at 127.000 73.660 180) (effects (font(size 1 1))(justify right bottom)) (uuid 8547ee7c-8feb-59d0-8aac-4ec3ff13762f))
+(wire(pts(xy 124.460 73.660)(xy 137.160 73.660))(stroke(width 0)(type default))(uuid 290879ad-6afb-5342-80bc-192c4b375b81))
+(label "USB_DP" (at 137.160 73.660 180) (effects (font(size 1 1))(justify right bottom)) (uuid 63bbe415-3a3b-5191-a873-77430007f1b1))
+(wire(pts(xy 119.380 66.040)(xy 132.080 66.040))(stroke(width 0)(type default))(uuid 7514d6cc-bc7c-53a2-be61-cb9ef5ee08eb))
+(label "USB_5V" (at 132.080 66.040 180) (effects (font(size 1 1))(justify right bottom)) (uuid af15cc40-4373-53e2-b51d-79d4983ca4a6))
+(wire(pts(xy 124.460 71.120)(xy 111.760 71.120))(stroke(width 0)(type default))(uuid 34c2f3f9-735a-5268-ade6-bfd1518eda74))
+(label "USB_DM" (at 111.760 71.120 0) (effects (font(size 1 1))(justify left bottom)) (uuid 0b4964e1-7177-59a9-9a41-db136614baff))
+(symbol(lib_id "Connector_Generic:Conn_01x06")(at 217.17 69.85 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 75db6b39-dfde-505e-85dc-16bc2b59cc11)(property "Reference" "J2" (at 221.170 58.850 0) (effects (font(size 1.05 1.05))))(property "Value" "503480-0640" (at 221.170 60.850 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Para_Core:Molex_503480-0640" (at 217.170 69.850 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "5034800640" (at 217.170 69.850 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "J2")(unit 1)))))
+(wire(pts(xy 212.090 64.770)(xy 199.390 64.770))(stroke(width 0)(type default))(uuid bae47f8e-2ed0-5961-9337-8e1267bebd59))
+(label "PRESENT_N" (at 199.390 64.770 0) (effects (font(size 1 1))(justify left bottom)) (uuid d29706fb-93f6-56de-8d7e-6abba3c686a2))
+(wire(pts(xy 212.090 67.310)(xy 199.390 67.310))(stroke(width 0)(type default))(uuid fbaf1391-0229-52c7-8e01-f0b5b9dcf84d))
+(label "GND" (at 199.390 67.310 0) (effects (font(size 1 1))(justify left bottom)) (uuid 011bb8a0-b587-5d37-b12e-403448382829))
+(wire(pts(xy 212.090 69.850)(xy 199.390 69.850))(stroke(width 0)(type default))(uuid db835c96-80dc-5cb1-b4f3-3ecef24441cd))
+(label "USB_DM" (at 199.390 69.850 0) (effects (font(size 1 1))(justify left bottom)) (uuid ce1f8cf4-50a1-59ce-9f60-a2d7e54309f0))
+(wire(pts(xy 212.090 72.390)(xy 199.390 72.390))(stroke(width 0)(type default))(uuid a15c7673-254d-5caf-83c5-df3e03a46d98))
+(label "USB_DP" (at 199.390 72.390 0) (effects (font(size 1 1))(justify left bottom)) (uuid 276fbc0f-196e-58d7-88a2-c8f36c798951))
+(wire(pts(xy 212.090 74.930)(xy 199.390 74.930))(stroke(width 0)(type default))(uuid ebfcbeb6-5789-5443-94d1-9fa011907a89))
+(label "GND" (at 199.390 74.930 0) (effects (font(size 1 1))(justify left bottom)) (uuid 8fe36931-704b-5f8e-a9d1-fe5f7741d6e2))
+(wire(pts(xy 212.090 77.470)(xy 199.390 77.470))(stroke(width 0)(type default))(uuid b02b5363-d31e-5382-8a7f-52da759234a8))
+(label "KEY_CABLE" (at 199.390 77.470 0) (effects (font(size 1 1))(justify left bottom)) (uuid f554644e-809b-5478-9b11-49d8ecede7e2))
+(symbol(lib_id "Transistor_FET:BSS138")(at 68.58 121.92 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 0813c495-68d2-5256-9670-48caf79ae996)(property "Reference" "Q1" (at 77.580 113.920 0) (effects (font(size 1.05 1.05))))(property "Value" "BSS138" (at 77.580 115.920 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 68.580 121.920 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "BSS138-7-F" (at 68.580 121.920 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "Q1")(unit 1)))))
+(wire(pts(xy 63.500 121.920)(xy 50.800 121.920))(stroke(width 0)(type default))(uuid b2374624-b9e0-5143-88ec-0331835614d6))
+(label "USB_5V" (at 50.800 121.920 0) (effects (font(size 1 1))(justify left bottom)) (uuid d5c45044-84d8-570f-bf4e-f35d9438d35a))
+(wire(pts(xy 71.120 127.000)(xy 83.820 127.000))(stroke(width 0)(type default))(uuid 6ab94b74-65a2-5135-8a22-8c96fdf960b1))
+(label "GND" (at 83.820 127.000 180) (effects (font(size 1 1))(justify right bottom)) (uuid 1d45fbee-ab2d-5bb8-8995-5b41be318649))
+(wire(pts(xy 71.120 116.840)(xy 83.820 116.840))(stroke(width 0)(type default))(uuid 2b448069-7f4c-5220-b388-56695baaff50))
+(label "PRESENT_N" (at 83.820 116.840 180) (effects (font(size 1 1))(justify right bottom)) (uuid b37b5924-f597-5375-85e2-4f4d9836cd3a))
+(symbol(lib_id "Device:R_Small")(at 127 120.65 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 6931e37e-f185-59d2-8492-8c516c4c614d)(property "Reference" "R1" (at 134.000 119.150 0) (effects (font(size 1.05 1.05))))(property "Value" "100k" (at 134.000 121.150 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 127.000 120.650 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "RC0603FR-07100KL" (at 127.000 120.650 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "R1")(unit 1)))))
+(wire(pts(xy 127.000 118.110)(xy 114.300 118.110))(stroke(width 0)(type default))(uuid 6274ff66-8899-5d2c-8744-88cf25e37eaf))
+(label "USB_5V" (at 114.300 118.110 0) (effects (font(size 1 1))(justify left bottom)) (uuid 13a09df7-836c-5b69-980a-021d68204756))
+(wire(pts(xy 127.000 123.190)(xy 114.300 123.190))(stroke(width 0)(type default))(uuid e72bd16b-6ef7-5284-a7e9-28d9399157a5))
+(label "GND" (at 114.300 123.190 0) (effects (font(size 1 1))(justify left bottom)) (uuid 391c9d5a-bfa3-5be1-9962-f942b4c1fd45))
+(symbol(lib_id "Switch:SW_Push")(at 196.85 120.65 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid 32cdc123-dc4f-5a56-816a-deb792bad0bd)(property "Reference" "SW1" (at 196.850 113.030 0) (effects (font(size 1.05 1.05))))(property "Value" "RECOVERY" (at 196.850 115.030 0) (effects (font(size 1.05 1.05))))(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810" (at 196.850 120.650 0) (effects (font(size 1.05 1.05))(hide yes)))(property "MPN" "PTS810SJM250SMTR LFS" (at 196.850 120.650 0) (effects (font(size 1.05 1.05))(hide yes)))(instances(project "A14-USB-loader-fixture"(path "/93486f06-d023-5a3e-b7ee-f5066dbd3ed8"(reference "SW1")(unit 1)))))
+(wire(pts(xy 191.770 120.650)(xy 179.070 120.650))(stroke(width 0)(type default))(uuid 3b2de0c6-1411-5f6a-a5a6-04b58404bf40))
+(label "KEY_CABLE" (at 179.070 120.650 0) (effects (font(size 1 1))(justify left bottom)) (uuid aec93b34-a48c-5a6a-af48-001b20b3e59b))
+(wire(pts(xy 201.930 120.650)(xy 214.630 120.650))(stroke(width 0)(type default))(uuid 86cb9c70-9882-5013-aefa-a89e4d27572f))
+(label "GND" (at 214.630 120.650 180) (effects (font(size 1 1))(justify right bottom)) (uuid 2781b4cb-d15d-5767-b3e5-021f2c3b5e00))
+(text "Confirm J2 pin 1 to carrier J1 pin 1 before powering. USB connector shield bonded to fixture ground."(at 27 151 0)(effects (font(size 1.4 1.4))(justify left))(uuid 65bc98cc-8ee5-548f-9393-7ab9135c2ac0))(sheet_instances(path "/"(page "1"))))

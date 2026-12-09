@@ -17,7 +17,7 @@ sha256sum -c aio-3588l-reference.sha256
 
 三项通过后，从 `tools/linux/upgrade_tool_v2.44_for_linux.zip` 解压出 `upgrade_tool`。原配 AIO 底板使用配套 12 V 电源。用可传数据的 USB 线连接其 OTG 口和写入主机，按板上 RECOVERY 丝印进入 Loader 模式，用 `sudo ./upgrade_tool ld` 核对目标设备。只有确认可以清空目标原配板的 eMMC 后，才在主机执行 `sudo ./upgrade_tool uf /实际路径/完整镜像.img`。统一镜像会改写分区及其数据。本次仅作离线检查，未连接设备写入。裸 Core-3588L 的主输入是 **4 V ±5%**。[原厂 Loader 和整包写入说明](https://community.t-firefly.com/en/docs/products/system-on-modules/Core-3588L/getting-started/firmware-upgrade/upgrade-firmware) · [载板供电与调试测点](a14-core-carrier.md)
 
-自研载板还需要一条可重复写入的维修通路。Core-3588L 针表给出 CD17／CD18 为 TYPEC0 USB2 OTG 的 D+／D−，CC18 为 3.3 V 域的 VBUS 检测输入，CD11 为 1.8 V 域的 Recovery ADC。下一版接线需要核实供电检测、按键门限、ESD 与阻抗，再连到可访问的维修接口。当前载板上的 3.3 V 串口只用于观察和交互，不能执行上述 USB Loader 写入。[原厂电气针表](https://download.t-firefly.com/Spec/CoreBorads/Core-3588L_Core-3588JL_Core-3588ML_Specification_EN.pdf)
+自研载板的专用维修接口已完成原理图、局部布线及独立工装。Core-3588L 针表给出 CD17／CD18 为 TYPEC0 USB2 OTG 的 D+／D−，CC18 为 3.3 V 域的 VBUS 检测输入，CD11 为 1.8 V 域的 Recovery ADC。同版模块的 LGA 扇出、实物枚举、按键门限及写入读回仍待验证。[工装及验收步骤](a14-usb-loader.md) 当前载板上的 3.3 V 串口只用于观察和交互，不能执行上述 USB Loader 写入。[原厂电气针表](https://download.t-firefly.com/Spec/CoreBorads/Core-3588L_Core-3588JL_Core-3588ML_Specification_EN.pdf)
 
 ## 实际镜像的识别依据
 

@@ -1,6 +1,6 @@
 // Core-3588L, alternative CPU zone only, mm. The two PCB faces are parallel.
 use <internal-assembly.scad>
-PART="layout"; // [layout,host,carrier,module]
+PART="layout"; // [layout,host,carrier,module,loader,loader_open]
 module host_trial() {
     difference() {
         power_bay_board();
@@ -27,3 +27,12 @@ module core_module() {
 if(PART=="host" || PART=="layout") color("#54755d") host_trial();
 if(PART=="carrier" || PART=="layout") color("#987448") cpu_carrier();
 if(PART=="module" || PART=="layout") color("#58647b") core_module();
+
+// J1 is on the underside. Its solder row is at (108,151.25).
+// Closed height includes a 0.20 mm allowance over the nominal 1.00 mm body.
+module loader_socket(open=false) {
+    h = open ? 1.87 : 1.20;
+    translate([105.50,150.45,4.35-h]) cube([5.00,4.40,h]);
+}
+if(PART=="loader" || PART=="layout") color("#ddd6c5") loader_socket();
+if(PART=="loader_open") loader_socket(true);
