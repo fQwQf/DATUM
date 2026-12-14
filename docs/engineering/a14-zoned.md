@@ -1,4 +1,4 @@
-# A14 向 72 Wh 推进的分区电池方案
+# Para Book Lite (A14) 向 72 Wh 推进的分区电池方案
 
 **历史对照。** 当前只采用单件现货成品包。如需开样、估价或修改总装，请使用[现货选型与 CAD](a14-stock-retail.md)。
 
@@ -62,7 +62,7 @@
 
 ## 工程入口与复现
 
-[高容量 A14 总装](../../A14/cad/A14-zoned.scad)默认楔形，设置 `FLAT_BASE=true` 查看平底。两方案共用[分区尺寸与内部件](../../A14/cad/zoned-internals.scad)和[短主板 KiCad 定位文件](../../A14/pcb/A14-zoned-placement.kicad_pcb)。[现货试装总装](../../A14/cad/DATUM_A14_v44_Fanless.scad)及原电气工程继续可用。
+[高容量 A14 总装](../../A14/cad/A14-zoned.scad)默认楔形，设置 `FLAT_BASE=true` 查看平底。两方案共用[分区尺寸与内部件](../../A14/cad/zoned-internals.scad)和[短主板 KiCad 定位文件](../../A14/pcb/A14-zoned-placement.kicad_pcb)。[现货试装总装](../../A14/cad/A14_Fanless.scad)及原电气工程继续可用。
 
 沿用[内部核验环境](internal-development.md)，从仓库根目录运行：
 

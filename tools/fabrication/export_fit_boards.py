@@ -19,11 +19,11 @@ BOARDS = {
     "A14": ("A14/cad/internal-assembly.scad", "power_bay_board()", (30, 202),
             "A14/pcb/A14-zoned-placement.kicad_pcb"),
     "P15": ("P15/cad/internal-fit.scad", 'p15_internal_fit("board")', (37, 222),
-            "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"),
-    "Cube": ("Cube/cad/Para_Cube_v1.1.scad", "board()", (7, 149),
-             "Cube/pcb/Para_Cube_v1.1_CD8180_Mainboard.kicad_pcb"),
+            "P15/pcb/P15_CD8180.kicad_pcb"),
+    "Cube": ("Cube/cad/Para_Cube_Base.scad", "board()", (7, 149),
+             "Cube/pcb/Para_Cube_CD8180_Mainboard.kicad_pcb"),
     "Box": ("Box/cad/field-terminal.scad", "port_main()", (4, 78),
-            "Box/pcb/Para_Box_v1.2_RK3572_Mainboard.kicad_pcb"),
+            "Box/pcb/Para_Box_RK3572_Mainboard.kicad_pcb"),
 }
 
 

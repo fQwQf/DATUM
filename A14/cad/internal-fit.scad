@@ -1,5 +1,5 @@
 // Millimetres in the assembly frame. Solid envelopes include component packaging.
-use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/Para_common.scad>
 
 module a14_internal_fit(part="all") {
     // CS-LVT120NB: retailer's 9.72 × 3.84 × 0.13 inch envelope.

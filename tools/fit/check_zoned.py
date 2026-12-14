@@ -83,14 +83,14 @@ def check(work, flat):
         for n,obj in extras.items():clear(shell,obj,"shell/"+n)
         same(render(work,CAD/"A14-zoned.scad",*args),shell+assembled,"incomplete assembly")
         if flat:
-            probe.write_text(f'use <{CAD/"DATUM_A14_v44_Fanless.scad"}>\n$fn=36; a14_assembly(false,true,{angle},false);')
+            probe.write_text(f'use <{CAD/"A14_Fanless.scad"}>\n$fn=36; a14_assembly(false,true,{angle},false);')
             ref_flat=render(work,probe)
             probe.write_text(f'use <{module}>\na14_palm_reliefs(true);')
             same(ref_flat-render(work,probe),shell,"flat changed beyond approved profile and pockets")
-            stock=render(work,CAD/"DATUM_A14_v44_Fanless.scad",f"LID_OPEN_ANGLE={angle}","SHOW_INTERNALS=false")
+            stock=render(work,CAD/"A14_Fanless.scad",f"LID_OPEN_ANGLE={angle}","SHOW_INTERNALS=false")
             assert (stock.project()-shell.project()).area()+(shell.project()-stock.project()).area()<.02
         else:
-            stock=render(work,CAD/"DATUM_A14_v44_Fanless.scad",f"LID_OPEN_ANGLE={angle}","SHOW_INTERNALS=false")
+            stock=render(work,CAD/"A14_Fanless.scad",f"LID_OPEN_ANGLE={angle}","SHOW_INTERNALS=false")
             probe.write_text(f'use <{module}>\na14_palm_reliefs(false);')
             relief=render(work,probe)
             same(stock-relief,shell,"wedge changed outside internal pockets")

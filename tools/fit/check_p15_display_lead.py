@@ -12,8 +12,8 @@ from check_internals import PARTS, ROOT, render
 
 CAD = ROOT / "P15/cad"
 SOURCE = CAD / "display-lead.scad"
-ENTRY = CAD / "DATUM_P15_v44_CD8180.scad"
-BOARD = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+ENTRY = CAD / "P15_CD8180.scad"
+BOARD = ROOT / "P15/pcb/P15_CD8180.kicad_pcb"
 
 
 def artwork(work):

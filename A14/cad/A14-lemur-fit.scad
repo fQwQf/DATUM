@@ -1,9 +1,9 @@
 use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/laptop-mounts.scad>
 // Packaging experiment, not a released assembly. Y=0 front; heights in mm.
-use <DATUM_A14_v44_Fanless.scad>
+use <A14_Fanless.scad>
 use <A14-stock-retail.scad>
-use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/Para_common.scad>
 LAYOUT = "forward"; // [baseline,forward,thin,pad_left,rear_limit]
 VIEW = "layout"; // [layout,assembly,shell,gauge,interference,battery_interface]
 LID_OPEN_ANGLE = 105;

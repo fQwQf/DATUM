@@ -1,6 +1,5 @@
-# A14／P15 底盖的六点固定
+# Para Book Lite (A14)／P15 底盖的六点固定
 
-每台底盖配六颗外露 T5 防丢螺钉，锁在上壳的一体铝座中。上壳、底盖、螺钉和垫圈已画进两款整机 CAD，外部仅在底面增加六处螺钉沉孔。设计遵循规格书的垂直拆盖要求。CAD 已验证装拆几何；一分钟维修、实际夹紧力及寿命仍需实样验证。[原规格书](../spec/DATUMA14P15DesignSpecification.pdf) · [P15 旧防丢试片图纸](../../prototypes/P15/D-cover-CNC-05A/P15-D-cover-05A-drawing.pdf)
 
 ![上排是六孔位置和各孔剩余顶壁；下排为 A14 前孔在锁紧及松开 1.95 mm 时的实际装配截面](laptop-cover-sections.png)
 

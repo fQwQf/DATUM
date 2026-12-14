@@ -13,7 +13,7 @@ from scipy.sparse.linalg import spsolve
 
 from cube_spinup_budget import ROOT, copper_resistivity
 
-HOST = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+HOST = ROOT / "P15/pcb/P15_CD8180.kicad_pcb"
 
 POWER = "2 4 12 14 16 18 70 72 74".split()
 GROUND = "1 3 9 15 21 27 33 39 45 51 57 71 73 75".split()

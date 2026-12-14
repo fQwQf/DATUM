@@ -19,7 +19,7 @@ CONFIG = {
         'service_lower();service_part("lemur","cover");',
         'service_part("lemur","interface");', -1, 72),
     "P15": (
-        ["P15/cad/internal-fit.scad", "P15/cad/DATUM_P15_v44_CD8180.scad",
+        ["P15/cad/internal-fit.scad", "P15/cad/P15_CD8180.scad",
          "shared/cad/laptop-mounts.scad", "shared/cad/cover-fasteners.scad"],
         'upper_case("P15") p15_base();for(n=["keyboard_allowance","guides","board","ssds","ssd_power",'
         '"ram","wifi","blowers","fins","soc","cooler","speakers"]) p15_internal_fit(n);'

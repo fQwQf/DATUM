@@ -165,7 +165,7 @@ def check(work, output):
         w.writerows(results)
     for angle in (0, 105):
         probe.write_text(
-            f"use <{ROOT}/A14/cad/DATUM_A14_v44_Fanless.scad>\n$fn=36;a14_lid({angle});"
+            f"use <{ROOT}/A14/cad/A14_Fanless.scad>\n$fn=36;a14_lid({angle});"
         )
         lid = render(work, probe)
         clear(

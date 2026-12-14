@@ -1,7 +1,7 @@
 use <../../shared/cad/board-mounts.scad>
 use <ssd-service.scad>
 // Millimetres. KiCad (x,y) -> assembly (37+x,222-y).
-use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/Para_common.scad>
 
 module p15_board_profile() {
     polygon([[55,0],[219,0],[219,54],[221,56],[274,56],[274,114],

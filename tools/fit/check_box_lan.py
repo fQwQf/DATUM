@@ -4,7 +4,7 @@ import tempfile
 from check_internals import ROOT, render
 
 entry = ROOT/"Box/cad/rear-lan-trial.scad"
-base = ROOT/"Box/cad/Para_Box_v1.2_RK3572.scad"
+base = ROOT/"Box/cad/Para_Box_RK3572.scad"
 with tempfile.TemporaryDirectory() as temp:
     def shape(path, name):
         return render(Path(temp),path,f'PART="{name}"')

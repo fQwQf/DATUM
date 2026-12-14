@@ -1,6 +1,5 @@
-# A14、P15 屏仓与现货面板
+# Para Book Lite (A14)、P15 屏仓与现货面板
 
-**P15 优先借样或单片试装京东方 NE153QDM-NY1。A14 继续找原定 14 英寸面板。** 两者的正式目标仍为 14.0 英寸 3:2 和 15.6 英寸 16:10，均要求雾面、120 Hz、VRR 与 DC 调光。现货候选分别为 13.5 和 15.3 英寸，均未进入装机 BOM。本轮在独立 CAD 中试切原盖内侧，正式整机 CAD、边框、盖厚和标记保持原设计。[设计规格，第 2 页](../spec/DATUMA14P15DesignSpecification.pdf) · [试排 CAD](../../shared/cad/laptop-panel-fit.scad)
 
 ## 盖内最紧位置
 

@@ -1,4 +1,4 @@
-# 平底 A14 的 71.61 Wh 电池前移试排
+# 平底 Para Book Lite (A14) 的 71.61 Wh 电池前移试排
 
 2026-12-09。试排对象为 System76 Lemur Pro 的 Cameron Sino 成品替换包 CS-THM240HB.2。**前移腾出了 19.45 mm 深的键盘重叠区，但剩下的 14.39 mm 仍压在键盘前排下面。** 在较薄键盘的假设下，新包会占用 0.26 mm 的键盘预留，距离保留 0.50 mm 寿命间隙还差 1.63 mm。此料号保留为试验件。现阶段有几何依据的平底现货备选仍是 55.44 Wh 的 ASUS 包。[商品尺寸与照片](https://batteryclerk.com/products/system76-system-76-lemur-pro-10-system-76-lemur-pro-9-laptop-and-notebook-replacement-battery) · [现货方案与购买依据](a14-stock-retail.md)
 

@@ -1,6 +1,6 @@
 // Box dual-LAN engineering trial, mm. Y=82 rear, Z=0 bottom.
 // Bel Rev K inch dimensions govern. Bare body and EMI spring gauges are separate.
-use <Para_Box_v1.2_RK3572.scad>
+use <Para_Box_RK3572.scad>
 use <../../shared/cad/board-mounts.scad>
 PART="assembly"; // [assembly,base,hood,main,card,pack,gauge,jacks,pegs,tails,springs,openings,plugs,flex,ssd,wifi,screws,link,section]
 $fn=40;

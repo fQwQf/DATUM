@@ -24,7 +24,7 @@ def section(ax, body, color):
 
 def plot(dest):
     font = FontProperties(family="Noto Sans CJK JP")
-    entry = ROOT/"Cube/cad/Para_Cube_v1.1.scad"
+    entry = ROOT/"Cube/cad/Para_Cube_Base.scad"
     with TemporaryDirectory() as directory:
         work = Path(directory)
         fixed = render(work,entry,'PART="keepers"')+render(work,entry,'PART="shell"')

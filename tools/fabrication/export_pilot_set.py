@@ -98,7 +98,7 @@ def build(work, target):
     prints.mkdir()
     for filename, source, selection in (
         ("A14-power-bay-gauge.stl", "A14/cad/internal-assembly.scad", 'VIEW="power_bay_gauge"'),
-        ("P15-2280-clip.stl", "P15/cad/DATUM_P15_v44_CD8180.scad", 'SERVICE_PART="storage_clip"'),
+        ("P15-2280-clip.stl", "P15/cad/P15_CD8180.scad", 'SERVICE_PART="storage_clip"'),
     ):
         subprocess.run(["openscad","--hardwarnings","--export-format","binstl","-o",
                         prints/filename,"-D",selection,ROOT/source],check=True,capture_output=True)

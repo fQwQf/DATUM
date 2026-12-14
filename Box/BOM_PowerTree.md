@@ -1,4 +1,4 @@
-# Para Box v1.2 — 电源树、高速通道与目标 BOM（RK3572）
+# Para Box — 电源树、高速通道与目标 BOM（RK3572）
 
 ## 1. 电源树与 0 ms UPS 架构（任意 5V USB / PD 兼容）
 

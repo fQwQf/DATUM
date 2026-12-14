@@ -11,7 +11,7 @@ import pcbnew as k
 ROOT = Path(__file__).resolve().parents[2]
 DIRECTORY = ROOT/"Box/pcb/dual-lan"
 CARD = DIRECTORY/"Box-dual-LAN-fit.kicad_pcb"
-MAIN = DIRECTORY.parent/"Para_Box_v1.2_RK3572_Mainboard.kicad_pcb"
+MAIN = DIRECTORY.parent/"Para_Box_RK3572_Mainboard.kicad_pcb"
 
 
 def point(x,y):

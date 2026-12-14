@@ -1,6 +1,6 @@
-# Cube 双 SATA 抽屉与插座首件
+# Para Cube 双 SATA 抽屉与插座首件
 
-Cube 下层有两个 2.5 英寸抽屉，上层有四个 M.2 2280 槽。首件采用同图打印的左右通用抽屉、裁切的现货硅胶片和深圳连欣的标准插座。前面板开口和抽屉可见前脸沿用原尺寸。当前可制作机械样件和无源试板，前端四分之一转锁扣已进 CAD。带盘防脱力、振动下的锁止、插座安装位置和高速链路仍待实测。[整机 CAD](../../Cube/cad/Para_Cube_v1.1.scad) · [KiCad 插座试板](../../Cube/pcb/sata-fit/Cube-SATA-fit.kicad_pcb)
+Cube 下层有两个 2.5 英寸抽屉，上层有四个 M.2 2280 槽。首件采用同图打印的左右通用抽屉、裁切的现货硅胶片和深圳连欣的标准插座。前面板开口和抽屉可见前脸沿用原尺寸。当前可制作机械样件和无源试板，前端四分之一转锁扣已进 CAD。带盘防脱力、振动下的锁止、插座安装位置和高速链路仍待实测。[整机 CAD](../../Cube/cad/Para_Cube_Base.scad) · [KiCad 插座试板](../../Cube/pcb/sata-fit/Cube-SATA-fit.kicad_pcb)
 
 ![从 CAD 导出的空托盘与前端侧销局部。橙色为硅胶垫。](cube-sata-sled.png)
 
@@ -60,8 +60,8 @@ Cube 下层有两个 2.5 英寸抽屉，上层有四个 M.2 2280 槽。首件采
 4. 单盘 +5 V 起转上限 1.2 A，双盘同时起转至少预留 2.4 A（12 W 的盘侧负载），另计 USB 和路径压降；实际限流、供电跌落与双盘启动波形待台架。[双盘 5 V 原理图、试板与验收](cube-sata-power.md)
 
 ```bash
-openscad --hardwarnings -o cube-sled.stl -D 'PART="sled"' Cube/cad/Para_Cube_v1.1.scad
-openscad --hardwarnings -o cube-gauge.stl -D 'PART="drive_gauge"' Cube/cad/Para_Cube_v1.1.scad
+openscad --hardwarnings -o cube-sled.stl -D 'PART="sled"' Cube/cad/Para_Cube_Base.scad
+openscad --hardwarnings -o cube-gauge.stl -D 'PART="drive_gauge"' Cube/cad/Para_Cube_Base.scad
 bash tools/fit/export-pilot-parts.sh build/evt
 python tools/fit/check_desktops.py
 /usr/bin/python3 tools/fabrication/export_cube_sata_fixture.py build/evt/cube-sata

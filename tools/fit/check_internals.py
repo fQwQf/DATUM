@@ -36,7 +36,7 @@ def render(work, entry, *settings):
 def check(work, model):
     entry = next((ROOT / model / "cad").glob("*v44*.scad"))
     original = work / "baseline" / entry.relative_to(ROOT)
-    for path in (entry, ROOT / "shared/cad/DATUM_v44_common.scad"):
+    for path in (entry, ROOT / "shared/cad/Para_common.scad"):
         copy = work / "baseline" / path.relative_to(ROOT)
         copy.parent.mkdir(parents=True, exist_ok=True)
         copy.write_bytes(subprocess.check_output(["git", "show", f"{BASE}:{path.relative_to(ROOT)}"], cwd=ROOT))

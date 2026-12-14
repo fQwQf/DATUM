@@ -1,4 +1,4 @@
-# A14 RK3588 参考主板的 LPDDR5 布线
+# Para Book Lite (A14) RK3588 参考主板的 LPDDR5 布线
 
 2026-12-09。148 根内存信号中，66 根在原生 PCB 上连通，82 根待布。按原理图重新导出网表，逐根核对 CPU 与 DRAM 两端焊球。KiCad 9.0.2 报告几何违规 0 项、原理图与 PCB 差异 0 项。本次复跑原理图 ERC，仍有 75 个错误和 2 个警告。[当前电源输入与 ERC](a14-pmic-inputs.md) [首启电路核验](a14-power-key.md) 机内 248 × 64 mm 短板另有定位工程，须按最终板形重新核对内存扇出与供电。[电气工程](../../A14/pcb/DATUM-A14-RK3588.kicad_pro) · [148 根逐网状态](../../A14/verification/memory-routing/connections.csv) · [短板布局](a14-service-layout.md)
 

@@ -15,7 +15,7 @@ from check_zoned import clear
 def check(work, model):
     lite = model == "A14"
     cad = ROOT / model / "cad"
-    entry = cad / ("A14-lemur-fit.scad" if lite else "DATUM_P15_v44_CD8180.scad")
+    entry = cad / ("A14-lemur-fit.scad" if lite else "P15_CD8180.scad")
     probe = work / "part.scad"
     def part(expr):
         probe.write_text(f'use <{entry}>\nuse <{cad/"internal-fit.scad"}>\n$fn=36; {expr}')
@@ -53,7 +53,7 @@ def check(work, model):
         key_space = obstacles["keyboard_allowance"].bounding_box()[2]-pack.bounding_box()[5]
         print(f"P15 screened pack to keyboard: {key_space:.3f} mm over {ymax-ymin:.3f} mm at the edge")
         assert .08<ymax-ymin<.09 and key_space>=.50
-        footprint = ROOT/"P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+        footprint = ROOT/"P15/pcb/P15_CD8180.kicad_pcb"
         origin = (37,222)
         target, dimensions = (216,113),(25,8)
         rear_stops=[s.bounding_box() for s in obstacles["guides"].decompose() if s.bounding_box()[1]>100]

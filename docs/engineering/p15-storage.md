@@ -1,6 +1,6 @@
-# P15 双 2280 固态盘试装
+# Para Book (P15) 双 2280 固态盘试装
 
-2026-12-09。两块单面 2280 SSD 布在 88.92 Wh 电池之后。每个盘位用一只正面贴装的 TE M 键插座和一个可独立更换的板边卡夹。采用现有键盘开口作为维修通道，保留外壳、主板外形、电池和散热器位置。左右槽可以使用同一块试装板和同一种卡夹。[整机 CAD](../../P15/cad/DATUM_P15_v44_CD8180.scad) · [主板定位 PCB](../../P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb)
+2026-12-09。两块单面 2280 SSD 布在 88.92 Wh 电池之后。每个盘位用一只正面贴装的 TE M 键插座和一个可独立更换的板边卡夹。采用现有键盘开口作为维修通道，保留外壳、主板外形、电池和散热器位置。左右槽可以使用同一块试装板和同一种卡夹。[整机 CAD](../../P15/cad/P15_CD8180.scad) · [主板定位 PCB](../../P15/pcb/P15_CD8180.kicad_pcb)
 
 ![P15 实际 CAD 投影，标出两个盘位、前舱电池和左盘抬起动作](p15-storage.png)
 
@@ -29,7 +29,7 @@
 ```sh
 build/step-env/bin/python tools/fit/check_p15_storage.py --figure docs/engineering/p15-storage.png
 build/step-env/bin/python tools/fabrication/export_p15_ssd_fit.py build/evt/p15-storage
-openscad --hardwarnings --export-format binstl -D 'SERVICE_PART="storage_clip"' -o build/evt/p15-storage/clip.stl P15/cad/DATUM_P15_v44_CD8180.scad
+openscad --hardwarnings --export-format binstl -D 'SERVICE_PART="storage_clip"' -o build/evt/p15-storage/clip.stl P15/cad/P15_CD8180.scad
 ```
 
 试片从当前主板的一个实际盘位提取封装，保留盘尾孔中心到 PCB 前边的 4.50 mm。导出的顶铜、阻焊及锡膏已逐一对照 69 个焊盘中心，钻文件核对 Ø1.10、Ø1.60、Ø2.20 三孔。试片 DRC、未连接项、封装错误均为零。整机定位板当前仍有七个原有占位库警告及未分配功能网的接口；只将上述双层试片的 Gerber 交给工厂做本次机械试装。

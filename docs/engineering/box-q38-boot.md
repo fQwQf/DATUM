@@ -1,4 +1,4 @@
-# Box 的 RK3572 核心板首启电路
+# Para Box 的 RK3572 核心板首启电路
 
 Box 的短盘样机有了独立的 [KiCad 主板工程](../../Box/pcb/q38/Box-Q38-carrier.kicad_pro)。原理图定义了 ICORE-3572Q38 的 5 V 供电、开机键、复位观察点及 3.3 V 调试串口。PCB 已画入开机键、电阻、十个首启探点和服务用铜线；后排供电新增板座 J1、R3/R4 及独立测点 TP11。**核心板的两个 100 针配对座尚无核准封装，当前不能投板装机。** 现有六层、1.20 mm 载板与上一轮短盘 CAD 使用相同板边和四个固定孔。HDMI、M.2 等接口的端子、槽孔及相应布线还需随实际封装移入此电气工程。[原理图](../../Box/pcb/q38/Box-Q38-carrier.kicad_sch) · [PCB](../../Box/pcb/q38/Box-Q38-carrier.kicad_pcb) · [整机内构](box-rear-io.md)
 

@@ -1,4 +1,4 @@
-# A14 载板 USB 烧录与恢复
+# Para Book Lite (A14) 载板 USB 烧录与恢复
 
 A14 的 RK3588 备选方案使用 Firefly Core-3588L。首件工装已画成独立 KiCad 工程，可导出四层板制造与贴装文件。计算载板已接到逻辑模块针脚；厂商同版 LGA 封装确认后才能完成最后一段铜线。尚无实物枚举、写入、读回或冷启动记录。[载板](../../A14/pcb/core-3588l/A14-Core-3588L.kicad_pro) · [工装工程](../../prototypes/A14/USB-loader/A14-USB-loader-fixture.kicad_pro) · [装配与导出](../../prototypes/A14/USB-loader/README.md)
 

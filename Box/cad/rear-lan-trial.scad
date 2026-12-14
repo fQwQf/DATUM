@@ -1,5 +1,5 @@
 // HRS TM21R-5C-88-LP(50) mechanical screening only. See EDC-122760-50-02.
-use <Para_Box_v1.2_RK3572.scad>
+use <Para_Box_RK3572.scad>
 PART="section"; // [section,top,sunk,panel,window]
 module bodies(board_z){
     // Nominal shield only. Rear solder tails and spring deflection excluded.

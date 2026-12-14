@@ -46,7 +46,7 @@ def check(work, flat):
         for name,body in {"assembly":assembly,"gauge":inflated,**reservations}.items():
             clear(body,shell,f"{name}/shell")
         same(render(work,ENTRY,*args),assembly+shell,"default assembly incomplete")
-        reference = solid(f'use <{CAD/"DATUM_A14_v44_Fanless.scad"}>\n'
+        reference = solid(f'use <{CAD/"A14_Fanless.scad"}>\n'
                           f'$fn=36; a14_assembly(false,{mode},{angle},false);')
         if flat:
             cuts = solid(f'use <{ENTRY}>\nretail_reliefs();')

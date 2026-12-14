@@ -1,4 +1,4 @@
-# A14 与 P15 的主板安装和维修
+# Para Book Lite (A14) 与 P15 的主板安装和维修
 
 2026-12-09 · 尺寸单位 mm。上壳集成铝支座，从底面装入四颗主板螺钉。这样拆底盖时主板仍留在上壳，外面也没有新增这四个螺钉孔。底盖现采用独立的[六颗 T5 防丢螺钉](laptop-cover-retention.md)和定位止口。两款仍处于结构试制阶段。
 
@@ -25,7 +25,7 @@ P15 的前排孔正对键盘开口，没有完整的顶壁可设螺柱。两条�
 
 按目前零件拟定的顺序为打开底盖、断开电池与板上排线及天线、释放导热接触和相关压件、托住板后卸四颗螺钉，再向底面取板。CAD 验证了底盖止口退出、四处 Ø5 直杆工具通道，以及已建模的主板、SSD、无线卡、SoC 和 P15 内存向下连续移动 16 的路径。上下壳分别均为单一连通件。连接器实物、线束松弛量、热界面剥离力和手指操作空间需要装样确认。
 
-两张定位板分别在 H1–H4 设置双面禁布区，约束铜皮、走线、过孔及导电焊盘。自定义规则与同名 PCB 文件同目录，允许原 Ø2.20 非金属化孔。回归用临时板在正反两面各放一个侵入焊盘，并放一个区外对照；KiCad 正确报告两处侵入。原板无 DRC 错误，A14／P15 各有 9／10 条器件占位库警告。该检查不覆盖整板电气功能。[A14 定位板](../../A14/pcb/A14-zoned-placement.kicad_pcb) · [P15 定位板](../../P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb)
+两张定位板分别在 H1–H4 设置双面禁布区，约束铜皮、走线、过孔及导电焊盘。自定义规则与同名 PCB 文件同目录，允许原 Ø2.20 非金属化孔。回归用临时板在正反两面各放一个侵入焊盘，并放一个区外对照；KiCad 正确报告两处侵入。原板无 DRC 错误，A14／P15 各有 9／10 条器件占位库警告。该检查不覆盖整板电气功能。[A14 定位板](../../A14/pcb/A14-zoned-placement.kicad_pcb) · [P15 定位板](../../P15/pcb/P15_CD8180.kicad_pcb)
 
 ## 小批采购及 CNC 试片
 
@@ -43,5 +43,5 @@ P15 可直接试用 NBK **SSHS-M2-4**；A14 首件用同一料修到头下长 3.
 python tools/fit/check_laptop_service.py --drawing docs/engineering/laptop-mount-sections.png
 python tools/fabrication/export_mount_coupons.py build/evt/mount-tests
 openscad -D 'SERVICE_PART="lower"' -o /tmp/A14-lower.stl A14/cad/A14-stock-retail.scad
-openscad -D 'SERVICE_PART="upper"' -o /tmp/P15-upper.stl P15/cad/DATUM_P15_v44_CD8180.scad
+openscad -D 'SERVICE_PART="upper"' -o /tmp/P15-upper.stl P15/cad/P15_CD8180.scad
 ```

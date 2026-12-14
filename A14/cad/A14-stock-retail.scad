@@ -1,9 +1,9 @@
 use <../../shared/cad/cover-fasteners.scad>
 use <../../shared/cad/laptop-mounts.scad>
 // Stock replacement packs in the A14; units mm. Flat selects the UX360UA pack.
-use <DATUM_A14_v44_Fanless.scad>
+use <A14_Fanless.scad>
 use <zoned-internals.scad>
-use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/Para_common.scad>
 FLAT_BASE = false;
 SHOW_INTERNALS = true;
 LID_OPEN_ANGLE = 105;

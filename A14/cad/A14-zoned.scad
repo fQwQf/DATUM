@@ -1,5 +1,5 @@
 // Capacity development assembly. Select flat base for the alternate prototype.
-use <DATUM_A14_v44_Fanless.scad>
+use <A14_Fanless.scad>
 FLAT_BASE=false;
 LID_OPEN_ANGLE=105;
 SHOW_INTERNALS=true;

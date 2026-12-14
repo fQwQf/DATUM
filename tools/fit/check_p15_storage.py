@@ -10,7 +10,7 @@ from check_internals import ROOT, render
 from check_zoned import clear
 
 CAD = ROOT / "P15/cad"
-BOARD = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+BOARD = ROOT / "P15/pcb/P15_CD8180.kicad_pcb"
 
 
 def check(work, figure=None):
@@ -19,7 +19,7 @@ def check(work, figure=None):
         "ssd-service.scad",
         "internal-fit.scad",
         "display-lead.scad",
-        "DATUM_P15_v44_CD8180.scad",
+        "P15_CD8180.scad",
     )
 
     def solid(expr):
@@ -46,7 +46,7 @@ def check(work, figure=None):
         f'use <{ROOT}/shared/cad/laptop-mounts.scad>\nlaptop_screws("P15")'
     )
     lid = solid(
-        f"use <{ROOT}/shared/cad/DATUM_v44_common.scad>\np15_lid_pose(105) datum_v44_lid(348,238,4.8,1.40,28,3.5)"
+        f"use <{ROOT}/shared/cad/Para_common.scad>\np15_lid_pose(105) datum_v44_lid(348,238,4.8,1.40,28,3.5)"
     )
     keyboard = solid('p15_internal_fit("keyboard_allowance")')
     installed = cards + sockets + clips + fasteners

@@ -1,4 +1,4 @@
-# Cube 每仓 5 V 保护板与安装位置
+# Para Cube 每仓 5 V 保护板与安装位置
 
 两仓各装一张相同的 52 × 24 × 1.6 mm 双层板。每张用一颗现货 TPS25940LRVCR，分别从 5.081 V 共轨星点引入一对线。这样可单仓装配、测量和更换，五张同图裸板可装两台并留一张备件。两块板均已布线并放入整机 CAD。制板资料适用于低压供电；SATA 数据线和 22 触点插座的机械映射仍单独验证。[每仓 KiCad 工程](../../Cube/pcb/sata-bay/Cube-SATA-bay.kicad_pro) · [20 V 上游](cube-spinup.md) · [SATA 插座与托盘](cube-sata.md)
 
@@ -14,7 +14,7 @@
 | 接线和维修 | J1 的方焊盘接 5.081 V 输入，J2 方焊盘接硬盘 +5 V，两者的圆焊盘均接各自回流。J1 预留 0.75 mm²、两极各 ≤80 mm，J2 至盘端各 ≤100 mm、0.50 mm²。四个 Ø2.80 孔用于低轮廓绑扎，焊根处平出线。线径按绝缘外径 2.30/2.10 mm 建模；先量裸线能否进入 Ø1.25/0.90 焊孔，再核对服务长度、弯曲半径和拉力。 |
 | 装配顺序 | 先在台面完成焊线、绑扎和假负载测试，再从上方装入两板，随后装主板、托盘和风扇。换保护板需先移开主板。抽盘前断电并解开盘端连接。单仓打印检具可在整壳 CNC 前检查孔距、螺钉和绑线下方高度。 |
 
-几何脚本以 KiCad 的板边、3 个螺孔、4 个绑线孔、4 个焊线孔逐仓比对 CAD，检查装入方向、插头预留区、上限厚盘和 120 mm 抽拉。整机仍为 156 × 156 × 68 mm。图中的线束是焊点及出板段的包络；上游主板尚未布好，实际星点至接头全程仍待样机确认。[整机 CAD](../../Cube/cad/Para_Cube_v1.1.scad) · [安装件与线束包络](../../Cube/cad/sata-bay-power.scad) · [几何核验](../../tools/fit/check_desktops.py)
+几何脚本以 KiCad 的板边、3 个螺孔、4 个绑线孔、4 个焊线孔逐仓比对 CAD，检查装入方向、插头预留区、上限厚盘和 120 mm 抽拉。整机仍为 156 × 156 × 68 mm。图中的线束是焊点及出板段的包络；上游主板尚未布好，实际星点至接头全程仍待样机确认。[整机 CAD](../../Cube/cad/Para_Cube_Base.scad) · [安装件与线束包络](../../Cube/cad/sata-bay-power.scad) · [几何核验](../../tools/fit/check_desktops.py)
 
 ## 电路和电压余量
 
@@ -72,7 +72,7 @@ python3 tools/verification/check_cube_bay_capture.py reset scope-reset.csv
 
 ```bash
 /usr/bin/python3 tools/fabrication/export_cube_bay_power.py build/evt/cube-bay-power
-openscad --hardwarnings --export-format binstl -D 'PART="bay_power_jig"' -o build/evt/cube-bay-power/bay-power-jig.stl Cube/cad/Para_Cube_v1.1.scad
+openscad --hardwarnings --export-format binstl -D 'PART="bay_power_jig"' -o build/evt/cube-bay-power/bay-power-jig.stl Cube/cad/Para_Cube_Base.scad
 build/step-env/bin/python tools/fit/check_desktops.py
 ```
 

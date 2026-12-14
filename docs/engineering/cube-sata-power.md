@@ -1,4 +1,4 @@
-# Cube 双盘 5 V 供电首件
+# Para Cube 双盘 5 V 供电首件
 
 Cube 两只 15 mm 希捷机械盘同时起转时，盘侧 +5 V 需要承担最高 2.4 A。首件把两路限流、受控上电和故障观测做成独立的 59 × 54 mm 双层台架板，使用外部稳压 5.10 V。它便于在接入硬盘之前用电子负载复现故障。两仓正式背板、20 V 输入降压和 USB-A 负载仍在整机开发范围内。[KiCad 工程](../../Cube/pcb/sata-power/Cube-SATA-5V.kicad_pro) · [含小批实购量的 BOM](../../Cube/pcb/sata-power/sourcing.csv)
 

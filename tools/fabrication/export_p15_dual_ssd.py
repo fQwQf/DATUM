@@ -15,7 +15,7 @@ import pcbnew as k
 from export_fit_boards import ROOT, drill_hits
 from export_p15_ssd_power import GROUND, POWER, flashes, run_kicad
 
-HOST = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+HOST = ROOT / "P15/pcb/P15_CD8180.kicad_pcb"
 UNIT = HOST.parent / "ssd-power/P15-2280-power.kicad_pcb"
 INPUT = "SSD_3V3_IN"
 LAYERS = "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts"

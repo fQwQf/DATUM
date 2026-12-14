@@ -1,11 +1,11 @@
 // Current flat A14 service layout, coordinates in mm. All three SKUs are sealed stock packs.
 // Select a physical configuration before export. Battery voltage and connectors differ by SKU.
 use <A14-lemur-fit.scad>
-use <DATUM_A14_v44_Fanless.scad>
+use <A14_Fanless.scad>
 use <A14-stock-retail.scad>
 use <../../shared/cad/laptop-mounts.scad>
 use <../../shared/cad/cover-fasteners.scad>
-use <../../shared/cad/DATUM_v44_common.scad>
+use <../../shared/cad/Para_common.scad>
 PACK="lemur"; // [lemur,thinkbook,asus]
 VIEW="layout"; // [layout,assembly,service,lower,upper,speaker_left,speaker_right,battery,wire_space,thinkbook_forward_trial,power_bay_trial,trial_board,trial_board_print,power_bay_gauge,trial_board_dxf]
 TRIAL_FRONT_Y=2.67; // ThinkBook front edge for the diagnostic view, mm from the front datum.

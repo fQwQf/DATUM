@@ -1,4 +1,4 @@
-# A14 短主板的 4 V 核心供电
+# Para Book Lite (A14) 短主板的 4 V 核心供电
 
 2026-12-09。平底 A14 采用 Firefly Core-3588L 备选平台试排。现在可以给国内 PCB／贴片厂单独下达**短主板电源级的电子负载首件**。原生工程已有 248 × 76 × 0.80 mm 板边、四个机身 M2 孔、四个载板压条孔、模块开窗、降压级和到计算载板左侧的 4 V 与地测点。板厂收到的 BOM 有 18 个贴装器件（含两片板间弹片）。3 A 为首件验证目标，尚无实物稳压、温升或运行记录。[KiCad 工程](../../A14/pcb/core-host/A14-Core-host.kicad_pro) · [工厂装配与验收说明](../../A14/pcb/core-host/README.md) · [生产包生成脚本](../../tools/fabrication/export_a14_core_host.py)
 

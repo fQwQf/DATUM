@@ -16,7 +16,7 @@ from check_zoned import clear
 
 MODELS = {
     "A14": ("A14-stock-retail.scad","A14-zoned-placement.kicad_pcb"),
-    "P15": ("DATUM_P15_v44_CD8180.scad","DATUM_P15_v44_CD8180.kicad_pcb"),
+    "P15": ("P15_CD8180.scad","P15_CD8180.kicad_pcb"),
 }
 
 

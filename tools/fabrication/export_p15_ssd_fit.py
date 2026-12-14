@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import pcbnew as k
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "P15/pcb/DATUM_P15_v44_CD8180.kicad_pcb"
+SOURCE = ROOT / "P15/pcb/P15_CD8180.kicad_pcb"
 
 
 def point(x, y):

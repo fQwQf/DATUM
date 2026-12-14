@@ -111,7 +111,7 @@ def measure(cm, orion):
         stack = chip[5] - carrier[5]
         solids, b = load_model("orion", orion, work)
         total = b[:, 3:].max(axis=0) - b[:, :3].min(axis=0)
-        contour = ROOT / "Cube/cad/Para_Cube_v1.1.scad"
+        contour = ROOT / "Cube/cad/Para_Cube_Base.scad"
 
         def cube_part(name):
             return mesh(work, f"include <{contour}>", "-D", f'PART="{name}"')
