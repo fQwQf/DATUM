@@ -1,0 +1,105 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T09:05:52+0000",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 8.2
+                    },
+                    "uuid": "50d053a2-6010-4c1f-98d8-fd79e7599822"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "USBC_16P_FULL doesn't match footprint given by symbol (Para_Custom:USBC_16P_FULL).",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 3.6
+                    },
+                    "uuid": "a1089fbe-fa93-458e-8853-45ed64d393fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "B2B_DOCK_8P doesn't match footprint given by symbol (Para_Custom:B2B_DOCK_8P).",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 12.8
+                    },
+                    "uuid": "7f6ac201-6d0c-4e4e-aa37-ce5fc7b9c8f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "ESD_ARRAY_6P doesn't match footprint given by symbol (Para_Custom:ESD_ARRAY_6P).",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 8.2
+                    },
+                    "uuid": "808169ac-636e-47a5-8841-86aadea64f90"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 24.8,
+                        "y": 8.0
+                    },
+                    "uuid": "9711fc6b-46d6-4f6d-82e5-e0bb7ebeaa1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 3.2,
+                        "y": 8.0
+                    },
+                    "uuid": "c59ababf-6f6d-4fd3-ac82-536abc12fa10"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Para_Shared_USBC_Service_2L.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

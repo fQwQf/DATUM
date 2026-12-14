@@ -1,0 +1,165 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T09:14:45+0000",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 35.5
+                    },
+                    "uuid": "e0e4d139-cc92-4333-b7da-7e7c476bb2cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "FPC_ULTRA_16P doesn't match footprint given by symbol (Para_Custom:FPC_ULTRA_16P).",
+            "items": [
+                {
+                    "description": "Footprint J_HOST",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 4.8
+                    },
+                    "uuid": "002d5cf7-ffe5-43bf-970e-1cebf79bdc67"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical).",
+            "items": [
+                {
+                    "description": "Footprint J_LDR",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 40.5
+                    },
+                    "uuid": "8112d422-9735-49b1-8917-74bf8ab233e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_DBG",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 35.5
+                    },
+                    "uuid": "aed88cf7-f8b9-4b95-a1f5-a15d52a1bad1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LGA_BANK_10P doesn't match footprint given by symbol (Para_Custom:LGA_BANK_10P).",
+            "items": [
+                {
+                    "description": "Footprint U_LGA_L",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 22.5
+                    },
+                    "uuid": "7e18b916-b059-4f5c-91d7-b5cae802f870"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LGA_BANK_10P doesn't match footprint given by symbol (Para_Custom:LGA_BANK_10P).",
+            "items": [
+                {
+                    "description": "Footprint U_LGA_R",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 22.5
+                    },
+                    "uuid": "3ff3935f-839e-4504-80b7-fd7de93681ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 41.0
+                    },
+                    "uuid": "0233673f-5c5a-49b3-9b19-eb014c66bc0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 4.0
+                    },
+                    "uuid": "06e7bb4e-9ad6-429f-8de4-d17f8fd6aa89"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 4.0
+                    },
+                    "uuid": "46b9fdb7-3a6a-499b-bbfd-2ca48da94dcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 41.0
+                    },
+                    "uuid": "5c6de3bc-187c-4b74-8bd5-1c8af5992975"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Para_A14_v1.1_Core_Subcard_6L.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

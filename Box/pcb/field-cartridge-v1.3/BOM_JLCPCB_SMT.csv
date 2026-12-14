@@ -1,0 +1,6 @@
+﻿Designator,Comment,Footprint,MPN,Supplier_Channel,Qty
+U1,5kVrms Isolated RS-485 + Iso DC-DC,SOIC-16W,CA-IS3092W,LCSC C2890051,1
+U2,5kVrms Isolated CAN-FD + Iso DC-DC,SOIC-16W,CA-IS3062W,LCSC C2913214,1
+U3,5kVrms 2-Ch Isolated UART,SOIC-8W,CA-IS3721HW,LCSC C910539,1
+J2,7-Pos 2.5mm Pluggable Terminal,SMD-2.5-7P,Degson DG250-2.5-07P,LCSC / Degson,1
+J1,12P 1.27mm Host Mating Plug,HDR-1.27-2x6,TXGA-127-12P,LCSC Spot,1

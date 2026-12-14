@@ -1,0 +1,6 @@
+﻿Designator,Comment,Footprint,MPN,Supplier_Channel,Qty
+J_BP_DOCK,20P Orthogonal Backplane Mating Socket,ORTHO-20S,TXGA-HIGHCUR-20S,TXGA Direct,1
+U_SW,PCIe Gen4 Packet Switch (4x M.2 Fanout),FCBGA,ASM2812,SZ B2B / Disti,1
+J_M2_1..4,4x M.2 2280 M-Key Sockets + Clips,M.2-MKEY,XKB M.2 M-Key,LCSC C429747,4
+"U_3V3,L_3V3",12V->3.3V 12A NVMe Rail Buck + Inductor,VQFN + 6060,TPS56837 + MWSA0603S,LCSC Spot,2
+J_FAN,4-Pin 12015 PWM Silent Fan Header,JST-XH-4P,B4B-XH-A,LCSC Basic,1

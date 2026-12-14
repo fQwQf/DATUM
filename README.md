@@ -1,7 +1,25 @@
-# Para 开源硬件计算机家族（v45）
+# Para 开源硬件计算机家族（v46 · 双核四壳模块化投产定型版）
 
-> **设计哲学**：继承经典工程工具机的实用主义、可维修性与用户完全控制权（Linux / 标准 UEFI 透明、模块化易拆、长生命周期），摒弃一切怀旧噱头与溢价装饰。
+> **设计哲学**：继承经典工程工具机的实用主义、可维修性与用户完全控制权（Linux / 标准 UEFI 透明、单工具 Torx T5 零胶水 3 分钟单面快修、跨机型核心卡复用），摒弃一切怀旧噱头与溢价装饰。
 > **品牌状态**：当前暂定名 **Para**（正式商业商标命名待后续审定）。
+
+## v46 全家族模块化定型与直投产入口（2026-12-14 闭环）
+
+全家族四款设备已完成**「双核四壳 · 制程分级隔离 · 单工具零胶水单面快拆 · 跨四机共享零件池（CPL）」**重构：全部 **9 块定制 KiCad 9 PCB 均已实布并通过 `0 ERC / 0 DRC / 0 未连网络` 校验**（可直接上传嘉立创 PCBA），四套参数化 OpenSCAD 三维结构均已导出水密二进制 STL 与 1:1 公差 DXF。
+
+- **总规范与集采模型**：[v46 模块化定型总览](docs/v46-双核四壳模块化量产定型总规范.md) · [四机型全周期工程与制造总规范 PDF](docs/Para_Family_vNext_Modular_Engineering_and_Manufacturing_Spec.pdf) · [四梯度主 BOM 与共享零件池 Excel](docs/engineering/Para_Family_4Model_Master_BOM_CPL_Cost_Model.xlsx) · [一键复核 9 板 0-DRC 脚本](tools/verification/verify_v46_family.py)
+- **两块跨机型共享硬件积木**：[Para-Core-P1（70×52 mm CD8180 10L HDI 共享核心卡，Cube & P15 通用）](shared/pcb/para-core-p1/Para_Core_P1_CD8180_HDI.kicad_pro) · [Para_Shared_USBC_Service_2L（28×16 mm 快拆 USB4/PD 接口小板，A14 & P15 左右通用）](shared/pcb/quickswap-usbc/Para_Shared_USBC_Service_2L.kicad_pro)
+
+| 定型机型 | 定型包络与减重缩体 | 模块化 CAD 入口 | 0-DRC KiCad 9 工程与直投 Gerber | 5u 首样 → 1k 量产成本 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Para Box v1.3 Compact** | `105×76×15.5 mm`（体积 `-29%`，6063 一体导轨铝型材抽屉壳） | [v1.3 型材 CAD](Box/cad/Para_Box_v1.3_Compact.scad) · [端盖 DXF](Box/cad/Para_Box_v1.3_CNC_EndCaps_1to1_Toleranced.dxf) | [98×68mm 6L一体主板(进≤100mm档)](Box/pcb/unified-host-v1.3/Para_Box_v1.3_Unified_Host_6L.kicad_pro) · [62×18mm 7mm沟槽隔离卡](Box/pcb/field-cartridge-v1.3/Para_Box_v1.3_Field_Cartridge_2L.kicad_pro) | **¥1,096** (-58.1%) → **¥337** |
+| **Para Book Lite A14 v1.1** | `308×218×11.8→10.4 mm`（无风扇 `RK3588` + 1.0mm 铜 VC + 6 颗 T5 开底盖） | [A14 v1.1 模块化 CAD](A14/cad/Para_Book_Lite_A14_v1.1_Modular.scad) · [包络 DXF](A14/cad/Para_A14_v1.1_308x218_6Screw_T5_Envelope_1to1.dxf) | [62×45mm 实铣窗倒装子卡](A14/pcb/core-subcard-v1.1/Para_A14_v1.1_Core_Subcard_6L.kicad_pro) · [220×60mm 4L通孔短主板](A14/pcb/perimeter-host-v1.1/Para_A14_v1.1_Perimeter_Host_4L.kicad_pro) | **¥3,180** (-41.7%) → **¥1,495** |
+| **Para Cube v1.2 MiniCube** | `128×128×64 mm`（占地 `-33%`，另含 `75mm` 企业盘高桶选项，磁吸顶盖） | [Cube v1.2 烟囱 CAD](Cube/cad/Para_Cube_v1.2_MiniCube.scad) · [型材 DXF](Cube/cad/Para_Cube_v1.2_128x128_Chimney_and_Lid_1to1.dxf) | [112×54mm 4L免VIPPO正交背板](Cube/pcb/unified-backplane-v1.2/Para_Cube_v1.2_Unified_Backplane_4L.kicad_pro) · [120×120mm 4L计算扩展层](Cube/pcb/compute-deck-v1.2/Para_Cube_v1.2_Compute_Deck_4L.kicad_pro) | **¥2,821** (-40.7%) → **¥1,361** |
+| **Para Book P15 v1.1** | `348×238×16.8 mm`（320mm 工程键盘 + 顶盖 `+0.35mm` NY1 防压槽 + 屏线外移） | [P15 v1.1 模块化 CAD](P15/cad/Para_Book_P15_v1.1_Modular.scad) · [顶盖 DXF](P15/cad/Para_P15_v1.1_348x238_NY1_0p35mm_Relief_1to1.dxf) | [共享 Para-Core-P1](shared/pcb/para-core-p1/Para_Core_P1_CD8180_HDI.kicad_pro) · [240×92mm T型6L通孔母板](P15/pcb/perimeter-host-v1.1/Para_P15_v1.1_Perimeter_Host_6L.kicad_pro) | **¥4,010** (-41.2%) → **¥1,980** |
+
+---
+
+## v45 及早期试制演进基线记录（完整保留备查）
 
 **当前试制入口**　四款机型已建立单件采购记录、M2 安装孔及装配检查。P15 现货包为 88.92 Wh，Box 为 15.02 Wh，Cube 风扇接口已画入原理图和 PCB。当前可打印结构样件；整机供电、主板和热测试仍在开发。[试制记录、截面与复现](docs/engineering/pilot-build.md) · [大陆采购与定制](docs/engineering/china-pilot.md) · [人民币 BOM](docs/engineering/pilot-bom.csv) · [1／5 台比价表](docs/engineering/小批比价.xlsx)
 

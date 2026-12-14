@@ -1,0 +1,240 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T09:05:54+0000",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 44.0
+                    },
+                    "uuid": "a5a1d2fa-d009-42c7-ba2a-de5440ff51f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 44.0
+                    },
+                    "uuid": "d5cb77f0-7267-45e6-af7d-a01f95946ca9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PARA_COM_BTB doesn't match footprint given by symbol (Para_Custom:PARA_COM_BTB).",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 6.2
+                    },
+                    "uuid": "3c452af1-db3d-4027-ad57-1b84d5d61310"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PARA_COM_BTB doesn't match footprint given by symbol (Para_Custom:PARA_COM_BTB).",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 6.2
+                    },
+                    "uuid": "41b77216-da44-49e4-aa2a-18d8f24b6a70"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CD8180_SOC doesn't match footprint given by symbol (Para_Custom:CD8180_SOC).",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 26.5
+                    },
+                    "uuid": "201a9dab-3bcb-47df-9e97-dd1c47df5f34"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LPDDR5_X32 doesn't match footprint given by symbol (Para_Custom:LPDDR5_X32).",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 13.5,
+                        "y": 20.0
+                    },
+                    "uuid": "ae2949b4-1e93-46e6-b994-7076a73268be"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LPDDR5_X32 doesn't match footprint given by symbol (Para_Custom:LPDDR5_X32).",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 13.5,
+                        "y": 32.5
+                    },
+                    "uuid": "fa9af9b9-277c-4a3b-b8b9-211ef1071186"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LPDDR5_X32 doesn't match footprint given by symbol (Para_Custom:LPDDR5_X32).",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 20.0
+                    },
+                    "uuid": "6daf258a-bb67-4043-8cda-b808cea7f863"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LPDDR5_X32 doesn't match footprint given by symbol (Para_Custom:LPDDR5_X32).",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 32.5
+                    },
+                    "uuid": "66c03038-1473-492e-932c-4096baee365e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "MPS_VRM_PMIC doesn't match footprint given by symbol (Para_Custom:MPS_VRM_PMIC).",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 44.0
+                    },
+                    "uuid": "b3c34b3b-5c53-4c34-b79e-f7211a8965a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SPI_NOR_8P doesn't match footprint given by symbol (Para_Custom:SPI_NOR_8P).",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 44.0
+                    },
+                    "uuid": "8b48abe7-cc79-4e2e-b5d1-faa71d0ec002"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 4.0
+                    },
+                    "uuid": "01447c49-25f6-4293-b5eb-56356da8d27f"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 48.0
+                    },
+                    "uuid": "88227cf0-5e98-49d5-9e8c-6fbc78a4201f"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 4.0
+                    },
+                    "uuid": "d2ac2a1f-be52-4442-a43c-e068a97c5ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 48.0
+                    },
+                    "uuid": "fc7f0702-146a-4ee7-962e-9de389f4126a"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Para_Core_P1_CD8180_HDI.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

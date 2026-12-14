@@ -1,4 +1,12 @@
-# Para Box（v1.2 · RK3572 纯平无鳍定型）
+# Para Box（v1.3 Compact · 105×76×15.5 mm 型材抽屉紧凑定型版）
+
+> **v1.3 定型更新（2026-12-14）**：在保留 **Rockchip RK3572**、双原生千兆、2.5 kV 隔离三协议总线与 15.02 Wh 零毫秒 UPS 的前提下，将原 v1.2 四块板（118×82×18 mm）收敛为 **2 块 0-DRC 定型板**，主板缩至 `98.0 × 68.0 × 1.20 mm` 卡入嘉立创 `≤ 100 × 100 mm` 6 层沉金特价档，机壳升级为 **6063-T5 一体导轨铝型材袖套 + 前后 2.5 mm CNC 薄端盖**（整机体积缩减 29%，5u 单台成本从 ¥2,614 降至 **¥1,096**，1,000 台直贴量产 **¥337.05**）。
+> - **v1.3 结构与公差图纸**：[Para_Box_v1.3_Compact.scad](cad/Para_Box_v1.3_Compact.scad) · [1:1 端盖公差 DXF](cad/Para_Box_v1.3_CNC_EndCaps_1to1_Toleranced.dxf) · [水密 STL 目录](cad/stl_v1.3)
+> - **v1.3 0-DRC KiCad 9 工程**：[98×68mm 6L 一体主板](pcb/unified-host-v1.3/Para_Box_v1.3_Unified_Host_6L.kicad_pro) · [62×18mm 7mm 无铜沟槽隔离插卡](pcb/field-cartridge-v1.3/Para_Box_v1.3_Field_Cartridge_2L.kicad_pro)
+
+---
+
+## v1.2 早期分板试制记录（保留追溯）
 
 面向真实口袋场景与现场工程需求的超薄无风扇 Linux 工具盒。依托团队自研内核与 BSP 能力，锁定极致低功耗的 **Rockchip RK3572**，彻底取消外露散热鳍片。
 

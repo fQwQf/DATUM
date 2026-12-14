@@ -1,0 +1,5 @@
+﻿Designator,Comment,Footprint,MPN,Supplier_Channel,Qty
+U1,CIX P1 CD8180 12-Core ARMv9.2 SoC,FCBGA,CD8180,CIX / ODM Disti,1
+U2..U5,16G/32G/64G 128-bit LPDDR5-6000 (4x x32),FBGA-315,CXDB6CCAM-MK,CXMT / Micron Disti,4
+"U6,U7",8-Phase MPS VRM + 16MB UEFI SPI NOR,QFN + SOIC8,MP2965 + W25Q128JW,Authorized Disti,2
+"J1,J2",Low-Profile 1.5mm High-Speed BTB Plugs,BTB-1.5mm,TXGA-HS-BTB,TXGA Direct,2

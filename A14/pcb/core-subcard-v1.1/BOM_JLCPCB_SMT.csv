@@ -1,0 +1,4 @@
+﻿Designator,Comment,Footprint,MPN,Supplier_Channel,Qty
+"U_LGA_L,U_LGA_R",RK3588 Core-3588L LGA (EVT) -> Para-Core-A (MP),LGA-506/556,Core-3588L / Para-Core-A,Firefly B2B -> Self MP,1
+J_HOST,16P 0.8mm Low-Profile Bridge Plug,B2B-16P,TXGA-0p8mm-16P,LCSC Spot,1
+J_LDR,4P Maskrom USB Recovery Header,JST-SH-4P,SM04B-SRSS,LCSC Basic,1
