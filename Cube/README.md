@@ -1,26 +1,33 @@
 # Para Cube（工程目录 `Cube/`）
 
-静音全闪（4× M.2 2280 NVMe）+ 双 2.5" SATA3 桌面混合 NAS 与个人开发节点，与 **Para Book** 共享 **此芯 P1（CD8180）** 与标准 UEFI 固件生态。
+静音全闪 + 双 2.5" SATA3 桌面混合 NAS 与个人 Linux / AI 开发工作站节点，与 **Para Book** 共享 **此芯 P1（CD8180，12 核 ARMv9 + 32GB/64GB LPDDR5）** 与标准 EDK2 UEFI 固件生态。通过砍掉机内低频使用的内置 `NanoKVM`（第三网口模块，改由按需外接 **[`Para Hub KVM`](../Hub/README.md)** 实现），机箱从 `134 × 134 × 74 mm` 紧凑回归至 **`128.0 × 128.0 × 70.0 mm`（体积缩减 13.7%，单机立省 ~¥210）**，同时彻底打通右侧垂直冷风直吹烟囱。
 
-## 一、定型架构与尺寸（`128 × 128 × 64 mm` 正交零线束铝型材烟囱版）
+![Para Cube 128x128x70mm 桌面混合 NAS 与工作站 1:1 CAD 光追渲染图](../docs/renders/Para_Cube_Workstation_NAS_Cycles_Render.png)
+> *Para Cube（128.0 × 128.0 × 70.0 mm）：左中为纯平防落灰悬浮顶盖、磁吸隐形前门及前置抽出的免工具 PA12 2.5" SATA 硬盘抽屉，右中为后置双 2.5GbE + 双层 USB 3.2 + 竖置 HDMI/DP 1.4 + 单 100W USB-C PD 纯净背板与双盘 1,400 ms 错峰供电板 Para_Cube_Power_SATA_Backplane_4L*
 
-- **结构与快拆**：贴合 `120×120 mm` Nano-ITX 与 `12015` 静音大扇，桌面占地较早期 `156×156 mm` 方案缩减 **33%**（体积缩减 37%）；顶部磁吸悬浮铝盖 1 秒免工具掀开更换 4 条 M.2 NVMe；下层左置双层 HP MJF PA12 免工具 2.5" 抽屉，右置垂直正交背板与冷风旁路直吹风道（另备 `H = 75.0 mm` 参数化高桶 STL 兼容 15 mm 厚企业级 HDD）。
-  - CAD 与图纸：[`cad/Para_Cube_Modular.scad`](cad/Para_Cube_Modular.scad) · [`1:1 烟囱与顶盖 DXF`](cad/Para_Cube_128x128_Chimney_and_Lid_1to1.dxf) · [`水密 STL`](cad/stl)
-- **7 板合 2 正交双板架构拓扑（全程免 10L 大主板、免 VIPPO 塞孔）**：
-  - 4 层免 VIPPO 六合一正交背板（`112.0 × 54.0 × 1.60 mm`，整合 100 W PD、5V/12V 降压、双仓 `TPS25940L` eFuse、板载 `ASM1166` SATA3、13 mm 层距双 `XUTS-2218` 母座与可拔插 `SG2002` 开源 BMC 槽）：[`pcb/unified-backplane/Para_Cube_Unified_Backplane_4L.kicad_pro`](pcb/unified-backplane/Para_Cube_Unified_Backplane_4L.kicad_pro)
-  - 4 层 Nano-ITX 计算与四路 M.2 扩展层（`120.0 × 120.0 × 1.60 mm`，实验期直接承载无壳 `Orion O6N`，量产期换插共享核心卡 [`Para-Core-P1`](../shared/pcb/para-core-p1/Para_Core_P1_CD8180_HDI.kicad_pro)）：[`pcb/compute-deck/Para_Cube_Compute_Deck_4L.kicad_pro`](pcb/compute-deck/Para_Cube_Compute_Deck_4L.kicad_pro)
-  - 电源树与目标 BOM：[`BOM_PowerTree.md`](BOM_PowerTree.md) · [`全家族四梯度主 BOM Excel`](../docs/engineering/Para_Family_Master_BOM_and_CPL.xlsx)
+## 一、紧凑实机定型架构（`128.0 × 128.0 × 70.0 mm`，防尘美学与纯粹接口）
 
-## 二、可立即外发打样的真实引脚级分立试板（EVT-0 台架级）
+针对 1–25 台低批量直接发厂生产、收到即可组装开机的需求，基于现货 **`Radxa Orion O6N`（`120 × 120 mm` Nano-ITX，严格对齐瑞莎官方 `v1.11` DXF 五颗非对称 M3 孔位）** + 紧凑化全真实引脚 4 层背板 **`Para_Cube_Power_SATA_Backplane_4L`（`104.0 × 50.0 × 1.60 mm`）**：
 
-- **单仓低阻 eFuse 保护与 1 kΩ 关断泄放板（已完布 0-DRC）**：[`pcb/sata-bay/Cube-SATA-bay.kicad_pro`](pcb/sata-bay/Cube-SATA-bay.kicad_pro)（详见[`cube-bay-power.md`](../docs/engineering/cube-bay-power.md)）
-- **双盘 5 V 独立限流供电台架板**：[`pcb/sata-power/Cube-SATA-5V.kicad_pro`](pcb/sata-power/Cube-SATA-5V.kicad_pro)（详见[`cube-sata-power.md`](../docs/engineering/cube-sata-power.md)）
-- **20 V 转 5.08 V 双盘起转上游共轨原理图**：[`pcb/5v-buck/Cube-5V-buck.kicad_pro`](pcb/5v-buck/Cube-5V-buck.kicad_pro)（详见[`cube-spinup.md`](../docs/engineering/cube-spinup.md)）
-- **国产 22 针 SATA 背板母座机械配合试板**：[`pcb/sata-fit/Cube-SATA-fit.kicad_pro`](pcb/sata-fit/Cube-SATA-fit.kicad_pro)（详见[`cube-sata.md`](../docs/engineering/cube-sata.md)）
+- **四大工业设计与内部重排升级**：
+  1. **100% 纯平无孔防落灰悬浮顶盖（Floating-Crown Solid Top）**：彻底摒弃传统顶部镂空网孔（既不暴露杂乱内脏，又杜绝关机垂直落灰），顶盖下方左、右、后三侧隐藏 `3.4 mm` 檐下水平排风暗槽（Under-Eave Shadow-Gap），正面无任何排风缝。
+  2. **正面与左右侧面零线缆极简一体块**：`Orion O6N` 设定 `O6N_Y_OFF = +1.80 mm`，使其后排接口零缝隙贴合后壁，而前沿凸出的 `J2` 端子完全落入前壁内侧盲槽（正面保持 `1.6 mm` 完整实心铝板零主板开孔）；双 `2.5"` SATA 抽屉隐藏在齐平嵌入式阳极氧化铝**磁吸前门**后方。
+  3. **背面接口极简纯粹化（零第三网口，`±0.15 mm` 精确轮廓阶梯止口）**：上排精确贴合 `Orion O6N` 的 `2× 2.5GbE RJ45`（双网聚合/软路由刚需）、`USB 2.0`、`双层 USB 3.2`、6 顶点斜角竖置 `HDMI` 与 5 顶点单斜角竖置 `DP 1.4`（冗余 `DC 5525` 遮蔽于盲孔内）；**下排彻底移除突兀的独立百兆 KVM 网口，仅保留 1 个垂直对齐于 `DP 1.4` 正下方（`X = +41.53 mm`）的 `100W USB-C PD` 主供电口与 `PD OK` 指示灯**。
+  4. **无遮挡垂直静音冷风道**：移除右侧 `NanoKVM` 小板与内部 HDMI/USB 回环线后，`Para_Cube_Power_SATA_Backplane_4L` 面积缩减 20% 至 `104.0 × 50.0 mm`，底部 `12015` 静音风扇冷风无阻碍直吹上层 `CD8180` 散热器与双 M.2 SSD。
+- **工程交付物入口**：
+  - 总装与上电 SOP：[`Assembly_and_Bringup_SOP.md`](Assembly_and_Bringup_SOP.md) · 电源树与 BOM：[`BOM_PowerTree.md`](BOM_PowerTree.md)
+  - 紧凑 100W PD + 12.06V/5.081V + 双错峰 eFuse 双 SATA 背板（`104×50×1.6 mm` 4L 免 VIPPO，`0 ERC / 0 DRC`）：[`pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L.kicad_pro`](pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L.kicad_pro) · [嘉立创直传 Gerber 包](pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L_JLCPCB_Direct_Upload.zip) · [原理图 PDF](pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L_Schematic.pdf)
+  - 三维 CAD 与制造图纸：[`cad/Para_Cube_O6N_Assembly.scad`](cad/Para_Cube_O6N_Assembly.scad) · [`1:1 顶底板 CNC DXF`](cad/Para_Cube_O6N_Plates_1to1.dxf) · [`水密 STL（含磁吸前门与无孔悬浮顶盖）`](cad/stl)
 
-## 三、低批量可组装运行实机包（EVT-1 Turnkey Production，100% 真实芯片焊盘 0-DRC）
+## 二、千台量产（MP）模块化架构基准与早期分立台架试板
 
-针对 1–25 台低批量直接发厂生产、收到即可组装开机的需求，已完成基于现货 **`Radxa Orion O6N`（32GB Nano-ITX，精确提取瑞莎官方 `v1.11` DXF 五颗非对称 M3 孔位）** + 全真实引脚 4 层正交背板的完整交付工程：
-- **总装与上电 SOP**：[`Assembly_and_Bringup_SOP.md`](Assembly_and_Bringup_SOP.md) · [专项总装手册 PDF](../docs/Para_Box_and_Cube_Manufacturing_and_Assembly_Manual.pdf) · [采购与立创 SMT BOM 表](../docs/engineering/Para_Box_and_Cube_Production_BOM_and_Procurement.xlsx)
-- **100W PD + 12.06V/5.081V + 双错峰 eFuse 双 22P SATA 正交背板（`112×58×1.6 mm` 4L 免 VIPPO，73 颗真实元件 / 324 焊盘全连通 0-DRC）**：[`pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L.kicad_pro`](pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L.kicad_pro) · [嘉立创直传 Gerber 包](pcb/power-sata-backplane/Para_Cube_Power_SATA_Backplane_4L_JLCPCB_Direct_Upload.zip)
-- **对齐 Orion O6N 官方五孔与 15mm 厚企业盘的精密外壳/PA12 抽屉**：[`cad/Para_Cube_O6N_Assembly.scad`](cad/Para_Cube_O6N_Assembly.scad) · [`1:1 顶底板 DXF`](cad/Para_Cube_O6N_Plates_1to1.dxf) · [`水密 STL`](cad/stl)
+- **MP 阶段搭载共享 [`Para-Core-P1`](../shared/pcb/para-core-p1/Para_Core_P1_CD8180_HDI.kicad_pro) 的正交双板拓扑**：
+  - Nano-ITX 四路 M.2 计算载板：[`pcb/compute-deck/Para_Cube_Compute_Deck_4L.kicad_pro`](pcb/compute-deck/Para_Cube_Compute_Deck_4L.kicad_pro)
+  - 正交背板架构基准：[`pcb/unified-backplane/Para_Cube_Unified_Backplane_4L.kicad_pro`](pcb/unified-backplane/Para_Cube_Unified_Backplane_4L.kicad_pro) · 模块化外壳基准：[`cad/Para_Cube_Modular.scad`](cad/Para_Cube_Modular.scad)
+- **EVT-0 子电路台架验证板**：
+  - 单仓低阻 eFuse 保护与 1 kΩ 关断泄放板（0-DRC）：[`pcb/sata-bay/Cube-SATA-bay.kicad_pro`](pcb/sata-bay/Cube-SATA-bay.kicad_pro)（[`cube-bay-power.md`](../docs/engineering/cube-bay-power.md)）
+  - 双盘 5 V 独立限流供电台架板：[`pcb/sata-power/Cube-SATA-5V.kicad_pro`](pcb/sata-power/Cube-SATA-5V.kicad_pro)（[`cube-sata-power.md`](../docs/engineering/cube-sata-power.md)）
+  - 20 V 转 5.08 V 双盘起转共轨原理图：[`pcb/5v-buck/Cube-5V-buck.kicad_pro`](pcb/5v-buck/Cube-5V-buck.kicad_pro)（[`cube-spinup.md`](../docs/engineering/cube-spinup.md)）
+  - 22 针 SATA 背板母座机械配合检具：[`pcb/sata-fit/Cube-SATA-fit.kicad_pro`](pcb/sata-fit/Cube-SATA-fit.kicad_pro)（[`cube-sata.md`](../docs/engineering/cube-sata.md)）
+
+- **设备树、双盘 1400ms 错峰上电与 `16MB ParaBoot` 固件**：[`firmware/para-cube-cd8180.dts`](firmware/para-cube-cd8180.dts) · [已编译 `.dtb`](firmware/para-cube-cd8180.dtb) · [C11/Rust 混合固件库 `../firmware/`](../firmware/README.md)

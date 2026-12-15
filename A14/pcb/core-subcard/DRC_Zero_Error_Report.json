@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-14T09:14:45+0000",
+    "date": "2026-12-15T16:30:56+0000",
     "included_severities": [
         "error",
         "warning"
@@ -9,94 +9,334 @@
     "kicad_version": "9.0.8",
     "schematic_parity": [
         {
-            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:C_0603_1608Metric).",
             "items": [
                 {
-                    "description": "Footprint C1",
+                    "description": "Footprint C_1V8",
                     "pos": {
-                        "x": 10.5,
-                        "y": 35.5
+                        "x": 47.0,
+                        "y": 24.0
                     },
-                    "uuid": "e0e4d139-cc92-4333-b7da-7e7c476bb2cb"
+                    "uuid": "0e6becd9-bcd7-404f-a5b7-007206ede735"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "FPC_ULTRA_16P doesn't match footprint given by symbol (Para_Custom:FPC_ULTRA_16P).",
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:C_0603_1608Metric).",
             "items": [
                 {
-                    "description": "Footprint J_HOST",
+                    "description": "Footprint C_3V3",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 20.0
+                    },
+                    "uuid": "1845c72a-adfe-4b7b-9878-0758c2598320"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Para_Lib:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_4V1",
+                    "pos": {
+                        "x": 15.5,
+                        "y": 21.0
+                    },
+                    "uuid": "9b5cdb55-2bfb-4da3-8362-4afd658f1f2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Para_Lib:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_4V2",
+                    "pos": {
+                        "x": 15.5,
+                        "y": 25.0
+                    },
+                    "uuid": "206bd9c9-b223-444d-b1ce-cf48a65a55d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_NOR",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 10.5
+                    },
+                    "uuid": "bcafdd86-0553-4af1-9d9b-069664b3254f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Supercap_SMD_7p3x4p3mm_0p22F doesn't match footprint given by symbol (Para_Lib:Supercap_SMD_7p3x4p3mm_0p22F).",
+            "items": [
+                {
+                    "description": "Footprint C_RTC",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 5.5
+                    },
+                    "uuid": "8ea217e9-3b07-4b00-8274-33805f9c5533"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-3_Std doesn't match footprint given by symbol (Para_Lib:SOT-23-3_Std).",
+            "items": [
+                {
+                    "description": "Footprint D_RTC",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 11.5
+                    },
+                    "uuid": "7e45ad4a-55af-4382-a5b8-be7bd04004ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "BTB_2x08_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x08_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_BTB_HS",
                     "pos": {
                         "x": 31.0,
                         "y": 4.8
                     },
-                    "uuid": "002d5cf7-ffe5-43bf-970e-1cebf79bdc67"
+                    "uuid": "d55b2ed3-8c94-4184-8e91-8ae03e351a19"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical).",
+            "description": "BTB_2x08_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x08_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_BTB_IO",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 40.2
+                    },
+                    "uuid": "c29e82c4-bd0d-4371-9e33-bd819d1c3faa"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "JST_SH_BM04B_1p0mm_SMD doesn't match footprint given by symbol (Para_Lib:JST_SH_BM04B_1p0mm_SMD).",
             "items": [
                 {
                     "description": "Footprint J_LDR",
                     "pos": {
-                        "x": 15.0,
-                        "y": 40.5
+                        "x": 48.5,
+                        "y": 40.0
                     },
-                    "uuid": "8112d422-9735-49b1-8917-74bf8ab233e3"
+                    "uuid": "f572f6dc-c106-4b99-9f68-495f33d6da4d"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
             "items": [
                 {
-                    "description": "Footprint R_DBG",
+                    "description": "Footprint R_RTC",
                     "pos": {
-                        "x": 51.5,
-                        "y": 35.5
+                        "x": 47.0,
+                        "y": 15.5
                     },
-                    "uuid": "aed88cf7-f8b9-4b95-a1f5-a15d52a1bad1"
+                    "uuid": "cb63614b-90c8-4d2a-9f43-4826a2a2f494"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "LGA_BANK_10P doesn't match footprint given by symbol (Para_Custom:LGA_BANK_10P).",
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
             "items": [
                 {
-                    "description": "Footprint U_LGA_L",
+                    "description": "Footprint R_SCL",
                     "pos": {
-                        "x": 10.5,
+                        "x": 15.5,
+                        "y": 32.0
+                    },
+                    "uuid": "d6ef366f-f7ba-42b5-9bac-d7f01499cd9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_SDA",
+                    "pos": {
+                        "x": 15.5,
+                        "y": 29.0
+                    },
+                    "uuid": "f3cccee7-841e-4df2-b2b9-6d3d547316ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_URX",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 32.5
+                    },
+                    "uuid": "8a4a6692-a95a-477c-bc5e-f0ceb936f7ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_UTX",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 29.0
+                    },
+                    "uuid": "2e7fda77-5d06-4e88-afe9-e02cf834758b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Core3588L_LGA_Bank_24P doesn't match footprint given by symbol (Para_Lib:Core3588L_LGA_Bank_24P).",
+            "items": [
+                {
+                    "description": "Footprint U_MOD_E",
+                    "pos": {
+                        "x": 53.5,
                         "y": 22.5
                     },
-                    "uuid": "7e18b916-b059-4f5c-91d7-b5cae802f870"
+                    "uuid": "cc2c15b5-1a09-4f4c-a2ea-15a63c71ac3f"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "LGA_BANK_10P doesn't match footprint given by symbol (Para_Custom:LGA_BANK_10P).",
+            "description": "Core3588L_LGA_Bank_24P doesn't match footprint given by symbol (Para_Lib:Core3588L_LGA_Bank_24P).",
             "items": [
                 {
-                    "description": "Footprint U_LGA_R",
+                    "description": "Footprint U_MOD_W",
                     "pos": {
-                        "x": 51.5,
+                        "x": 8.5,
                         "y": 22.5
                     },
-                    "uuid": "3ff3935f-839e-4504-80b7-fd7de93681ed"
+                    "uuid": "c3b712e6-ddb4-4214-8c7d-ca729af88b02"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOIC-8_3.9x4.9mm_P1.27mm doesn't match footprint given by symbol (Para_Lib:SOIC-8_3.9x4.9mm_P1.27mm).",
+            "items": [
+                {
+                    "description": "Footprint U_NOR",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 5.5
+                    },
+                    "uuid": "7c24ccdb-9404-44c6-bb7e-0decec85a0b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOIC-8_3.9x4.9mm_P1.27mm doesn't match footprint given by symbol (Para_Lib:SOIC-8_3.9x4.9mm_P1.27mm).",
+            "items": [
+                {
+                    "description": "Footprint U_TSENS",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 39.0
+                    },
+                    "uuid": "715fc796-8ae2-4cfc-9fd4-2893b998a320"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_TSENS-P3-Pad3)).",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of U_TSENS on B.Cu",
+                    "pos": {
+                        "x": 12.025,
+                        "y": 38.365
+                    },
+                    "uuid": "6330f617-e280-4ff9-923c-d9eac8ee943a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Crystal_SMD_3225-4Pin_3.2x2.5mm doesn't match footprint given by symbol (Para_Lib:Crystal_SMD_3225-4Pin_3.2x2.5mm).",
+            "items": [
+                {
+                    "description": "Footprint Y_24M",
+                    "pos": {
+                        "x": 15.5,
+                        "y": 16.0
+                    },
+                    "uuid": "39e66f84-a3b1-4035-97fb-5d915d90a76a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 41.0
+                    },
+                    "uuid": "1c8cbca2-34c3-4069-824d-05549e9f8688"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
         },
         {
             "description": "Extra footprint",
@@ -107,22 +347,7 @@
                         "x": 58.0,
                         "y": 41.0
                     },
-                    "uuid": "0233673f-5c5a-49b3-9b19-eb014c66bc0f"
-                }
-            ],
-            "severity": "warning",
-            "type": "extra_footprint"
-        },
-        {
-            "description": "Extra footprint",
-            "items": [
-                {
-                    "description": "Footprint H1",
-                    "pos": {
-                        "x": 4.0,
-                        "y": 4.0
-                    },
-                    "uuid": "06e7bb4e-9ad6-429f-8de4-d17f8fd6aa89"
+                    "uuid": "63fa5d2d-d2ce-447a-bd4e-bff79d793c80"
                 }
             ],
             "severity": "warning",
@@ -137,7 +362,7 @@
                         "x": 58.0,
                         "y": 4.0
                     },
-                    "uuid": "46b9fdb7-3a6a-499b-bbfd-2ca48da94dcd"
+                    "uuid": "ded54a5c-24bd-42a6-b0c7-85f78734a7cc"
                 }
             ],
             "severity": "warning",
@@ -147,12 +372,12 @@
             "description": "Extra footprint",
             "items": [
                 {
-                    "description": "Footprint H3",
+                    "description": "Footprint H1",
                     "pos": {
                         "x": 4.0,
-                        "y": 41.0
+                        "y": 4.0
                     },
-                    "uuid": "5c6de3bc-187c-4b74-8bd5-1c8af5992975"
+                    "uuid": "ee091b96-2c7b-4f0d-97fd-4883f47add45"
                 }
             ],
             "severity": "warning",

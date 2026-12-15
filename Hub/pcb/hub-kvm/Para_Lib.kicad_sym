@@ -1,0 +1,122 @@
+(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)
+    (symbol "USB_C_16P"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "J" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "USB_C_16P" (at 0 -45.72 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "USB_C_16P_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -44.45) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "A1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "VBUS" (effects (font (size 0.9 0.9)))) (number "A4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "CC1" (effects (font (size 0.9 0.9)))) (number "A5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "DP1" (effects (font (size 0.9 0.9)))) (number "A6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "DM1" (effects (font (size 0.9 0.9)))) (number "A7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "SBU1" (effects (font (size 0.9 0.9)))) (number "A8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "VBUS" (effects (font (size 0.9 0.9)))) (number "A9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "A12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "B1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "VBUS" (effects (font (size 0.9 0.9)))) (number "B4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "CC2" (effects (font (size 0.9 0.9)))) (number "B5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "DP2" (effects (font (size 0.9 0.9)))) (number "B6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "DM2" (effects (font (size 0.9 0.9)))) (number "B7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "SBU2" (effects (font (size 0.9 0.9)))) (number "B8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -35.56 0) (length 2.54) (name "VBUS" (effects (font (size 0.9 0.9)))) (number "B9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -38.10 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "B12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -40.64 0) (length 2.54) (name "SHIELD" (effects (font (size 0.9 0.9)))) (number "S1" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "LED_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "LED_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "LED_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "K" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "A" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "HDMI_19P"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "J" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "HDMI_19P" (at 0 -53.34 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "HDMI_19P_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -52.07) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "P1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "P2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "P3" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "P4" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "P5" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "P6" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "P7" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "P8" (effects (font (size 0.9 0.9)))) (number "8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "P9" (effects (font (size 0.9 0.9)))) (number "9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "P10" (effects (font (size 0.9 0.9)))) (number "10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "P11" (effects (font (size 0.9 0.9)))) (number "11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "P12" (effects (font (size 0.9 0.9)))) (number "12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "P13" (effects (font (size 0.9 0.9)))) (number "13" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "P14" (effects (font (size 0.9 0.9)))) (number "14" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -35.56 0) (length 2.54) (name "P15" (effects (font (size 0.9 0.9)))) (number "15" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -38.10 0) (length 2.54) (name "P16" (effects (font (size 0.9 0.9)))) (number "16" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -40.64 0) (length 2.54) (name "P17" (effects (font (size 0.9 0.9)))) (number "17" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -43.18 0) (length 2.54) (name "P18" (effects (font (size 0.9 0.9)))) (number "18" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -45.72 0) (length 2.54) (name "P19" (effects (font (size 0.9 0.9)))) (number "19" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -48.26 0) (length 2.54) (name "SHIELD" (effects (font (size 0.9 0.9)))) (number "SH" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "SL2_1A_SO14"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "SL2_1A_SO14" (at 0 -38.10 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "SL2_1A_SO14_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -36.83) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "IC_1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "IC_2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "IC_3" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "IC_4" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "IC_5" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "IC_6" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "IC_7" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "IC_8" (effects (font (size 0.9 0.9)))) (number "8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "IC_9" (effects (font (size 0.9 0.9)))) (number "9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "IC_10" (effects (font (size 0.9 0.9)))) (number "10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "IC_11" (effects (font (size 0.9 0.9)))) (number "11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "IC_12" (effects (font (size 0.9 0.9)))) (number "12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "IC_13" (effects (font (size 0.9 0.9)))) (number "13" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "IC_14" (effects (font (size 0.9 0.9)))) (number "14" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "MS2109"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "MS2109" (at 0 -66.04 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "MS2109_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -64.77) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "UVC_1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "UVC_2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "UVC_3" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "UVC_4" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "UVC_5" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "UVC_6" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "UVC_7" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "UVC_8" (effects (font (size 0.9 0.9)))) (number "8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "UVC_9" (effects (font (size 0.9 0.9)))) (number "9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "UVC_10" (effects (font (size 0.9 0.9)))) (number "10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "UVC_11" (effects (font (size 0.9 0.9)))) (number "11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "UVC_12" (effects (font (size 0.9 0.9)))) (number "12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "UVC_13" (effects (font (size 0.9 0.9)))) (number "13" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "UVC_14" (effects (font (size 0.9 0.9)))) (number "14" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -35.56 0) (length 2.54) (name "UVC_15" (effects (font (size 0.9 0.9)))) (number "15" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -38.10 0) (length 2.54) (name "UVC_16" (effects (font (size 0.9 0.9)))) (number "16" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -40.64 0) (length 2.54) (name "UVC_17" (effects (font (size 0.9 0.9)))) (number "17" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -43.18 0) (length 2.54) (name "UVC_18" (effects (font (size 0.9 0.9)))) (number "18" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -45.72 0) (length 2.54) (name "UVC_19" (effects (font (size 0.9 0.9)))) (number "19" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -48.26 0) (length 2.54) (name "UVC_20" (effects (font (size 0.9 0.9)))) (number "20" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -50.80 0) (length 2.54) (name "UVC_21" (effects (font (size 0.9 0.9)))) (number "21" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -53.34 0) (length 2.54) (name "UVC_22" (effects (font (size 0.9 0.9)))) (number "22" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -55.88 0) (length 2.54) (name "UVC_23" (effects (font (size 0.9 0.9)))) (number "23" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -58.42 0) (length 2.54) (name "UVC_24" (effects (font (size 0.9 0.9)))) (number "24" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -60.96 0) (length 2.54) (name "UVC_25" (effects (font (size 0.9 0.9)))) (number "25" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "XTAL_3225"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "Y" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "XTAL_3225" (at 0 -12.70 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "XTAL_3225_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -11.43) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "X1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "X2" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "AT24C02_SO8"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "AT24C02_SO8" (at 0 -22.86 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "AT24C02_SO8_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -21.59) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "CS_N" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "DO" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "WP_N" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "DI" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "CLK" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "HOLD_N" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "VCC" (effects (font (size 0.9 0.9)))) (number "8" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "CH9329_TSSOP20"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "CH9329_TSSOP20" (at 0 -53.34 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "CH9329_TSSOP20_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -52.07) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "H1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "H2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "H3" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "H4" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "H5" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "H6" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "H7" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "H8" (effects (font (size 0.9 0.9)))) (number "8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "H9" (effects (font (size 0.9 0.9)))) (number "9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "H10" (effects (font (size 0.9 0.9)))) (number "10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "H11" (effects (font (size 0.9 0.9)))) (number "11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "H12" (effects (font (size 0.9 0.9)))) (number "12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "H13" (effects (font (size 0.9 0.9)))) (number "13" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "H14" (effects (font (size 0.9 0.9)))) (number "14" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -35.56 0) (length 2.54) (name "H15" (effects (font (size 0.9 0.9)))) (number "15" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -38.10 0) (length 2.54) (name "H16" (effects (font (size 0.9 0.9)))) (number "16" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -40.64 0) (length 2.54) (name "H17" (effects (font (size 0.9 0.9)))) (number "17" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -43.18 0) (length 2.54) (name "H18" (effects (font (size 0.9 0.9)))) (number "18" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -45.72 0) (length 2.54) (name "H19" (effects (font (size 0.9 0.9)))) (number "19" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -48.26 0) (length 2.54) (name "H20" (effects (font (size 0.9 0.9)))) (number "20" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "TLV75533"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "TLV75533" (at 0 -15.24 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "TLV75533_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "IN" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "EN" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "FLG_N" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "OUT" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "R_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "R_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "R_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "C_0805"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "C_0805" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "C_0805_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "C_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "C_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "C_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+)

@@ -5,12 +5,12 @@
       "Application": "Pcbnew",
       "Version": "9.0.8+1"
     },
-    "CreationDate": "2026-12-14T12:48:42+00:00"
+    "CreationDate": "2026-12-15T16:05:09+00:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Para_Cube_Power_SATA_Backplane_4L",
-      "GUID": "50617261-5f43-4756-9265-5f455654315f",
+      "GUID": "50617261-5f43-4756-9265-5f506f776572",
       "Revision": "EVT-1"
     },
     "Size": {

@@ -1,26 +1,29 @@
-# Para Box EVT-1（低批量可运行实机版）— 厂商下单、线束接线与首次上电 SOP
+# Para Box（紧凑实机版 `102 × 92 × 23.5 mm`）— 厂商下单、线束接线与首次上电 SOP
 
-## 一、零件组成（收到即可组装开机）
-1. **外购现货核心件（无需等待芯片原厂排期）**：
-   - `Firefly R3572A` 开源主板 × 1（含 `RK3572` + 4G/8G LPDDR4X + 32G/64G eMMC + 双原生千兆 RJ45 + HDMI 2.1 + 双 USB3.0 + Wi-Fi 6）
-   - `M.2 2280 NVMe SSD` × 1（装于 `R3572A` 背面卡座）
-   - `CS-CAS310SL.1`（或同尺寸 `435495` 3.85 V / 15.02 Wh 带保护板与 10 kΩ NTC 锂电池，配 `JST-PH 2.0mm 3P` 插头）× 1
-   - `Phoenix Contact 1778887`（7 位 2.5 mm 间距绿色现场快接插头，配对板载 `1778816`）× 1
-2. **嘉立创 PCBA 一站式贴片件（直接上传对应目录下 `*_JLCPCB_Direct_Upload.zip` + `BOM_JLCPCB_SMT.csv` + `CPL_PickAndPlace_mm.csv`）**：
-   - `Para_Box_UPS_Power_4L`（`95.0 × 34.0 × 1.20 mm`，4 层沉金，板载 `CH224K` + 29 脚 `BQ25798RQMR` 0ms UPS + `TPS61089` 12V 同步升压）
-   - `Para_Box_IsoField_2L`（`88.0 × 42.0 × 1.20 mm`，2 层沉金，带 `7.00 mm` 无铜隔离沟槽，板载 `TXS0108E` + `MCP2518FD` + `CA-IS3092W` + `ADM3053` + `CA-IS3742HW`）
-3. **机壳结构件（外发 CNC 6061-T6 / 6063-T5 或嘉立创三维猴 HP MJF PA12 首样）**：
-   - `Para_Box_R3572A_Sleeve_6063T5_L103mm.stl` + 前后端盖 STL 及 1:1 公差 `Para_Box_R3572A_EndCaps_1to1.dxf`
+## 一、零件组成（精简至单块自研 PCBA，收到即可组装开机）
 
-## 二、内部三条标准防呆成品线束定义（零手工飞线）
-1. **12 V 主供电线（`UPS 板 J_DC12` → `Firefly R3572A J2 DC_IN`）**：双头同向 `4P 2.00 mm (JST-PH)` 成品线（长 60 mm，AWG24）：`Pin 1,2 = +12.1 V`，`Pin 3,4 = GND`。
-2. **20 芯扩展排线（`Firefly R3572A J1` → `隔离板 J_EXT`）**：标准 1:1 `2×10P 2.00 mm` IDC 扁平排线（长 65 mm），直接传输 `5V / 3.3V / SPI2 (CAN-FD) / I2C2 (UPS) / UART2 (RS-485)`。
-3. **UPS 状态监控与隔离串口线**：
-   - `隔离板 J_TO_UPS` → `UPS 板 J_I2C`：标准 1:1 `4P 2.00 mm (JST-PH)` 线（长 50 mm，`3V3 / SCL / SDA / INT_N`）。
-   - `Firefly R3572A J3` → `隔离板 J_UART0`：标准 `3P 2.00 mm` 线（长 65 mm，注意 RX/TX 交叉或按丝印对应 `1=RX, 2=TX, 3=GND`）。
+1. **外购现货核心件（100% 现货可买，零原厂排期卡点）**：
+   - `Firefly R3572A` 开源主板 × 1（`95.0 × 67.0 mm`，含 `RK3572` + 4G/8G LPDDR4X + 32G/64G eMMC + 双原生千兆 RJ45 + HDMI 2.1 + 双 USB 3.0 + Wi-Fi 6）
+   - `M.2 2280 NVMe SSD` × 1（安装于 `R3572A` 底部 M.2 插槽）
+   - `CS-CAS310SL.1`（或同尺寸 `435495` `3.85 V / 15.02 Wh` 带保护板与 `10 kΩ NTC` 软包锂电池，配 `JST-PH 2.0mm 3P` 插头）× 1
+2. **嘉立创 PCBA 一站式贴片件（仅需 1 块板！直接上传 `Box/pcb/ups-power/` 下三件套）**：
+   - `Para_Box_UPS_Power_4L`（**`90.0 × 27.0 × 1.20 mm`**，较旧版缩减 29% 面积，进入嘉立创 `≤100×100 mm` 4 层特价档；板载 `CH224K` 36W PD 诱骗 + 29 脚 `BQ25798RQMR` 零毫秒硬件 NVDC UPS + `TPS61089` `12.12 V` 同步升压，后沿 `J_USBC` 精准位于 `x = 40.5 mm` 使外露 C 口垂直对齐于 `HDMI 2.1` 正下方）
+3. **紧凑机壳结构件（`102.0 × 92.0 × 23.5 mm`，较旧版缩减 31.1% 体积）**：
+   - [`cad/stl/Para_Box_Sleeve_6063T5.stl`](cad/stl/Para_Box_Sleeve_6063T5.stl)（`L = 87.6 mm` 曜石黑 6063-T5 一体导轨铝袖套）
+   - [`cad/stl/Para_Box_Front_EndCap_CNC_6061T6.stl`](cad/stl/Para_Box_Front_EndCap_CNC_6061T6.stl)（`2.2 mm` 极简无开孔前端盖）
+   - [`cad/stl/Para_Box_Rear_EndCap_R3572A_CNC_6061T6.stl`](cad/stl/Para_Box_Rear_EndCap_R3572A_CNC_6061T6.stl)（`2.2 mm` 带 `0.85 mm` 阶梯止口的精确轮廓后端盖，配套 [`1:1 CNC DXF`](cad/Para_Box_R3572A_EndCaps_1to1.dxf)）
+4. **（按需选配外设）[`Para Hub Iso`](../Hub/README.md) USB-C 隔离现场总线拓展坞**：
+   - 仅在需要连接 `2.5 kV` 隔离 `CAN-FD / RS-485 / UART` 工业设备时选配，平时无需装入主机。
 
-## 三、首次上电安全核验四步法（必做！）
-1. **先不插 `R3572A` 主板与锂电池**：将 12V/20V USB-C PD 充电器插入前置 `UPS 板 J_USBC`，确认 `D_PDOK` 绿灯点亮；用万用表测 `J_DC12` 输出应为 **`12.05 V – 12.20 V`**，`J_BAT` 空载或接电池端电压正常。
-2. **断电接入 1S 15.02 Wh 锂电池（核对 `J_BAT` 极性：`1=BAT+, 2=NTC, 3=GND`）**：不插外部 USB-C 时，确认 `TPS61089` 由电池 `VSYS` 正常建立 `12.1 V` 输出；插拔外部 USB-C，`12.1 V` 应无跌落连续输出。
-3. **断电装入 `Firefly R3572A`（先装背面 M.2 2280 SSD）并插好三条排线**，滑入铝袖套锁紧前后盖 `M2.5 / Torx` 螺钉，接通前置 USB-C 即可自动开机。
-4. **启用隔离 CAN-FD / RS-485 与 UPS 驱动**：编译加载 `firmware/para-box-r3572a.dts`，执行 `ip link set can0 up type can bitrate 500000 dbitrate 2000000 fd on` 验证 CAN-FD，`/dev/ttyS2` 验证隔离 RS-485，`i2cdetect -y 2` 确认 `0x6b` (`BQ25798`) 在线。
+## 二、极简内部线束（砍掉 20P 排线与 3P 串口线，仅剩 2 根短线！）
+
+将隔离凤凰端子外置为 `Para Hub Iso` 后，`Para_Box_UPS_Power_4L` 的 `I2C` 上拉直接切至 `R3572A` 原生 `1.8 V` I/O 电平，内部仅剩两条短距离防呆成品线（置于锂电后方与 UPS 板前方的 `5.3 mm` 专用理线槽内）：
+1. **12 V 主供电短线（`UPS 板 J_DC12` → `Firefly R3572A J2 DC_IN`）**：双头同向 `4P 2.00 mm (JST-PH)` 成品线（长 `45 mm`，AWG24）：`Pin 1,2 = +12.12 V`，`Pin 3,4 = GND`。
+2. **1.8 V 原生 UPS 状态监控短线（`UPS 板 J_I2C` → `Firefly R3572A J1` 对应 `1.8V / I2C2_SCL / I2C2_SDA / GPIO_INT`）**：`4P 2.00 mm` 杜邦/PH 转接线（长 `50 mm`）：`Pin 1 = 1.8V_IO`，`Pin 2 = I2C2_SCL (J1-13)`，`Pin 3 = I2C2_SDA (J1-10)`，`Pin 4 = INT_N (J1-20)`。
+
+## 三、首次上电安全核验四步法
+
+1. **UPS 单板空载验电**：未接 `R3572A` 与锂电池前，将 `12V/20V USB-C PD` 充电器插入 `UPS 板 J_USBC`，确认 `D_PDOK` 绿灯点亮；万用表实测 `J_DC12` 输出应稳定在 **`12.05 V – 12.20 V`**。
+2. **零毫秒断电切换核验**：断电接入 `1S 15.02 Wh` 锂电池（核对 `J_BAT`：`1=BAT+, 2=NTC, 3=GND`），不插外部 USB-C 时确认电池经 `TPS61089` 正常建立 `12.12 V`；反复插拔外部 USB-C PD，`12.12 V` 轨应零跌落连续输出。
+3. **滑入紧凑铝壳总装**：在 `R3572A` 背面装好 `M.2 2280 SSD`，将锂电池滑入铝袖套下层前舱，将 `R3572A` 与 `Para_Box_UPS_Power_4L` 分别沿上下导轨推入后舱并插好 2 根短线，用 4 颗黑色沉头 `M2 Torx T6` 螺钉锁紧后端盖。
+4. **软件监控启用**：加载 [`firmware/para-box-r3572a.dts`](firmware/para-box-r3572a.dts) 并启动 [`firmware/para-ups-monitor.py`](firmware/para-ups-monitor.py)，执行 `i2cdetect -y 2` 确认 `0x6b`（`BQ25798`）在线；如需工业总线，插入 `Para Hub Iso` 即可自动识别隔离串口与 `SocketCAN`。

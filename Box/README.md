@@ -1,28 +1,31 @@
 # Para Box（工程目录 `Box/`）
 
-面向口袋携行与工业现场的超薄纯平无鳍 Linux 边缘工程盒，锁定 **Rockchip RK3572**（1 W 典型 / 3.5 W 峰值）、双原生千兆、2.5 kV 隔离三协议现场总线（RS-485 / 原生 `CAN0_FD` / UART）与 15.02 Wh 零毫秒 UPS。
+面向桌面与随身携行的极简双千兆 Linux 边缘节点 / 软路由工具盒，锁定 **Rockchip RK3572**（1 W 典型 / 3.5 W 峰值纯被动散热）、双原生千兆 RJ45、M.2 2280 NVMe 与内置 **15.02 Wh 零毫秒硬件级锂电 UPS**。原内置 7 位工业凤凰端子已外置为全系通用的 **[`Para Hub Iso`](../Hub/README.md)**，同时仓库完整提供**「单台现货核心板立即可装实机包」**与**「与 [`Para Card`](../Card/README.md) 100% 共享自研计算核心的超薄载板量产包」**双轨工程资产。
 
-## 一、定型架构与尺寸（`105 × 76 × 15.5 mm` 导轨铝型材抽屉版）
+![Para Box 17.5mm 自研超薄版与 23.5mm 现货版 1:1 CAD 光追渲染图](../docs/renders/Para_Box_DualSKU_Cycles_Render.png)
+> *Para Box 双形态 1:1 渲染：左侧为 17.5mm 自研超薄版（102 × 88 × 17.5 mm，正面电源键与双状态灯 + 顶面左上 Mark #1 徽标），中部为 23.5mm 现货实机版后置纯单排接口（双千兆 RJ45 + HDMI 2.1 + 双 USB 3.2 + 36W USB-C PD IN），右侧为自研 4L 载板 Para_Box_Carrier_4L 与共享核心板 Para_Core_RK3572_6L*
 
-- **结构与快拆**：采用 6063-T5 一体挤压导轨袖套（`L = 71.0 mm`）+ 前后 `2.5 mm` 6061-T6 CNC 端盖，较早期 `118×82×18 mm` 方案缩减 **29% 体积**；拧下后端盖 2 颗 `Torx T5` 螺钉即可抽屉式滑出主板与底部独立锂电舱。
-  - CAD 与图纸：[`cad/Para_Box_Modular.scad`](cad/Para_Box_Modular.scad) · [`1:1 端盖公差 DXF`](cad/Para_Box_CNC_EndCaps_1to1_Toleranced.dxf) · [`水密 STL`](cad/stl)
-- **4 板合 2 模块化架构拓扑（0-DRC 板框与接口定义）**：
-  - 一体 6 层沉金主板（`98.0 × 68.0 × 1.20 mm`，跨入嘉立创 `≤100×100 mm` 特价档，采用 `M.2 2242` NVMe 与双沉板短体千兆 RJ45）：[`pcb/unified-host/Para_Box_Unified_Host_6L.kicad_pro`](pcb/unified-host/Para_Box_Unified_Host_6L.kicad_pro)
-  - 前置可插拔 2.5 kV 隔离总线卡（`62.0 × 18.0 × 1.20 mm`，物理强制 `7.0 mm` 全层无铜隔离沟槽，直插 12P 母座零飞线）：[`pcb/field-cartridge/Para_Box_Field_Cartridge_2L.kicad_pro`](pcb/field-cartridge/Para_Box_Field_Cartridge_2L.kicad_pro)
-  - 电源树与目标 BOM：[`BOM_PowerTree.md`](BOM_PowerTree.md) · [`全家族四梯度主 BOM Excel`](../docs/engineering/Para_Family_Master_BOM_and_CPL.xlsx)
+## 一、自研主板架构（共享 `Para_Core_RK3572_6L` + 自研 4 层单排接口载板 `Para_Box_Carrier_4L`）
 
-## 二、可立即外发打样的真实引脚级分立试板（EVT-0 台架级）
+为彻底摆脱第三方开发板（`¥569` 零售溢价与双层接口堆高限制），自研版 `Para Box` 采用**「共享 6 层小核心 + 低成本 4 层大载板」**架构，将整机厚度从 `23.5 mm` 进一步压缩至 **`17.5 mm`**（**`102.0 × 88.0 × 17.5 mm` = `157.1 cm³`**，较初代 `320 cm³` 体积减半，1k 量产目标 BOM 压至 **¥315**）：
 
-以下分立工程均采用真实元器件 Datasheet 焊盘，可直接用于首轮带电测试，验证通过后合入上方 `98×68 mm` 一体板框即可闭壳装机：
-- **Q38 核心板首启与 5 V 升压假负载试板**：[`pcb/q38/Box-Q38-carrier.kicad_pro`](pcb/q38/Box-Q38-carrier.kicad_pro)（详见[`box-q38-boot.md`](../docs/engineering/box-q38-boot.md)、[`box-core-supply.md`](../docs/engineering/box-core-supply.md)）
-- **后置 USB-C 供电输入小板**：[`pcb/rear-power/Box-rear-power.kicad_pro`](pcb/rear-power/Box-rear-power.kicad_pro)（详见[`box-rear-power.md`](../docs/engineering/box-rear-power.md)）
-- **7 位凤凰端子板与隔离 RS-485 有源台架**：[`pcb/field-io/Box-field-seven.kicad_pro`](pcb/field-io/Box-field-seven.kicad_pro)（详见[`box-seven-field.md`](../docs/engineering/box-seven-field.md)、[`box-field-terminal.md`](../docs/engineering/box-field-terminal.md)）
-- **双千兆网口试装与电气工程**：[`pcb/dual-lan/Box-LAN-interface.kicad_pro`](pcb/dual-lan/Box-LAN-interface.kicad_pro)（详见[`box-dual-lan.md`](../docs/engineering/box-dual-lan.md)）
+1. **计算核心（与 [`Para Card`](../Card/README.md) 100% 共板）**：[`../shared/pcb/para-core-rk3572/Para_Core_RK3572_6L.kicad_pro`](../shared/pcb/para-core-rk3572/Para_Core_RK3572_6L.kicad_pro)（`82.00 × 50.60 × 1.00 mm` 6L，`0 ERC / 0 DRC`），在 `Para Box` SKU 上贴装背面两排 `1.27 mm` 高速扩展针座 `J_EXP_HS / J_EXP_IO`，顶面 SoC 直贴铝袖套顶壁被动散热，与 `Para Card` 合计 **58 台**即可摊平全部 BGA NRE。
+2. **自研 4 层全集成单排后置接口载板（`98.00 × 83.60 × 1.60 mm` 4L，`0 ERC / 0 DRC`）**：
+   - KiCad 9 工程：[`pcb/carrier-mainboard/Para_Box_Carrier_4L.kicad_pro`](pcb/carrier-mainboard/Para_Box_Carrier_4L.kicad_pro) · [原理图 PDF](pcb/carrier-mainboard/Para_Box_Carrier_4L_Schematic.pdf)
+   - 嘉立创直传包：[Gerber+钻孔 ZIP](pcb/carrier-mainboard/Para_Box_Carrier_4L_JLCPCB_Direct_Upload.zip) · [SMT BOM](pcb/carrier-mainboard/BOM_JLCPCB_SMT.csv) · [坐标 CPL](pcb/carrier-mainboard/CPL_PickAndPlace_mm.csv)
+   - 超薄总装 CAD、`1:1` 端盖 DXF 与 `$fn=120` 水密 STL：[`cad/Para_Box_SelfDev_Assembly.scad`](cad/Para_Box_SelfDev_Assembly.scad) · [`cad/Para_Box_SelfDev_EndCaps_1to1.dxf`](cad/Para_Box_SelfDev_EndCaps_1to1.dxf) · [`袖套 STL`](cad/stl/Para_Box_SelfDev_Sleeve_6063T5.stl) · [`前端盖 STL`](cad/stl/Para_Box_SelfDev_Front_EndCap_CNC_6061T6.stl) · [`后端盖 STL`](cad/stl/Para_Box_SelfDev_Rear_EndCap_CNC_6061T6.stl)
+   - **单板高度集成**：在免 HDI 附加费的 4 层通孔载板上一次性合入 `CH224K + BQ25798RQMR + TPS56837` 零毫秒 1S 锂电 UPS、`2× RTL8211F` 原生双千兆、`HDMI 2.1`、`VL817` 双口 `USB 3.0 Type-A` 及 `M.2 2280 NVMe`，**后置 6 颗接口全部排成整齐划一的单水平线**，内部零跨板排线。
 
-## 三、低批量可组装运行实机包（EVT-1 Turnkey Production，100% 真实芯片焊盘 0-DRC）
+## 二、单台验证实机包（`102.0 × 92.0 × 23.5 mm`，基于现货 `Firefly R3572A` 立即可装）
 
-针对 1–25 台低批量直接发厂生产、收到即可组装开机的需求，已完成基于现货 **`Firefly R3572A`**（`95×67 mm`）+ 两块全真实引脚嘉立创 PCBA 的完整交付工程：
-- **总装与上电 SOP**：[`Assembly_and_Bringup_SOP.md`](Assembly_and_Bringup_SOP.md) · [专项总装手册 PDF](../docs/Para_Box_and_Cube_Manufacturing_and_Assembly_Manual.pdf) · [采购与立创 SMT BOM 表](../docs/engineering/Para_Box_and_Cube_Production_BOM_and_Procurement.xlsx)
-- **0ms 锂电 UPS 与 12V 电源板（`95×34×1.2 mm` 4L，29 脚 `BQ25798RQMR` + `CH224K` + `TPS61089`，0-DRC）**：[`pcb/ups-power/Para_Box_UPS_Power_4L.kicad_pro`](pcb/ups-power/Para_Box_UPS_Power_4L.kicad_pro) · [嘉立创直传 Gerber 包](pcb/ups-power/Para_Box_UPS_Power_4L_JLCPCB_Direct_Upload.zip)
-- **7.00 mm 无铜沟槽三协议隔离板（`88×42×1.2 mm` 2L，`TXS0108E` + `MCP2518FD` + `CA-IS3092W` + `ADM3053` + `CA-IS3742HW` + `Phoenix 1778816`，0-DRC）**：[`pcb/isofield/Para_Box_IsoField_2L.kicad_pro`](pcb/isofield/Para_Box_IsoField_2L.kicad_pro) · [嘉立创直传 Gerber 包](pcb/isofield/Para_Box_IsoField_2L_JLCPCB_Direct_Upload.zip)
-- **对齐 R3572A 原厂孔位的精密外壳与固件**：[`cad/Para_Box_R3572A_Assembly.scad`](cad/Para_Box_R3572A_Assembly.scad) · [`1:1 端盖 DXF`](cad/Para_Box_R3572A_EndCaps_1to1.dxf) · [`水密 STL`](cad/stl) · [`设备树插件`](firmware/para-box-r3572a.dts) · [`UPS 守护脚本`](firmware/para-ups-monitor.py)
+针对在 `Para_Core_RK3572_6L` 完成原厂 NDA 球位 SI 投片前、仅生产 **1–10 台**快速验证闭壳散热与 0 ms UPS 体验的需求，保留完整现货主板组装方案（`220.5 cm³`，较原双板版缩减 `31.1%` 体积、单台省 `¥160`）：
+
+- **总装与上电 SOP**：[`Assembly_and_Bringup_SOP.md`](Assembly_and_Bringup_SOP.md) · **电源树与 BOM**：[`BOM_PowerTree.md`](BOM_PowerTree.md)
+- **紧凑 0ms UPS 电源板（`90.0 × 27.0 × 1.20 mm` 4L，`0 ERC / 0 DRC`）**：[`pcb/ups-power/Para_Box_UPS_Power_4L.kicad_pro`](pcb/ups-power/Para_Box_UPS_Power_4L.kicad_pro) · [嘉立创直传 Gerber 包](pcb/ups-power/Para_Box_UPS_Power_4L_JLCPCB_Direct_Upload.zip) · [原理图 PDF](pcb/ups-power/Para_Box_UPS_Power_4L_Schematic.pdf)
+- **三维 CAD 与制造图纸**：[`cad/Para_Box_R3572A_Assembly.scad`](cad/Para_Box_R3572A_Assembly.scad) · [`1:1 端盖 CNC DXF`](cad/Para_Box_R3572A_EndCaps_1to1.dxf) · [`水密 STL`](cad/stl)
+- **设备树与 UPS 守护脚本**：[`firmware/para-box-rk3572.dts`](firmware/para-box-rk3572.dts)（[`.dtb`](firmware/para-box-rk3572.dtb)）· [`firmware/para-box-r3572a.dts`](firmware/para-box-r3572a.dts)（[`.dtb`](firmware/para-box-r3572a.dtb)）· [全栈 C11/Rust 固件库 `../firmware/`](../firmware/README.md) · [`firmware/para-ups-monitor.py`](firmware/para-ups-monitor.py)
+
+## 三、早期核心板选型与子电路台架验证归档
+
+- 早期 Q38 SOM 一体母板拓扑基准：[`pcb/unified-host/Para_Box_Unified_Host_6L.kicad_pro`](pcb/unified-host/Para_Box_Unified_Host_6L.kicad_pro) · [`cad/Para_Box_Modular.scad`](cad/Para_Box_Modular.scad) · [`pcb/field-cartridge/Para_Box_Field_Cartridge_2L.kicad_pro`](pcb/field-cartridge/Para_Box_Field_Cartridge_2L.kicad_pro)
+- EVT-0 台架验证小板：[`pcb/q38/Box-Q38-carrier.kicad_pro`](pcb/q38/Box-Q38-carrier.kicad_pro)（[`box-q38-boot.md`](../docs/engineering/box-q38-boot.md)、[`box-core-supply.md`](../docs/engineering/box-core-supply.md)）· [`pcb/rear-power/Box-rear-power.kicad_pro`](pcb/rear-power/Box-rear-power.kicad_pro)（[`box-rear-power.md`](../docs/engineering/box-rear-power.md)）· [`pcb/field-io/Box-field-seven.kicad_pro`](pcb/field-io/Box-field-seven.kicad_pro)（[`box-seven-field.md`](../docs/engineering/box-seven-field.md)、[`box-field-terminal.md`](../docs/engineering/box-field-terminal.md)）· [`pcb/dual-lan/Box-LAN-interface.kicad_pro`](pcb/dual-lan/Box-LAN-interface.kicad_pro)（[`box-dual-lan.md`](../docs/engineering/box-dual-lan.md)）

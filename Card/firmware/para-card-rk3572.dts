@@ -1,0 +1,152 @@
+/dts-v1/;
+
+/ {
+    model = "Para Card (6.80mm 5-Port Zero-Notch All-Rounder, RK3572)";
+    compatible = "para,card-rk3572", "rockchip,rk3572";
+    #address-cells = <2>;
+    #size-cells = <2>;
+
+    chosen {
+        stdout-path = "serial2:1500000n8";
+        paraboot,boot-order = "sdmmc0", "usb3-drd0", "usb3-drd1", "mmc0", "spi-nor0";
+    };
+
+    memory@40000000 {
+        device_type = "memory";
+        reg = <0x0 0x40000000 0x2 0x00000000>; /* 8 GB LPDDR4X-4266 */
+    };
+
+    /* C1 & C2 Reversible USB-C SBU Auto-Polarity & 24V OVP (2x TPD2S300 + TLV7032 + 2x TMUX136) */
+    para-sbu-guard {
+        compatible = "para,sbu-passive-33r-esd";
+        c1-port-mode = "uart2-1500000n8-mark1-up";
+        rtc-supercap-uf = <220000>;
+        pwron-soft-shutdown-key;
+        ovp-clamp-mv = <5500>;
+        ovp-standoff-v = <24>;
+        dam-rd-asymmetric-ohms = <5100 2200>;
+    };
+
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        fspi0: spi@fe2b0000 {
+            compatible = "rockchip,rk3572-fspi";
+            reg = <0x0 0xfe2b0000 0x0 0x4000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            flash@0 {
+                compatible = "winbond,w25q128jv", "gd,gd25q128", "jedec,spi-nor";
+                reg = <0>;
+                spi-max-frequency = <104000000>;
+                spi-tx-bus-width = <4>;
+                spi-rx-bus-width = <4>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
+            };
+
+            };
+        };
+
+        /* C1 SBU Hardware Console UART2 (1.5 Mbps) */
+        serial2: serial@feb50000 {
+            compatible = "rockchip,rk3572-uart", "snps,dw-apb-uart";
+            reg = <0x0 0xfeb50000 0x0 0x100>;
+            current-speed = <1500000>;
+            status = "okay";
+        };
+
+        /* C2 SBU Native SocketCAN CAN0-FD (1M nominal / 8M data) */
+        can0: can@fea50000 {
+            compatible = "rockchip,rk3572-canfd";
+            reg = <0x0 0xfea50000 0x0 0x1000>;
+            bitrate-nominal = <1000000>;
+            bitrate-data = <8000000>;
+            status = "okay";
+        };
+
+        /* -Z Micro-Slot Cavity-Backed Wi-Fi 6 + BLE 5.4 (AIC8800D80 + TE 2306654-1 Spring) */
+        sdio1: mmc@fe2d0000 {
+            compatible = "rockchip,rk3572-dw-mshc";
+            #address-cells = <1>;
+            #size-cells = <0>;
+            reg = <0x0 0xfe2d0000 0x0 0x4000>;
+            bus-width = <4>;
+            non-removable;
+            cap-sd-highspeed;
+            sd-uhs-sdr104;
+            status = "okay";
+
+            wifi@1 {
+                compatible = "aicsemi,aic8800d80";
+                reg = <1>;
+            };
+        };
+
+        /* -X Recessed Flat Stadium Escutcheon: MicroSD UHS-I Boot Slot + Mini-HDMI 2.1 4K60 */
+        sdmmc0: mmc@fe2c0000 {
+            compatible = "rockchip,rk3572-dw-mshc";
+            reg = <0x0 0xfe2c0000 0x0 0x4000>;
+            bus-width = <4>;
+            sd-uhs-sdr104;
+            status = "okay";
+        };
+
+        hdmi0: hdmi@fde80000 {
+            compatible = "rockchip,rk3572-dw-hdmi-qp";
+            reg = <0x0 0xfde80000 0x0 0x20000>;
+            connector-type = "mini-hdmi-type-c";
+            max-tmds-clock-khz = <600000>;
+            status = "okay";
+        };
+
+        /* C3 Full-Featured USB3_DRD1 5Gbps + DP 1.4 Alt-Mode + FUSB302B USB-PD 3.0 DRP */
+        i2c1: i2c@fea90000 {
+            compatible = "rockchip,rk3572-i2c";
+            reg = <0x0 0xfea90000 0x0 0x1000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            usb_pd_c3: typec-pd@22 {
+                compatible = "fcs,fusb302";
+                reg = <0x22>;
+                para,max-sink-mv = <20000>; /* 28V TI TPS54302DDCR full-range 5V-20V USB-PD */
+                para,source-5v-ma = <1500>;
+            };
+        };
+    };
+};

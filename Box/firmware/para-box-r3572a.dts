@@ -1,67 +1,68 @@
-// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
-// Device Tree Overlay for Para Box EVT-1 (Firefly R3572A + Para_Box_UPS_Power_4L + Para_Box_IsoField_2L)
-// Compile: dtc -@ -I dts -O dtb -o para-box-r3572a.dtbo para-box-r3572a.dts
 /dts-v1/;
-/plugin/;
 
 / {
-    compatible = "firefly,r3572a", "rockchip,rk3572";
+    model = "Para Box EVT (Tronlong SOM-TL3572 / R3572A B2B Carrier Edition)";
+    compatible = "para,box-r3572a", "rockchip,rk3572";
+    #address-cells = <2>;
+    #size-cells = <2>;
 
-    fragment@0 {
-        target-path = "/clocks";
-        __overlay__ {
-            can20m_osc: can20m-osc {
-                compatible = "fixed-clock";
-                #clock-cells = <0>;
-                clock-frequency = <20000000>;
-            };
-        };
+    chosen {
+        stdout-path = "serial2:1500000n8";
+        paraboot,carrier-board = "Para_Box_Carrier_EVT_4L";
     };
 
-    // 1. SPI2 (J1 Pins 12/14/16/18 + Pin 20 GPIO1_C7 INT) -> MCP2518FD Isolated CAN-FD (can0)
-    fragment@1 {
-        target = <&spi2>;
-        __overlay__ {
-            status = "okay";
+    beeper { compatible = "pwm-beeper"; para,part = "MLT-5020"; para,webui-mutable; };
+    rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        fspi0: spi@fe2b0000 {
+            compatible = "rockchip,rk3572-fspi";
+            reg = <0x0 0xfe2b0000 0x0 0x4000>;
             #address-cells = <1>;
             #size-cells = <0>;
+            status = "okay";
 
-            mcp2518fd@0 {
-                compatible = "microchip,mcp2518fd";
+            flash@0 {
+                compatible = "jedec,spi-nor";
                 reg = <0>;
-                clocks = <&can20m_osc>;
-                spi-max-frequency = <16000000>;
-                interrupt-parent = <&gpio1>;
-                interrupts = <23 8>; // GPIO1_C7_d active-low level interrupt (IRQ_TYPE_LEVEL_LOW)
+                spi-max-frequency = <104000000>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
             };
-        };
-    };
 
-    // 2. I2C2 (J1 Pins 10/13 via TXS0108E) -> TI BQ25798 1S NVDC 0ms UPS Charger (0x6B)
-    fragment@2 {
-        target = <&i2c2>;
-        __overlay__ {
-            status = "okay";
-            clock-frequency = <100000>;
-            #address-cells = <1>;
-            #size-cells = <0>;
-
-            bq25798@6b {
-                compatible = "ti,bq25798", "ti,bq25790";
-                reg = <0x6b>;
-                ti,charge-current = <1500000>;       // 1.50 A gentle charge for 15.02Wh 1S Li-ion
-                ti,termination-current = <120000>;   // 120 mA termination
-                ti,input-current-limit = <2500000>;  // 2.50 A max USB-C PD input
             };
-        };
-    };
-
-    // 3. UART2 (J1 Pins 17/19 + Pin 15 RS485_DE) -> CA-IS3092W Isolated Half-Duplex RS-485 (/dev/ttyS2)
-    fragment@3 {
-        target = <&uart2>;
-        __overlay__ {
-            status = "okay";
-            linux,rs485-enabled-at-boot-time;
         };
     };
 };

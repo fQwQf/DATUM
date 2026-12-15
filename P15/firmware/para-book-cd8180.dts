@@ -1,0 +1,93 @@
+/dts-v1/;
+
+/ {
+    model = "Para Book 15.6 (CIX CD8180 ARMv9 Workstation Laptop, Dual-Fan 35W + USB4)";
+    compatible = "para,book-cd8180", "cix,sky1-cd8180";
+    #address-cells = <2>;
+    #size-cells = <2>;
+
+    chosen {
+        stdout-path = "serial0:115200n8";
+        paraboot,firmware = "edk2-uefi-acpi-dt";
+        paraboot,recovery-chord = "fn+r,f12";
+    };
+
+    lid-sensor { compatible = "para,ah1806-hall-lid"; linux,code = <0>; };
+    audio-card { compatible = "para,es8388-ns4150b-trrs"; codec = "ES8388"; jack = "PJ-320D-3.5mm-TRRS"; };
+    rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        qspi0: spi@40d0000 {
+            compatible = "cix,sky1-qspi";
+            reg = <0x0 0x040d0000 0x0 0x10000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            flash@0 {
+                compatible = "winbond,w25q128jv", "gd,gd25q128", "jedec,spi-nor";
+                reg = <0>;
+                spi-max-frequency = <104000000>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
+            };
+
+            };
+        };
+
+        i2c_ec: i2c@4050000 {
+            compatible = "cix,sky1-i2c";
+            reg = <0x0 0x04050000 0x0 0x1000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            embedded-controller@1e {
+                compatible = "para,stm32g071-ec";
+                para,hall-lid-sleep;
+                para,bicolor-charge-led;
+                reg = <0x1e>;
+                para,board-id = <0xf150>;
+                para,dual-blower-ramp-mc = <48000 82000>;
+                para,pl1-sustained-mw = <35000>;
+            };
+
+            es8388: audio-codec@11 {
+                compatible = "everest,es8388";
+                reg = <0x11>;
+            };
+        };
+    };
+};

@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "ParaLocal")(type "KiCad")(uri "${KIPRJMOD}/ParaLocal.kicad_sym")(options "")(descr ""))
+  (lib (name "ParaEVT1")(type "KiCad")(uri "${KIPRJMOD}/ParaEVT1.kicad_sym")(options "")(descr ""))
 )

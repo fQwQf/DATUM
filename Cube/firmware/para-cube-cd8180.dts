@@ -1,0 +1,92 @@
+/dts-v1/;
+
+/ {
+    model = "Para Cube (CIX CD8180 12-Core ARMv9 Home-Lab NAS & AI Micro-Workstation)";
+    compatible = "para,cube-cd8180", "cix,sky1-cd8180";
+    #address-cells = <2>;
+    #size-cells = <2>;
+
+    chosen {
+        stdout-path = "serial0:115200n8";
+        paraboot,firmware = "edk2-uefi-acpi-dt";
+        paraboot,boot-order = "usb-rear", "nvme0", "nvme1", "sata-asm1164", "spi-nor0";
+    };
+
+    para-sata-sequencer {
+        compatible = "para,tps25940l-staggered-sata";
+        bays = <2>;
+        stagger-delay-ms = <1400>;
+        min-12v-rail-mv = <11520>;
+    };
+
+    beeper { compatible = "pwm-beeper"; para,part = "MLT-5020"; para,webui-mutable; };
+    rtc-battery { compatible = "para,rtc-cr1220"; para,holder = "MY-1220-03-R"; retention-years = <5>; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        qspi0: spi@40d0000 {
+            compatible = "cix,sky1-qspi";
+            reg = <0x0 0x040d0000 0x0 0x10000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            flash@0 {
+                compatible = "winbond,w25q128jv", "gd,gd25q128", "jedec,spi-nor";
+                reg = <0>;
+                spi-max-frequency = <104000000>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
+            };
+
+            };
+        };
+
+        i2c_ups: i2c@4040000 {
+            compatible = "cix,sky1-i2c";
+            reg = <0x0 0x04040000 0x0 0x1000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            ups_charger@6b {
+                compatible = "ti,bq25798";
+                reg = <0x6b>;
+                para,pack-cells = <2>;
+                para,cell-format = "21700-5000mah";
+                para,graceful-shutdown-soc-pct = <12>;
+            };
+        };
+    };
+};

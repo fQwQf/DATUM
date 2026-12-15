@@ -1,0 +1,93 @@
+/dts-v1/;
+
+/ {
+    model = "Para Book Lite 14 (Fanless RK3588 CNC Unibody Laptop, 2880x1800 120Hz eDP)";
+    compatible = "para,book-lite-rk3588", "rockchip,rk3588";
+    #address-cells = <2>;
+    #size-cells = <2>;
+
+    chosen {
+        stdout-path = "serial2:1500000n8";
+        paraboot,firmware = "edk2-uefi-rk3588";
+        paraboot,recovery-chord = "fn+r,f12";
+    };
+
+    lid-sensor { compatible = "para,ah1806-hall-lid"; linux,code = <0>; };
+    audio-card { compatible = "para,es8388-ns4150b-trrs"; codec = "ES8388"; jack = "PJ-320D-3.5mm-TRRS"; };
+    rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        fspi0: spi@fe2b0000 {
+            compatible = "rockchip,rk3588-fspi";
+            reg = <0x0 0xfe2b0000 0x0 0x4000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            flash@0 {
+                compatible = "winbond,w25q128jv", "gd,gd25q128", "jedec,spi-nor";
+                reg = <0>;
+                spi-max-frequency = <104000000>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
+            };
+
+            };
+        };
+
+        i2c_ec: i2c@fea80000 {
+            compatible = "rockchip,rk3588-i2c";
+            reg = <0x0 0xfea80000 0x0 0x1000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            embedded-controller@1e {
+                compatible = "para,stm32g071-ec";
+                para,hall-lid-sleep;
+                para,bicolor-charge-led;
+                reg = <0x1e>;
+                para,board-id = <0xa140>;
+                para,fanless-tskin-limit-mc = <43000>;
+                para,pl1-range-mw = <8000 18000>;
+            };
+
+            es8388: audio-codec@11 {
+                compatible = "everest,es8388";
+                reg = <0x11>;
+            };
+        };
+    };
+};

@@ -5,12 +5,12 @@
       "Application": "Pcbnew",
       "Version": "9.0.8+1"
     },
-    "CreationDate": "2026-12-14T12:51:14+00:00"
+    "CreationDate": "2026-12-15T16:06:03+00:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Para_Box_UPS_Power_4L",
-      "GUID": "50617261-5f42-46f7-985f-455654315f55",
+      "GUID": "50617261-5f42-46f7-985f-5550535f506f",
       "Revision": "EVT-1"
     },
     "Size": {

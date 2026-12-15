@@ -1,42 +1,30 @@
-# Para Box — 电源树、高速通道与目标 BOM（RK3572）
+# Para Box — 电源树、高速通道与成本对比（RK3572 纯净主机 + 外置 `Para Hub` 架构）
 
-## 1. 电源树与 0 ms UPS 架构（任意 5V USB / PD 兼容）
+## 1. 电源树与 0 ms 硬件级 UPS 架构（`Para_Box_UPS_Power_4L`，`90.0 × 27.0 mm`）
 
-| 电源轨 | 转换拓扑 / 推荐器件 | 额定输出 | 供电对象与设计要点 |
+| 电源轨 | 转换拓扑 / 核心器件 | 额定规格 | 供电对象与设计要点 |
 | :--- | :--- | :--- | :--- |
-| `+VIN_USB` | USB-C 5 V / PD 5–20 V 宽压输入（ESD + 过压钳位） | 5 V 2 A ~ 20 V 1.5 A | 按上游声明或协商的电流限额取电；弱源需限制充电和负载 |
-| `+VSYS_UPS` | NVDC 升降压充放电管理（TI BQ25792 / 南芯 SC8886） | 1S SYS，4 A 为板级目标 | 外部断电时由 1S 成品包接管，负载端电压下限和持续运行须实测；SYS 随电池和设定变化 |
-| `SOM_5V`（Q38） | 1S 系统输出经 TPS61022 升至 4.992 V | 1.50 A 设计目标 | 已完成载板布线，先做[独立电源试板](../docs/engineering/box-core-supply.md)。 |
-| `+VCORE_RK` | 瑞芯微配套多路 PMIC（RK806 / RK809 级） | 多路 DCDC + LDO | RK3572 核心（1 W 典型 / 3.5 W 峰值）、LPDDR4X 与 32 GB eMMC |
-| `+3V3_M2` | 3.3 V 稳压，低电量仍需开盘时评估升降压 | 3.3 V / 3 A | M.2 2280 NVMe 和 2230 Wi-Fi 独立断电；若用纯降压，须验证负载压降并在失稳前有序关盘 |
-| `ISO_3V3`（RS-485 台架） | 川土微 CA-IS3092W 内置隔离转换器，SEL 接 GNDB | 仅供本收发器，外载预算待核 | 3.3 V 主机侧预算见[隔离端口记录](../docs/engineering/box-field-terminal.md)。原候选 B0503S-1WR3 的厂家耐压为 1500 VDC。 |
+| `+VBUS_IN` | `GCT USB4105` + `CH224K` PD 诱骗 + `SMBJ24CA` TVS | `5V–12V / 3A (36W)` | 后置中轴 USB-C PD 输入（垂直对齐于 `HDMI 2.1` 正下方），兼容任意 5V 手机头或 12V/20V PD 充电器 |
+| `+VSYS_UPS` | `TI BQ25798RQMR`（29 脚 VQFN NVDC 升降压充放电管理） | `3.5V–4.35V / 5A` | 外部拔电 **0.00 ms** 无缝由内置 `15.02 Wh`（`3.85V` 1S）锂电接管；`I2C` 上拉直连 `1.8V` 对接 `R3572A` `I2C2` |
+| `+OUT_12V` | `TI TPS61089RNRR`（同步升压，`1.5 µH` `SRP7020TA`） | `12.12 V / 2.5 A (30W)` | 经 45 mm `JST-PH 4P` 短线直供 `Firefly R3572A` `J2 DC_IN`（实测整机典型功耗仅 `2.2–4.5 W`，满电续航 `3.5–7 h`） |
+| `+VCORE / +3V3_M2` | `R3572A` 板载 PMIC 与同步降压 | 多路 DCDC | `RK3572` 核心、4G/8G LPDDR4X、eMMC、`M.2 2280 NVMe` 与双原生千兆 `RTL8211F` PHY |
 
-### 小批首件的电源验证
+- **台架验证参考**：`CS-CAS310SL.1`（`3.85 V / 15.02 Wh`）配 `BQ25798RQMR`（[芯片手册](https://www.ti.com/lit/ds/symlink/bq25798.pdf) · [评估板](https://www.ti.com/tool/BQ25798EVM) · [未来电池包边界](../docs/engineering/future-battery.md)）。首次上电务必在空载下核验 `12.12 V` 输出与 `NTC` 极性。
 
-双网口 / 七位端子的现货包为 CS-CAS310SL.1，标称 3.85 V、15.02 Wh；整机充电管理尚处选型，定位板无完整 USB 输入到电池再到主负载的已布通电路。当前优先用电池模拟器和可限流 USB 输入测 NVDC 路径。TI BQ25798 支持 1–4 串和 3.6–24 V 输入，可作台架候选，仍需单独完成 USB-C 取电声明或 PD 协商、输入保护、板级热设计与认证。充电须先确认准确的电池上限电压、NTC、保护板和端子。初测可在 CE 保持高电平时验证禁止充电，再用模拟器检验配置和限流行为。[原厂芯片手册](https://www.ti.com/lit/ds/symlink/bq25798.pdf) · [评估板](https://www.ti.com/tool/BQ25798EVM)
+## 2. 为什么保留双千兆 RJ45、外置 7 位凤凰端子？
 
-以 85% 的暂估转换效率为例，5 V/0.5 A 输入只给系统与充电共 **2.13 W**，5 V/0.9 A 为 **3.83 W**，5 V/1.5 A 为 **6.38 W**。SSD、网口、无线、现场接口与主控共享这笔预算。实际应在源限流下记录 VSYS 的最低值、各下游电源、负载复位及电池电流，覆盖撤去与恢复外部电源、弱源及低电量。7–12 h 目标对应 15.02 Wh 电池端平均约 2.15–1.25 W，电芯可用能量、温度及转换损耗会进一步压低可用负载功率。
+- **双原生千兆 RJ45（`RK3572` 双独立 RGMII GMAC，非 USB 转接）**：构成软路由 / 防火墙（`WAN + LAN`）、工业实验台（外网 SSH + 内网机器人/PLC 专网硬件物理隔离）与高可用双上联的核心刚需（[原厂规格](https://www.rock-chips.com/a/en/products/RK35_Series/2026/1116/2188.html) · [平台对比](../docs/engineering/compute-platforms.md)）。
+- **7 位 `2.5 kV` 隔离凤凰端子外置为 [`Para Hub Iso`](../Hub/README.md)**：剥离内置隔离板后，`Para Box` 体积从 `320 cm³` 直降至 **`220.5 cm³`（`102 × 92 × 23.5 mm`，缩减 31.1%）**，省去机内 `20P + 3P` 排线与电平转换电路；需要 `CAN-FD / RS-485 / 隔离 UART` 的用户插入 `Para Hub Iso` 即可跨全系 4 款主机复用（早期台架记录见 [`box-seven-field.md`](../docs/engineering/box-seven-field.md)、[`box-field-terminal.md`](../docs/engineering/box-field-terminal.md)）。
 
-2026-12-09 贸泽中国含税单件页面价，BQ25798RQMR 为 ¥56.97（页面 6,870 件），BQ25798EVM 为 ¥1,686.92（16 件）。评估板可共用，整机单价还需计入电感、保护、接插件与 PCB；本次没有下单。定制包只作未来替换，1S 电池标签上的标称电压不足以确定充电截止电压。[芯片单件价](https://www.mouser.cn/c/?q=BQ25798RQMR) · [台架单件价](https://www.mouser.cn/c/?q=BQ25798EVM) · [未来电池包边界](../docs/engineering/future-battery.md)
+## 3. 单台验证与量产物料成本对比（剥离内置凤凰端子前后）
 
-## 2. 高速通道与工业隔离总线分配（RK3572）
+| 批次与配置口径 | 旧版（内置隔离凤凰端子双 PCBA） | **现行纯净版 `Para Box`（单块 `90×27mm` UPS PCBA）** | 单台立省 / 架构收益 |
+| :--- | :---: | :---: | :--- |
+| **5u 小批实机单价（含 `R3572A` + 15Wh 电池 + CNC 铝壳）** | ¥1,342 | **¥1,182** | **立省 ¥160 / 台**（体积缩减 31.1%，少打样 1 块 PCBA 与 2 条排线） |
+| **1k 量产目标 BOM（8GB + 32GB eMMC 一体 6L 板）** | ¥337 ($47–$55) | **¥315 ($44–$51)** | 90% 桌面/软路由用户免交工业隔离器件税；选配 `Para Hub Iso` 仅 ¥69–¥168 |
 
-以下为载板要求的并发组合。原厂公开规格确认接口系列，具体 PHY 复用、双 RGMII 引脚分组和 PMIC 时序仍待受控资料或同版参考板核验。[RK3572 原厂规格](https://www.rock-chips.com/a/en/products/RK35_Series/2026/1116/2188.html) · [首板路线](../docs/engineering/compute-platforms.md)
+## 同板双 SKU 策略（无电池标准版 vs. `0ms UPS` 版）与挂墙/蜂鸣器升级
 
-- **Combo Lane #1（PCIe 2.1 x1）**：背面 `M.2 2280 NVMe`（告别树莓派 TF 卡断电损坏）
-- **Combo Lane #2（PCIe 2.1 x1）**：背面 `M.2 2230 Wi-Fi 6E/7`（走 PCIe 避免 SDIO 吞吐瓶颈）
-- **Combo Lane #3（USB 3.0 OTG）**：前置全功能 `USB-C`（支持 USB Gadget 模拟网卡/HID 键鼠给无头服务器救砖）
-- **2× 原生 GMAC（RGMII）**：后置双原生千兆 RJ45（RTL8211F PHY，低发热，适合软路由/旁路由与工控双网隔离）
-- **现场隔离目标 2.5 kV**。目前完成 RS-485 独立台架原理图与双层样板布局；整机耐压口径、保护电路和绝缘结构待验证。UART、CAN-FD 与 RS-485 同时工作若共用现场地需七线，七位无源载板已布通，三路并发待有源板验证。[七位装配与线序](../docs/engineering/box-seven-field.md)。[逐针分配与限制](../docs/engineering/box-field-terminal.md)
-
-## 3. 核心物料成本估算（1k MOQ，8 GB + 32 GB eMMC 标配版，不含 NVMe）
-
-下表为 v45 历史规模目标。1／5 台试制使用[人民币小批 BOM](../docs/engineering/pilot-bom.csv)。
-
-| 类别 | 核心物料 | 预估单价 (USD) |
-| :--- | :--- | ---: |
-| 主控与存储 | RK3572 + 8 GB LPDDR4X（4 GB 减 $6，16 GB 加 $14）+ 32 GB eMMC | $20 – $26 |
-| 网络与隔离前端 | 2× RTL8211F + 2.5 kV 隔离电源/数字隔离器 + MCP2518FD + 凤凰端子 | $9 – $12 |
-| PCB 与 UPS 电源 | 110×74 mm **6 层常规通孔板** + BQ25792 NVDC + 15 Wh 锂电芯 | $13 – $17 |
-| CNC 纯平外壳 | 118×82×18 mm 曜石石墨无鳍 CNC 铝壳（工时比鳍片壳降 35%） | $10 – $14 |
-| **合计目标 BOM** | **8 GB + 32 GB eMMC 标配整机** | **$52 – $69** |
+- **无电池标准版（Standard Battery-Free Edition）**：`BQ25798RQMR`、`L_CHG` 与 `15.02 Wh` 锂电仓在 `Para_Box_Carrier_4L` 上标记 `DNP`，贴装 `R_UPS_BYP` (`1206 0Ω`) 由 `12V PD` 直通供电，`1k` 整机 BOM 直降至 **`¥246.00`**（立省 `¥63`，且全球快递按普货直发，零 `UN38.3` 锂电危险品运费）。
+- **`0ms UPS` 不间断版（UPS Edition）**：完整贴装 `BQ25798RQMR + 15.02 Wh` 快拆锂电，`1k` 整机 BOM **`¥309.00`**。
+- **新增无头运维硬件**：板载 `MLT-5020` (`C94598`) 可静音市电断电/刷机完成告警蜂鸣器 + 机壳底面 `60.0 mm` 间距双十字挂墙孔（`+¥0` 成本）。

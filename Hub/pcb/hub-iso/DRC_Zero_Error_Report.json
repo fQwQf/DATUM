@@ -1,0 +1,291 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T20:35:41+0000",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Para_Hub_Iso_2L.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "749a8a42-e9ac-4b73-bb9a-5dfba5033d72"
+                },
+                {
+                    "description": "Segment of U_ISO485 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 16.34
+                    },
+                    "uuid": "a6b9c4b1-92ae-43f2-a4d6-60c3d211be65"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISO485 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 16.34
+                    },
+                    "uuid": "a6b9c4b1-92ae-43f2-a4d6-60c3d211be65"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "e9d9b8c0-cb60-4258-84f8-ce3df5430444"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISO485 on F.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 26.86
+                    },
+                    "uuid": "1f9c3383-005f-4f49-8e8b-c481a21277a5"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "749a8a42-e9ac-4b73-bb9a-5dfba5033d72"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISO485 on F.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 26.86
+                    },
+                    "uuid": "1f9c3383-005f-4f49-8e8b-c481a21277a5"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "e9d9b8c0-cb60-4258-84f8-ce3df5430444"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISOCAN on F.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 14.71
+                    },
+                    "uuid": "70387f4c-e163-4e6b-b322-46d154409b1d"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "749a8a42-e9ac-4b73-bb9a-5dfba5033d72"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISOCAN on F.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 14.71
+                    },
+                    "uuid": "70387f4c-e163-4e6b-b322-46d154409b1d"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "e9d9b8c0-cb60-4258-84f8-ce3df5430444"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "749a8a42-e9ac-4b73-bb9a-5dfba5033d72"
+                },
+                {
+                    "description": "Segment of U_ISOCAN on F.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 1.69
+                    },
+                    "uuid": "7c6f91e4-8724-47b4-9fdd-6da25397428d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISOCAN on F.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 1.69
+                    },
+                    "uuid": "7c6f91e4-8724-47b4-9fdd-6da25397428d"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "e9d9b8c0-cb60-4258-84f8-ce3df5430444"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISOUART on B.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 9.04
+                    },
+                    "uuid": "7547456e-a307-4875-9028-b5c35313b31c"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "901a244f-0780-46da-8341-9d85252522a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "51c4803e-47ef-4b11-adc2-736e44bafe54"
+                },
+                {
+                    "description": "Segment of U_ISOUART on B.Silkscreen",
+                    "pos": {
+                        "x": 30.36,
+                        "y": 9.04
+                    },
+                    "uuid": "7547456e-a307-4875-9028-b5c35313b31c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of U_ISOUART on B.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 19.56
+                    },
+                    "uuid": "565d3fc0-c183-4548-94d9-36e42b166e5d"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 0.55
+                    },
+                    "uuid": "901a244f-0780-46da-8341-9d85252522a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 0.55
+                    },
+                    "uuid": "51c4803e-47ef-4b11-adc2-736e44bafe54"
+                },
+                {
+                    "description": "Segment of U_ISOUART on B.Silkscreen",
+                    "pos": {
+                        "x": 22.64,
+                        "y": 19.56
+                    },
+                    "uuid": "565d3fc0-c183-4548-94d9-36e42b166e5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

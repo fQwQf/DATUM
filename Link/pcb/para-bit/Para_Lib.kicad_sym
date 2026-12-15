@@ -1,0 +1,52 @@
+(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)
+    (symbol "USBC_M24"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "J" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "USBC_M24" (at 0 -66.04 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "USBC_M24_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -64.77) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "A1_GND" (effects (font (size 0.9 0.9)))) (number "A1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "A2_SSTXp1" (effects (font (size 0.9 0.9)))) (number "A2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "A3_SSTXn1" (effects (font (size 0.9 0.9)))) (number "A3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "A4_VBUS" (effects (font (size 0.9 0.9)))) (number "A4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "A5_CC" (effects (font (size 0.9 0.9)))) (number "A5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "A6_Dp1" (effects (font (size 0.9 0.9)))) (number "A6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "A7_Dn1" (effects (font (size 0.9 0.9)))) (number "A7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -17.78 0) (length 2.54) (name "A8_SBU1" (effects (font (size 0.9 0.9)))) (number "A8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -20.32 0) (length 2.54) (name "A9_VBUS" (effects (font (size 0.9 0.9)))) (number "A9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -22.86 0) (length 2.54) (name "A10_SSRXn2" (effects (font (size 0.9 0.9)))) (number "A10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -25.40 0) (length 2.54) (name "A11_SSRXp2" (effects (font (size 0.9 0.9)))) (number "A11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -27.94 0) (length 2.54) (name "A12_GND" (effects (font (size 0.9 0.9)))) (number "A12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -30.48 0) (length 2.54) (name "B12_GND" (effects (font (size 0.9 0.9)))) (number "B12" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -33.02 0) (length 2.54) (name "B11_SSRXp1" (effects (font (size 0.9 0.9)))) (number "B11" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -35.56 0) (length 2.54) (name "B10_SSRXn1" (effects (font (size 0.9 0.9)))) (number "B10" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -38.10 0) (length 2.54) (name "B9_VBUS" (effects (font (size 0.9 0.9)))) (number "B9" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -40.64 0) (length 2.54) (name "B8_SBU2" (effects (font (size 0.9 0.9)))) (number "B8" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -43.18 0) (length 2.54) (name "B7_Dn2_NC" (effects (font (size 0.9 0.9)))) (number "B7" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -45.72 0) (length 2.54) (name "B6_Dp2_NC" (effects (font (size 0.9 0.9)))) (number "B6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -48.26 0) (length 2.54) (name "B5_VCONN" (effects (font (size 0.9 0.9)))) (number "B5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -50.80 0) (length 2.54) (name "B4_VBUS" (effects (font (size 0.9 0.9)))) (number "B4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -53.34 0) (length 2.54) (name "B3_SSTXn2" (effects (font (size 0.9 0.9)))) (number "B3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -55.88 0) (length 2.54) (name "B2_SSTXp2" (effects (font (size 0.9 0.9)))) (number "B2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -58.42 0) (length 2.54) (name "B1_GND" (effects (font (size 0.9 0.9)))) (number "B1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -60.96 0) (length 2.54) (name "SHIELD_GND" (effects (font (size 0.9 0.9)))) (number "SH" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "HUSB332A"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "HUSB332A" (at 0 -20.32 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "HUSB332A_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -19.05) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "VCONN1" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -5.08 0) (length 2.54) (name "CC" (effects (font (size 0.9 0.9)))) (number "3" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -7.62 0) (length 2.54) (name "VBUS_DET" (effects (font (size 0.9 0.9)))) (number "4" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -10.16 0) (length 2.54) (name "VCONN2" (effects (font (size 0.9 0.9)))) (number "5" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -12.70 0) (length 2.54) (name "RA_BIAS" (effects (font (size 0.9 0.9)))) (number "6" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -15.24 0) (length 2.54) (name "EP_GND" (effects (font (size 0.9 0.9)))) (number "7" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "ESD_SOD323"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "ESD_SOD323" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "ESD_SOD323_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "C_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "C_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "C_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+    (symbol "R_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "R_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "R_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
+)

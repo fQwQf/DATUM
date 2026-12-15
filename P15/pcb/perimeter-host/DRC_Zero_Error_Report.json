@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-14T09:05:56+0000",
+    "date": "2026-12-15T16:33:33+0000",
     "included_severities": [
         "error",
         "warning"
@@ -9,274 +9,2809 @@
     "kicad_version": "9.0.8",
     "schematic_parity": [
         {
-            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Para_Lib:C_0805_2012Metric).",
             "items": [
                 {
-                    "description": "Footprint C_BUS",
+                    "description": "Footprint C_3V35O",
                     "pos": {
-                        "x": 110.0,
-                        "y": 68.0
+                        "x": 81.0,
+                        "y": 78.0
                     },
-                    "uuid": "d2a7c5ea-1893-4962-8138-e05ef64f41ac"
+                    "uuid": "9de36424-017e-4675-be5b-211180c2c665"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical).",
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Para_Lib:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_12VO",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 62.0
+                    },
+                    "uuid": "8797e3e8-0fe6-48e9-8fda-9c4d4428e5d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Supercap_SMD_7p3x4p3mm_0p22F doesn't match footprint given by symbol (Para_Lib:Supercap_SMD_7p3x4p3mm_0p22F).",
+            "items": [
+                {
+                    "description": "Footprint C_RTC",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 54.0
+                    },
+                    "uuid": "b69ab96c-253a-48e1-9a0d-d187c5ceb43f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_1206_3216Metric doesn't match footprint given by symbol (Para_Lib:C_1206_3216Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_VSYS",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 58.0
+                    },
+                    "uuid": "7d251e62-e27c-4491-bb64-8bb3e838c8c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-3_Std doesn't match footprint given by symbol (Para_Lib:SOT-23-3_Std).",
+            "items": [
+                {
+                    "description": "Footprint D_RTC",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 61.0
+                    },
+                    "uuid": "40457993-60d7-49a8-b429-e8dc23ed22cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Battery_Blade_Latch_6P_SMD doesn't match footprint given by symbol (Para_Lib:Battery_Blade_Latch_6P_SMD).",
             "items": [
                 {
                     "description": "Footprint J_BAT",
                     "pos": {
-                        "x": 120.0,
-                        "y": 83.0
+                        "x": 98.0,
+                        "y": 84.0
                     },
-                    "uuid": "9536e8c2-d9da-4055-8545-fec56ec09741"
+                    "uuid": "9870a5c0-ccad-4bae-b2f5-0058ce34c5c3"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "PARA_COM_SOCK doesn't match footprint given by symbol (Para_Custom:PARA_COM_SOCK).",
+            "description": "FPC_0p5mm_8P_ZIF doesn't match footprint given by symbol (Para_Lib:FPC_0p5mm_8P_ZIF).",
             "items": [
                 {
-                    "description": "Footprint J_COM1",
+                    "description": "Footprint J_CAM",
                     "pos": {
-                        "x": 104.0,
-                        "y": 32.0
+                        "x": 146.0,
+                        "y": 7.5
                     },
-                    "uuid": "ea430db7-1cf4-43c5-aab7-2d5dec2b353b"
+                    "uuid": "700414e4-8112-413e-bc4e-7ce6471cd5a2"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "PARA_COM_SOCK doesn't match footprint given by symbol (Para_Custom:PARA_COM_SOCK).",
+            "description": "Pad missing net given by schematic (unconnected-(J_CAM-P5-Pad5)).",
             "items": [
                 {
-                    "description": "Footprint J_COM2",
+                    "description": "Pad 5 [<no net>] of J_CAM on F.Cu",
                     "pos": {
-                        "x": 136.0,
-                        "y": 32.0
+                        "x": 146.4,
+                        "y": 6.4
                     },
-                    "uuid": "f9dd8c0e-98e4-4cf2-aae0-560c5b7a36cd"
+                    "uuid": "2d6d3889-ef0f-4cda-b435-3f86020e1c13"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_CAM-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_CAM on F.Cu",
+                    "pos": {
+                        "x": 147.2,
+                        "y": 6.4
+                    },
+                    "uuid": "958f3d90-c7ac-4c2c-89a0-1fbfb1fe2576"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_CAM-P7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_CAM on F.Cu",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 6.4
+                    },
+                    "uuid": "9a1bf521-cbd6-4612-81b4-b5dd2d2b7bff"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "BTB_2x10_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x10_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_COM_A",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 26.0
+                    },
+                    "uuid": "3972835a-50ea-4ed4-a828-add996604a92"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "EDP_120HZ_10P doesn't match footprint given by symbol (Para_Custom:EDP_120HZ_10P).",
+            "description": "Pad missing net given by schematic (unconnected-(J_COM_A-P9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_COM_A on F.Cu",
+                    "pos": {
+                        "x": 109.445,
+                        "y": 24.7
+                    },
+                    "uuid": "9b256785-48a8-485f-9cda-58056dca4fbe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_COM_A-P10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J_COM_A on F.Cu",
+                    "pos": {
+                        "x": 110.715,
+                        "y": 24.7
+                    },
+                    "uuid": "89a1e365-52e0-4d2d-9659-c5e996445192"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_COM_A-P11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_COM_A on F.Cu",
+                    "pos": {
+                        "x": 99.285,
+                        "y": 27.3
+                    },
+                    "uuid": "a0da5fbf-0d32-48a8-8a2b-a542bcd123a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_COM_A-P12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_COM_A on F.Cu",
+                    "pos": {
+                        "x": 100.555,
+                        "y": 27.3
+                    },
+                    "uuid": "16b75921-ab73-4e08-9c19-5b1d7d6d3fee"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "BTB_2x10_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x10_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_COM_B",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 26.0
+                    },
+                    "uuid": "f1451c12-6e9d-4daa-bea4-c3543d880a5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_COM_B-P11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_COM_B on F.Cu",
+                    "pos": {
+                        "x": 129.285,
+                        "y": 27.3
+                    },
+                    "uuid": "ba2145da-77bf-4bfe-bd27-410c4255de56"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "IPEX_20455_040E_eDP doesn't match footprint given by symbol (Para_Lib:IPEX_20455_040E_eDP).",
             "items": [
                 {
                     "description": "Footprint J_EDP",
                     "pos": {
-                        "x": 120.0,
-                        "y": 8.5
+                        "x": 100.0,
+                        "y": 7.5
                     },
-                    "uuid": "fdab819b-8dcf-429b-abe7-6e046570fd76"
+                    "uuid": "01eea687-1ef0-44ae-ac52-cf60774c2a76"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical).",
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P2-Pad2)).",
             "items": [
                 {
-                    "description": "Footprint J_FANS",
+                    "description": "Pad 2 [<no net>] of J_EDP on F.Cu",
                     "pos": {
-                        "x": 64.0,
-                        "y": 12.0
+                        "x": 94.8,
+                        "y": 6.4
                     },
-                    "uuid": "fe81c35b-8c96-4489-a576-50a336f0b257"
+                    "uuid": "7186d98c-2cab-471f-8ea0-c715db244fed"
                 }
             ],
             "severity": "warning",
-            "type": "footprint_symbol_mismatch"
+            "type": "net_conflict"
         },
         {
-            "description": "M2_SLOT8 doesn't match footprint given by symbol (Para_Custom:M2_SLOT8).",
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P10-Pad10)).",
             "items": [
                 {
-                    "description": "Footprint J_SSD1",
+                    "description": "Pad 10 [<no net>] of J_EDP on F.Cu",
                     "pos": {
-                        "x": 56.0,
-                        "y": 68.0
+                        "x": 101.2,
+                        "y": 6.4
                     },
-                    "uuid": "fa670a31-601d-4867-988b-9d01af03e4c0"
+                    "uuid": "aefab85e-13b7-43d6-a24f-d47e41141290"
                 }
             ],
             "severity": "warning",
-            "type": "footprint_symbol_mismatch"
+            "type": "net_conflict"
         },
         {
-            "description": "M2_SLOT8 doesn't match footprint given by symbol (Para_Custom:M2_SLOT8).",
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P11-Pad11)).",
             "items": [
                 {
-                    "description": "Footprint J_SSD2",
+                    "description": "Pad 11 [<no net>] of J_EDP on F.Cu",
                     "pos": {
-                        "x": 184.0,
-                        "y": 68.0
+                        "x": 102.0,
+                        "y": 6.4
                     },
-                    "uuid": "5e00d8ee-42a9-4c47-8521-522cb4d38545"
+                    "uuid": "30d3135e-ebff-449e-9abb-0d71e92e77bf"
                 }
             ],
             "severity": "warning",
-            "type": "footprint_symbol_mismatch"
+            "type": "net_conflict"
         },
         {
-            "description": "USBC_MOD_DOCK8 doesn't match footprint given by symbol (Para_Custom:USBC_MOD_DOCK8).",
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P12-Pad12)).",
             "items": [
                 {
-                    "description": "Footprint J_USBC_L",
+                    "description": "Pad 12 [<no net>] of J_EDP on F.Cu",
                     "pos": {
-                        "x": 12.0,
-                        "y": 64.0
+                        "x": 102.8,
+                        "y": 6.4
                     },
-                    "uuid": "17fa4277-9178-4825-b93e-998d1a3c621f"
+                    "uuid": "77c436be-8dfe-4705-8bc2-6c76de91100f"
                 }
             ],
             "severity": "warning",
-            "type": "footprint_symbol_mismatch"
+            "type": "net_conflict"
         },
         {
-            "description": "USBC_MOD_DOCK8 doesn't match footprint given by symbol (Para_Custom:USBC_MOD_DOCK8).",
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P13-Pad13)).",
             "items": [
                 {
-                    "description": "Footprint J_USBC_R",
+                    "description": "Pad 13 [<no net>] of J_EDP on F.Cu",
                     "pos": {
-                        "x": 228.0,
-                        "y": 64.0
+                        "x": 103.6,
+                        "y": 6.4
                     },
-                    "uuid": "b5ce82b0-4e80-45e0-ba0c-b9200956566c"
+                    "uuid": "3f30f996-8e19-4435-8bff-869d0d985246"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P14-Pad14)).",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of J_EDP on F.Cu",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 6.4
+                    },
+                    "uuid": "a4aeb933-3cfc-43d4-a2a3-d5bb828ce953"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_EDP-P15-Pad15)).",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of J_EDP on F.Cu",
+                    "pos": {
+                        "x": 105.2,
+                        "y": 6.4
+                    },
+                    "uuid": "85e41fd0-9b19-45f2-ab88-ae87de4d2134"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "JST_SH_BM04B_1p0mm_SMD doesn't match footprint given by symbol (Para_Lib:JST_SH_BM04B_1p0mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_FAN_L",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 18.0
+                    },
+                    "uuid": "7f94b379-8c6e-41de-9758-c53fb67f402e"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "M2_SLOT8 doesn't match footprint given by symbol (Para_Custom:M2_SLOT8).",
+            "description": "JST_SH_BM04B_1p0mm_SMD doesn't match footprint given by symbol (Para_Lib:JST_SH_BM04B_1p0mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_FAN_R",
+                    "pos": {
+                        "x": 188.0,
+                        "y": 18.0
+                    },
+                    "uuid": "367eb00a-b142-42ad-95ca-549e74d82ad9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "BTB_2x10_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x10_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_IO_L",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 66.0
+                    },
+                    "uuid": "6e2c1f22-9eb6-4c2c-bd97-fa2eff5b7cff"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 65.365
+                    },
+                    "uuid": "cc2d9d89-2037-4d12-8119-043a986550f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 62.825
+                    },
+                    "uuid": "60026b44-616a-409e-8ca7-5b6303b93d2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 8.7,
+                        "y": 61.555
+                    },
+                    "uuid": "b1ae202c-8c2f-43e0-9a1a-1aea3843378a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 11.3,
+                        "y": 70.445
+                    },
+                    "uuid": "edaa7364-ad5e-4c78-9af6-cbd1b0c25bba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 11.3,
+                        "y": 69.175
+                    },
+                    "uuid": "111a715b-2b07-4493-a1cf-83b52aa89508"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P14-Pad14)).",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 11.3,
+                        "y": 67.905
+                    },
+                    "uuid": "3f6087bc-1664-4965-8fd6-cd9137f8cdba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P15-Pad15)).",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 11.3,
+                        "y": 66.635
+                    },
+                    "uuid": "ec3be50d-47ad-4ff6-b5d2-27fd85de0c63"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_L-P16-Pad16)).",
+            "items": [
+                {
+                    "description": "Pad 16 [<no net>] of J_IO_L on F.Cu",
+                    "pos": {
+                        "x": 11.3,
+                        "y": 65.365
+                    },
+                    "uuid": "3680105c-02d9-4eba-9b02-0d1a3086704f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "BTB_2x10_P1p27mm_SMD doesn't match footprint given by symbol (Para_Lib:BTB_2x10_P1p27mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_IO_R",
+                    "pos": {
+                        "x": 230.0,
+                        "y": 66.0
+                    },
+                    "uuid": "2ea5ca76-35f2-4450-a301-919e30e688de"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 231.3,
+                        "y": 66.635
+                    },
+                    "uuid": "7f32d9b1-4443-49a3-8b1a-9c9b38cee465"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 231.3,
+                        "y": 69.175
+                    },
+                    "uuid": "85341612-acba-46e2-9e61-b6aea68ddc0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 231.3,
+                        "y": 70.445
+                    },
+                    "uuid": "6b0efa6c-b85a-4752-9385-4177b2278b09"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 228.7,
+                        "y": 61.555
+                    },
+                    "uuid": "59396112-f279-4b47-bc88-8feb30731ce5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P17-Pad17)).",
+            "items": [
+                {
+                    "description": "Pad 17 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 228.7,
+                        "y": 67.905
+                    },
+                    "uuid": "39776247-e499-41b3-ad78-cfe9d1668195"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_IO_R-P18-Pad18)).",
+            "items": [
+                {
+                    "description": "Pad 18 [<no net>] of J_IO_R on F.Cu",
+                    "pos": {
+                        "x": 228.7,
+                        "y": 69.175
+                    },
+                    "uuid": "0875a06f-7aca-4a64-ba61-a6eaa705138c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "FPC_0p5mm_30P_KBD_ZIF doesn't match footprint given by symbol (Para_Lib:FPC_0p5mm_30P_KBD_ZIF).",
+            "items": [
+                {
+                    "description": "Footprint J_KBD",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 84.0
+                    },
+                    "uuid": "263f359a-d702-475c-b87a-6dd937b66fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 82.9
+                    },
+                    "uuid": "b5b5ea5e-6a30-4073-bbe3-5a607b4176ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 122.8,
+                        "y": 82.9
+                    },
+                    "uuid": "d9c6b621-a500-4307-9de4-44d573c3e9e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 123.6,
+                        "y": 82.9
+                    },
+                    "uuid": "6b71c440-851c-4199-8552-7dada8a2065f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 124.4,
+                        "y": 82.9
+                    },
+                    "uuid": "987c7ae0-cfb7-4482-9f3f-4a6ad9cbf464"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 125.2,
+                        "y": 82.9
+                    },
+                    "uuid": "a0e21942-e5a9-44a3-8bd9-7fd8c05d2b4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 82.9
+                    },
+                    "uuid": "3ca9abd0-6584-469b-a12d-e77c6a201493"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 126.8,
+                        "y": 82.9
+                    },
+                    "uuid": "2b85b7a3-7bf4-4273-ba17-a6860f3d1d7a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 127.6,
+                        "y": 82.9
+                    },
+                    "uuid": "960805f9-a461-40d9-8b59-3d1a7dd8a41e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P14-Pad14)).",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 82.9
+                    },
+                    "uuid": "c07f788f-4977-4a26-8999-4a3c6a21bda9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_KBD-P15-Pad15)).",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of J_KBD on F.Cu",
+                    "pos": {
+                        "x": 129.2,
+                        "y": 82.9
+                    },
+                    "uuid": "9802b3cc-95c0-4e6f-9c1d-3486327d5bc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "LotES_M2_Key_67P_SMD doesn't match footprint given by symbol (Para_Lib:LotES_M2_Key_67P_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_NVME1",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 52.0
+                    },
+                    "uuid": "69536221-d929-4f7a-9e19-a26ba07cd130"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 37.45,
+                        "y": 50.9
+                    },
+                    "uuid": "237b26dc-7a28-4bbb-9acf-c00131b8cc73"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 38.55,
+                        "y": 50.9
+                    },
+                    "uuid": "0bfcd29a-967d-48af-9189-481da29d0b91"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 39.65,
+                        "y": 50.9
+                    },
+                    "uuid": "ec868f0a-334f-4ce6-bcac-06ba3543ddaa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 40.75,
+                        "y": 50.9
+                    },
+                    "uuid": "ffd40e5b-a89f-4ec6-9a0f-29224b0da867"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 41.85,
+                        "y": 50.9
+                    },
+                    "uuid": "9cc34af8-c371-4765-b8e3-30be7e458934"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 42.95,
+                        "y": 50.9
+                    },
+                    "uuid": "86e50932-f0a4-41ef-bcb7-362ee2fb516a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME1-M13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J_NVME1 on F.Cu",
+                    "pos": {
+                        "x": 44.05,
+                        "y": 50.9
+                    },
+                    "uuid": "8fa2d1ed-a868-45cd-8f76-772147c7567c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "LotES_M2_Key_67P_SMD doesn't match footprint given by symbol (Para_Lib:LotES_M2_Key_67P_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_NVME2",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 52.0
+                    },
+                    "uuid": "05060c79-d291-4973-8729-f1037d6634fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 185.45,
+                        "y": 50.9
+                    },
+                    "uuid": "86add0a2-d282-4108-a4c2-623f82d71617"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 186.55,
+                        "y": 50.9
+                    },
+                    "uuid": "1f83a50c-1e2c-4a45-a3c9-2cdef4fbf6c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 187.65,
+                        "y": 50.9
+                    },
+                    "uuid": "f74c56ac-7a4c-4812-a034-98874713bec7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 188.75,
+                        "y": 50.9
+                    },
+                    "uuid": "096f858b-4a15-4559-904f-ff8deb6bdc97"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 189.85,
+                        "y": 50.9
+                    },
+                    "uuid": "ea2ebb14-0c70-43c6-8fcc-257e0afbee8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 190.95,
+                        "y": 50.9
+                    },
+                    "uuid": "363dd8c2-bf0e-4a6a-b579-7aa70853b930"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_NVME2-M13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J_NVME2 on F.Cu",
+                    "pos": {
+                        "x": 192.05,
+                        "y": 50.9
+                    },
+                    "uuid": "0e06cd23-2db5-494d-8105-5f73904471e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "JST_SH_BM04B_1p0mm_SMD doesn't match footprint given by symbol (Para_Lib:JST_SH_BM04B_1p0mm_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_SPK",
+                    "pos": {
+                        "x": 194.0,
+                        "y": 84.0
+                    },
+                    "uuid": "18a05513-3d01-4c13-a42d-2760b5a367d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "FPC_0p5mm_8P_ZIF doesn't match footprint given by symbol (Para_Lib:FPC_0p5mm_8P_ZIF).",
+            "items": [
+                {
+                    "description": "Footprint J_TP",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 84.0
+                    },
+                    "uuid": "36632682-3cbb-4fe0-9b3c-096a5d3cb2ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_TP-P5-Pad5)).",
+            "items": [
+                {
+                    "description": "Pad 5 [<no net>] of J_TP on F.Cu",
+                    "pos": {
+                        "x": 165.4,
+                        "y": 82.9
+                    },
+                    "uuid": "814be2a2-ac44-4d6d-a728-544d26316871"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_TP-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_TP on F.Cu",
+                    "pos": {
+                        "x": 166.2,
+                        "y": 82.9
+                    },
+                    "uuid": "bffabf2f-5c5c-47f9-884c-f0e51dbbb4de"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_TP-P7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_TP on F.Cu",
+                    "pos": {
+                        "x": 167.0,
+                        "y": 82.9
+                    },
+                    "uuid": "7c0ecde5-f474-4eb3-bfe1-095ba5588523"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "LotES_M2_Key_67P_SMD doesn't match footprint given by symbol (Para_Lib:LotES_M2_Key_67P_SMD).",
             "items": [
                 {
                     "description": "Footprint J_WIFI",
                     "pos": {
-                        "x": 174.0,
-                        "y": 12.0
+                        "x": 172.0,
+                        "y": 10.0
                     },
-                    "uuid": "928526fd-f23a-4b30-90d4-47093e05e83b"
+                    "uuid": "1702d88b-6376-42fd-a300-5ee3db6c67d0"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "IND_6060 doesn't match footprint given by symbol (Para_Custom:IND_6060).",
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M2-Pad2)).",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 165.95,
+                        "y": 8.9
+                    },
+                    "uuid": "d452325a-3414-4e55-b6ed-de5b2c2ed469"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 170.35,
+                        "y": 8.9
+                    },
+                    "uuid": "d34b4a99-cb84-4743-bf61-8acbf965313d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 171.45,
+                        "y": 8.9
+                    },
+                    "uuid": "271bf8c9-b914-49e3-b370-a23ade0449e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 172.55,
+                        "y": 8.9
+                    },
+                    "uuid": "ca71462c-47fb-4869-bb07-8e483f57c5c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 173.65,
+                        "y": 8.9
+                    },
+                    "uuid": "c4a98ff7-cd31-429b-98c3-4e80d19473f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 174.75,
+                        "y": 8.9
+                    },
+                    "uuid": "f4ab3046-ac94-4ebd-abe1-7b95d55ef6f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 175.85,
+                        "y": 8.9
+                    },
+                    "uuid": "2f28caab-d049-47e6-b6e3-2975a9ee834c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 176.95,
+                        "y": 8.9
+                    },
+                    "uuid": "8bb4915c-cf22-4341-8266-9abfe6db8fca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_WIFI-M13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J_WIFI on F.Cu",
+                    "pos": {
+                        "x": 178.05,
+                        "y": 8.9
+                    },
+                    "uuid": "4dc71da9-f41c-435e-8671-2e87a106879c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "L_Bourns_SRP5030T doesn't match footprint given by symbol (Para_Lib:L_Bourns_SRP5030T).",
             "items": [
                 {
                     "description": "Footprint L_3V35",
                     "pos": {
-                        "x": 142.0,
-                        "y": 73.5
+                        "x": 72.0,
+                        "y": 76.0
                     },
-                    "uuid": "99354ee8-68a7-4112-85c9-f4f2849ae673"
+                    "uuid": "d4321ce7-03e6-471a-b7d6-39f228a04166"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "IND_6060 doesn't match footprint given by symbol (Para_Custom:IND_6060).",
+            "description": "L_1008_2520Metric doesn't match footprint given by symbol (Para_Lib:L_1008_2520Metric).",
+            "items": [
+                {
+                    "description": "Footprint L_5V",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 52.0
+                    },
+                    "uuid": "c83a861d-8ded-411e-bda8-9454755451ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_Bourns_SRP5030T doesn't match footprint given by symbol (Para_Lib:L_Bourns_SRP5030T).",
+            "items": [
+                {
+                    "description": "Footprint L_12V",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 64.0
+                    },
+                    "uuid": "a13cbb63-2fac-4b1d-86ff-8b24c159c432"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_1008_2520Metric doesn't match footprint given by symbol (Para_Lib:L_1008_2520Metric).",
+            "items": [
+                {
+                    "description": "Footprint L_BL",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 7.5
+                    },
+                    "uuid": "bf51ed3f-0da3-4f17-8120-ce91fccc4961"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_Bourns_SRP5030T doesn't match footprint given by symbol (Para_Lib:L_Bourns_SRP5030T).",
             "items": [
                 {
                     "description": "Footprint L_CHG",
                     "pos": {
-                        "x": 98.0,
-                        "y": 73.5
+                        "x": 62.0,
+                        "y": 64.0
                     },
-                    "uuid": "912d5b3b-feba-4993-9062-936be88d14d3"
+                    "uuid": "a6978a5e-2b7d-475f-8c60-16d5bbded2f4"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "BUCK_QFN doesn't match footprint given by symbol (Para_Custom:BUCK_QFN).",
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBB5",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 58.0
+                    },
+                    "uuid": "b9f627ad-eebe-4b26-bea3-748dd6ed883b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBB12",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 54.5
+                    },
+                    "uuid": "73a39ac8-1b7b-496e-bfef-769e2a61e080"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBB33",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 83.0
+                    },
+                    "uuid": "d7214654-54d9-4953-ba9c-423d8092f274"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBT5",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 58.0
+                    },
+                    "uuid": "49f76ffb-c768-4415-8924-1b81fc0f2e64"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBT12",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 50.0
+                    },
+                    "uuid": "f5d17310-3d92-475a-83d7-ae040352f31d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_FBT33",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 83.0
+                    },
+                    "uuid": "e88b287f-5766-476a-a239-b64f218ab671"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_HALL",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 85.0
+                    },
+                    "uuid": "5abe2acf-c2c0-4f45-a01e-155b703b50c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_RTC",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 61.0
+                    },
+                    "uuid": "ed9a4a3e-80bc-4e89-84bf-e9e580c548ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "TI_RPA0010A doesn't match footprint given by symbol (Para_Lib:TI_RPA0010A).",
             "items": [
                 {
                     "description": "Footprint U_3V35",
                     "pos": {
-                        "x": 142.0,
-                        "y": 62.0
+                        "x": 62.0,
+                        "y": 76.0
                     },
-                    "uuid": "98547606-0bd6-4386-af26-5862e6202e73"
+                    "uuid": "704f3187-5d16-405a-b849-61a3a525267f"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "NVDC_QFN doesn't match footprint given by symbol (Para_Custom:NVDC_QFN).",
+            "description": "Pad missing net given by schematic (unconnected-(U_3V35-PG-Pad4)).",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U_3V35 on F.Cu",
+                    "pos": {
+                        "x": 60.6,
+                        "y": 76.75
+                    },
+                    "uuid": "8424998f-373a-493c-b6af-11b08d52fcce"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_3V35-SS-Pad5)).",
+            "items": [
+                {
+                    "description": "Pad 5 [<no net>] of U_3V35 on F.Cu",
+                    "pos": {
+                        "x": 61.07,
+                        "y": 77.4
+                    },
+                    "uuid": "12c24cab-f1c2-4481-8ac3-b04cb6e1e989"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_3V35-BOOT-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of U_3V35 on F.Cu",
+                    "pos": {
+                        "x": 62.87,
+                        "y": 77.4
+                    },
+                    "uuid": "eb93faa2-06cc-4078-86a4-3ae720a9902c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Para_Lib:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U_5V",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 52.0
+                    },
+                    "uuid": "7af0c19b-3e06-4baf-91db-f3da11e1b25b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_5V-BOOT-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U_5V on F.Cu",
+                    "pos": {
+                        "x": 106.1375,
+                        "y": 51.05
+                    },
+                    "uuid": "cc31c8ed-5f7c-4dfe-85ee-c595d6dae810"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "TI_RPA0010A doesn't match footprint given by symbol (Para_Lib:TI_RPA0010A).",
+            "items": [
+                {
+                    "description": "Footprint U_12V",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 52.0
+                    },
+                    "uuid": "9e18b319-e761-46af-952a-86ba796500a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_12V-PG-Pad4)).",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U_12V on F.Cu",
+                    "pos": {
+                        "x": 82.6,
+                        "y": 52.75
+                    },
+                    "uuid": "1e2cb515-4a5a-4bbe-bd9d-63320cd730dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_12V-SS-Pad5)).",
+            "items": [
+                {
+                    "description": "Pad 5 [<no net>] of U_12V on F.Cu",
+                    "pos": {
+                        "x": 83.07,
+                        "y": 53.4
+                    },
+                    "uuid": "b2d87fc7-b7ba-46c6-8ad5-9c0281c25ee5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_12V-BOOT-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of U_12V on F.Cu",
+                    "pos": {
+                        "x": 84.87,
+                        "y": 53.4
+                    },
+                    "uuid": "4151ac8d-ddcf-41ae-9455-da837573ab8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "MSOP-8_3x3mm_P0p65 doesn't match footprint given by symbol (Para_Lib:MSOP-8_3x3mm_P0p65).",
+            "items": [
+                {
+                    "description": "Footprint U_AMP_L",
+                    "pos": {
+                        "x": 192.0,
+                        "y": 74.0
+                    },
+                    "uuid": "ffbef3d8-a390-43c2-bbaa-904a1f2e7a84"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_AMP_L-P2-Pad2)).",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] of U_AMP_L on F.Cu",
+                    "pos": {
+                        "x": 190.5,
+                        "y": 73.675
+                    },
+                    "uuid": "a20f0c66-b72d-4ce4-8bb5-0ad30808069b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_AMP_L-P3-Pad3)).",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of U_AMP_L on F.Cu",
+                    "pos": {
+                        "x": 190.5,
+                        "y": 74.325
+                    },
+                    "uuid": "886364af-0885-4922-91d4-efee8cce70e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "MSOP-8_3x3mm_P0p65 doesn't match footprint given by symbol (Para_Lib:MSOP-8_3x3mm_P0p65).",
+            "items": [
+                {
+                    "description": "Footprint U_AMP_R",
+                    "pos": {
+                        "x": 202.0,
+                        "y": 74.0
+                    },
+                    "uuid": "78924f15-367d-4636-b670-891924bbaee7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_AMP_R-P2-Pad2)).",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] of U_AMP_R on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 73.675
+                    },
+                    "uuid": "5d2cc3ef-0e54-461c-9c81-25672c67d62e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_AMP_R-P3-Pad3)).",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of U_AMP_R on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 74.325
+                    },
+                    "uuid": "4501a807-fe87-43e7-bbdc-970de5134dc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Para_Lib:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U_BL",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 7.5
+                    },
+                    "uuid": "c207a085-033d-41bc-8da0-2586f4df068a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_BL-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U_BL on F.Cu",
+                    "pos": {
+                        "x": 124.6375,
+                        "y": 6.55
+                    },
+                    "uuid": "86166be8-cfa5-4c12-9222-ec8de2ce35ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm doesn't match footprint given by symbol (Para_Lib:Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm).",
             "items": [
                 {
                     "description": "Footprint U_CHG",
                     "pos": {
-                        "x": 98.0,
-                        "y": 62.0
+                        "x": 62.0,
+                        "y": 52.0
                     },
-                    "uuid": "f7b8bf89-515e-414b-88eb-218f2d704ac6"
+                    "uuid": "d9bf13cb-41cd-414f-9113-b4cea02e4b50"
                 }
             ],
             "severity": "warning",
             "type": "footprint_symbol_mismatch"
         },
         {
-            "description": "Extra footprint",
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_1-Pad1)).",
             "items": [
                 {
-                    "description": "Footprint H2",
+                    "description": "Pad 1 [<no net>] of U_CHG on F.Cu",
                     "pos": {
-                        "x": 192.0,
-                        "y": 6.0
+                        "x": 60.1,
+                        "y": 50.4
                     },
-                    "uuid": "0b0a976f-2b3d-4a91-99eb-4282863946c6"
+                    "uuid": "631f9466-8073-41e2-8bc5-a76d09378d16"
                 }
             ],
             "severity": "warning",
-            "type": "extra_footprint"
+            "type": "net_conflict"
         },
         {
-            "description": "Extra footprint",
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_4-Pad4)).",
             "items": [
                 {
-                    "description": "Footprint H3",
+                    "description": "Pad 4 [<no net>] of U_CHG on F.Cu",
                     "pos": {
-                        "x": 6.0,
-                        "y": 46.0
+                        "x": 60.1,
+                        "y": 51.6
                     },
-                    "uuid": "2aa676ad-8ba0-4ae6-ace0-337870cc0992"
+                    "uuid": "366ac494-f294-4628-a2ea-0fd881c4dda3"
                 }
             ],
             "severity": "warning",
-            "type": "extra_footprint"
+            "type": "net_conflict"
         },
         {
-            "description": "Extra footprint",
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_5-Pad5)).",
             "items": [
                 {
-                    "description": "Footprint H5",
+                    "description": "Pad 5 [<no net>] of U_CHG on F.Cu",
                     "pos": {
-                        "x": 6.0,
-                        "y": 86.0
+                        "x": 60.1,
+                        "y": 52.0
                     },
-                    "uuid": "300efb52-66c4-4e93-b61b-e1428b213334"
+                    "uuid": "a1fe6d95-0e3e-4013-962d-e08dd4b68920"
                 }
             ],
             "severity": "warning",
-            "type": "extra_footprint"
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 60.1,
+                        "y": 52.4
+                    },
+                    "uuid": "fa0ea7d1-a57a-4470-9b2c-2ca9374ea5b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_7-Pad7)).",
+            "items": [
+                {
+                    "description": "Pad 7 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 60.1,
+                        "y": 52.8
+                    },
+                    "uuid": "25ce207b-0c41-4993-a163-978751f30781"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 53.9
+                    },
+                    "uuid": "e72dc706-ca98-4498-b951-328e097063b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 61.4,
+                        "y": 53.9
+                    },
+                    "uuid": "739f8524-620c-4a59-9313-4f5d7afb128e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 61.8,
+                        "y": 53.9
+                    },
+                    "uuid": "38e7ace2-a4bf-4fac-a660-7d1beb865f32"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_18-Pad18)).",
+            "items": [
+                {
+                    "description": "Pad 18 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 63.875,
+                        "y": 52.8
+                    },
+                    "uuid": "160af852-e093-4c4c-a229-b4ca75c668b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_19-Pad19)).",
+            "items": [
+                {
+                    "description": "Pad 19 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 63.8625,
+                        "y": 52.4
+                    },
+                    "uuid": "8ad8cad5-dde0-4f05-907b-3f3a32a77eb3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_20-Pad20)).",
+            "items": [
+                {
+                    "description": "Pad 20 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 52.0
+                    },
+                    "uuid": "09b63571-e6fd-4202-81e9-b338185b79a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_21-Pad21)).",
+            "items": [
+                {
+                    "description": "Pad 21 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 51.6
+                    },
+                    "uuid": "a8632c47-3e9a-46c1-8af6-0c2a9258c8a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_24-Pad24)).",
+            "items": [
+                {
+                    "description": "Pad 24 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 63.8625,
+                        "y": 50.4
+                    },
+                    "uuid": "ca06aecd-9cb7-46b9-a487-d047bd5274e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CHG-BQ_29-Pad29)).",
+            "items": [
+                {
+                    "description": "Pad 29 [<no net>] of U_CHG on F.Cu",
+                    "pos": {
+                        "x": 61.1,
+                        "y": 50.275
+                    },
+                    "uuid": "ad388280-3da6-46e9-93cd-6e04768779e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "QFN28_4x4mm_P0p4_EP doesn't match footprint given by symbol (Para_Lib:QFN28_4x4mm_P0p4_EP).",
+            "items": [
+                {
+                    "description": "Footprint U_CODEC",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 74.0
+                    },
+                    "uuid": "e5ab1f1f-983f-4653-ba82-a5485f6a091e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 179.1,
+                        "y": 76.0
+                    },
+                    "uuid": "248558f8-29c6-4d8e-8ae0-f31be238633a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P17-Pad17)).",
+            "items": [
+                {
+                    "description": "Pad 17 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 74.45
+                    },
+                    "uuid": "9d49dbff-06cd-44bb-9045-8e7456a5f4ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P18-Pad18)).",
+            "items": [
+                {
+                    "description": "Pad 18 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 74.0
+                    },
+                    "uuid": "bde2bd4c-1dde-4eb7-ae13-e7bd22b027ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P19-Pad19)).",
+            "items": [
+                {
+                    "description": "Pad 19 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 73.55
+                    },
+                    "uuid": "7e8f9230-c2e4-42ea-bb1d-cace3421a1f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P20-Pad20)).",
+            "items": [
+                {
+                    "description": "Pad 20 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 73.1
+                    },
+                    "uuid": "8ba27d56-568c-4553-8d94-d07e064dd60f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P21-Pad21)).",
+            "items": [
+                {
+                    "description": "Pad 21 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 72.65
+                    },
+                    "uuid": "5f949e45-a1e0-432d-ae24-c9e954213069"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P22-Pad22)).",
+            "items": [
+                {
+                    "description": "Pad 22 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 181.35,
+                        "y": 72.0
+                    },
+                    "uuid": "6bbed415-513a-4e19-9e92-4503c4182aad"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P23-Pad23)).",
+            "items": [
+                {
+                    "description": "Pad 23 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 180.9,
+                        "y": 72.0
+                    },
+                    "uuid": "05e2146e-73a3-43a0-abb2-664da74a9e28"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P24-Pad24)).",
+            "items": [
+                {
+                    "description": "Pad 24 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 180.45,
+                        "y": 72.0
+                    },
+                    "uuid": "0cd05cab-d09e-43cc-b2da-a98d31cb9b3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P25-Pad25)).",
+            "items": [
+                {
+                    "description": "Pad 25 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 72.0
+                    },
+                    "uuid": "c2d3aa1b-9c73-4737-b0eb-58651a4c1f79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P26-Pad26)).",
+            "items": [
+                {
+                    "description": "Pad 26 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 179.55,
+                        "y": 72.0
+                    },
+                    "uuid": "3fedc23f-4f57-4563-b416-811e195c459b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P27-Pad27)).",
+            "items": [
+                {
+                    "description": "Pad 27 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 179.1,
+                        "y": 72.0
+                    },
+                    "uuid": "249e1b82-3ef7-4040-945a-ad4896df3cb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_CODEC-P28-Pad28)).",
+            "items": [
+                {
+                    "description": "Pad 28 [<no net>] of U_CODEC on F.Cu",
+                    "pos": {
+                        "x": 178.65,
+                        "y": 72.0
+                    },
+                    "uuid": "3987801b-4b4f-491a-845f-0dd0a1d195a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "QFN28_4x4mm_P0p4_EP doesn't match footprint given by symbol (Para_Lib:QFN28_4x4mm_P0p4_EP).",
+            "items": [
+                {
+                    "description": "Footprint U_EC",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 56.0
+                    },
+                    "uuid": "d85e8f46-474a-4e68-b3d1-942ce20dc9d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P17-Pad17)).",
+            "items": [
+                {
+                    "description": "Pad 17 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 56.45
+                    },
+                    "uuid": "b8a0502b-91a2-4966-a043-889db2d33128"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P18-Pad18)).",
+            "items": [
+                {
+                    "description": "Pad 18 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 56.0
+                    },
+                    "uuid": "13a06474-5587-4b92-a68d-4c56740ac4b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P19-Pad19)).",
+            "items": [
+                {
+                    "description": "Pad 19 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 55.55
+                    },
+                    "uuid": "aa9ddfe0-6116-41db-ac57-5e8ee210a0a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P20-Pad20)).",
+            "items": [
+                {
+                    "description": "Pad 20 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 55.1
+                    },
+                    "uuid": "3b534c7e-b040-4385-94c8-57e9c77c73b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P21-Pad21)).",
+            "items": [
+                {
+                    "description": "Pad 21 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 54.65
+                    },
+                    "uuid": "59a05584-2b36-4c3e-b1b8-dec45797f3e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P22-Pad22)).",
+            "items": [
+                {
+                    "description": "Pad 22 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 133.35,
+                        "y": 54.0
+                    },
+                    "uuid": "154ee897-6656-4eb7-be23-fe1c9f3dbc5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P23-Pad23)).",
+            "items": [
+                {
+                    "description": "Pad 23 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 132.9,
+                        "y": 54.0
+                    },
+                    "uuid": "5426416b-0c57-47e5-a0d5-743e11d66e80"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P24-Pad24)).",
+            "items": [
+                {
+                    "description": "Pad 24 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 132.45,
+                        "y": 54.0
+                    },
+                    "uuid": "f764f89c-26c1-4e81-98ca-919df8fde4dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P25-Pad25)).",
+            "items": [
+                {
+                    "description": "Pad 25 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 54.0
+                    },
+                    "uuid": "c69a0d64-cb4f-45e1-8e4e-a2e2a545f9c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P26-Pad26)).",
+            "items": [
+                {
+                    "description": "Pad 26 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 131.55,
+                        "y": 54.0
+                    },
+                    "uuid": "3917135f-5c22-4541-a78f-3c75ca535691"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P27-Pad27)).",
+            "items": [
+                {
+                    "description": "Pad 27 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 131.1,
+                        "y": 54.0
+                    },
+                    "uuid": "8dd45608-d0c0-4656-abe6-15e52988bffc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_EC-P28-Pad28)).",
+            "items": [
+                {
+                    "description": "Pad 28 [<no net>] of U_EC on F.Cu",
+                    "pos": {
+                        "x": 130.65,
+                        "y": 54.0
+                    },
+                    "uuid": "55c21fd8-271e-4e86-9daf-d067bf675b4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "SOT-23-3_Std doesn't match footprint given by symbol (Para_Lib:SOT-23-3_Std).",
+            "items": [
+                {
+                    "description": "Footprint U_HALL",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 85.0
+                    },
+                    "uuid": "86bd636d-c98a-433e-a835-d4000eb0a5a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-5 doesn't match footprint given by symbol (Para_Lib:SOT-23-5).",
+            "items": [
+                {
+                    "description": "Footprint U_HPD",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 7.5
+                    },
+                    "uuid": "206bd37e-68f5-42c2-8419-1950821bcb93"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_HPD-P1-Pad1)).",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U_HPD on F.Cu",
+                    "pos": {
+                        "x": 114.8625,
+                        "y": 6.55
+                    },
+                    "uuid": "f8cda8fd-1b58-4764-a38e-115d6e44955a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "FUSB302B_QFN16_3x3 doesn't match footprint given by symbol (Para_Lib:FUSB302B_QFN16_3x3).",
+            "items": [
+                {
+                    "description": "Footprint U_PD_L",
+                    "pos": {
+                        "x": 22.0,
+                        "y": 66.0
+                    },
+                    "uuid": "31103047-28b9-4dc1-86ec-a4fcfccd0529"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 22.75,
+                        "y": 67.5
+                    },
+                    "uuid": "6e061fe4-3c45-4e8c-92b6-16cc4d15d5f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 66.75
+                    },
+                    "uuid": "2253425c-d9b9-4a6f-9a59-684a9f1911ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 66.25
+                    },
+                    "uuid": "ba4dd58e-d2ce-462b-8871-f8c9fffa48ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 65.75
+                    },
+                    "uuid": "09ee0d15-81ef-4f58-9880-bf20679b0ef8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 65.25
+                    },
+                    "uuid": "e5fadfd5-f63d-4921-bbb9-52bc7d5830a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 22.75,
+                        "y": 64.5
+                    },
+                    "uuid": "9536e544-e62f-4ea2-bb50-630e692778de"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_14-Pad14)).",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 22.25,
+                        "y": 64.5
+                    },
+                    "uuid": "afc94b50-eb6a-4fb6-97ab-44e9603ecb32"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_15-Pad15)).",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 21.75,
+                        "y": 64.5
+                    },
+                    "uuid": "89b9c2ff-0038-4d95-babe-d9a30c0b2504"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_L-PD_16-Pad16)).",
+            "items": [
+                {
+                    "description": "Pad 16 [<no net>] of U_PD_L on F.Cu",
+                    "pos": {
+                        "x": 21.25,
+                        "y": 64.5
+                    },
+                    "uuid": "26b62459-67fc-4715-afe9-5de366c6bc24"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "FUSB302B_QFN16_3x3 doesn't match footprint given by symbol (Para_Lib:FUSB302B_QFN16_3x3).",
+            "items": [
+                {
+                    "description": "Footprint U_PD_R",
+                    "pos": {
+                        "x": 216.0,
+                        "y": 66.0
+                    },
+                    "uuid": "60b41ccd-b617-4538-99bb-7b40bf9450ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_8-Pad8)).",
+            "items": [
+                {
+                    "description": "Pad 8 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 216.75,
+                        "y": 67.5
+                    },
+                    "uuid": "6b2ed372-c8be-43ed-a86e-4760c27fab14"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_9-Pad9)).",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 217.5,
+                        "y": 66.75
+                    },
+                    "uuid": "332c9c36-2de8-4da3-8fed-f55281456684"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_10-Pad10)).",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 217.5,
+                        "y": 66.25
+                    },
+                    "uuid": "5e75b7a7-04ba-4d04-b52a-7f7e8dee691b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_11-Pad11)).",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 217.5,
+                        "y": 65.75
+                    },
+                    "uuid": "c889ae53-83c0-4ea9-bc4e-9ed4a87035d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_12-Pad12)).",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 217.5,
+                        "y": 65.25
+                    },
+                    "uuid": "7e8295c1-c609-46a0-853f-5e08870ec929"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_13-Pad13)).",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 216.75,
+                        "y": 64.5
+                    },
+                    "uuid": "93ee8ef6-3276-43f5-bf05-f2697a4bd8d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_14-Pad14)).",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 216.25,
+                        "y": 64.5
+                    },
+                    "uuid": "dc8f8d14-1db4-4d41-921e-acc55f2a27bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_15-Pad15)).",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 215.75,
+                        "y": 64.5
+                    },
+                    "uuid": "8f28e0be-86b1-463e-9d0e-1e6a6032961a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_PD_R-PD_16-Pad16)).",
+            "items": [
+                {
+                    "description": "Pad 16 [<no net>] of U_PD_R on F.Cu",
+                    "pos": {
+                        "x": 215.25,
+                        "y": 64.5
+                    },
+                    "uuid": "83e3466f-c58d-4f16-b584-acbe7b68e3df"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "WSON-8_2x2mm_P0p5_EP doesn't match footprint given by symbol (Para_Lib:WSON-8_2x2mm_P0p5_EP).",
+            "items": [
+                {
+                    "description": "Footprint U_SSD1_SW",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 64.0
+                    },
+                    "uuid": "9f0a3169-d454-4c7f-a53e-c16afafca30f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_SSD1_SW-P4-Pad4)).",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U_SSD1_SW on F.Cu",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 64.75
+                    },
+                    "uuid": "1033fd0e-7053-419c-aa4f-5bbab7c37315"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_SSD1_SW-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U_SSD1_SW on F.Cu",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 64.25
+                    },
+                    "uuid": "dec1cc68-6929-4ffd-aa2b-1ee3e9dc2fe4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "WSON-8_2x2mm_P0p5_EP doesn't match footprint given by symbol (Para_Lib:WSON-8_2x2mm_P0p5_EP).",
+            "items": [
+                {
+                    "description": "Footprint U_SSD2_SW",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 64.0
+                    },
+                    "uuid": "a083bbd7-409e-417c-bbe3-bd2213769050"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_SSD2_SW-P4-Pad4)).",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U_SSD2_SW on F.Cu",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 64.75
+                    },
+                    "uuid": "3c914ea6-8dcc-43e3-9d37-d35eab75ff0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U_SSD2_SW-P6-Pad6)).",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U_SSD2_SW on F.Cu",
+                    "pos": {
+                        "x": 187.0,
+                        "y": 64.25
+                    },
+                    "uuid": "ed479cef-11e2-4e44-8b5e-c4d3fe878cdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
         },
         {
             "description": "Extra footprint",
@@ -287,7 +2822,7 @@
                         "x": 234.0,
                         "y": 86.0
                     },
-                    "uuid": "be74df19-8f0d-4587-8be8-cdc794ca9b8e"
+                    "uuid": "5f139dd9-fd52-4662-bb44-59bc561ee3c7"
                 }
             ],
             "severity": "warning",
@@ -302,7 +2837,22 @@
                         "x": 48.0,
                         "y": 6.0
                     },
-                    "uuid": "c69665a8-2bbc-4b1d-a192-408dea8ebc16"
+                    "uuid": "633c9a8e-a3aa-4384-8260-54756c10d7d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 86.0
+                    },
+                    "uuid": "8fc3c470-c946-42ab-b8f2-72fbdb07becb"
                 }
             ],
             "severity": "warning",
@@ -317,7 +2867,52 @@
                         "x": 234.0,
                         "y": 46.0
                     },
-                    "uuid": "fce70079-2b90-49fd-96ce-b253b3d21bf5"
+                    "uuid": "91d1800b-285d-4c18-ae68-b2ad566331e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 192.0,
+                        "y": 6.0
+                    },
+                    "uuid": "c379740e-974e-4d43-90ab-3e00fd8c087a"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 46.0
+                    },
+                    "uuid": "c3fab19d-8813-44aa-a263-b32f0a7b9329"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 70.0
+                    },
+                    "uuid": "ea665707-c6d4-4aed-92fa-e3497aae383c"
                 }
             ],
             "severity": "warning",
@@ -326,5 +2921,66 @@
     ],
     "source": "Para_P15_Perimeter_Host_6L.kicad_pcb",
     "unconnected_items": [],
-    "violations": []
+    "violations": [
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of U_PD_L on F.Silkscreen",
+                    "pos": {
+                        "x": 21.1,
+                        "y": 65.1
+                    },
+                    "uuid": "a360d16e-014f-4bdd-8526-bf9e1f9dec1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of U_PD_R on F.Silkscreen",
+                    "pos": {
+                        "x": 215.1,
+                        "y": 65.1
+                    },
+                    "uuid": "8ac0f0d8-f741-47c5-a8a1-83fb6b5963ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of U_EC on F.Silkscreen",
+                    "pos": {
+                        "x": 130.6,
+                        "y": 54.6
+                    },
+                    "uuid": "061a7c73-b8c9-4b1c-8087-47f98c366486"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of U_CODEC on F.Silkscreen",
+                    "pos": {
+                        "x": 178.6,
+                        "y": 72.6
+                    },
+                    "uuid": "5f727196-63a5-4619-b849-0010010ae9b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
 }

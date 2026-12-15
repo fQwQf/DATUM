@@ -1,15 +1,20 @@
 # Para Book Lite（工程目录 `A14/`）
 
-14.0" 3:2 纯无风扇超薄 Linux 轻薄开发本，锁定 **Rockchip RK3588**（6–8 W 温控软限功 + 1.0 mm 铜均热板直导 `#23262A` 全铝机身），整机包络 `308 × 218 × 11.8→10.4 mm`，底盖仅 6 颗防丢 `Torx T5` 螺钉实现单面快拆。
+14.0" 级 3:2 纯无风扇超薄 Linux 开发本，搭载 **Rockchip RK3588**（`8–18 W` 肤温闭环软限功 + `1.0 mm` 烧结紫铜均热板凸台穿窗直触裸晶），整机包络 `308 × 218 × 11.8→10.4 mm`。采用 **A/C 壳浅腔 `6061-T6` CNC + D 壳 `1.2 mm` `5052-H32` 钣金冲压加强筋底盖**，仅拧开 6 颗防丢 `Torx T5` 螺钉即可单面快拆全套核心模块（准系统 `1k` 量产 BOM **`¥1,452`**，带盘带电源全配 **`¥1,840`**）。
 
-## 目录结构与当前工程状态
+![Para Book Lite 与 Para Book 1:1 CAD 光追外观渲染图](../docs/renders/Para_Book_Lite_and_Book_Cycles_Render.png)
 
-1. **可立即打样验证的真实焊盘子板与固件（EVT-0 台架级）**：
-   - [`pcb/core-host/A14-Core-host.kicad_pro`](pcb/core-host/A14-Core-host.kicad_pro)：真实 `TPS56837` 4.0 V / 3 A 供电短主板与 6 A 弹片接口（可立即打样做假负载首件，详见[`a14-host-power.md`](../docs/engineering/a14-host-power.md)）。
-   - [`pcb/core-3588l/A14-Core-3588L.kicad_pro`](pcb/core-3588l/A14-Core-3588L.kicad_pro)：对准 `Core-3588L` 556-land 模块与中央避让铣窗的首启供电/串口/USB 恢复载板（详见[`a14-core-carrier.md`](../docs/engineering/a14-core-carrier.md)），配套独立烧录工装 [`prototypes/A14/USB-loader`](../prototypes/A14/USB-loader/README.md)。
-   - [`firmware/`](firmware/a14-nvme.dtsi)：设备树片段与参考固件 SHA-256 锁定记录（详见[`a14-reference-boot.md`](../docs/engineering/a14-reference-boot.md)）。
-2. **模块化三板定型拓扑与水密三维 CAD**：
-   - [`cad/Para_Book_Lite_Modular.scad`](cad/Para_Book_Lite_Modular.scad) · [`1:1 包络 DXF`](cad/Para_A14_308x218_6Screw_T5_Envelope_1to1.dxf) · [`水密 STL`](cad/stl) · 现货电池试排 [`cad/A14-stock-retail.scad`](cad/A14-stock-retail.scad)。
-   - [`pcb/core-subcard/Para_A14_Core_Subcard_6L.kicad_pro`](pcb/core-subcard/Para_A14_Core_Subcard_6L.kicad_pro)（带 `19.05×22.85 mm` 实铣 `Edge.Cuts` 避空窗）+ [`pcb/perimeter-host/Para_A14_Perimeter_Host_4L.kicad_pro`](pcb/perimeter-host/Para_A14_Perimeter_Host_4L.kicad_pro) + 左右通用 [`Para-USBC-Service`](../shared/pcb/quickswap-usbc/Para_Shared_USBC_Service_2L.kicad_pro)（总线归并级 0-DRC 架构拓扑板，闭壳投板前须填入完整连接器与 EC 引脚）。
-3. **10 层 HDI 芯片直贴参考工程（量产 `Para-Core-A` 预研基线）**：
-   - [`pcb/DATUM-A14-RK3588.kicad_pro`](pcb/DATUM-A14-RK3588.kicad_pro)：含真实 1088 球 `RK3588` 与 315 球 `LPDDR5` 共 2,356 焊盘，已完成 `66/148` 根 DDR 内存线与局部阻抗核算（[`verification/`](verification/A14-33-memory-summary.csv)、[`a14-memory-routing.md`](../docs/engineering/a14-memory-routing.md)）。
+![Para Book Lite 与 Para Book 模块化内构与 5 块 0-DRC PCB 光追拆解图](../docs/renders/Para_Laptop_Internals_and_PCBs_Cycles_Render.png)
+
+## 生产级 `0-DRC` 模块化三板套件与机械 CAD
+
+1. **全真实封装、真实立创（LCSC）料号 `0-ERC / 0-DRC` 板卡套件**：
+   - [`pcb/core-subcard/Para_A14_Core_Subcard_6L.kicad_pro`](pcb/core-subcard/Para_A14_Core_Subcard_6L.kicad_pro)（`62.0 × 45.0 × 0.80 mm` 6 层沉金，`24` 封装 / `451` 走线 `0-DRC`）：自带 **`19.05 × 22.85 mm` 中央实铣 `Edge.Cuts` 避空散热窗**、小于 `¥15` 的 `16 MB` QSPI NOR（`W25Q128JVSIQ` `C97521`，内置 `ParaBoot` EDK2 UEFI + `ParaInstaller`）、`0.22 F` RTC 掉电保持超级电容（`C365847`，72 小时续航）与 `TMP1075` 温感。
+   - [`pcb/perimeter-host/Para_A14_Perimeter_Host_4L.kicad_pro`](pcb/perimeter-host/Para_A14_Perimeter_Host_4L.kicad_pro)（`220.0 × 60.0 × 1.00 mm` 4 层标准通孔 FR-4，`47` 封装 / `985` 走线 `0-DRC`）：完整集成 `TI BQ25798RQMR` (`C2876593`) 升降压充管、双路 `FUSB302BMPX` (`C132297`) PD、`TPS56837` `4.0 V/6 A` 核心供电、双 `28 V` `TPS54302DDCR` (`C311983`) 系统轨、`STM32G071GBU6N` (`C529336`) Cortex-M0+ EC、掌托前缘 **`AH1806-W-7` (`C126663`) 霍尔合盖睡眠传感器**、**`Everest-semi ES8388` (`C365736`) 24-bit I2S 音频编解码器 + 双 `NS4150B` (`C189961`) 3 W 免滤波立体声功放**、底面直达 `I-PEX 20455-040E` 屏座 + `TPS61165` 背光升压、带 `TPS22965` 软启动的 `M.2 2280` NVMe、`M.2 2230` Wi-Fi 7 及 `30P` 键盘 / `8P` I2C 玻璃触控板 / `8P` 物理隐私摄像头排线座。
+   - [`../shared/pcb/quickswap-usbc/Para_Shared_USBC_Service_2L.kicad_pro`](../shared/pcb/quickswap-usbc/Para_Shared_USBC_Service_2L.kicad_pro)（`50.0 × 17.5 × 1.20 mm` 2 层沉金，`17` 封装 / `276` 走线 `0-DRC`，与 `Para Book` 左右共 4 仓通用同一裸板）：集成双 `GCT USB4105` Type-C、**右侧 `PJ-320D` (`C431535`) `3.5 mm` TRRS 耳机麦克风口**、**左侧双色琥珀/翠绿充电指示灯 (`C72038`)** 与 `USBLC6-2SC6` 防护，售后单板更换成本仅 `¥12.80`。
+   - 台架期专项验证工程保留对照：[`pcb/core-host/A14-Core-host.kicad_pro`](pcb/core-host/A14-Core-host.kicad_pro) · [`pcb/core-3588l/A14-Core-3588L.kicad_pro`](pcb/core-3588l/A14-Core-3588L.kicad_pro) · [`pcb/DATUM-A14-RK3588.kicad_pro`](pcb/DATUM-A14-RK3588.kicad_pro) · [`prototypes/A14/USB-loader`](../prototypes/A14/USB-loader/README.md)。
+2. **精细化结构 CAD 与 `$fn=120` 水密 STL**：
+   - [`cad/Para_Book_Lite_Modular.scad`](cad/Para_Book_Lite_Modular.scad) · [`1:1 包络 DXF`](cad/Para_A14_308x218_6Screw_T5_Envelope_1to1.dxf) · [`水密 STL`](cad/stl) · 现货电池试排 [`cad/A14-stock-retail.scad`](cad/A14-stock-retail.scad)：补齐 `1.2 mm` `5052-H32` 四筋冲压底壳、一体式 `M2` 铜柱与钢制阻尼转轴鞍座、左右 `19 × 76 × 4.4 mm` 封闭声学音腔与侧向微孔出音格栅、左侧双 C + 充电灯、右侧双 C + `3.5 mm` 音频孔、掌托霍尔槽及顶盖 `1080p` 摄像头 `4.5 mm` 行程机械物理隐私遮片滑槽。
+3. **固件、设备树与量产供应链专章**：
+   - 设备树与裸机 EC（支持 `43.0 °C` 肤温闭环、`AH1806` 合盖 S3 睡眠与双色充电灯）：[`firmware/para-book-lite-rk3588.dts`](firmware/para-book-lite-rk3588.dts) · [已编译 `.dtb`](firmware/para-book-lite-rk3588.dtb) · [`../firmware/para-ec/ec_main.c`](../firmware/para-ec/ec_main.c)。
+   - **完整面板/键盘/电池/结构寻源与分阶梯 BOM 核算**：详见 **[`../docs/Laptop_Supply_Chain_and_Sourcing.md`](../docs/Laptop_Supply_Chain_and_Sourcing.md)**。

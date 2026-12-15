@@ -1,15 +1,23 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,9.0.8+1*%
-%TF.CreationDate,2026-12-14T12:51:14+00:00*%
-%TF.ProjectId,Para_Box_EVT1_UPS_Power_4L,50617261-5f42-46f7-985f-455654315f55,EVT-1*%
+%TF.CreationDate,2026-12-15T16:06:03+00:00*%
+%TF.ProjectId,Para_Box_UPS_Power_4L,50617261-5f42-46f7-985f-5550535f506f,EVT-1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Legend,Bot*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.8+1) date 2026-12-14 12:51:14*
+G04 Created by KiCad (PCBNEW 9.0.8+1) date 2026-12-15 16:06:03*
 %MOMM*%
 %LPD*%
 G01*
 G04 APERTURE LIST*
+%ADD10C,0.120000*%
 G04 APERTURE END LIST*
+D10*
+%TO.C,R_BZ_G*%
+X72762742Y-18477500D02*
+X73237258Y-18477500D01*
+X72762742Y-19522500D02*
+X73237258Y-19522500D01*
+%TD*%
 M02*

@@ -1,0 +1,98 @@
+/dts-v1/;
+
+/ {
+    model = "Para Box (Self-Developed Para_Core_RK3572_6L + Dual 2.5GbE + 2S 18650 UPS)";
+    compatible = "para,box-rk3572", "rockchip,rk3572";
+    #address-cells = <2>;
+    #size-cells = <2>;
+
+    chosen {
+        stdout-path = "serial2:1500000n8";
+        paraboot,boot-order = "usb3-drd0", "nvme0", "mmc0", "spi-nor0";
+    };
+
+    beeper { compatible = "pwm-beeper"; para,part = "MLT-5020"; para,webui-mutable; };
+    rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <2>;
+        #size-cells = <2>;
+        ranges;
+
+        fspi0: spi@fe2b0000 {
+            compatible = "rockchip,rk3572-fspi";
+            reg = <0x0 0xfe2b0000 0x0 0x4000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            flash@0 {
+                compatible = "winbond,w25q128jv", "gd,gd25q128", "jedec,spi-nor";
+                reg = <0>;
+                spi-max-frequency = <104000000>;
+
+            partitions {
+                compatible = "fixed-partitions";
+                #address-cells = <1>;
+                #size-cells = <1>;
+
+                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                partition@0 {
+                    label = "idblock_spl";
+                    reg = <0x000000 0x040000>;
+                    read-only;
+                };
+                partition@40000 {
+                    label = "tfa_optee";
+                    reg = <0x040000 0x080000>;
+                    read-only;
+                };
+                partition@c0000 {
+                    label = "paraboot_uefi_uboot";
+                    reg = <0x0c0000 0x1c0000>;
+                    read-only;
+                };
+                partition@280000 {
+                    label = "parainstaller_fit";
+                    reg = <0x280000 0xd00000>;
+                };
+                partition@f80000 {
+                    label = "nvram_ab_state";
+                    reg = <0xf80000 0x080000>;
+                };
+            };
+
+            };
+        };
+
+        pcie0: pcie@fe170000 {
+            compatible = "rockchip,rk3572-pcie";
+            reg = <0x0 0xfe170000 0x0 0x10000>;
+            para,endpoint = "rtl8125bg-wan-lan-2.5gbe";
+            status = "okay";
+        };
+
+        pcie1: pcie@fe180000 {
+            compatible = "rockchip,rk3572-pcie";
+            reg = <0x0 0xfe180000 0x0 0x10000>;
+            para,endpoint = "m2-2280-nvme-boot";
+            status = "okay";
+        };
+
+        i2c2: i2c@feaa0000 {
+            compatible = "rockchip,rk3572-i2c";
+            reg = <0x0 0xfeaa0000 0x0 0x1000>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            ups_charger@6b {
+                compatible = "ti,bq25798";
+                reg = <0x6b>;
+                para,pack-cells = <2>;
+                para,cell-format = "18650-3500mah";
+                para,graceful-shutdown-soc-pct = <12>;
+            };
+        };
+    };
+};

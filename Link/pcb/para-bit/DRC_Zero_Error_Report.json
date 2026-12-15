@@ -1,0 +1,257 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T10:34:34+0000",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_VBUS",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 3.1
+                    },
+                    "uuid": "b8b6ee58-6829-49d1-ac87-b2a50c4dc78b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C_VCONN",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 6.9
+                    },
+                    "uuid": "de9ed4e0-aa02-480a-a685-d3f8031e2abe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-323 doesn't match footprint given by symbol (Para_Lib:D_SOD-323).",
+            "items": [
+                {
+                    "description": "Footprint D_CC_ESD",
+                    "pos": {
+                        "x": 9.4,
+                        "y": 7.2
+                    },
+                    "uuid": "65273d6c-76df-4806-92b5-f8dcefb6da2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "USBC_Plug_24P_Straddle_SMD doesn't match footprint given by symbol (Para_Lib:USBC_Plug_24P_Straddle_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_PLUG_A",
+                    "pos": {
+                        "x": 1.45,
+                        "y": 5.0
+                    },
+                    "uuid": "66e2413d-7d87-4f7c-bed3-5fefa17e0acd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_PLUG_A-B6_Dp2_NC-PadB6)).",
+            "items": [
+                {
+                    "description": "Pad B6 [<no net>] of J_PLUG_A on B.Cu",
+                    "pos": {
+                        "x": 1.45,
+                        "y": 5.25
+                    },
+                    "uuid": "42340bbd-5597-4889-bf7f-88d3ea96a7ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_PLUG_A-B7_Dn2_NC-PadB7)).",
+            "items": [
+                {
+                    "description": "Pad B7 [<no net>] of J_PLUG_A on B.Cu",
+                    "pos": {
+                        "x": 1.45,
+                        "y": 4.75
+                    },
+                    "uuid": "fdc8de18-1f79-4bb6-9d1a-7e78d16f4026"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "USBC_Plug_24P_Straddle_SMD doesn't match footprint given by symbol (Para_Lib:USBC_Plug_24P_Straddle_SMD).",
+            "items": [
+                {
+                    "description": "Footprint J_PLUG_B",
+                    "pos": {
+                        "x": 12.95,
+                        "y": 5.0
+                    },
+                    "uuid": "90bd8363-ba4a-4676-b179-f5385dc61d43"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_PLUG_B-B6_Dp2_NC-PadB6)).",
+            "items": [
+                {
+                    "description": "Pad B6 [<no net>] of J_PLUG_B on B.Cu",
+                    "pos": {
+                        "x": 12.95,
+                        "y": 4.75
+                    },
+                    "uuid": "39155f4b-9085-4081-93d1-db3da4e81072"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J_PLUG_B-B7_Dn2_NC-PadB7)).",
+            "items": [
+                {
+                    "description": "Pad B7 [<no net>] of J_PLUG_B on B.Cu",
+                    "pos": {
+                        "x": 12.95,
+                        "y": 5.25
+                    },
+                    "uuid": "67e604f8-39c7-4725-9cc0-ac86c6ce9d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_RA",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 7.2
+                    },
+                    "uuid": "b858c927-ae73-4239-ad25-2b5b16377fd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Para_Lib:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R_VDET",
+                    "pos": {
+                        "x": 4.6,
+                        "y": 2.2
+                    },
+                    "uuid": "9885361d-fb1f-4040-8b9b-be1d834b4d29"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "DFN6_2x2_P065_EMarker doesn't match footprint given by symbol (Para_Lib:DFN6_2x2_P065_EMarker).",
+            "items": [
+                {
+                    "description": "Footprint U_EMARK",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 3.1
+                    },
+                    "uuid": "a2f513f8-1adc-41ae-91bd-05eb9cb867c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        }
+    ],
+    "source": "Para_Bit_Coupler_4L.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 14.4,
+                        "y": 0.0
+                    },
+                    "uuid": "0151377f-9581-4e20-9401-907d6f67b458"
+                },
+                {
+                    "description": "PCB text 'PARA Para_Bit_Coupler_4L (14.4x10.0mm 4L)' on F.Silkscreen",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 1.45
+                    },
+                    "uuid": "8129cb22-8703-4459-a31e-999b70542d40"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PARA Para_Bit_Coupler_4L (14.4x10.0mm 4L)' on F.Silkscreen",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 1.45
+                    },
+                    "uuid": "8129cb22-8703-4459-a31e-999b70542d40"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB text 'PARA Para_Bit_Coupler_4L (14.4x10.0mm 4L)' on F.Silkscreen",
+                    "pos": {
+                        "x": 7.2,
+                        "y": 1.45
+                    },
+                    "uuid": "8129cb22-8703-4459-a31e-999b70542d40"
+                },
+                {
+                    "description": "Segment of R_VDET on F.Silkscreen",
+                    "pos": {
+                        "x": 5.1225,
+                        "y": 2.437258
+                    },
+                    "uuid": "8debe4eb-641b-4c2e-8520-27fa5eae4629"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

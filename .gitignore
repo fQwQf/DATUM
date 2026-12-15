@@ -1,18 +1,8 @@
-# KiCad per-user state and backups
-*.kicad_prl
-*.kicad_sch-bak
-*.kicad_pcb-bak
-*-backups/
-fp-info-cache
-~*.lck
-# FreeCAD editor backups and Python caches
-*.FCBak
-*.FCBak[0-9]*
+# Build outputs & temporary directories
+target/
+build/
+*.o
+*.a
+*.elf
 __pycache__/
-*.py[cod]
-.DS_Store
-
-# Local STEP exporter and assembly output
-/build/step-env/
-/build/step/
-/build/evt/
+*.pyc
