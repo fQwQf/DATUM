@@ -219,6 +219,9 @@ def main():
             # Verify zero copper/pad/via/net geometry modifications relative to last live KiCad 9.0.8 0-DRC run
             LIVE_KICAD9_DRC_SHA256 = {
                 "shared/pcb/para-core-rk3572/Para_Core_RK3572_6L.kicad_pcb": "ce3e61423ef819734270ee5b5d8b1ff459e04c2923e5815f33f10b74f38ebb56",
+                "Hub/pcb/hub/Para_Hub_4L.kicad_pcb": "ce4d9721d19258ed60dc7fa3bfbc97873b239f6a114705252c7321adec8b20f5",
+                "A14/pcb/perimeter-host/Para_A14_Perimeter_Host_4L.kicad_pcb": "6f4637d7737125c9bce71bb492e826301e6d8d2aa2285606a9488aeaad5927b4",
+                "P15/pcb/perimeter-host/Para_P15_Perimeter_Host_6L.kicad_pcb": "edd6465913d932973c041631816c77fabe5e01d852222607b77524d13730ea83",
             }
             if rel in LIVE_KICAD9_DRC_SHA256:
                 import hashlib

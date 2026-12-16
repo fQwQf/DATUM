@@ -6,3 +6,17 @@ build/
 *.elf
 __pycache__/
 *.pyc
+
+# KiCad transient locks & local backups
+*.lck
+~*.lck
+fp-info-cache
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+
+# OS & editor scratch files
+*~
+*.bak
+.DS_Store

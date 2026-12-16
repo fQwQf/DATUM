@@ -249,4 +249,14 @@
         (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
       )
     )
+    (symbol "C_0603"
+      (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.1 1.1))))
+      (property "Value" "C_0603" (at 0 -7.62 0) (effects (font (size 1.1 1.1))))
+      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.1 1.1)) (hide yes)))
+      (symbol "C_0603_1_1"
+        (rectangle (start -2.54 1.27) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+        (pin passive line (at -5.08 0.00 0) (length 2.54) (name "1" (effects (font (size 0.9 0.9)))) (number "1" (effects (font (size 0.9 0.9))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.9 0.9)))) (number "2" (effects (font (size 0.9 0.9)))))
+      )
+    )
 )

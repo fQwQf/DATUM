@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-15T16:07:47+0000",
+    "date": "2026-12-16T15:25:46+0000",
     "included_severities": [
         "error",
         "warning"
@@ -14,10 +14,10 @@
                 {
                     "description": "Footprint C_3V3",
                     "pos": {
-                        "x": 28.5,
-                        "y": 27.5
+                        "x": 40.2,
+                        "y": 22.8
                     },
-                    "uuid": "381ed892-e23e-442b-a282-498b6f210e65"
+                    "uuid": "58613400-38d6-484a-b103-708daf8a07fa"
                 }
             ],
             "severity": "warning",
@@ -29,10 +29,10 @@
                 {
                     "description": "Footprint C_5V1",
                     "pos": {
-                        "x": 17.5,
-                        "y": 27.5
+                        "x": 34.5,
+                        "y": 18.0
                     },
-                    "uuid": "053f7a66-9fdd-45db-b9c1-5eeb3f7614a2"
+                    "uuid": "3b63deb7-e397-432f-8ca9-dfa711452184"
                 }
             ],
             "severity": "warning",
@@ -44,10 +44,10 @@
                 {
                     "description": "Footprint C_ALT",
                     "pos": {
-                        "x": 17.5,
-                        "y": 35.5
+                        "x": 48.5,
+                        "y": 18.5
                     },
-                    "uuid": "72a59b43-7fac-4d1c-8af7-616bfb5cabf8"
+                    "uuid": "d4faae8b-c25c-433e-a428-f66d1ce89c85"
                 }
             ],
             "severity": "warning",
@@ -59,10 +59,10 @@
                 {
                     "description": "Footprint C_BST",
                     "pos": {
-                        "x": 16.8,
-                        "y": 44.2
+                        "x": 45.0,
+                        "y": 14.8
                     },
-                    "uuid": "4f677a77-1c22-41ec-afd8-8547b70a6852"
+                    "uuid": "c7f4772c-b70d-4c74-bc8b-b1f88afd14ee"
                 }
             ],
             "severity": "warning",
@@ -74,10 +74,10 @@
                 {
                     "description": "Footprint C_HOST",
                     "pos": {
-                        "x": 12.0,
-                        "y": 37.3
+                        "x": 9.5,
+                        "y": 13.8
                     },
-                    "uuid": "76c04726-41df-4e61-9d5d-57c562fc95d6"
+                    "uuid": "e9bb024d-1424-49f7-92b4-5b605f62aa3c"
                 }
             ],
             "severity": "warning",
@@ -89,10 +89,10 @@
                 {
                     "description": "Footprint C_HUB",
                     "pos": {
-                        "x": 10.0,
-                        "y": 19.5
+                        "x": 9.5,
+                        "y": 20.0
                     },
-                    "uuid": "8baf62e4-4147-4c3e-b760-db4f3a7a6d4f"
+                    "uuid": "e7c67138-6716-4928-8e70-0c0cea8abaae"
                 }
             ],
             "severity": "warning",
@@ -104,10 +104,10 @@
                 {
                     "description": "Footprint C_NIC",
                     "pos": {
-                        "x": 34.2,
-                        "y": 21.5
+                        "x": 34.5,
+                        "y": 17.5
                     },
-                    "uuid": "d293b1f3-957a-4656-a874-d4284330d762"
+                    "uuid": "f1bf788e-54ce-4afe-8ccd-01726cb0aad7"
                 }
             ],
             "severity": "warning",
@@ -119,10 +119,10 @@
                 {
                     "description": "Footprint C_PD1",
                     "pos": {
-                        "x": 35.0,
-                        "y": 44.5
+                        "x": 56.8,
+                        "y": 21.2
                     },
-                    "uuid": "d2a56599-42e1-431d-8daf-5f2b34b08d8a"
+                    "uuid": "1a168df9-3b08-4e4d-93be-f54d6ee62638"
                 }
             ],
             "severity": "warning",
@@ -134,10 +134,10 @@
                 {
                     "description": "Footprint D_LINK",
                     "pos": {
-                        "x": 3.5,
-                        "y": 44.1
+                        "x": 32.3,
+                        "y": 27.2
                     },
-                    "uuid": "5c8d8941-aaa9-489d-82eb-e63f568d3df8"
+                    "uuid": "18f92bbf-a3e8-4154-ab30-4f05c8049cb5"
                 }
             ],
             "severity": "warning",
@@ -149,10 +149,10 @@
                 {
                     "description": "Footprint D_TVS",
                     "pos": {
-                        "x": 28.0,
-                        "y": 45.2
+                        "x": 55.5,
+                        "y": 23.8
                     },
-                    "uuid": "901bd362-d68c-4dbc-8dde-5ae387a27508"
+                    "uuid": "89925160-84dd-4424-8374-9bdca25a1dfe"
                 }
             ],
             "severity": "warning",
@@ -164,10 +164,10 @@
                 {
                     "description": "Footprint J_HDMI",
                     "pos": {
-                        "x": 43.2,
-                        "y": 31.4
+                        "x": 41.9,
+                        "y": 3.2
                     },
-                    "uuid": "3cea1db4-2eeb-45e8-8004-8c94a7bbb3f6"
+                    "uuid": "a8885b04-3dce-4d9b-8c26-291b78181d7a"
                 }
             ],
             "severity": "warning",
@@ -179,10 +179,10 @@
                 {
                     "description": "Pad 13 [<no net>] of J_HDMI on F.Cu",
                     "pos": {
-                        "x": 39.3,
-                        "y": 29.9
+                        "x": 40.4,
+                        "y": 7.1
                     },
-                    "uuid": "8c75aa0d-e55f-4c6e-a559-9842a4cd1de3"
+                    "uuid": "64dfd003-6ec4-4a78-8707-05f3fa6f4361"
                 }
             ],
             "severity": "warning",
@@ -194,10 +194,10 @@
                 {
                     "description": "Pad 14 [<no net>] of J_HDMI on F.Cu",
                     "pos": {
-                        "x": 39.3,
-                        "y": 29.4
+                        "x": 39.9,
+                        "y": 7.1
                     },
-                    "uuid": "66863164-92f3-4c10-aadb-ba195c9498ce"
+                    "uuid": "7363e8a1-6f92-44a8-b9d9-da6ad348e2e9"
                 }
             ],
             "severity": "warning",
@@ -209,10 +209,10 @@
                 {
                     "description": "Pad 15 [<no net>] of J_HDMI on F.Cu",
                     "pos": {
-                        "x": 39.3,
-                        "y": 28.9
+                        "x": 39.4,
+                        "y": 7.1
                     },
-                    "uuid": "18f57c1a-9c51-442c-b409-f22ed67a0e4a"
+                    "uuid": "aa7e2e18-1e46-467e-9fc2-e717acda6d30"
                 }
             ],
             "severity": "warning",
@@ -224,10 +224,10 @@
                 {
                     "description": "Pad 16 [<no net>] of J_HDMI on F.Cu",
                     "pos": {
-                        "x": 39.3,
-                        "y": 28.4
+                        "x": 38.9,
+                        "y": 7.1
                     },
-                    "uuid": "3f5caf82-d1c1-4e6c-b9ce-1fab3576406f"
+                    "uuid": "51b6af3c-ab0e-4775-aa16-0ed8ccb5e43f"
                 }
             ],
             "severity": "warning",
@@ -239,10 +239,10 @@
                 {
                     "description": "Footprint J_HOST",
                     "pos": {
-                        "x": 4.2,
-                        "y": 37.3
+                        "x": 8.7,
+                        "y": 4.2
                     },
-                    "uuid": "030ac13d-0ebf-45d3-a442-4d565a328f62"
+                    "uuid": "2ea294cf-df2e-4153-9cbe-aed83a189a0b"
                 }
             ],
             "severity": "warning",
@@ -254,10 +254,10 @@
                 {
                     "description": "Footprint J_PD_IN",
                     "pos": {
-                        "x": 42.2,
-                        "y": 44.5
+                        "x": 55.9,
+                        "y": 4.2
                     },
-                    "uuid": "f5a39376-f8ba-4dcf-bdd7-ccf56c31792a"
+                    "uuid": "a7b10ce1-5703-45dc-a65a-00ee3a047128"
                 }
             ],
             "severity": "warning",
@@ -269,10 +269,10 @@
                 {
                     "description": "Pad A6 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 44.75
+                        "x": 56.15,
+                        "y": 7.88
                     },
-                    "uuid": "463a4692-0919-47fd-9039-b22fe5338424"
+                    "uuid": "e7284845-beed-4931-80a3-944e03967131"
                 }
             ],
             "severity": "warning",
@@ -284,10 +284,10 @@
                 {
                     "description": "Pad A7 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 44.25
+                        "x": 55.65,
+                        "y": 7.88
                     },
-                    "uuid": "cfbaebeb-31de-43e7-b297-a7c5ec56ee49"
+                    "uuid": "e6843cff-e054-46f9-832f-667a521f1b57"
                 }
             ],
             "severity": "warning",
@@ -299,10 +299,10 @@
                 {
                     "description": "Pad A8 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 43.25
+                        "x": 54.65,
+                        "y": 7.88
                     },
-                    "uuid": "69f3ea1c-8725-4125-9069-83ccd6e22613"
+                    "uuid": "a7d0c79a-4c88-4205-9cf9-8bcf2721088a"
                 }
             ],
             "severity": "warning",
@@ -314,10 +314,10 @@
                 {
                     "description": "Pad B6 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 43.75
+                        "x": 55.15,
+                        "y": 7.88
                     },
-                    "uuid": "5794a225-f04b-4b9d-90e0-41751812619a"
+                    "uuid": "9f19c755-65c0-4818-85ac-142382b160c6"
                 }
             ],
             "severity": "warning",
@@ -329,10 +329,10 @@
                 {
                     "description": "Pad B7 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 45.25
+                        "x": 56.65,
+                        "y": 7.88
                     },
-                    "uuid": "84242f63-ada1-4930-8df0-c682c32ab768"
+                    "uuid": "9f628467-b6c8-4d6f-9cec-c18871478f4b"
                 }
             ],
             "severity": "warning",
@@ -344,10 +344,10 @@
                 {
                     "description": "Pad B8 [<no net>] of J_PD_IN on F.Cu",
                     "pos": {
-                        "x": 38.52,
-                        "y": 46.25
+                        "x": 57.65,
+                        "y": 7.88
                     },
-                    "uuid": "33d9c31c-6b1a-4fce-9d8f-9947315ce3da"
+                    "uuid": "73b5d521-390c-469b-8490-dc577c75c58c"
                 }
             ],
             "severity": "warning",
@@ -359,10 +359,10 @@
                 {
                     "description": "Footprint J_RJ45",
                     "pos": {
-                        "x": 43.2,
-                        "y": 14.2
+                        "x": 24.5,
+                        "y": 3.2
                     },
-                    "uuid": "c17e0dd2-b65f-40eb-8a06-8341286d54b1"
+                    "uuid": "bf4ba5ea-40a0-47a4-8b27-967b095a8057"
                 }
             ],
             "severity": "warning",
@@ -374,10 +374,10 @@
                 {
                     "description": "PTH pad 4 [<no net>] of J_RJ45",
                     "pos": {
-                        "x": 38.27,
-                        "y": 14.835
+                        "x": 25.135,
+                        "y": 8.13
                     },
-                    "uuid": "b861a208-500a-49c9-8609-e66b2bc6cb03"
+                    "uuid": "73625b25-ee02-43f6-a2de-3fc48387c68b"
                 }
             ],
             "severity": "warning",
@@ -389,10 +389,10 @@
                 {
                     "description": "PTH pad 5 [<no net>] of J_RJ45",
                     "pos": {
-                        "x": 37.0,
-                        "y": 13.565
+                        "x": 23.865,
+                        "y": 9.4
                     },
-                    "uuid": "b4964ff3-1653-43e9-a8ea-422dde38f46d"
+                    "uuid": "acc28461-fa39-4522-b154-a31e24b18195"
                 }
             ],
             "severity": "warning",
@@ -404,10 +404,10 @@
                 {
                     "description": "PTH pad 7 [<no net>] of J_RJ45",
                     "pos": {
-                        "x": 37.0,
-                        "y": 11.025
+                        "x": 21.325,
+                        "y": 9.4
                     },
-                    "uuid": "9cc231d3-8f98-4657-b593-5296811e984f"
+                    "uuid": "82e49e54-7a7d-4dd0-a53e-ff41f86b1738"
                 }
             ],
             "severity": "warning",
@@ -419,10 +419,10 @@
                 {
                     "description": "PTH pad 11 [<no net>] of J_RJ45",
                     "pos": {
-                        "x": 40.0,
-                        "y": 9.9
+                        "x": 20.2,
+                        "y": 6.4
                     },
-                    "uuid": "5219601c-301b-46b8-8955-ecd05f93219f"
+                    "uuid": "eb776a74-7bfe-4e4d-9ffb-0fa9fbcaa8f2"
                 }
             ],
             "severity": "warning",
@@ -434,10 +434,10 @@
                 {
                     "description": "Footprint J_USB3_1",
                     "pos": {
-                        "x": 8.6,
-                        "y": 3.2
+                        "x": 15.3,
+                        "y": 35.2
                     },
-                    "uuid": "1f29f12d-b157-4c95-979b-957419384653"
+                    "uuid": "b700611e-8c4f-4784-acce-6cb24405ca31"
                 }
             ],
             "severity": "warning",
@@ -449,10 +449,10 @@
                 {
                     "description": "Pad 6 [<no net>] of J_USB3_1 on F.Cu",
                     "pos": {
-                        "x": 10.6,
-                        "y": 8.0
+                        "x": 13.3,
+                        "y": 30.4
                     },
-                    "uuid": "93072489-86c8-4ba7-a3c6-5d27c198761e"
+                    "uuid": "3b555056-5e80-4dd9-b9b9-6312840c01c7"
                 }
             ],
             "severity": "warning",
@@ -464,10 +464,10 @@
                 {
                     "description": "Pad 9 [<no net>] of J_USB3_1 on F.Cu",
                     "pos": {
-                        "x": 4.6,
-                        "y": 8.0
+                        "x": 19.3,
+                        "y": 30.4
                     },
-                    "uuid": "69f1776e-f663-4c2b-924e-c2493087dde6"
+                    "uuid": "d4b53e1a-3123-434a-9d4b-8deec0cc185b"
                 }
             ],
             "severity": "warning",
@@ -479,10 +479,10 @@
                 {
                     "description": "Footprint J_USB3_2",
                     "pos": {
-                        "x": 23.8,
-                        "y": 3.2
+                        "x": 49.3,
+                        "y": 35.2
                     },
-                    "uuid": "b3ac49d3-e525-4dbc-a8e9-67d646b41a8c"
+                    "uuid": "1fc0ae13-e6e0-4eb4-99a5-da372172a477"
                 }
             ],
             "severity": "warning",
@@ -494,10 +494,10 @@
                 {
                     "description": "Pad 6 [<no net>] of J_USB3_2 on F.Cu",
                     "pos": {
-                        "x": 25.8,
-                        "y": 8.0
+                        "x": 47.3,
+                        "y": 30.4
                     },
-                    "uuid": "5fb9b48a-8482-479b-bc62-74b2a8193b45"
+                    "uuid": "3705d7cd-232a-4ecd-88fc-782a7311a3ea"
                 }
             ],
             "severity": "warning",
@@ -509,10 +509,10 @@
                 {
                     "description": "Pad 9 [<no net>] of J_USB3_2 on F.Cu",
                     "pos": {
-                        "x": 19.8,
-                        "y": 8.0
+                        "x": 53.3,
+                        "y": 30.4
                     },
-                    "uuid": "9ae0f35a-e285-4382-baf0-496135720036"
+                    "uuid": "20aa4d52-68d4-428e-affe-3f3e6deb1793"
                 }
             ],
             "severity": "warning",
@@ -524,10 +524,10 @@
                 {
                     "description": "Footprint J_USBC_DATA",
                     "pos": {
-                        "x": 36.2,
-                        "y": 4.2
+                        "x": 32.3,
+                        "y": 34.2
                     },
-                    "uuid": "6be9c365-0b9f-4c31-8501-aa7442679bca"
+                    "uuid": "4f411ee4-364a-45b0-bb3e-9d27f031a38e"
                 }
             ],
             "severity": "warning",
@@ -539,10 +539,10 @@
                 {
                     "description": "Footprint L_5V",
                     "pos": {
-                        "x": 19.0,
-                        "y": 45.2
+                        "x": 55.5,
+                        "y": 16.5
                     },
-                    "uuid": "4e7862f7-930a-4fac-97fe-34dd341ccdfc"
+                    "uuid": "fdac1519-ef76-462c-b7f9-ed5ef92d2307"
                 }
             ],
             "severity": "warning",
@@ -554,10 +554,10 @@
                 {
                     "description": "Footprint R_FBB",
                     "pos": {
-                        "x": 26.8,
-                        "y": 46.5
+                        "x": 56.8,
+                        "y": 17.2
                     },
-                    "uuid": "f6243968-7983-4e82-bca2-9d2ebc58f935"
+                    "uuid": "47ad48c8-9596-4942-89ac-385757fad905"
                 }
             ],
             "severity": "warning",
@@ -569,10 +569,10 @@
                 {
                     "description": "Footprint R_FBT",
                     "pos": {
-                        "x": 26.8,
-                        "y": 42.0
+                        "x": 56.8,
+                        "y": 13.8
                     },
-                    "uuid": "cc0c58c1-0ef3-42fb-8e86-6ba845440c79"
+                    "uuid": "437a043f-d968-48ec-874c-51fc2d5d1278"
                 }
             ],
             "severity": "warning",
@@ -584,10 +584,10 @@
                 {
                     "description": "Footprint R_LED",
                     "pos": {
-                        "x": 7.8,
-                        "y": 44.1
+                        "x": 37.2,
+                        "y": 27.2
                     },
-                    "uuid": "733c0a74-03ac-4724-858c-0afb3cd7ec3e"
+                    "uuid": "60ba1713-bae9-402e-ab72-72f59129d091"
                 }
             ],
             "severity": "warning",
@@ -599,10 +599,10 @@
                 {
                     "description": "Footprint R_RP_D1",
                     "pos": {
-                        "x": 30.5,
-                        "y": 13.5
+                        "x": 24.5,
+                        "y": 21.0
                     },
-                    "uuid": "ab0bc18b-f188-491f-ba00-1fbe6b1bec53"
+                    "uuid": "f6f851a9-8117-490d-8cc0-45cdbd5496d6"
                 }
             ],
             "severity": "warning",
@@ -614,10 +614,10 @@
                 {
                     "description": "Footprint R_RP_D2",
                     "pos": {
-                        "x": 30.5,
-                        "y": 16.5
+                        "x": 24.5,
+                        "y": 18.0
                     },
-                    "uuid": "c5baa542-d9c8-43ad-892d-93bc6d0ab5d3"
+                    "uuid": "8bb9dc64-d7b5-437a-b9f0-a08e4b6c6965"
                 }
             ],
             "severity": "warning",
@@ -629,10 +629,10 @@
                 {
                     "description": "Footprint U_3V3",
                     "pos": {
-                        "x": 23.5,
-                        "y": 27.5
+                        "x": 34.5,
+                        "y": 22.8
                     },
-                    "uuid": "f5c6a706-f7ed-42a8-97c3-ebd21640ecc1"
+                    "uuid": "e41abc8d-5869-4b3a-a41a-7d4fbacd799c"
                 }
             ],
             "severity": "warning",
@@ -644,10 +644,10 @@
                 {
                     "description": "Pad 4 [<no net>] of U_3V3 on B.Cu",
                     "pos": {
-                        "x": 24.6375,
-                        "y": 26.55
+                        "x": 35.6375,
+                        "y": 21.85
                     },
-                    "uuid": "76d8dcfa-7970-4d7a-bd72-3f87dd270ade"
+                    "uuid": "fb43131b-7167-4cc5-8a13-03de7de822c8"
                 }
             ],
             "severity": "warning",
@@ -659,10 +659,10 @@
                 {
                     "description": "Footprint U_ALT",
                     "pos": {
-                        "x": 24.5,
-                        "y": 35.5
+                        "x": 42.5,
+                        "y": 18.5
                     },
-                    "uuid": "5c85875f-26a4-43ef-a471-0a057e2fd63e"
+                    "uuid": "a5beb7c5-b1ab-47dd-9e72-a60d5af84d14"
                 }
             ],
             "severity": "warning",
@@ -674,10 +674,10 @@
                 {
                     "description": "Pad 6 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 22.0,
-                        "y": 36.25
+                        "x": 40.0,
+                        "y": 19.25
                     },
-                    "uuid": "b0838b32-fe64-4839-87ac-fa9c61c18155"
+                    "uuid": "e34a45e5-900f-45e3-a411-be97887cbb53"
                 }
             ],
             "severity": "warning",
@@ -689,10 +689,10 @@
                 {
                     "description": "Pad 7 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 22.0,
-                        "y": 36.75
+                        "x": 40.0,
+                        "y": 19.75
                     },
-                    "uuid": "555e5e37-3c4a-45cc-9a21-74ff2d535216"
+                    "uuid": "a6272897-07d2-4a19-ae68-d62f1bbaa90c"
                 }
             ],
             "severity": "warning",
@@ -704,10 +704,10 @@
                 {
                     "description": "Pad 9 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 22.75,
-                        "y": 38.0
+                        "x": 40.75,
+                        "y": 21.0
                     },
-                    "uuid": "5ddd15ac-742d-4f8b-b499-912e27ff2d0d"
+                    "uuid": "c9ba689e-d297-4f93-9f4c-4e8c2e6545b2"
                 }
             ],
             "severity": "warning",
@@ -719,10 +719,10 @@
                 {
                     "description": "Pad 10 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 23.25,
-                        "y": 38.0
+                        "x": 41.25,
+                        "y": 21.0
                     },
-                    "uuid": "d75b8aba-b9f2-4719-9d38-9edf8379c483"
+                    "uuid": "05d9971e-37fe-406c-9be7-ec6f83bc47b4"
                 }
             ],
             "severity": "warning",
@@ -734,10 +734,10 @@
                 {
                     "description": "Pad 11 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 23.75,
-                        "y": 38.0
+                        "x": 41.75,
+                        "y": 21.0
                     },
-                    "uuid": "02f9dfa8-381e-4156-96ec-353af50c62bf"
+                    "uuid": "15d369bb-47cc-406c-883c-7eea7a2773aa"
                 }
             ],
             "severity": "warning",
@@ -749,10 +749,10 @@
                 {
                     "description": "Pad 12 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 24.25,
-                        "y": 38.0
+                        "x": 42.25,
+                        "y": 21.0
                     },
-                    "uuid": "50dc9ab3-73b7-4e7c-9503-210b227ba80a"
+                    "uuid": "4153a26a-b9f6-43e8-8cc1-93f3a83f17d5"
                 }
             ],
             "severity": "warning",
@@ -764,10 +764,10 @@
                 {
                     "description": "Pad 13 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 24.75,
-                        "y": 38.0
+                        "x": 42.75,
+                        "y": 21.0
                     },
-                    "uuid": "dab88db0-e048-4ce4-9ae5-ac2f5c485e80"
+                    "uuid": "3d0e773b-4f54-4804-97d5-27957a3372c2"
                 }
             ],
             "severity": "warning",
@@ -779,10 +779,10 @@
                 {
                     "description": "Pad 14 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 25.25,
-                        "y": 38.0
+                        "x": 43.25,
+                        "y": 21.0
                     },
-                    "uuid": "9141f60b-0b1e-4048-a42b-0ea575589054"
+                    "uuid": "86e0e13e-856c-45f1-b9f3-c96af06ec3f7"
                 }
             ],
             "severity": "warning",
@@ -794,10 +794,10 @@
                 {
                     "description": "Pad 15 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 25.75,
-                        "y": 38.0
+                        "x": 43.75,
+                        "y": 21.0
                     },
-                    "uuid": "919d6a76-4b3c-4281-a2db-aec08658f54d"
+                    "uuid": "f4c7da05-5db0-454b-b019-7f4be1a73fe8"
                 }
             ],
             "severity": "warning",
@@ -809,10 +809,10 @@
                 {
                     "description": "Pad 28 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 24.75,
-                        "y": 33.0
+                        "x": 42.75,
+                        "y": 16.0
                     },
-                    "uuid": "ce713803-f43f-4563-9337-1ecb909696a2"
+                    "uuid": "c2026412-8773-4bf2-87d7-3a1a1b1ceaf1"
                 }
             ],
             "severity": "warning",
@@ -824,10 +824,10 @@
                 {
                     "description": "Pad 29 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 24.25,
-                        "y": 33.0
+                        "x": 42.25,
+                        "y": 16.0
                     },
-                    "uuid": "1489dc7c-8683-4e13-9af5-523301e8af3a"
+                    "uuid": "f50a22b9-dd14-4417-b8e9-9a823b23d167"
                 }
             ],
             "severity": "warning",
@@ -839,10 +839,10 @@
                 {
                     "description": "Pad 30 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 23.75,
-                        "y": 33.0
+                        "x": 41.75,
+                        "y": 16.0
                     },
-                    "uuid": "f867beb1-2560-40da-90ec-47962f752a07"
+                    "uuid": "01647621-0c0c-4660-a402-62d87fe12224"
                 }
             ],
             "severity": "warning",
@@ -854,10 +854,10 @@
                 {
                     "description": "Pad 31 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 23.25,
-                        "y": 33.0
+                        "x": 41.25,
+                        "y": 16.0
                     },
-                    "uuid": "168c5d91-e0ca-4ab5-aab2-579e76199379"
+                    "uuid": "4b30450b-695f-4f63-9b6f-e0681537c17c"
                 }
             ],
             "severity": "warning",
@@ -869,10 +869,10 @@
                 {
                     "description": "Pad 32 [<no net>] of U_ALT on F.Cu",
                     "pos": {
-                        "x": 22.75,
-                        "y": 33.0
+                        "x": 40.75,
+                        "y": 16.0
                     },
-                    "uuid": "5aa43af0-2de7-4ada-8f4b-60ec8ebf2e38"
+                    "uuid": "1e4568c2-7aa9-4d82-82e4-fc234eb19946"
                 }
             ],
             "severity": "warning",
@@ -884,10 +884,10 @@
                 {
                     "description": "Footprint U_BUCK",
                     "pos": {
-                        "x": 22.0,
-                        "y": 44.2
+                        "x": 50.5,
+                        "y": 14.8
                     },
-                    "uuid": "56a620f2-dd9b-40cc-92a1-7f7df9ff2229"
+                    "uuid": "b9967707-97d6-422f-b025-248ed62dd966"
                 }
             ],
             "severity": "warning",
@@ -900,9 +900,9 @@
                     "description": "Footprint U_HUB",
                     "pos": {
                         "x": 16.5,
-                        "y": 19.5
+                        "y": 20.0
                     },
-                    "uuid": "784ad351-5338-4da2-89f0-054584ea178c"
+                    "uuid": "43c410d5-cd6e-4a13-ba4f-154f59019723"
                 }
             ],
             "severity": "warning",
@@ -915,9 +915,9 @@
                     "description": "Pad 8 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 13.5,
-                        "y": 21.425
+                        "y": 21.925
                     },
-                    "uuid": "47156019-6226-46a0-a102-01bfd475e5ca"
+                    "uuid": "3f7ff549-c747-4331-ad95-5fe628ba843b"
                 }
             ],
             "severity": "warning",
@@ -930,9 +930,9 @@
                     "description": "Pad 17 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 21.425
+                        "y": 21.925
                     },
-                    "uuid": "5feca495-5650-4585-aac0-7b09c38b41ea"
+                    "uuid": "24b88444-310a-4b80-94fd-421a6c765fbb"
                 }
             ],
             "severity": "warning",
@@ -945,9 +945,9 @@
                     "description": "Pad 18 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 20.875
+                        "y": 21.375
                     },
-                    "uuid": "c15275c0-c82f-4e22-9286-9ecb7b5427da"
+                    "uuid": "34e35e1f-19e3-4542-9a90-6ada4e00f487"
                 }
             ],
             "severity": "warning",
@@ -960,9 +960,9 @@
                     "description": "Pad 19 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 20.325
+                        "y": 20.825
                     },
-                    "uuid": "b2a3bfe3-cc24-4fbf-949a-82883111c854"
+                    "uuid": "47dc6fa4-c25f-4bed-9d83-dafae7293cfa"
                 }
             ],
             "severity": "warning",
@@ -975,9 +975,9 @@
                     "description": "Pad 20 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 19.775
+                        "y": 20.275
                     },
-                    "uuid": "b92d00fa-a698-4dcb-8257-79aa8e50ede4"
+                    "uuid": "934a623e-e867-41a3-85ae-1c012f59c971"
                 }
             ],
             "severity": "warning",
@@ -990,9 +990,9 @@
                     "description": "Pad 21 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 19.225
+                        "y": 19.725
                     },
-                    "uuid": "e21ad427-414c-4cd0-a97f-e81b32aec414"
+                    "uuid": "83beefc1-fe3c-4fb4-a19f-95e3d9218d12"
                 }
             ],
             "severity": "warning",
@@ -1005,9 +1005,9 @@
                     "description": "Pad 22 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 18.675
+                        "y": 19.175
                     },
-                    "uuid": "0d9f40b9-8cd7-43ec-8369-eec83b2b8351"
+                    "uuid": "6bbec572-24e4-40d7-bdee-9ebf8d0c72d8"
                 }
             ],
             "severity": "warning",
@@ -1020,9 +1020,9 @@
                     "description": "Pad 23 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 18.125
+                        "y": 18.625
                     },
-                    "uuid": "c79063af-347e-4a49-8373-8cf5320b3839"
+                    "uuid": "7fc0861b-d7d1-4f2e-ab56-28e909955448"
                 }
             ],
             "severity": "warning",
@@ -1035,9 +1035,9 @@
                     "description": "Pad 24 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 19.5,
-                        "y": 17.575
+                        "y": 18.075
                     },
-                    "uuid": "aa92c420-7eff-40d0-8225-1828d49d9199"
+                    "uuid": "7b88f17a-a2d4-48eb-a44b-8578e3cc1c50"
                 }
             ],
             "severity": "warning",
@@ -1050,9 +1050,9 @@
                     "description": "Pad 29 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 16.225,
-                        "y": 16.5
+                        "y": 17.0
                     },
-                    "uuid": "39a477eb-40bc-456c-af02-5227285c18cd"
+                    "uuid": "072fa4ed-abf9-496b-b761-e6535a8702a3"
                 }
             ],
             "severity": "warning",
@@ -1065,9 +1065,9 @@
                     "description": "Pad 30 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 15.675,
-                        "y": 16.5
+                        "y": 17.0
                     },
-                    "uuid": "79cb8a88-6783-4824-ad46-caa7e99a5186"
+                    "uuid": "dd7b4426-2326-4a19-ba31-6988e3cb0620"
                 }
             ],
             "severity": "warning",
@@ -1080,9 +1080,9 @@
                     "description": "Pad 31 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 15.125,
-                        "y": 16.5
+                        "y": 17.0
                     },
-                    "uuid": "9f42e3ce-4346-4583-9f91-132875151ecf"
+                    "uuid": "58997aae-c7cf-412f-b598-3ccc4d65fe9b"
                 }
             ],
             "severity": "warning",
@@ -1095,9 +1095,9 @@
                     "description": "Pad 32 [<no net>] of U_HUB on F.Cu",
                     "pos": {
                         "x": 14.575,
-                        "y": 16.5
+                        "y": 17.0
                     },
-                    "uuid": "8844a126-6bab-4d6a-b299-7c5f13f57c43"
+                    "uuid": "82112ca3-8254-49e9-94cd-53c9c4101047"
                 }
             ],
             "severity": "warning",
@@ -1110,9 +1110,9 @@
                     "description": "Footprint U_NIC",
                     "pos": {
                         "x": 28.5,
-                        "y": 18.0
+                        "y": 17.5
                     },
-                    "uuid": "93e57ef3-8421-4539-94ac-2614fc8d468b"
+                    "uuid": "14e998ae-5cd7-4238-880d-9fca812d6527"
                 }
             ],
             "severity": "warning",
@@ -1125,9 +1125,9 @@
                     "description": "Pad 2 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 26.0,
-                        "y": 16.75
+                        "y": 16.25
                     },
-                    "uuid": "f49aceb0-9de9-46e7-a05a-9ecc6e77c7c9"
+                    "uuid": "891b1ac2-271f-4fc4-9e4c-0bb5efe26329"
                 }
             ],
             "severity": "warning",
@@ -1140,9 +1140,9 @@
                     "description": "Pad 3 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 26.0,
-                        "y": 17.25
+                        "y": 16.75
                     },
-                    "uuid": "b879641c-5d0f-497d-bde1-ec8b0fd16cd9"
+                    "uuid": "59e50c9e-9d4b-4564-b8d2-8f7166050f07"
                 }
             ],
             "severity": "warning",
@@ -1155,9 +1155,9 @@
                     "description": "Pad 8 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 26.0,
-                        "y": 19.75
+                        "y": 19.25
                     },
-                    "uuid": "ae4a3ce9-4084-4249-b4b3-693923498233"
+                    "uuid": "643aefa1-7e3e-4b15-b0ce-e0134abc3d0f"
                 }
             ],
             "severity": "warning",
@@ -1170,9 +1170,9 @@
                     "description": "Pad 9 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 26.75,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "6bd8a267-1364-4151-a1da-00247b059c17"
+                    "uuid": "6077f86f-031e-4b92-a9cd-3489ef1b458b"
                 }
             ],
             "severity": "warning",
@@ -1185,9 +1185,9 @@
                     "description": "Pad 10 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 27.25,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "52d556cf-3aa6-449f-8030-5568a0cf5403"
+                    "uuid": "32858429-c609-45da-af6b-2891ca8f9623"
                 }
             ],
             "severity": "warning",
@@ -1200,9 +1200,9 @@
                     "description": "Pad 11 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 27.75,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "0b4356d0-ccfd-43b4-9c2d-a7695b14eefa"
+                    "uuid": "40a509e4-803b-4ffb-899c-b9b2fd00f24b"
                 }
             ],
             "severity": "warning",
@@ -1215,9 +1215,9 @@
                     "description": "Pad 12 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 28.25,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "599af351-4660-45b1-9c4e-7bab4f2cb278"
+                    "uuid": "0a3f9c68-ec92-4314-8e51-cd2b85fffe47"
                 }
             ],
             "severity": "warning",
@@ -1230,9 +1230,9 @@
                     "description": "Pad 13 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 28.75,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "d2cc9e85-68bc-4bf5-9f06-5a1a5f3fb4d4"
+                    "uuid": "5b565cef-7253-44c8-a9bf-b25125f9fc01"
                 }
             ],
             "severity": "warning",
@@ -1245,9 +1245,9 @@
                     "description": "Pad 14 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 29.25,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "6563692f-321f-4cf8-92f1-952c3f7403ef"
+                    "uuid": "9f722b33-96a1-4123-bd14-c2c17d684008"
                 }
             ],
             "severity": "warning",
@@ -1260,9 +1260,9 @@
                     "description": "Pad 15 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 29.75,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "7769bbf2-ffb5-4724-96ad-d8bad0f1f18e"
+                    "uuid": "120c4292-07de-4356-94ad-16cd9fe661b1"
                 }
             ],
             "severity": "warning",
@@ -1275,9 +1275,9 @@
                     "description": "Pad 16 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 30.25,
-                        "y": 20.5
+                        "y": 20.0
                     },
-                    "uuid": "e772f805-c202-47f5-8a1e-9c2e090da3d0"
+                    "uuid": "878975e3-55e7-493d-9a7e-941257a8c65f"
                 }
             ],
             "severity": "warning",
@@ -1290,9 +1290,9 @@
                     "description": "Pad 22 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 31.0,
-                        "y": 17.25
+                        "y": 16.75
                     },
-                    "uuid": "16be92ae-2956-41cb-96e5-783feda748d3"
+                    "uuid": "ff44adca-9ddd-4c44-a86e-428846aefbc9"
                 }
             ],
             "severity": "warning",
@@ -1305,9 +1305,9 @@
                     "description": "Pad 23 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 31.0,
-                        "y": 16.75
+                        "y": 16.25
                     },
-                    "uuid": "339cf4a5-65da-44ff-8a64-48feafd5f23b"
+                    "uuid": "ac9ce6af-3423-4f5e-88cb-9f0dc145bee7"
                 }
             ],
             "severity": "warning",
@@ -1320,9 +1320,9 @@
                     "description": "Pad 24 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 31.0,
-                        "y": 16.25
+                        "y": 15.75
                     },
-                    "uuid": "198a57fe-03ec-4993-ba9d-241fbcc8a325"
+                    "uuid": "7d1c7344-1fbf-41bc-8231-73df264a20e1"
                 }
             ],
             "severity": "warning",
@@ -1335,9 +1335,9 @@
                     "description": "Pad 25 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 30.25,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "c758a0ac-863e-4b77-88a8-8b92ec1d854c"
+                    "uuid": "b14437ff-a25a-4e4f-8833-6d76d8cba526"
                 }
             ],
             "severity": "warning",
@@ -1350,9 +1350,9 @@
                     "description": "Pad 26 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 29.75,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "1724d2f7-27b9-44b1-b863-176658ac8903"
+                    "uuid": "b7b42276-8625-4b31-9f0b-e96c140e879e"
                 }
             ],
             "severity": "warning",
@@ -1365,9 +1365,9 @@
                     "description": "Pad 27 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 29.25,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "af96fd08-ea72-4665-b164-a62a664d5bea"
+                    "uuid": "077e2f05-19de-40b1-a2bd-4aead7a89247"
                 }
             ],
             "severity": "warning",
@@ -1380,9 +1380,9 @@
                     "description": "Pad 28 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 28.75,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "21f2220d-834f-4e92-9361-9db3779e37fc"
+                    "uuid": "6f429e61-7937-4943-a62c-3813eb361c88"
                 }
             ],
             "severity": "warning",
@@ -1395,9 +1395,9 @@
                     "description": "Pad 31 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 27.25,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "754c7664-4b00-42fd-a070-e3a6d5957e57"
+                    "uuid": "448fa0d7-5e12-4958-b75b-744548314f24"
                 }
             ],
             "severity": "warning",
@@ -1410,9 +1410,9 @@
                     "description": "Pad 32 [<no net>] of U_NIC on F.Cu",
                     "pos": {
                         "x": 26.75,
-                        "y": 15.5
+                        "y": 15.0
                     },
-                    "uuid": "ec97faa0-af20-42c6-852d-2f2ce9874f91"
+                    "uuid": "c2517425-7f23-4124-b5a5-d8fb50b61ff5"
                 }
             ],
             "severity": "warning",
@@ -1424,10 +1424,10 @@
                 {
                     "description": "Footprint U_SW1",
                     "pos": {
-                        "x": 8.6,
-                        "y": 11.8
+                        "x": 15.3,
+                        "y": 25.5
                     },
-                    "uuid": "b69dbf61-69a5-4708-833c-7b45da89f07c"
+                    "uuid": "5cca50ac-cb3f-4665-8fa4-1759e727add5"
                 }
             ],
             "severity": "warning",
@@ -1439,10 +1439,10 @@
                 {
                     "description": "Pad 4 [<no net>] of U_SW1 on B.Cu",
                     "pos": {
-                        "x": 9.7375,
-                        "y": 10.85
+                        "x": 16.4375,
+                        "y": 24.55
                     },
-                    "uuid": "3c7f5de2-419b-4cb9-bd3b-bb00a1c45318"
+                    "uuid": "a6a3736d-837e-4a92-9083-64eb0477d934"
                 }
             ],
             "severity": "warning",
@@ -1454,10 +1454,10 @@
                 {
                     "description": "Footprint U_SW2",
                     "pos": {
-                        "x": 23.8,
-                        "y": 11.8
+                        "x": 49.3,
+                        "y": 25.5
                     },
-                    "uuid": "28ed3671-eeea-40ce-9b7a-990f21d6e527"
+                    "uuid": "928edba2-b115-4836-a279-205a069208ea"
                 }
             ],
             "severity": "warning",
@@ -1469,10 +1469,10 @@
                 {
                     "description": "Pad 4 [<no net>] of U_SW2 on B.Cu",
                     "pos": {
-                        "x": 24.9375,
-                        "y": 10.85
+                        "x": 50.4375,
+                        "y": 24.55
                     },
-                    "uuid": "98177827-4d0a-4c9b-9532-73f71afa18b2"
+                    "uuid": "dbab3dca-71eb-47dc-9e55-b6abcb74fc5c"
                 }
             ],
             "severity": "warning",
@@ -1484,10 +1484,10 @@
                 {
                     "description": "Footprint U_SW3",
                     "pos": {
-                        "x": 30.5,
-                        "y": 20.0
+                        "x": 24.5,
+                        "y": 25.5
                     },
-                    "uuid": "bbe9af09-f1b4-4582-baf1-f3e46b0aa9aa"
+                    "uuid": "f49a9b62-e36d-4ead-bcd9-80b56bb4d14e"
                 }
             ],
             "severity": "warning",
@@ -1499,10 +1499,10 @@
                 {
                     "description": "Pad 4 [<no net>] of U_SW3 on B.Cu",
                     "pos": {
-                        "x": 31.6375,
-                        "y": 19.05
+                        "x": 25.6375,
+                        "y": 24.55
                     },
-                    "uuid": "b4fdac4c-76e1-454c-a7cb-f45d02bdf864"
+                    "uuid": "813104ae-6cac-4534-845a-96cec491d8d4"
                 }
             ],
             "severity": "warning",
@@ -1515,9 +1515,9 @@
                     "description": "Footprint Y_25M",
                     "pos": {
                         "x": 28.5,
-                        "y": 24.8
+                        "y": 23.8
                     },
-                    "uuid": "d1344105-b5d4-47f7-bf8e-0d0e3c416f25"
+                    "uuid": "2bebe1d6-42a4-490d-9ba2-3f4c2639f562"
                 }
             ],
             "severity": "warning",
@@ -1531,12 +1531,12 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
-                    "description": "Circle of U_ALT on F.Silkscreen",
+                    "description": "Circle of U_NIC on F.Silkscreen",
                     "pos": {
-                        "x": 22.6,
-                        "y": 33.6
+                        "x": 26.6,
+                        "y": 15.6
                     },
-                    "uuid": "4e7c6244-3384-4259-a714-3aee27a4dacb"
+                    "uuid": "741eefa6-88c8-4666-a5f8-d1624c9dedf3"
                 }
             ],
             "severity": "warning",
@@ -1546,12 +1546,12 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
-                    "description": "Circle of U_NIC on F.Silkscreen",
+                    "description": "Circle of U_ALT on F.Silkscreen",
                     "pos": {
-                        "x": 26.6,
-                        "y": 16.1
+                        "x": 40.6,
+                        "y": 16.6
                     },
-                    "uuid": "85092f68-a558-4bf4-a7d5-216a7f746295"
+                    "uuid": "e008cd1f-54fa-47de-8233-fb2312b1cf9a"
                 }
             ],
             "severity": "warning",

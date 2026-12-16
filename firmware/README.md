@@ -1,4 +1,4 @@
-# Para 开源硬件家族全栈固件工程（Hybrid C11 + Rust 2021 + Cortex-M0+ EC + DeviceTree）
+# Para 开源硬件家族全栈固件工程（Hybrid C11 + Rust 2021 + STM32G431 Cortex-M4F A20OS EC + DeviceTree）
 
 > **A20OS × Para 软硬件一体协同开发升级**：本目录现已与 [`fQwQf/A20OS`](https://github.com/fQwQf/A20OS) 完成全栈对齐（架构规范见 [`../docs/A20OS_Para_CoDesign_Architecture.md`](../docs/A20OS_Para_CoDesign_Architecture.md)，编译产物校验清单见 [`a20os-manifest.json`](a20os-manifest.json)）：
 > - **板载 `16 MB QSPI NOR` `a20os_parainstaller_fit` (`0x280000`)**：驻留 **`3.96 MiB`** `xz -9` 自包含 `A20OS` 救援镜像（内置 21 个 `.a20drv` Early DriverStore + `/bin/parainstaller` `152,296 B` + `/bin/aic8800d` `77,528 B`，富余 **`9.04 MiB`**），并由 `ParaBoot` (`U-Boot v2025.10` `Retained-Handoff` + `EFI_DTB_FIXUP` + `Fn+U` `Tow-Boot UMS`) 统一引导 `A20OS` 与主流 Linux。
@@ -13,7 +13,7 @@
 
 | 固件子层 | 选用语言与工具链 | 为什么不选纯 C / 纯 Zig / 纯 Rust 单一方案？ | 真实编译产物与实测体积 |
 | :--- | :--- | :--- | :--- |
-| **底层寄存器 HAL、板级守护与笔记本裸机 EC**<br>（[`hal-c/`](hal-c/include/para_hal.h)、[`para-ec/`](para-ec/ec_main.c)） | **ISO C11 (`-Wall -Wextra -Werror`)**<br>`aarch64-linux-gnu-gcc` + `arm-none-eabi-gcc (-ffreestanding -nostdlib)` | SoC `BUS_IOC` `HIWORD_UPDATE` 位掩码、`FUSB302B` BMC PDO 寄存器、以及 `32 KB` Flash 的 **Cortex-M0+ 笔记本 EC** 与原厂 TRM / U-Boot / TF-A 头文件 1:1 对应；C11 零运行时、零异常栈开销，裸机 EC 仅占 **`544 Bytes`** Flash（而 Zig 0.13/0.14 自举编译器版本间标准库 API 仍在演进，不利于 5–10 年工业硬件 LTS 锁定）。 | `para_ec_a20os_mcu.bin`：**`544 B`**（`.text=544, .bss=8`）<br>`para-board-daemon`：**`qemu-aarch64` 实测通过** |
+| **底层寄存器 HAL、板级守护与笔记本裸机 EC**<br>（[`hal-c/`](hal-c/include/para_hal.h)、[`para-ec/`](para-ec/ec_main.c)） | **ISO C11 (`-Wall -Wextra -Werror`)**<br>`aarch64-linux-gnu-gcc` + `arm-none-eabi-gcc (-ffreestanding -nostdlib)` | SoC `BUS_IOC` `HIWORD_UPDATE` 位掩码、`FUSB302B` BMC PDO 寄存器、以及 `32 KB` Flash 的 **STM32G431GBU6 Cortex-M4F 笔记本 EC** 与原厂 TRM / U-Boot / TF-A 头文件 1:1 对应；C11 零运行时、零异常栈开销，裸机寄存器 HAL 仅占 **`768 Bytes`**，完整 `A20OS PROFILE=mcu` SLIP 集群固件占 **`64,716 Bytes`**（`128 KB` ECC Flash 富余近半）（而 Zig 0.13/0.14 自举编译器版本间标准库 API 仍在演进，不利于 5–10 年工业硬件 LTS 锁定）。 | `para_ec_a20os_mcu.bin`：**`64,716 B`**（`A20OS PROFILE=mcu`，裸机寄存器 HAL 核验层 `768 B`）<br>`para-board-daemon`：**`qemu-aarch64` 实测通过** |
 | **引导分区引擎、`GPT` 解析与内置救援系统 `ParaInstaller`**<br>（[`paraboot-rs/`](paraboot-rs/Cargo.toml)） | **Rust 2021 (`opt-level="z"`, LTO, 零外部第三方 Crate)** + `build.rs` 静态链接 C11 `libparahal.a` | 解析不可信外部 U 盘/TF 卡的 **UEFI GPT 分区表**、暴露局域网 **HTTP/1.1 网页装机服务**、校验 **FIPS 180-4 SHA-256** 流式块刷写以及维护 **`16 MB` SPI NOR 双冗余 `A/B` CRC32 NVRAM** 是最易出现缓冲区溢出与断电半砖的高危区；Rust 在零外部依赖下彻底消除内存越界，并通过 C ABI FFI 无缝调用 `libparahal.a`。 | `parainstaller`（strip 后）：**`338,320 B` (`330.4 KB`)**<br>`paraboot-mkimage`：**`297,360 B`** |
 | **五款主机硬件拓扑描述**<br>（各主机 `firmware/*.dts`） | **Linux 主线 DeviceTree (`dtc`)** | 统一声明全系 **`16 MB` (`0x01000000`) QSPI NOR** 五分区表、`C1/C2 SBU` 正反插保护、`AIC8800D80` 微缝 Wi-Fi 6、`BQ25798` 0ms UPS 及 `Para Cube` 双盘 `1,400 ms` 错峰上电参数。 | 全部 **6 份 `.dtb`**（`1.2 KB – 2.8 KB`）`dtc` 零错误编译入库 |
 
@@ -24,7 +24,7 @@
    - [`src/fusb302_pd.c`](hal-c/src/fusb302_pd.c)：实现 `FUSB302B` USB-PD 3.0 Fixed Supply PDO 电压/功率筛选与 32 位 `RDO`（含 `Capability Mismatch` 标志）报文构造，确保 `Para Card` / `Para Box` 严格钳位 `≤ 12V` 输入、`Para Cube` / 笔记本协商 `20V`。
    - [`src/ups_sata_pwr.c`](hal-c/src/ups_sata_pwr.c)：实现 `TI BQ25798` `2S` 锂电 `0 ms` 掉电接管、`≤ 12%` 电量安全关机触发，以及 [`Para Cube`](../Cube/README.md) 双 `TPS25940L` **`1,400 ms` 错峰 SATA 启动门控**（`12V` 母线跌落小于 `4%` 方允许第二盘起转，防止双盘启动浪涌拉垮 `65W` PD 电源）。
    - [`src/board_daemon_main.c`](hal-c/src/board_daemon_main.c)：ARM64 Linux 静态守护进程入口，交叉编译后直接在 `qemu-aarch64` 下执行 `--self-test` 输出寄存器校验 JSON。
-2. **[`para-ec/`](para-ec/ec_main.c) — 笔记本裸机 ARM Cortex-M0+ 嵌入式控制器固件（服务 [`Para Book Lite`](../A14/README.md) 与 [`Para Book`](../P15/README.md)）**：
+2. **[`para-ec/`](para-ec/ec_main.c) — 笔记本STM32G431GBU6 Cortex-M4F 嵌入式控制器固件（裸机 HAL 自检 `768 B` + `A20OS PROFILE=mcu` SLIP Leaf `64,716 B`）（服务 [`Para Book Lite`](../A14/README.md) 与 [`Para Book`](../P15/README.md)）**：
    - [`linker.ld`](para-ec/linker.ld) & [`startup_cm4.c`](para-ec/startup_cm4.c)：`32 KB` Flash / `8 KB` SRAM 裸机中断向量表与 `1 kHz` `SysTick` 节拍器。
    - [`ec_main.c`](para-ec/ec_main.c) & [`para_ec_a20os_mcu.bin`](para-ec/para_ec_a20os_mcu.bin)：`S5 → S3 → S0` 四级电源轨时序、`8×12` 键盘矩阵消抖及开机 **`Fn + R` / `F12` 长按 `400 ms` 硬件拉起 `ParaInstaller` 救援标志**；内置双机型温控策略——`Para Book Lite`（无风扇底壳肤温 `≤ 43.0°C` 线性调节 `8W–18W` `PL1`）与 `Para Book`（`48°C` 以下零转速静音，`48–82°C` Q11 定点无除法双涡轮线性调速维持 `35W` 满血释放）。
 3. **[`paraboot-rs/`](paraboot-rs/Cargo.toml) — Rust 2021 `16 MB` SPI NOR 引导引擎与 `330 KB` 级 `ParaInstaller` 内置救援装机系统**：
@@ -42,7 +42,7 @@
 ## 三、一键构建与实机前剩余原厂 NDA 依赖说明
 
 ```bash
-# 一键交叉编译 ARM64 HAL (并在 qemu-aarch64 运行自检) + 编译 Cortex-M0+ EC 裸机固件
+# 一键交叉编译 ARM64 HAL (并在 qemu-aarch64 运行自检) + 编译 STM32G431 Cortex-M4F A20OS EC 裸机固件
 # + 运行 Rust/C11 FFI 单元测试 + 生成 16MB SPI NOR 工厂镜像 + 编译全部 6 份 .dtb
 make -C firmware check
 ```
