@@ -11,3 +11,5 @@
 | **Para Hub KVM**（便携 BIOS 级 IP-KVM 运维舱） | `44.00 × 32.00 × 10.50 mm` | [`pcb/hub-kvm/Para_Hub_KVM_2L.kicad_pro`](pcb/hub-kvm/Para_Hub_KVM_2L.kicad_pro)（2L，`0-DRC`） | `MS2109` (`HDMI 1080p60 → UVC`) + `CH9329` (免驱硬件键鼠 HID 注入)，前端直插 `Para Card / Box`，尾端接任意被控服务器 | **`¥52.00`** |
 
 - **三维结构 CAD 与 `$fn=120` 水密 STL**：[`cad/Para_Hub_Assembly.scad`](cad/Para_Hub_Assembly.scad) · [`cad/Para_Hub_Iso_Assembly.scad`](cad/Para_Hub_Iso_Assembly.scad) · [`cad/Para_Hub_KVM_Assembly.scad`](cad/Para_Hub_KVM_Assembly.scad) · [`cad/stl/`](cad/stl)
+
+- **外观与装配精修定型**：全系后端盖紧固螺钉向内安全退让（`Para Hub` 为 `(±23.60, +3.35 mm)`、`Para Hub Iso` 为 `(±11.80, -2.55 mm)`、`Para Hub KVM` 为 `(±12.15, -2.55 mm)`），100% 保留外圆角倒角完整性；内部统一采用免加价哑光黑阻焊 PCB 与黑色侧窗遮光罩（零绿板外露），`Para Hub` 底面升级为 4 枚微凹 `Ø6.40 × 0.28 mm` 圆形防滑硅胶垫，[`Para Console Tail`](../Link/README.md) 升级为真实中空跑道形不锈钢 `24P` 镀金公头。

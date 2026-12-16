@@ -14,6 +14,7 @@
    - KiCad 9 工程：[`pcb/carrier-mainboard/Para_Box_Carrier_4L.kicad_pro`](pcb/carrier-mainboard/Para_Box_Carrier_4L.kicad_pro) · [原理图 PDF](pcb/carrier-mainboard/Para_Box_Carrier_4L_Schematic.pdf)
    - 嘉立创直传包：[Gerber+钻孔 ZIP](pcb/carrier-mainboard/Para_Box_Carrier_4L_JLCPCB_Direct_Upload.zip) · [SMT BOM](pcb/carrier-mainboard/BOM_JLCPCB_SMT.csv) · [坐标 CPL](pcb/carrier-mainboard/CPL_PickAndPlace_mm.csv)
    - 超薄总装 CAD、`1:1` 端盖 DXF 与 `$fn=120` 水密 STL：[`cad/Para_Box_SelfDev_Assembly.scad`](cad/Para_Box_SelfDev_Assembly.scad) · [`cad/Para_Box_SelfDev_EndCaps_1to1.dxf`](cad/Para_Box_SelfDev_EndCaps_1to1.dxf) · [`袖套 STL`](cad/stl/Para_Box_SelfDev_Sleeve_6063T5.stl) · [`前端盖 STL`](cad/stl/Para_Box_SelfDev_Front_EndCap_CNC_6061T6.stl) · [`后端盖 STL`](cad/stl/Para_Box_SelfDev_Rear_EndCap_CNC_6061T6.stl)
+   - **工业设计精修定型（零破口 / 盲孔电源键 / 盲槽锁孔）**：载板采用沉板定位（`CAR_TOP_Y = -2.80 mm`），使后置双千兆 `RJ45` 严格垂直居中于 `Y = 0.00 mm`（开口高 `10.80 mm`），上下对称保留 **`3.35 mm` 完整实心铝桥**，彻底消除顶梁破口，4 颗黑化沉头 `M2 Torx T6` 螺钉内移至 `(±47.60, ±5.10 mm)` 保护外圆角并升级嘉立创免加价哑光黑阻焊内板；前面板电源键改为**阶梯盲孔沉槽**配齐平 `Ø6.50 mm` 阳极铝键帽（`0.15 mm` 微缝，杜绝直通黑洞）；底壳双 `60.0 mm` 十字壁挂锁孔增设内部 `1.65 mm` 实心凸台形成 **`1.20 mm` 封闭实心铝底盲槽**，100% 物理隔离内部锂电仓。
    - **单板高度集成**：在免 HDI 附加费的 4 层通孔载板上一次性合入 `CH224K + BQ25798RQMR + TPS56837` 零毫秒 1S 锂电 UPS、`2× RTL8211F` 原生双千兆、`HDMI 2.1`、`VL817` 双口 `USB 3.0 Type-A` 及 `M.2 2280 NVMe`，**后置 6 颗接口全部排成整齐划一的单水平线**，内部零跨板排线。
 
 ## 二、单台验证实机包（`102.0 × 92.0 × 23.5 mm`，基于现货 `Firefly R3572A` 立即可装）

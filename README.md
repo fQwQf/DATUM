@@ -4,6 +4,8 @@
 > **统一产品矩阵**：全家族品牌统一为 **Para**（统一采用左上角左对齐 `1 : 0.618` 代码行黄金比例 **`Mark #1` 原铝激光徽标**），包含五款纯粹主机 —— **Para Card**（`Card/`）、**Para Box**（`Box/`）、**Para Cube**（`Cube/`）、**Para Book Lite**（`A14/`）、**Para Book**（`P15/`），跨全系即插即用的四款三分区零前螺丝超紧凑拓展坞 **Para Hub**（`Hub/`：**Para Hub** `8.4mm` 刀锋基础款、**Para Hub** `2.5GbE` 满血款、**Para Hub Iso** `2.5kV` 工业隔离款、**Para Hub KVM** 拇指救援款），以及模块化刚柔连接件 **Para Link**（`Link/`：**Para Bit** 自研 4L 刚性公粒 + **Para Line** `120mm` 定制铝头扁平 FPC 短线 + **Para Line HDMI** `146.5mm` 定制铝壳 `USB-C → HDMI 4K60` 口袋短尾）。
 
 ![Para 开源硬件计算机家族 1:1 真实 CAD 全家福渲染图](docs/renders/Para_Full_Family_Portrait_Cycles_Render.png)
+
+![Para 五系产品 11 项工业设计与结构修复高倍微距核验图板](docs/renders/Para_Refinement_Macro_Highlights.png)
 > *Para 家族 1:1 毫米级真实 CAD 光追全家福（五款主机 + 四款零前螺丝 Para Hub + 四款 Para Link 模块化连接件，含 ISO A4 纸、330 ml 易拉罐、6.1" 手机、标准银行卡与 150 mm 钢尺比例参照；分机型高清大图见 [`docs/renders/`](docs/renders/README.md)）*
 
 ## 一、五款纯粹主机 + 四款 `Para Hub` 拓展坞 + `Para Bit / Para Line` 连接生态总表
