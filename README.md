@@ -50,3 +50,5 @@ python3 tools/verification/verify_para_repo.py
   - **`Para Box` 无电池标准版 / `0ms UPS` 版同板双 SKU**：新增底部双十字挂墙孔与可静音 `MLT-5020` 告警蜂鸣器；无电池标准版 `1k` BOM 直降至 **`¥246`**（免 `UN38.3` 锂电危险品空运附加费），`15.02 Wh` `0ms UPS` 版 **`¥309`**。
   - **`Para Cube`**：背板新增背面免拆盘换电池的 **`CR1220` 5 年 RTC 电池座** 与 **RAID 降级/超温蜂鸣器**（`1k` **`¥1,290`**）。
   - **`Para Book Lite` 与 `Para Book` 生产级强化**：5 块笔记本模块化 PCB 全部补齐真实封装与立创料号（含 `ES8388` 音频、`PJ-320D` `3.5 mm` 耳机孔、`AH1806` 霍尔合盖睡眠、`1080p` 机械隐私滑盖与 `5052-H32` 冲压加强筋底盖，准系统 `1k` 分别降至 **`¥1,452`** 与 **`¥1,936`**），详见 **[`docs/Laptop_Supply_Chain_and_Sourcing.md`](docs/Laptop_Supply_Chain_and_Sourcing.md)**。
+
+  - **`A20OS × Para` 软硬件一体协同开发**：全系内置 `16 MB QSPI NOR` 升级为 **`3.96 MiB` `A20OS` 自包含 `ParaInstaller` 救急系统**（内置 21 个 `.a20drv` 驱动、`AIC8800D80` 微缝 Wi-Fi 6 热点、`C1 CDC-NCM` 一线通、`PARA_DATA` 无损保留数据重装与 `Fn+U` `Tow-Boot` U 盘直通，闪存富余 `9.04 MiB`），且 **Para Book Lite** 与 **Para Book** 的 `U_EC` 零改板同封装升级为 **`STM32G431GBU6` (`170 MHz` Cortex-M4F `A20OS PROFILE=mcu` SLIP 集群节点)**，详见 **[`docs/A20OS_Para_CoDesign_Architecture.md`](docs/A20OS_Para_CoDesign_Architecture.md)**。

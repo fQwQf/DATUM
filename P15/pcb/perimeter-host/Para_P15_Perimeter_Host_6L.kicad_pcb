@@ -8303,7 +8303,7 @@
 				)
 			)
 		)
-		(property "Value" "STM32G071GBU6N_PARA_EC"
+		(property "Value" "STM32G431GBU6_PARA_EC"
 			(at 0 3.2 0)
 			(layer "F.Fab")
 			(hide yes)

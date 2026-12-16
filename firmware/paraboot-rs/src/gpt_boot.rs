@@ -1,20 +1,28 @@
-//! UEFI GPT LBA1 Header & Partition Scanner + Deterministic 5-Host Boot Target Selection.
+//! UEFI GPT LBA1 Header & Partition Scanner + Deterministic 5-Host Dual-OS Boot Selector
+//! (Supports A20OS Direct-FIT/UEFI, Mainline Linux UEFI ESP, and Tow-Boot USB Mass Storage Mode).
 
 use crate::crc32::crc32_ieee;
+use crate::flash_map::EcBootLatch;
 
 pub const LBA_SIZE: usize = 512;
 pub const GPT_SIGNATURE: &[u8; 8] = b"EFI PART";
 
-/// Mixed-endian on-disk UEFI EFI System Partition Type GUID: C12A7328-F81F-11D2-BA4B-00A0C93EC93B
+/// Mixed-endian UEFI EFI System Partition Type GUID: C12A7328-F81F-11D2-BA4B-00A0C93EC93B
 pub const ESP_TYPE_GUID_LE: [u8; 16] = [
     0x28, 0x73, 0x2A, 0xC1, 0x1F, 0xF8, 0xD2, 0x11,
     0xBA, 0x4B, 0x00, 0xA0, 0xC9, 0x3E, 0xC9, 0x3B,
 ];
 
-/// Linux AArch64 Root Partition Type GUID: B921B045-1DF0-41C3-AF44-4C6F280D3FAE
+/// Linux / A20OS AArch64 Root Partition Type GUID: B921B045-1DF0-41C3-AF44-4C6F280D3FAE
 pub const LINUX_ARM64_ROOT_GUID_LE: [u8; 16] = [
     0x45, 0xB0, 0x21, 0xB9, 0xF0, 0x1D, 0xC3, 0x41,
     0xAF, 0x44, 0x4C, 0x6F, 0x28, 0x0D, 0x3F, 0xAE,
+];
+
+/// Basic Data / Preserved User Data Partition Type GUID: 0FC63DAF-8483-4772-8E79-3D69D8477DE4
+pub const LINUX_DATA_GUID_LE: [u8; 16] = [
+    0xAF, 0x3D, 0xC6, 0x0F, 0x83, 0x84, 0x72, 0x47,
+    0x8E, 0x79, 0x3D, 0x69, 0xD8, 0x47, 0x7D, 0xE4,
 ];
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -30,6 +38,9 @@ pub enum BootDecision {
         esp_first_lba: u64,
         esp_last_lba: u64,
     },
+    ExposeTowBootUms {
+        reason: &'static str,
+    },
     EnterParaInstallerRescue {
         reason: &'static str,
     },
@@ -40,7 +51,25 @@ pub struct GptSummary {
     pub disk_usable_first_lba: u64,
     pub disk_usable_last_lba: u64,
     pub esp_range: Option<(u64, u64)>,
+    pub para_data_range: Option<(u64, u64)>,
     pub root_partitions: usize,
+}
+
+fn entry_name_matches_ascii(utf16le_name: &[u8], target: &str) -> bool {
+    let mut decoded = [0u8; 36];
+    let mut len = 0usize;
+    for chunk in utf16le_name.chunks_exact(2) {
+        let ch = u16::from_le_bytes([chunk[0], chunk[1]]);
+        if ch == 0 {
+            break;
+        }
+        if ch > 0x7F || len >= decoded.len() {
+            return false;
+        }
+        decoded[len] = ch as u8;
+        len += 1;
+    }
+    &decoded[..len] == target.as_bytes()
 }
 
 /// Parses and cryptographically validates LBA 1 GPT Header + LBA 2.. Partition Entry Array.
@@ -48,7 +77,6 @@ pub fn parse_and_verify_gpt(disk_head: &[u8]) -> Result<GptSummary, &'static str
     if disk_head.len() < 4 * LBA_SIZE {
         return Err("disk buffer smaller than 4 LBAs");
     }
-    // Verify Protective MBR signature 0x55AA at end of LBA 0
     if disk_head[510] != 0x55 || disk_head[511] != 0xAA {
         return Err("missing LBA0 protective MBR 0x55AA signature");
     }
@@ -92,6 +120,7 @@ pub fn parse_and_verify_gpt(disk_head: &[u8]) -> Result<GptSummary, &'static str
     }
 
     let mut esp_range = None;
+    let mut para_data_range = None;
     let mut root_partitions = 0usize;
     for i in 0..num_entries {
         let e = &entries_slice[i * entry_size..(i + 1) * entry_size];
@@ -109,31 +138,39 @@ pub fn parse_and_verify_gpt(disk_head: &[u8]) -> Result<GptSummary, &'static str
         } else if type_guid == LINUX_ARM64_ROOT_GUID_LE {
             root_partitions += 1;
         }
+        if entry_name_matches_ascii(&e[56..128], "PARA_DATA") && para_data_range.is_none() {
+            para_data_range = Some((first_lba, last_lba));
+        }
     }
 
     Ok(GptSummary {
         disk_usable_first_lba: first_usable,
         disk_usable_last_lba: last_usable,
         esp_range,
+        para_data_range,
         root_partitions,
     })
 }
 
-/// Deterministic ParaBoot target selector across all 5 pure hosts:
-/// 1. Recovery chord / NVRAM flag -> ParaInstaller Rescue OS
-/// 2. External USB-C / MicroSD with valid GPT + ESP -> Boot removable installer/live OS
-/// 3. Internal NVMe / eMMC with valid GPT + ESP -> Boot installed production OS
-/// 4. Blank or corrupted internal storage -> Auto-enter 16MB NOR ParaInstaller Rescue OS!
-pub fn select_boot_target(
-    recovery_requested: bool,
+pub fn select_boot_target_with_latch(
+    latch: EcBootLatch,
     external_disk_head: Option<&[u8]>,
     internal_disk_head: Option<&[u8]>,
 ) -> BootDecision {
-    if recovery_requested {
-        return BootDecision::EnterParaInstallerRescue {
-            reason: "recovery button / EC chord / NVRAM flag asserted",
-        };
+    match latch {
+        EcBootLatch::TowBootUms => {
+            return BootDecision::ExposeTowBootUms {
+                reason: "Fn+U / 6s SW_PWRON Tow-Boot USB Mass Storage latch asserted",
+            };
+        }
+        EcBootLatch::RescueA20Os => {
+            return BootDecision::EnterParaInstallerRescue {
+                reason: "recovery button / EC Fn+R chord / NVRAM flag asserted",
+            };
+        }
+        EcBootLatch::Normal => {}
     }
+
     if let Some(ext) = external_disk_head {
         if let Ok(gpt) = parse_and_verify_gpt(ext) {
             if let Some((s, e)) = gpt.esp_range {
@@ -159,4 +196,17 @@ pub fn select_boot_target(
     BootDecision::EnterParaInstallerRescue {
         reason: "no bootable UEFI ESP found on external or internal media",
     }
+}
+
+pub fn select_boot_target(
+    recovery_requested: bool,
+    external_disk_head: Option<&[u8]>,
+    internal_disk_head: Option<&[u8]>,
+) -> BootDecision {
+    let latch = if recovery_requested {
+        EcBootLatch::RescueA20Os
+    } else {
+        EcBootLatch::Normal
+    };
+    select_boot_target_with_latch(latch, external_disk_head, internal_disk_head)
 }

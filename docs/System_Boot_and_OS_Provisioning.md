@@ -25,7 +25,7 @@
 ### 3. 为什么用 Rust + C11 重写后，`16 MB` 就能轻松装下全功能救急系统且留有 `7.2 MB` 余量？
 如果用臃肿的 Python / BusyBox / glibc 拼装救援系统，动辄需要 `25–30 MB`；而我们在 [`firmware/paraboot-rs/`](../firmware/paraboot-rs/Cargo.toml) 中采用**零外部依赖 Rust 2021 (`opt-level="z"`, LTO) + C11 `libparahal.a` FFI** 直接编写单文件 PID-1 救援守护程序 **`parainstaller`**：
 - 实测编译并 `strip` 后的完整可执行文件（同时包含 HTTP/1.1 网页装机后台、JSON API、`80×24` 串口/HDMI 终端 TUI、NIST SHA-256 校验器、UEFI GPT 解析器与原子块刷写器）仅有 **`338,320 Bytes`（`330.4 KB`）**！
-- 配合裁剪后的 `Linux 6.12 LTS` `XZ` 微内核（含 USB3/NVMe/eMMC/SDMMC/RNDIS/Wi-Fi 6/2.5GbE 驱动，约 **`5.40 MB`**），整个 `ParaInstaller` FIT 镜像仅占 **`~5.73 MB`**，放入 `16 MB` 闪存的 **`13.00 MB` 救援分区**后仍富余 **`7.27 MB`** 空间！
+- 通过与自研模块化操作系统 **[`A20OS`](A20OS_Para_CoDesign_Architecture.md)** 软硬件一体协同开发，包含完整 `A20OS` 内核、**21 个 `.a20drv` Early DriverStore 驱动**、`/bin/parainstaller`（`149 KB`，支持 `raw/gz/xz/zstd` 流式解压、`PARA_DATA` 无损保留数据重装与 30 秒 `SW_PWRON` 在场确认）及 `/bin/aic8800d`（`76 KB` 微缝 Wi-Fi 6 热点代理）的自包含 `xz -9` 救援 FIT 镜像实测仅 **`3.96 MiB`（`4,155,684 B` / `4,155,600 B`）**，放入 `16 MB` 闪存的 **`13.00 MiB` `a20os_parainstaller_fit` 分区**后富余高达 **`9.04 MiB`** 空间（同时保留 `paraboot-rs` 跨平台宿主校验实现）！
 
 ## 二、`16 MB QSPI NOR`（`0x000000 – 0xFFFFFF`）精确分区映射表
 
@@ -36,7 +36,7 @@
 | `0x000000 – 0x03FFFF` | **`256 KB`** | `idblock_spl` | **`SRP/WP#` 硬件只读**：SoC IDBlock + LPDDR4X/5 初始化 + TPL/SPL | 上电首跳，校验后续固件摘要并初始化内存与看门狗 |
 | `0x040000 – 0x0BFFFF` | **`512 KB`** | `tfa_optee` | **`SRP/WP#` 硬件只读**：`ARM Trusted Firmware-A (BL31)` + `OP-TEE` | PSCI 多核电源管理、安全监控与硬件随机数服务 |
 | `0x0C0000 – 0x27FFFF` | **`1,792 KB`** | `paraboot_uefi_uboot` | **`SRP/WP#` 硬件只读**（前三区合计 **`2.50 MB`**）：`U-Boot v2025.04 EFI` / `EDK2 UEFI` | 提供标准 **UEFI SystemReady (`EFI Stub / GRUB2`) 与 `extlinux.conf`** 双协议引导，点亮 `HDMI/eDP` 与 `1.5 Mbps` 串口菜单 |
-| `0x280000 – 0xF7FFFF` | **`13.00 MB`**<br>(`13,312 KB`) | `parainstaller_fit` | **`ParaInstaller` 内嵌救急装机系统**（`~5.40 MB` `Linux 6.12 XZ` + **`330.4 KB` `parainstaller`** = `5.73 MB`，余 `7.27 MB`） | 机内空盘、连续 3 次启动失败回滚、或按键触发时 `2.5 秒` 内载入内存运行，零外设网页/串口/U盘原子装机 |
+| `0x280000 – 0xF7FFFF` | **`13.00 MB`**<br>(`13,312 KB`) | `a20os_parainstaller_fit` | **`A20OS` 自包含 `ParaInstaller` 救急系统**（**`3.96 MiB`** `xz -9` 内核 + 21 个 `.a20drv` + `parainstaller` + `aic8800d`，**富余 `9.04 MiB`**） | 机内空盘、连续 3 次启动失败回滚、或按键触发时 `2.5 秒` 内载入内存运行，零外设网页/串口/U盘原子装机 |
 | `0xF80000 – 0xFFFFFF` | **`512 KB`** | `nvram_ab_state` | **双冗余 `A/B` CRC32 状态扇区**（`Slot A @ 0xF80000`，`Slot B @ 0xFC0000`） | 保存 `active_slot`、`remaining_tries` 看门狗回滚计数、出厂 MAC/SN 与 `force_rescue_once` 标志 |
 
 ## 三、全家族确定性引导优先级与四大场景无痛装机工作流

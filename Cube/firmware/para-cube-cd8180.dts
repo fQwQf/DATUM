@@ -8,8 +8,9 @@
 
     chosen {
         stdout-path = "serial0:115200n8";
-        paraboot,firmware = "edk2-uefi-acpi-dt";
-        paraboot,boot-order = "usb-rear", "nvme0", "nvme1", "sata-asm1164", "spi-nor0";
+        bootargs = "console=ttyAMA0,115200n8 a20.para=cube";
+        paraboot,firmware = "edk2-uefi-acpi-dt-fixup";
+        paraboot,boot-order = "usb-rear", "nvme0", "nvme1", "sata-asm1166", "spi-nor0";
     };
 
     para-sata-sequencer {
@@ -19,8 +20,16 @@
         min-12v-rail-mv = <11520>;
     };
 
+    para-pmu {
+        compatible = "para,pmu-ec", "para,ups-lid-presence";
+        para,variant = "cube-cd8180";
+        para,sata-stagger-delay-ms = <1400>;
+        para,presence-button-timeout-sec = <30>;
+    };
+
     beeper { compatible = "pwm-beeper"; para,part = "MLT-5020"; para,webui-mutable; };
     rtc-battery { compatible = "para,rtc-cr1220"; para,holder = "MY-1220-03-R"; retention-years = <5>; };
+
     soc {
         compatible = "simple-bus";
         #address-cells = <2>;
@@ -57,11 +66,13 @@
                 };
                 partition@c0000 {
                     label = "paraboot_uefi_uboot";
+                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
                     reg = <0x0c0000 0x1c0000>;
                     read-only;
                 };
                 partition@280000 {
-                    label = "parainstaller_fit";
+                    label = "a20os_parainstaller_fit";
+                    paraboot,legacy-label = "parainstaller_fit";
                     reg = <0x280000 0xd00000>;
                 };
                 partition@f80000 {
@@ -69,12 +80,18 @@
                     reg = <0xf80000 0x080000>;
                 };
             };
-
             };
         };
 
+        sata_ahci: sata@6000000 {
+            compatible = "asmedia,asm1166-ahci", "generic-ahci";
+            reg = <0x0 0x06000000 0x0 0x10000>;
+            para,stagger-ms = <1400>;
+            status = "okay";
+        };
+
         i2c_ups: i2c@4040000 {
-            compatible = "cix,sky1-i2c";
+            compatible = "cix,sky1-i2c", "snps,designware-i2c";
             reg = <0x0 0x04040000 0x0 0x1000>;
             #address-cells = <1>;
             #size-cells = <0>;

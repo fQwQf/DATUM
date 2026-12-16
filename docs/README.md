@@ -18,3 +18,5 @@
 - **[`System_Boot_and_OS_Provisioning.md`](System_Boot_and_OS_Provisioning.md)**：Para 全家族统一 `ParaBoot`（`16 MB QSPI NOR`（单颗成本 `¥4.65–¥12.85 < ¥15`） UEFI / U-Boot + `ParaInstaller` 免驱 TF/U盘/Wi-Fi 网页网络装机 + `MaskRom` 永不变砖）系统引导与安装架构规范。
 
 - **[笔记本量产供应链、板级选型与 ODM 采购总规范 `Laptop_Supply_Chain_and_Sourcing.md`](Laptop_Supply_Chain_and_Sourcing.md)**：`Para Book Lite` 与 `Para Book` 5 块 `0-DRC` 板卡真实立创（LCSC）选型与二供表、雾面屏链路带宽与公差、公模半定制输入/声学/物理隐私镜头、`5052-H32` 冲压底盖降本及 `5u / 100u / 1k` 分阶梯 BOM 总账。
+
+- **[A20OS × Para 软硬件一体协同开发总架构规范 `A20OS_Para_CoDesign_Architecture.md`](A20OS_Para_CoDesign_Architecture.md)**：21 个 `.a20drv` 零硬件妥协驱动矩阵、`STM32G431GBU6` 同封装 `A20OS PROFILE=mcu` SLIP 集群 EC、`3.96 MiB` `16 MB QSPI NOR` 自包含救急 FIT 预算与 `ParaBoot` 双系统无缝引导规范。

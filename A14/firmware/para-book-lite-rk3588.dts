@@ -1,20 +1,32 @@
 /dts-v1/;
 
 / {
-    model = "Para Book Lite 14 (Fanless RK3588 CNC Unibody Laptop, 2880x1800 120Hz eDP)";
+    model = "Para Book Lite (Fanless RK3588 Vapor-Chamber Laptop, 2880x1920 Matte eDP)";
     compatible = "para,book-lite-rk3588", "rockchip,rk3588";
     #address-cells = <2>;
     #size-cells = <2>;
 
     chosen {
         stdout-path = "serial2:1500000n8";
-        paraboot,firmware = "edk2-uefi-rk3588";
+        bootargs = "console=ttyS2,1500000n8 a20.para=book-lite";
+        paraboot,firmware = "uboot-2025.10-efi-dtb-fixup";
         paraboot,recovery-chord = "fn+r,f12";
+        paraboot,ums-chord = "fn+u";
+        paraboot,retained-handoff;
     };
 
     lid-sensor { compatible = "para,ah1806-hall-lid"; linux,code = <0>; };
     audio-card { compatible = "para,es8388-ns4150b-trrs"; codec = "ES8388"; jack = "PJ-320D-3.5mm-TRRS"; };
     rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+
+    para-pmu {
+        compatible = "para,pmu-ec", "para,ups-lid-presence";
+        para,variant = "book-lite-rk3588";
+        para,ec-cluster-service = "para.ec.ctrl";
+        para,ec-mcu = "STM32G431GBU6";
+        para,presence-button-timeout-sec = <30>;
+    };
+
     soc {
         compatible = "simple-bus";
         #address-cells = <2>;
@@ -51,11 +63,13 @@
                 };
                 partition@c0000 {
                     label = "paraboot_uefi_uboot";
+                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
                     reg = <0x0c0000 0x1c0000>;
                     read-only;
                 };
                 partition@280000 {
-                    label = "parainstaller_fit";
+                    label = "a20os_parainstaller_fit";
+                    paraboot,legacy-label = "parainstaller_fit";
                     reg = <0x280000 0xd00000>;
                 };
                 partition@f80000 {
@@ -63,19 +77,27 @@
                     reg = <0xf80000 0x080000>;
                 };
             };
-
             };
         };
 
+        /* Dedicated 115200 8N1 UART SLIP link to STM32G431GBU6 A20OS Leaf EC */
+        ec_slip_uart: serial@feb60000 {
+            compatible = "rockchip,rk3588-uart", "snps,dw-apb-uart";
+            reg = <0x0 0xfeb60000 0x0 0x100>;
+            current-speed = <115200>;
+            a20,cluster-slip-leaf = "para.ec.ctrl";
+            status = "okay";
+        };
+
         i2c_ec: i2c@fea80000 {
-            compatible = "rockchip,rk3588-i2c";
+            compatible = "rockchip,rk3588-i2c", "snps,designware-i2c";
             reg = <0x0 0xfea80000 0x0 0x1000>;
             #address-cells = <1>;
             #size-cells = <0>;
             status = "okay";
 
             embedded-controller@1e {
-                compatible = "para,stm32g071-ec";
+                compatible = "para,stm32g431-ec", "para,pmu-ec";
                 para,hall-lid-sleep;
                 para,bicolor-charge-led;
                 reg = <0x1e>;
@@ -85,9 +107,22 @@
             };
 
             es8388: audio-codec@11 {
-                compatible = "everest,es8388";
+                compatible = "everest,es8388", "para,es8388-i2s";
                 reg = <0x11>;
             };
+
+            touchpad@2c {
+                compatible = "hid-over-i2c";
+                reg = <0x2c>;
+                hid-descr-addr = <0x0020>;
+            };
+        };
+
+        wifi_m2: pcie@fe190000 {
+            compatible = "rockchip,rk3588-pcie";
+            reg = <0x0 0xfe190000 0x0 0x10000>;
+            para,wireless-skus = "realtek,rtl8852be", "qcom,wcn7850";
+            status = "okay";
         };
     };
 };

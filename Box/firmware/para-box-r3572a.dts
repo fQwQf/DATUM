@@ -2,17 +2,25 @@
 
 / {
     model = "Para Box EVT (Tronlong SOM-TL3572 / R3572A B2B Carrier Edition)";
-    compatible = "para,box-r3572a", "rockchip,rk3572";
+    compatible = "para,box-r3572a", "para,box-rk3572", "rockchip,rk3572";
     #address-cells = <2>;
     #size-cells = <2>;
 
     chosen {
         stdout-path = "serial2:1500000n8";
-        paraboot,carrier-board = "Para_Box_Carrier_EVT_4L";
+        bootargs = "console=ttyS2,1500000n8 a20.para=box";
+        paraboot,carrier-board = "Para_Box_Carrier_4L";
+        paraboot,retained-handoff;
     };
 
     beeper { compatible = "pwm-beeper"; para,part = "MLT-5020"; para,webui-mutable; };
     rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+
+    para-pmu {
+        compatible = "para,pmu-ec", "para,ups-lid-presence";
+        para,variant = "box-r3572a";
+    };
+
     soc {
         compatible = "simple-bus";
         #address-cells = <2>;
@@ -49,11 +57,13 @@
                 };
                 partition@c0000 {
                     label = "paraboot_uefi_uboot";
+                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
                     reg = <0x0c0000 0x1c0000>;
                     read-only;
                 };
                 partition@280000 {
-                    label = "parainstaller_fit";
+                    label = "a20os_parainstaller_fit";
+                    paraboot,legacy-label = "parainstaller_fit";
                     reg = <0x280000 0xd00000>;
                 };
                 partition@f80000 {
@@ -61,8 +71,14 @@
                     reg = <0xf80000 0x080000>;
                 };
             };
-
             };
+        };
+
+        gmac0: ethernet@fe1b0000 {
+            compatible = "rockchip,rk3572-gmac", "snps,dwmac-4.20a";
+            reg = <0x0 0xfe1b0000 0x0 0x10000>;
+            phy-mode = "rgmii-id";
+            status = "okay";
         };
     };
 };

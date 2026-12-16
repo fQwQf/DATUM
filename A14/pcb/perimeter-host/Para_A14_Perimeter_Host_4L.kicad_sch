@@ -1,6 +1,6 @@
 (kicad_sch (version 20250114) (generator "eeschema") (uuid "7687933a-16df-42ca-9f06-e9cb9528df5b")
   (paper "A1")
-  (title_block (title "Para Book Lite (A14) | 220x60x1.0mm 4L Fanless Host Board — BQ25798 + STM32G071 EC + AH1806 Hall + ES8388 Audio + eDP/NVMe/Wi-Fi 7") (date "2026-12-15") (rev "2.1-WiFi6-Blade"))
+  (title_block (title "Para Book Lite (A14) | 220x60x1.0mm 4L Fanless Host Board — BQ25798 + STM32G431 EC + AH1806 Hall + ES8388 Audio + eDP/NVMe/Wi-Fi 7") (date "2026-12-15") (rev "2.1-WiFi6-Blade"))
   (lib_symbols
     (symbol "Para_Lib:BTB_16P"
       (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
@@ -659,10 +659,10 @@
   (global_label "GND" (shape passive) (at 88.90 271.78 180) (effects (font (size 0.9 0.9)) (justify right)) (uuid "eab67fe8-d5a6-4194-9038-5ce987962d3c"))
   (symbol (lib_id "Para_Lib:QFN28_EC") (at 99.06 284.48 0) (unit 1) (in_bom yes) (on_board yes) (uuid "062f40e3-1a1f-4a13-b49c-bd2719af18b4")
     (property "Reference" "U_EC" (at 99.06 280.67 0) (effects (font (size 1.1 1.1))))
-    (property "Value" "STM32G071GBU6N_PARA_EC" (at 99.06 278.13 0) (effects (font (size 1.0 1.0))))
+    (property "Value" "STM32G431GBU6_PARA_EC" (at 99.06 278.13 0) (effects (font (size 1.0 1.0))))
     (property "Footprint" "Para_Lib:QFN28_4x4mm_P0p4_EP" (at 99.06 284.48 0) (effects (font (size 1.0 1.0)) (hide yes)))
-    (property "MPN" "ST STM32G071GBU6N" (at 99.06 284.48 0) (effects (font (size 1.0 1.0)) (hide yes)))
-    (property "LCSC" "C529336" (at 99.06 284.48 0) (effects (font (size 1.0 1.0)) (hide yes)))
+    (property "MPN" "ST STM32G431GBU6" (at 99.06 284.48 0) (effects (font (size 1.0 1.0)) (hide yes)))
+    (property "LCSC" "C529463" (at 99.06 284.48 0) (effects (font (size 1.0 1.0)) (hide yes)))
     (instances (project "Para_A14_Perimeter_Host_4L" (path "/7687933a-16df-42ca-9f06-e9cb9528df5b" (reference "U_EC") (unit 1))))
   )
   (wire (pts (xy 88.90 284.48) (xy 93.98 284.48)) (stroke (width 0) (type default)) (uuid "5d5eb65d-5cb8-4b5c-a3cb-604bb46f7d58"))

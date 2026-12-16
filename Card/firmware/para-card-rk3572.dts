@@ -8,15 +8,17 @@
 
     chosen {
         stdout-path = "serial2:1500000n8";
+        bootargs = "console=ttyS2,1500000n8 a20.para=card";
         paraboot,boot-order = "sdmmc0", "usb3-drd0", "usb3-drd1", "mmc0", "spi-nor0";
+        paraboot,retained-handoff;
+        paraboot,ums-key = "sw_pwron_hold_6s";
     };
 
     memory@40000000 {
         device_type = "memory";
-        reg = <0x0 0x40000000 0x2 0x00000000>; /* 8 GB LPDDR4X-4266 */
+        reg = <0x0 0x40000000 0x2 0x00000000>; /* 8 GB LPDDR4X-4266 (4 GB on Lite Router SKU) */
     };
 
-    /* C1 & C2 Reversible USB-C SBU Auto-Polarity & 24V OVP (2x TPD2S300 + TLV7032 + 2x TMUX136) */
     para-sbu-guard {
         compatible = "para,sbu-passive-33r-esd";
         c1-port-mode = "uart2-1500000n8-mark1-up";
@@ -25,6 +27,13 @@
         ovp-clamp-mv = <5500>;
         ovp-standoff-v = <24>;
         dam-rd-asymmetric-ohms = <5100 2200>;
+    };
+
+    para-pmu {
+        compatible = "para,pmu-ec", "para,ups-lid-presence";
+        para,variant = "card-rk3572";
+        para,pd-max-sink-mv = <20000>;
+        para,presence-button-timeout-sec = <30>;
     };
 
     soc {
@@ -65,11 +74,13 @@
                 };
                 partition@c0000 {
                     label = "paraboot_uefi_uboot";
+                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
                     reg = <0x0c0000 0x1c0000>;
                     read-only;
                 };
                 partition@280000 {
-                    label = "parainstaller_fit";
+                    label = "a20os_parainstaller_fit";
+                    paraboot,legacy-label = "parainstaller_fit";
                     reg = <0x280000 0xd00000>;
                 };
                 partition@f80000 {
@@ -77,11 +88,9 @@
                     reg = <0xf80000 0x080000>;
                 };
             };
-
             };
         };
 
-        /* C1 SBU Hardware Console UART2 (1.5 Mbps) */
         serial2: serial@feb50000 {
             compatible = "rockchip,rk3572-uart", "snps,dw-apb-uart";
             reg = <0x0 0xfeb50000 0x0 0x100>;
@@ -89,7 +98,6 @@
             status = "okay";
         };
 
-        /* C2 SBU Native SocketCAN CAN0-FD (1M nominal / 8M data) */
         can0: can@fea50000 {
             compatible = "rockchip,rk3572-canfd";
             reg = <0x0 0xfea50000 0x0 0x1000>;
@@ -98,9 +106,9 @@
             status = "okay";
         };
 
-        /* -Z Micro-Slot Cavity-Backed Wi-Fi 6 + BLE 5.4 (AIC8800D80 + TE 2306654-1 Spring) */
+        /* -Z 0.50mm Micro-Slot Cavity-Backed Wi-Fi 6 + BLE 5.4 (A20OS aic8800-sdio + /bin/aic8800d) */
         sdio1: mmc@fe2d0000 {
-            compatible = "rockchip,rk3572-dw-mshc";
+            compatible = "rockchip,rk3572-dw-mshc", "snps,dw-mshc";
             #address-cells = <1>;
             #size-cells = <0>;
             reg = <0x0 0xfe2d0000 0x0 0x4000>;
@@ -111,17 +119,37 @@
             status = "okay";
 
             wifi@1 {
-                compatible = "aicsemi,aic8800d80";
+                compatible = "aicsemi,aic8800d80-sdio", "para,aic8800-sdio", "aicsemi,aic8800d80";
                 reg = <1>;
+                para,rescue-softap-ssid-prefix = "Para-Setup-";
+                para,rescue-ipv4 = "192.168.4.1";
             };
         };
 
-        /* -X Recessed Flat Stadium Escutcheon: MicroSD UHS-I Boot Slot + Mini-HDMI 2.1 4K60 */
+        /* eMMC 5.1 64 GB System Storage (A20OS sdhci Early DriverStore) */
+        sdhci0: mmc@fe2e0000 {
+            compatible = "rockchip,rk3572-dwcmshc", "arasan,sdhci-8.9a";
+            reg = <0x0 0xfe2e0000 0x0 0x10000>;
+            bus-width = <8>;
+            non-removable;
+            mmc-hs200-1_8v;
+            status = "okay";
+        };
+
         sdmmc0: mmc@fe2c0000 {
-            compatible = "rockchip,rk3572-dw-mshc";
+            compatible = "rockchip,rk3572-dw-mshc", "snps,dw-mshc";
             reg = <0x0 0xfe2c0000 0x0 0x4000>;
             bus-width = <4>;
             sd-uhs-sdr104;
+            status = "okay";
+        };
+
+        /* C1 USB3 DRD0: USB-C CDC-NCM 192.168.7.1 Rescue NIC & Tow-Boot UMS Passthrough */
+        usb3_drd0: usb@fc000000 {
+            compatible = "rockchip,rk3572-dwc3", "generic-xhci";
+            reg = <0x0 0xfc000000 0x0 0x400000>;
+            dr_mode = "otg";
+            para,cdc-ncm-rescue-ip = "192.168.7.1";
             status = "okay";
         };
 
@@ -133,9 +161,8 @@
             status = "okay";
         };
 
-        /* C3 Full-Featured USB3_DRD1 5Gbps + DP 1.4 Alt-Mode + FUSB302B USB-PD 3.0 DRP */
         i2c1: i2c@fea90000 {
-            compatible = "rockchip,rk3572-i2c";
+            compatible = "rockchip,rk3572-i2c", "snps,designware-i2c";
             reg = <0x0 0xfea90000 0x0 0x1000>;
             #address-cells = <1>;
             #size-cells = <0>;
@@ -144,7 +171,7 @@
             usb_pd_c3: typec-pd@22 {
                 compatible = "fcs,fusb302";
                 reg = <0x22>;
-                para,max-sink-mv = <20000>; /* 28V TI TPS54302DDCR full-range 5V-20V USB-PD */
+                para,max-sink-mv = <20000>;
                 para,source-5v-ma = <1500>;
             };
         };

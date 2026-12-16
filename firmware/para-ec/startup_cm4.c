@@ -11,6 +11,9 @@ int ec_main(void);
 void SysTick_Handler(void);
 
 void Reset_Handler(void) {
+    /* Enable Cortex-M4F CP10/CP11 FPU full access (SCB->CPACR |= 0xF << 20) */
+    *(volatile uint32_t *)0xE000ED88UL |= (0xFUL << 20);
+
     uint32_t *src = &_sidata;
     uint32_t *dst = &_sdata;
     while (dst < &_edata) {
@@ -38,9 +41,13 @@ void (* const g_pfnVectors[16])(void) = {
     Reset_Handler,
     Default_Handler, /* NMI */
     Default_Handler, /* HardFault */
-    0, 0, 0, 0, 0, 0, 0,
+    Default_Handler, /* MemManage */
+    Default_Handler, /* BusFault */
+    Default_Handler, /* UsageFault */
+    0, 0, 0, 0,
     Default_Handler, /* SVCall */
-    0, 0,
+    Default_Handler, /* DebugMon */
+    0,
     Default_Handler, /* PendSV */
     SysTick_Handler  /* 1 kHz EC Tick */
 };

@@ -1,20 +1,31 @@
 /dts-v1/;
 
 / {
-    model = "Para Book 15.6 (CIX CD8180 ARMv9 Workstation Laptop, Dual-Fan 35W + USB4)";
+    model = "Para Book (CIX CD8180 12-Core ARMv9 Workstation Laptop, Dual-Fan 35W + USB4)";
     compatible = "para,book-cd8180", "cix,sky1-cd8180";
     #address-cells = <2>;
     #size-cells = <2>;
 
     chosen {
         stdout-path = "serial0:115200n8";
-        paraboot,firmware = "edk2-uefi-acpi-dt";
+        bootargs = "console=ttyAMA0,115200n8 a20.para=book";
+        paraboot,firmware = "edk2-uefi-acpi-dt-fixup";
         paraboot,recovery-chord = "fn+r,f12";
+        paraboot,ums-chord = "fn+u";
     };
 
     lid-sensor { compatible = "para,ah1806-hall-lid"; linux,code = <0>; };
     audio-card { compatible = "para,es8388-ns4150b-trrs"; codec = "ES8388"; jack = "PJ-320D-3.5mm-TRRS"; };
     rtc-backup { compatible = "para,rtc-supercap"; capacitance-uf = <220000>; };
+
+    para-pmu {
+        compatible = "para,pmu-ec", "para,ups-lid-presence";
+        para,variant = "book-cd8180";
+        para,ec-cluster-service = "para.ec.ctrl";
+        para,ec-mcu = "STM32G431GBU6";
+        para,presence-button-timeout-sec = <30>;
+    };
+
     soc {
         compatible = "simple-bus";
         #address-cells = <2>;
@@ -51,11 +62,13 @@
                 };
                 partition@c0000 {
                     label = "paraboot_uefi_uboot";
+                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
                     reg = <0x0c0000 0x1c0000>;
                     read-only;
                 };
                 partition@280000 {
-                    label = "parainstaller_fit";
+                    label = "a20os_parainstaller_fit";
+                    paraboot,legacy-label = "parainstaller_fit";
                     reg = <0x280000 0xd00000>;
                 };
                 partition@f80000 {
@@ -63,19 +76,26 @@
                     reg = <0xf80000 0x080000>;
                 };
             };
-
             };
         };
 
+        ec_slip_uart: serial@4090000 {
+            compatible = "arm,pl011";
+            reg = <0x0 0x04090000 0x0 0x1000>;
+            current-speed = <115200>;
+            a20,cluster-slip-leaf = "para.ec.ctrl";
+            status = "okay";
+        };
+
         i2c_ec: i2c@4050000 {
-            compatible = "cix,sky1-i2c";
+            compatible = "cix,sky1-i2c", "snps,designware-i2c";
             reg = <0x0 0x04050000 0x0 0x1000>;
             #address-cells = <1>;
             #size-cells = <0>;
             status = "okay";
 
             embedded-controller@1e {
-                compatible = "para,stm32g071-ec";
+                compatible = "para,stm32g431-ec", "para,pmu-ec";
                 para,hall-lid-sleep;
                 para,bicolor-charge-led;
                 reg = <0x1e>;
@@ -85,8 +105,14 @@
             };
 
             es8388: audio-codec@11 {
-                compatible = "everest,es8388";
+                compatible = "everest,es8388", "para,es8388-i2s";
                 reg = <0x11>;
+            };
+
+            touchpad@2c {
+                compatible = "hid-over-i2c";
+                reg = <0x2c>;
+                hid-descr-addr = <0x0020>;
             };
         };
     };

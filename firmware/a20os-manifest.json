@@ -1,0 +1,83 @@
+{
+  "codesign_pair": {
+    "os_repo": "https://github.com/fQwQf/A20OS",
+    "hardware_repo": "https://github.com/fQwQf/DATUM",
+    "license": "Apache-2.0",
+    "qspi_nor_total_bytes": 16777216,
+    "qspi_nor_rescue_partition": "a20os_parainstaller_fit",
+    "qspi_nor_rescue_offset_hex": "0x280000",
+    "qspi_nor_rescue_capacity_bytes": 13631488
+  },
+  "early_driverstore_modules_count": 21,
+  "early_driverstore_modules": [
+    "ahci",
+    "aic8800-sdio",
+    "dw-sdio",
+    "dwmac-rk",
+    "es8388-codec",
+    "i2c-designware",
+    "i2c-hid",
+    "nvme",
+    "para-pmu-ec",
+    "r8169",
+    "rtc",
+    "rtw89-pci",
+    "sdhci",
+    "usb-cdc-ncm",
+    "usb-hid",
+    "usb-hub",
+    "usb-storage",
+    "virtio-blk",
+    "virtio-scsi",
+    "xhci-platform",
+    "xhci"
+  ],
+  "verified_artifacts": {
+    "a20os_para_rk_rescue_fit": {
+      "boards": [
+        "Para Card (RK3572)",
+        "Para Box (RK3572)"
+      ],
+      "instances": [
+        "para-card-rescue",
+        "para-box-gateway"
+      ],
+      "raw_kernel_bytes": 16848000,
+      "xz9_fit_bytes": 4155684,
+      "xz9_sha256": "093c0644e5428fa6b65bff6cd34ced8e1a33230ec9c48f145c5cafa897ad10bc",
+      "nor_slot_free_bytes": 9475804
+    },
+    "a20os_para_efi_rescue_fit": {
+      "boards": [
+        "Para Cube (CD8180)",
+        "Para Book Lite (A14 RK3588)",
+        "Para Book (P15 CD8180)"
+      ],
+      "instances": [
+        "para-cube-nas",
+        "para-book-lite",
+        "para-book-pro"
+      ],
+      "raw_kernel_bytes": 16599112,
+      "xz9_fit_bytes": 4155600,
+      "xz9_sha256": "59b683484d038075871a8c7b50b206c98444ff16e8a641895529d247af0fef1b",
+      "nor_slot_free_bytes": 9475888
+    },
+    "a20os_para_ec_mcu": {
+      "target_ic": "STM32G431GBU6",
+      "package": "UFQFPN-28 (4x4 mm)",
+      "lcsc_part": "C529463",
+      "instance": "para-ec",
+      "cluster_service": "para.ec.ctrl",
+      "tracked_binary": "firmware/para-ec/para_ec_a20os_mcu.bin",
+      "flash_bytes": 64716,
+      "usable_code_flash_limit_bytes": 126976,
+      "ecc_epoch_nvram_bytes": 4096,
+      "sha256": "ad5ab3c6f93ed4da8bffdf05ebed3d71326213921c3fa575a59f2653d49cfbaa"
+    },
+    "userland_daemons_aarch64_musl": {
+      "parainstaller_bytes": 152296,
+      "aic8800d_bytes": 77528
+    }
+  }
+}
