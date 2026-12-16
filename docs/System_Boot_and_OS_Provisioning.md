@@ -49,6 +49,6 @@
 2. **防断电「最后提交 LBA1」原子刷写机制（由 [`sha256_flasher.rs`](../firmware/paraboot-rs/src/sha256_flasher.rs) 实现）**：
    - `ParaInstaller` 刷写 eMMC/NVMe 时，**第一步先清零目标盘 `LBA 0 + LBA 1`**，随后以 `64 KB` 对齐块流式写入 `LBA 2..N` 分区数据，最后一步才写入 `LBA 0 (Protective MBR)` 与 `LBA 1 (Primary GPT Header)` 并执行全盘回读 `SHA-256` 校验；即使刷机到 99% 突然拔电，下次上电也会因 LBA1 为空而干净重回 `ParaInstaller`，绝不进入半残废 rootfs。
 3. **五款主机装机路径速查**：
-   - **[`Para Card`](../Card/README.md)**：① 有屏态插 TF 卡或 U 盘 + `Mini-HDMI` 一键克隆至 `64GB eMMC`；② 无屏软路由态插电后连微缝 Wi-Fi 6 热点 `Para-Setup-XXXX` 打开 `http://192.168.4.1` 网页装机，或插 [`Para Console Tail`](../Link/README.md)（`C1 SBU` 正反盲插 `1.5 Mbps` 串口线）在终端 TUI 装机；③ 侧舱 `0.9 mm` `MaskRom` 针孔兜底重刷 `16 MB SPI NOR`。
+   - **[`Para Card`](../Card/README.md)**：① 有屏态插 TF 卡或 U 盘 + `C3`（直连 Type-C 显示器或插 `Para Line HDMI` 转 HDMI） 一键克隆至 `64GB eMMC`；② 无屏软路由态插电后连微缝 Wi-Fi 6 热点 `Para-Setup-XXXX` 打开 `http://192.168.4.1` 网页装机，或插 [`Para Console Tail`](../Link/README.md)（`C1 SBU` 正反盲插 `1.5 Mbps` 串口线）在终端 TUI 装机；③ 侧舱 `0.9 mm` `MaskRom` 针孔兜底重刷 `16 MB SPI NOR`。
    - **[`Para Box`](../Box/README.md)** / **[`Para Cube`](../Cube/README.md)**：插网线自动 DHCP 后局域网浏览器访问 `http://para-install.local` 网页装机，或插任意 ARM64 Linux `.iso` U 盘走标准 UEFI 图形安装，亦可通过 [`Para Hub KVM`](../Hub/README.md) 远程带外挂载镜像。
    - **[`Para Book Lite`](../A14/README.md)** / **[`Para Book`](../P15/README.md)**：开机长按 `Fn + R` 或 `F12` 呼出内屏 `ParaBoot / ParaInstaller`，插 U 盘或连 Wi-Fi 在线恢复系统（体验对齐 macOS `Internet Recovery`，且 100% 开源可控）。

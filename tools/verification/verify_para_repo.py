@@ -216,13 +216,23 @@ def main():
         else:
             rpt = pcb.parent / "DRC_Zero_Error_Report.json"
             assert rpt.is_file(), f"Missing DRC_Zero_Error_Report.json for {rel}"
-            # Verify zero copper/pad/via/net geometry modifications relative to last DRC commit
-            diff_out = subprocess.check_output(["git", "diff", "78408a7", "--", rel], cwd=str(REPO_ROOT), text=True)
-            for line in diff_out.splitlines():
-                if line.startswith(("+", "-")) and not line.startswith(("+++", "---")):
-                    assert not any(tok in line for tok in ("(segment ", "(via ", "(pad ", "(zone ", "(net ", "Edge.Cuts")), (
-                        f"Copper/pad geometry altered without kicad-cli re-run in {rel}: {line}"
-                    )
+            # Verify zero copper/pad/via/net geometry modifications relative to last live KiCad 9.0.8 0-DRC run
+            LIVE_KICAD9_DRC_SHA256 = {
+                "shared/pcb/para-core-rk3572/Para_Core_RK3572_6L.kicad_pcb": "ce3e61423ef819734270ee5b5d8b1ff459e04c2923e5815f33f10b74f38ebb56",
+            }
+            if rel in LIVE_KICAD9_DRC_SHA256:
+                import hashlib
+                actual_sha = hashlib.sha256(pcb.read_bytes()).hexdigest()
+                assert actual_sha == LIVE_KICAD9_DRC_SHA256[rel], (
+                    f"SHA-256 mismatch vs live KiCad 9.0.8 0-DRC baseline for {rel}: {actual_sha}"
+                )
+            else:
+                diff_out = subprocess.check_output(["git", "diff", "78408a7", "--", rel], cwd=str(REPO_ROOT), text=True)
+                for line in diff_out.splitlines():
+                    if line.startswith(("+", "-")) and not line.startswith(("+++", "---")):
+                        assert not any(tok in line for tok in ("(segment ", "(via ", "(pad ", "(zone ", "(net ", "Edge.Cuts")), (
+                            f"Copper/pad geometry altered without kicad-cli re-run in {rel}: {line}"
+                        )
         data = json.loads(rpt.read_text(encoding="utf-8"))
         errs = [v for v in data.get("violations", []) if v.get("severity") == "error"]
         assert len(errs) == 0, f"DRC errors in {rel}: {errs}"

@@ -42,10 +42,10 @@
         "para-card-rescue",
         "para-box-gateway"
       ],
-      "raw_kernel_bytes": 16848000,
-      "xz9_fit_bytes": 4155684,
-      "xz9_sha256": "093c0644e5428fa6b65bff6cd34ced8e1a33230ec9c48f145c5cafa897ad10bc",
-      "nor_slot_free_bytes": 9475804
+      "raw_kernel_bytes": 9401200,
+      "xz9_fit_bytes": 2572560,
+      "xz9_sha256": "d4c7ae59834020893e5a2d0cdd74df0aa382d95e0dfea0572a05dc08445f746d",
+      "nor_slot_free_bytes": 11058928
     },
     "a20os_para_efi_rescue_fit": {
       "boards": [
@@ -58,10 +58,10 @@
         "para-book-lite",
         "para-book-pro"
       ],
-      "raw_kernel_bytes": 16599112,
-      "xz9_fit_bytes": 4155600,
-      "xz9_sha256": "59b683484d038075871a8c7b50b206c98444ff16e8a641895529d247af0fef1b",
-      "nor_slot_free_bytes": 9475888
+      "raw_kernel_bytes": 16859848,
+      "xz9_fit_bytes": 4156516,
+      "xz9_sha256": "ca99e59954e08f82961a0a891855d14e7796b1e1928997de58028e89c8018870",
+      "nor_slot_free_bytes": 9474972
     },
     "a20os_para_ec_mcu": {
       "target_ic": "STM32G431GBU6",
@@ -76,8 +76,8 @@
       "sha256": "ad5ab3c6f93ed4da8bffdf05ebed3d71326213921c3fa575a59f2653d49cfbaa"
     },
     "userland_daemons_aarch64_musl": {
-      "parainstaller_bytes": 152296,
-      "aic8800d_bytes": 77528
+      "parainstaller_bytes": 152184,
+      "aic8800d_bytes": 77544
     }
   }
 }

@@ -49,7 +49,9 @@ void para_sbu_evaluate(
 );
 
 /* --------------------------------------------------------------------------
- * 2. USB-PD 3.0 Fixed-PDO Evaluator & RDO Builder (ON Semi FUSB302B)
+ * 2. USB-PD 3.0 Fixed-PDO Evaluator, RDO Builder & C3 DP Alt-Mode VDM Engine
+ *    Hardware: ON Semi FUSB302B (I2C 0x22) + TI HD3SS460 / VIA VL171 (C3 Mux)
+ *              routing RK3572 eDP 1.3 (DP v1.2 HBR2 4x5.4 Gbps) + USB3_DRD1.
  * -------------------------------------------------------------------------- */
 typedef struct {
     uint8_t  selected_pos;     /* 1-based PDO object position (0 = none) */
@@ -68,6 +70,35 @@ int para_pd_select_rdo(
     uint32_t max_allowed_mv,
     uint32_t target_mw,
     para_pd_contract_t *out
+);
+
+/* VESA DisplayPort Alt-Mode over USB Type-C (SVID 0xFF01) */
+#define PARA_PD_SVID_VESA_DP        0xFF01U
+
+typedef enum {
+    PARA_DP_USB3_ONLY          = 0x00, /* Pure 5 Gbps USB3_DRD1 on C3 */
+    PARA_DP_PIN_C_4LANE        = 0x04, /* 4-Lane DP HBR2 4K@60Hz (Para Line HDMI / USB-C Monitor) */
+    PARA_DP_PIN_D_2LANE_USB3   = 0x08, /* 2-Lane DP HBR2 + 5 Gbps USB3 simultaneous (Para Hub) */
+    PARA_DP_PIN_E_4LANE_DONGLE = 0x10  /* 4-Lane DP HBR2 legacy dongle receptacle mapping */
+} para_dp_pin_assign_t;
+
+typedef struct {
+    para_dp_pin_assign_t pin_assign;
+    uint8_t  dp_lanes;          /* 0, 2, or 4 active DisplayPort HBR2 lanes */
+    bool     usb3_simultaneous; /* True in Pin Assignment D (2L DP + 2L USB3) */
+    uint8_t  mux_amsel;         /* HD3SS460/VL171 AMSEL control state (0=USB3, 1=2L+USB3, 2=4L DP) */
+    uint8_t  mux_pol;           /* HD3SS460/VL171 POL pin (0=CC1 0-deg, 1=CC2 180-deg) */
+    uint32_t vdm_enter_hdr;     /* Structured VDM Header: Enter Mode (SVID 0xFF01, ObjPos 1) */
+    uint32_t vdm_dp_cfg_hdr;    /* Structured VDM Header: DP Configure (Cmd 0x11) */
+    uint32_t vdm_dp_cfg_vdo;    /* VESA DP Configure VDO (Select UFP_U Pin Assignment C/D/E) */
+} para_dp_altmode_plan_t;
+
+int para_dp_altmode_evaluate(
+    uint16_t partner_svid,
+    uint32_t partner_dp_cap_vdo,
+    bool prefer_usb3_concurrency,
+    bool cc2_active,
+    para_dp_altmode_plan_t *out
 );
 
 /* --------------------------------------------------------------------------

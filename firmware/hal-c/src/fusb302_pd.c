@@ -87,3 +87,80 @@ int para_pd_select_rdo(
     out->cap_mismatch   = mismatch;
     return 0;
 }
+
+int para_dp_altmode_evaluate(
+    uint16_t partner_svid,
+    uint32_t partner_dp_cap_vdo,
+    bool prefer_usb3_concurrency,
+    bool cc2_active,
+    para_dp_altmode_plan_t *out
+) {
+    if (!out) {
+        return -1;
+    }
+    out->pin_assign        = PARA_DP_USB3_ONLY;
+    out->dp_lanes          = 0U;
+    out->usb3_simultaneous = true;
+    out->mux_amsel         = 0U;
+    out->mux_pol           = cc2_active ? 1U : 0U;
+    out->vdm_enter_hdr     = 0U;
+    out->vdm_dp_cfg_hdr    = 0U;
+    out->vdm_dp_cfg_vdo    = 0U;
+
+    if (partner_svid != PARA_PD_SVID_VESA_DP) {
+        return -2;
+    }
+
+    /* VESA DP Alt-Mode Capability VDO (UFP_D sink / adapter capabilities):
+     * Bits [1:0]  Port Capability: bit 0 = UFP_D capable (Display sink / Para Line HDMI)
+     * Bit  [2]    Signaling: 1 = DP v1.3 / v1.2 HBR2 transport
+     * Bit  [6]    Receptacle indication (0 = plug like Para Line HDMI, 1 = receptacle monitor/dock)
+     * Bits [15:8] UFP_D Pin Assignments supported when receptacle=0 (plug)
+     * Bits [23:16] UFP_D Pin Assignments supported when receptacle=1 */
+    const bool is_ufp_d_capable = (partner_dp_cap_vdo & 0x01U) != 0U;
+    if (!is_ufp_d_capable) {
+        return -3;
+    }
+
+    const bool is_receptacle = (partner_dp_cap_vdo & (1U << 6)) != 0U;
+    uint32_t ufp_pins = ((partner_dp_cap_vdo >> 8) & 0xFFU);
+    if (is_receptacle && (((partner_dp_cap_vdo >> 16) & 0xFFU) != 0U)) {
+        ufp_pins |= ((partner_dp_cap_vdo >> 16) & 0xFFU);
+    }
+
+    para_dp_pin_assign_t chosen = PARA_DP_USB3_ONLY;
+    if (prefer_usb3_concurrency && (ufp_pins & (uint32_t)PARA_DP_PIN_D_2LANE_USB3)) {
+        chosen = PARA_DP_PIN_D_2LANE_USB3;
+    } else if (ufp_pins & (uint32_t)PARA_DP_PIN_C_4LANE) {
+        chosen = PARA_DP_PIN_C_4LANE;
+    } else if (ufp_pins & (uint32_t)PARA_DP_PIN_E_4LANE_DONGLE) {
+        chosen = PARA_DP_PIN_E_4LANE_DONGLE;
+    } else if (ufp_pins & (uint32_t)PARA_DP_PIN_D_2LANE_USB3) {
+        chosen = PARA_DP_PIN_D_2LANE_USB3;
+    }
+
+    if (chosen == PARA_DP_USB3_ONLY) {
+        return -4;
+    }
+
+    /* Structured VDM Header (Rev 2.0/3.0):
+     * [31:16] SVID = 0xFF01 | [15] Structured=1 | [14:13] VDM Ver=01b (2.0)
+     * [10:8]  Object Pos = 1 | [7:6] CmdType=00b (REQ) | [4:0] Command (0x04=EnterMode, 0x11=DP_Config) */
+    const uint32_t vdm_base = ((uint32_t)PARA_PD_SVID_VESA_DP << 16) |
+                              (1U << 15) |
+                              (1U << 13) |
+                              (1U << 8);
+
+    out->pin_assign        = chosen;
+    out->dp_lanes          = (chosen == PARA_DP_PIN_D_2LANE_USB3) ? 2U : 4U;
+    out->usb3_simultaneous = (chosen == PARA_DP_PIN_D_2LANE_USB3);
+    out->mux_amsel         = (chosen == PARA_DP_PIN_D_2LANE_USB3) ? 1U : 2U;
+    out->vdm_enter_hdr     = vdm_base | 0x04U;
+    out->vdm_dp_cfg_hdr    = vdm_base | 0x11U;
+    /* VESA DP Configure VDO:
+     * [1:0] = 10b (Configure UFP_U as UFP_D sink)
+     * [5:2] = 0001b (DP v1.3 / HBR2 signaling)
+     * [15:8] = Selected UFP_D Pin Assignment bitmask (C=0x04, D=0x08, E=0x10) */
+    out->vdm_dp_cfg_vdo    = 0x02U | (0x01U << 2) | ((uint32_t)chosen << 8);
+    return 0;
+}

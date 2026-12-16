@@ -1,7 +1,7 @@
 /dts-v1/;
 
 / {
-    model = "Para Card (6.80mm 5-Port Zero-Notch All-Rounder, RK3572)";
+    model = "Para Card (6.80mm 4-Port Zero-Notch All-USB-C Card, RK3572)";
     compatible = "para,card-rk3572", "rockchip,rk3572";
     #address-cells = <2>;
     #size-cells = <2>;
@@ -31,9 +31,26 @@
 
     para-pmu {
         compatible = "para,pmu-ec", "para,ups-lid-presence";
-        para,variant = "card-rk3572";
+        para,variant = "card-rk3572-all-usbc";
         para,pd-max-sink-mv = <20000>;
         para,presence-button-timeout-sec = <30>;
+        para,c3-dp-altmode-mux = "ti,hd3ss460";
+    };
+
+    /* C2 Reversible 5 Gbps USB 3.0 Crossbar (VIA Labs VL160 QFN-16, hardware CC1/CC2 snooping) */
+    c2_usb3_mux: typec-usb3-mux {
+        compatible = "via,vl160", "gpio-usb-b-connector";
+        para,port-label = "C2-USB3-DRD0";
+        para,receptacle = "gct,usb4110-gf-a-24p";
+    };
+
+    /* C3 4-Lane eDP/DP 1.3 (4K@60Hz HBR2) + 5 Gbps USB3_DRD1 Alt-Mode Crosspoint (TI HD3SS460 / VIA VL171) */
+    c3_dp_altmode_mux: typec-dp-mux {
+        compatible = "ti,hd3ss460", "via,vl171";
+        para,port-label = "C3-DP-ALT-PD-HUB";
+        para,receptacle = "gct,usb4110-gf-a-24p";
+        para,amsel-pin = "rk3572-soc-d6";
+        para,pol-pin = "rk3572-soc-k1";
     };
 
     soc {
@@ -56,38 +73,38 @@
                 spi-tx-bus-width = <4>;
                 spi-rx-bus-width = <4>;
 
-            partitions {
-                compatible = "fixed-partitions";
-                #address-cells = <1>;
-                #size-cells = <1>;
+                partitions {
+                    compatible = "fixed-partitions";
+                    #address-cells = <1>;
+                    #size-cells = <1>;
 
-                /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
-                partition@0 {
-                    label = "idblock_spl";
-                    reg = <0x000000 0x040000>;
-                    read-only;
+                    /* 16 MB (0x01000000) QSPI NOR Flash (W25Q128JVSIQ Basic C97521 / GD25Q128ESIGR < 15 CNY) */
+                    partition@0 {
+                        label = "idblock_spl";
+                        reg = <0x000000 0x040000>;
+                        read-only;
+                    };
+                    partition@40000 {
+                        label = "tfa_optee";
+                        reg = <0x040000 0x080000>;
+                        read-only;
+                    };
+                    partition@c0000 {
+                        label = "paraboot_uefi_uboot";
+                        paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
+                        reg = <0x0c0000 0x1c0000>;
+                        read-only;
+                    };
+                    partition@280000 {
+                        label = "a20os_parainstaller_fit";
+                        paraboot,legacy-label = "parainstaller_fit";
+                        reg = <0x280000 0xd00000>;
+                    };
+                    partition@f80000 {
+                        label = "nvram_ab_state";
+                        reg = <0xf80000 0x080000>;
+                    };
                 };
-                partition@40000 {
-                    label = "tfa_optee";
-                    reg = <0x040000 0x080000>;
-                    read-only;
-                };
-                partition@c0000 {
-                    label = "paraboot_uefi_uboot";
-                    paraboot,version = "u-boot-v2025.10-retained-handoff-ums";
-                    reg = <0x0c0000 0x1c0000>;
-                    read-only;
-                };
-                partition@280000 {
-                    label = "a20os_parainstaller_fit";
-                    paraboot,legacy-label = "parainstaller_fit";
-                    reg = <0x280000 0xd00000>;
-                };
-                partition@f80000 {
-                    label = "nvram_ab_state";
-                    reg = <0xf80000 0x080000>;
-                };
-            };
             };
         };
 
@@ -136,6 +153,7 @@
             status = "okay";
         };
 
+        /* -X Centered Flush Anti-Snag MicroSD Slot (Y = 0.00 mm, zero sidewall notch) */
         sdmmc0: mmc@fe2c0000 {
             compatible = "rockchip,rk3572-dw-mshc", "snps,dw-mshc";
             reg = <0x0 0xfe2c0000 0x0 0x4000>;
@@ -144,7 +162,7 @@
             status = "okay";
         };
 
-        /* C1 USB3 DRD0: USB-C CDC-NCM 192.168.7.1 Rescue NIC & Tow-Boot UMS Passthrough */
+        /* C1 USB2 OTG (192.168.7.1 CDC-NCM / MaskRom / UMS) + C2 24P 5Gbps USB3_DRD0 (via VL160) */
         usb3_drd0: usb@fc000000 {
             compatible = "rockchip,rk3572-dwc3", "generic-xhci";
             reg = <0x0 0xfc000000 0x0 0x400000>;
@@ -153,11 +171,22 @@
             status = "okay";
         };
 
-        hdmi0: hdmi@fde80000 {
-            compatible = "rockchip,rk3572-dw-hdmi-qp";
+        /* C3 24P 5Gbps USB3_DRD1 Host/Hub Uplink (shared with DP Alt-Mode via HD3SS460/VL171) */
+        usb3_drd1: usb@fc400000 {
+            compatible = "rockchip,rk3572-dwc3", "generic-xhci";
+            reg = <0x0 0xfc400000 0x0 0x400000>;
+            dr_mode = "otg";
+            status = "okay";
+        };
+
+        /* RK3572 HDMI 2.1 / eDP 1.3 Combo TX PHY configured in 4-Lane DisplayPort v1.2 HBR2 (4K@60Hz) mode -> C3 */
+        edp_dp0: dp@fde80000 {
+            compatible = "rockchip,rk3572-edp-dp", "rockchip,rk3572-hdptx-dp";
             reg = <0x0 0xfde80000 0x0 0x20000>;
-            connector-type = "mini-hdmi-type-c";
-            max-tmds-clock-khz = <600000>;
+            connector-type = "usb-type-c-dp-altmode";
+            num-lanes = <4>;
+            max-link-rate-mbps = <5400>;
+            para,recommended-hdmi-adapter = "para,line-hdmi-4k60";
             status = "okay";
         };
 
@@ -173,6 +202,22 @@
                 reg = <0x22>;
                 para,max-sink-mv = <20000>;
                 para,source-5v-ma = <1500>;
+
+                connector {
+                    compatible = "usb-c-connector";
+                    label = "C3-USB-C-DP-PD";
+                    power-role = "dual";
+                    data-role = "dual";
+                    try-power-role = "sink";
+
+                    altmodes {
+                        displayport {
+                            svid = <0xff01>;
+                            /* DFP_D capable, DP v1.3/HBR2 signaling, Pin Assignments C (4-Lane 4K60) & D (2-Lane + USB3) */
+                            vdo = <0x00000c06>;
+                        };
+                    };
+                };
             };
         };
     };

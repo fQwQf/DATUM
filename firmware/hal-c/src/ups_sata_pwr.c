@@ -62,7 +62,7 @@ int para_hal_run_selftest(void) {
     para_sbu_evaluate(PARA_PORT_C1_UART2, 1650U, 0U, true, &d);
     if (d.state != PARA_SBU_ISOLATED || d.tmux_en_n != 1U) return 4;
 
-    /* 2. USB-PD 3.0 PDO selection (Para Card 12V ceiling on a 65W 5/9/12/15/20V charger) */
+    /* 2. USB-PD 3.0 PDO selection (Para Card 20V full PD via 28V TPS54302DDCR) */
     const uint32_t pdos[5] = {
         para_pd_make_fixed_pdo( 5000U, 3000U),
         para_pd_make_fixed_pdo( 9000U, 3000U),
@@ -76,6 +76,19 @@ int para_hal_run_selftest(void) {
     if (para_pwron_button_eval(350U) != PARA_KEY_GRACEFUL_SHUTDOWN) return 10;
     if (para_pwron_button_eval(4500U) != PARA_KEY_ENTER_RESCUE_OS) return 11;
     if (!para_buzzer_should_chirp(true, false, false) || para_buzzer_should_chirp(true, true, true)) return 12;
+
+    /* 2B. Para Card C3 VESA DisplayPort Alt-Mode (SVID 0xFF01):
+     *     (a) Para Line HDMI (CS5265AN / GSV2201D plug advertising Pin C/E = 0x1405, flipped CC2)
+     *         -> 4-Lane DP HBR2 4K@60Hz (Pin C), mux_amsel=2, mux_pol=1
+     *     (b) Para Hub multi-function dock (receptacle advertising Pin C/D = 0x0C45, USB3 preferred)
+     *         -> 2-Lane DP + 5Gbps USB3 simultaneous (Pin D), mux_amsel=1, mux_pol=0 */
+    para_dp_altmode_plan_t dp_hdmi, dp_hub;
+    if (para_dp_altmode_evaluate(PARA_PD_SVID_VESA_DP, 0x00001405U, false, true, &dp_hdmi) != 0) return 13;
+    if (dp_hdmi.pin_assign != PARA_DP_PIN_C_4LANE || dp_hdmi.dp_lanes != 4U ||
+        dp_hdmi.usb3_simultaneous || dp_hdmi.mux_amsel != 2U || dp_hdmi.mux_pol != 1U) return 14;
+    if (para_dp_altmode_evaluate(PARA_PD_SVID_VESA_DP, 0x00000C45U, true, false, &dp_hub) != 0) return 15;
+    if (dp_hub.pin_assign != PARA_DP_PIN_D_2LANE_USB3 || dp_hub.dp_lanes != 2U ||
+        !dp_hub.usb3_simultaneous || dp_hub.mux_amsel != 1U || dp_hub.mux_pol != 0U) return 16;
 
     /* 3. Para Cube staggered 1400ms dual-SATA spin-up + BQ25798 low-SOC shutdown */
     para_ups_sample_t s0 = { true, 8100U, 500, 12020U, 450U, true };
