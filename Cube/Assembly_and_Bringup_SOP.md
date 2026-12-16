@@ -12,9 +12,9 @@
    - `Para_Cube_Power_SATA_Backplane_4L`（**`104.0 × 50.0 × 1.60 mm`**，较旧版 `112×58 mm` 缩减 20% 面积，4 层沉金零 VIPPO；已移除冗余 `J_BMC_5V` 座，完整集成 `CH224K` 100W PD + 双路 `TPS56837RPAR` `12.06V / 5.081V` + 双路 `TPS25940LRVCR` `20ms / 42ms` 错峰限流 eFuse + 双 22P SATA 背板母座）
 3. **紧凑机壳与磁吸快拆结构件（`128.0 × 128.0 × 70.0 mm`）**：
    - [`cad/stl/Para_Cube_O6N_Chimney_Barrel_6063T5.stl`](cad/stl/Para_Cube_O6N_Chimney_Barrel_6063T5.stl)（内部 5 颗 M3 支座在 `O6N_Y_OFF = +1.80 mm` 下严格对齐瑞莎官方 `radxa_orion_o6n_2d_dxf_v1.11` 非对称孔位，后侧预留 `±0.15 mm` 阶梯轮廓口，前壁内侧带 `J2` 盲槽）
-   - [`cad/stl/Para_Cube_Magnetic_Top_Lid_CNC_6061T6.stl`](cad/stl/Para_Cube_Magnetic_Top_Lid_CNC_6061T6.stl)（100% 纯平无孔防尘悬浮顶盖）
+   - [`cad/stl/Para_Cube_Magnetic_Top_Lid_CNC_6061T6.stl`](cad/stl/Para_Cube_Magnetic_Top_Lid_CNC_6061T6.stl)（齐平内嵌式磁吸无孔防尘顶盖，背面带隐藏指尖快拆斜口，一秒开盖维保 M.2）
    - [`cad/stl/Para_Cube_O6N_Magnetic_Front_Fascia_CNC_6061T6.stl`](cad/stl/Para_Cube_O6N_Magnetic_Front_Fascia_CNC_6061T6.stl)（齐平磁吸前盘仓盖板）
-   - [`cad/stl/Para_Cube_Bottom_12015_Fan_Plinth_CNC_6061T6.stl`](cad/stl/Para_Cube_Bottom_12015_Fan_Plinth_CNC_6061T6.stl)（带 4 颗一体抬高脚垫的底部进风底座，配套 [`1:1 CNC DXF`](cad/Para_Cube_O6N_Plates_1to1.dxf)）
+   - [`cad/stl/Para_Cube_Bottom_12015_Fan_Plinth_CNC_6061T6.stl`](cad/stl/Para_Cube_Bottom_12015_Fan_Plinth_CNC_6061T6.stl)（齐平内嵌底部风扇座 + 5.0 mm 内缩暗影抬高进风脚柱，配套 [`1:1 CNC DXF`](cad/Para_Cube_O6N_Plates_1to1.dxf)）
    - [`cad/stl/Para_Cube_2p5_SATA_Drawer_HP_MJF_PA12.stl`](cad/stl/Para_Cube_2p5_SATA_Drawer_HP_MJF_PA12.stl) × 2（HP MJF PA12 尼龙免工具硬盘托盘）
 
 ## 二、极简内部接线清单（零 KVM 环回线、零 SATA 供电飞线）
